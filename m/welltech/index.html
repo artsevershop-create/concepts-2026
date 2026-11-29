@@ -46,7 +46,7 @@
     </div>
     <ul class="trust">
       <li><b>Собственная</b> металлообрабатывающая линия</li>
-      <li><b>Более&nbsp;10</b> станков, в&nbsp;том числе с&nbsp;ЧПУ</li>
+      <li><b>Более&nbsp;<span class="num" data-count>10</span></b> станков, в&nbsp;том числе с&nbsp;ЧПУ</li>
       <li><b>От&nbsp;Калининграда до&nbsp;Сахалина</b> и&nbsp;страны СНГ</li>
     </ul>
   </div>
@@ -54,10 +54,12 @@
   <!-- сигнатура: деталь в продольном разрезе, на каждой зоне — своя операция -->
   <div class="wrap hero-part">
     <div class="part-cap"><span>Переводник в&nbsp;разрезе: девять операций одного цеха</span><a class="link" href="#route" data-cur="Маршрут">Пройти маршрут детали</a></div>
-    <div class="part-box" id="heroPart">
+    <div class="part-tilt"><div class="part-box" id="heroPart">
       <svg class="part" viewBox="0 0 1200 240" role="img" aria-label="Схема переводника в продольном разрезе с зонами операций металлообработки">
+        <defs><clipPath id="wtBodyClip"><path d="M30 42H150V50H190V46H270V50H560L572 60H688L700 50H1000V66L1160 80V160L1000 174V190H700L688 180H572L560 190H270V194H190V190H150V198H30Z"/></clipPath><linearGradient id="wtGlint" x1="0" x2="1"><stop offset="0" stop-color="#FFE9C4" stop-opacity="0"/><stop offset=".5" stop-color="#FFE9C4" stop-opacity=".32"/><stop offset="1" stop-color="#FFE9C4" stop-opacity="0"/></linearGradient></defs>
         <path class="axis" d="M8 120H1192"/>
         <path class="body" d="M30 42H150V50H190V46H270V50H560L572 60H688L700 50H1000V66L1160 80V160L1000 174V190H700L688 180H572L560 190H270V194H190V190H150V198H30Z"/>
+        <rect class="glint" clip-path="url(#wtBodyClip)" x="-260" y="30" width="260" height="180" fill="url(#wtGlint)"/>
         <path class="cut" d="M30 42H150V50H190V46H270V50H560L572 60H688L700 50H1000V66L1160 80V160L1000 174V190H700L688 180H572L560 190H270V194H190V190H150V198H30Z"/>
         <path class="inner" d="M30 70L130 84V100H1160M30 170L130 156V140H1160"/>
         <path class="thr" d="M36 73l8 -2l8 4l8 -2l8 4l8 -2l8 4l8 -2l8 4l8 -2l8 4M36 167l8 2l8 -4l8 2l8 -4l8 2l8 -4l8 2l8 -4l8 2l8 -4M1012 68l10 -4l10 5l10 -4l10 5l10 -4l10 5l10 -4l10 5l10 -4l10 5l10 -4l10 5l10 -4l10 5M1012 172l10 4l10 -5l10 4l10 -5l10 4l10 -5l10 4l10 -5l10 4l10 -5l10 4l10 -5l10 4l10 -5"/>
@@ -71,16 +73,18 @@
         <g class="z" data-z="7"><path d="M130 120H1160"/></g>
         <g class="z" data-z="8"><rect x="30" y="34" width="1130" height="172"/></g>
         <rect class="hole" x="415" y="50" width="10" height="50"/>
-        <g class="ins"><path d="M0 -9L7 0L0 9L-7 0Z"/></g>
+        <g class="ins"><g class="ins-r"><path d="M0 -9L7 0L0 9L-7 0Z"/><circle r="1.8"/></g></g>
       </svg>
       <canvas class="sparks" aria-hidden="true"></canvas>
       <div class="hots" role="list" aria-label="Операции на детали"></div>
-    </div>
+    </div></div>
+    <div class="dro" aria-hidden="true"><span class="dro-k">резец</span><span class="dro-x num">X 0000</span><span class="dro-op">Токарные услуги</span><span class="dro-v num">более 10 установок</span></div>
   </div>
 </section>
 
 <!-- УСЛУГИ: три ветки -->
 <section class="sec sheet services" id="services">
+  <svg class="bp" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="250"/><circle cx="300" cy="300" r="190"/><circle cx="300" cy="300" r="70"/><path d="M20 300H580M300 20V580"/><path d="M110 560H490M110 548V572M490 548V572M110 560l14 -5v10zM490 560l-14 -5v10z"/><path d="M300 300L477 123M462 112l15 11l-11 15"/></svg>
   <div class="wrap">
     <div class="sec-head">
       <h2 class="h2" data-split>Три направления, одна площадка в&nbsp;Ноябрьске</h2>
@@ -98,7 +102,7 @@
           <div class="pan-grid">
             <ul class="ops" id="opsList"></ul>
             <div class="pan-side">
-              <figure class="ph" data-img data-cur="Фрезерный центр"><img src="img/cnc.webp" alt="Обработка детали на фрезерном центре с ЧПУ" width="1600" height="433" loading="lazy"></figure>
+              <figure class="ph" data-img data-cur="Наплавка"><img src="img/cladding.webp" alt="Головка наплавки над деталью, летят искры" width="700" height="891" loading="lazy"></figure>
               <p>Ремонт и&nbsp;изготовление продукции из&nbsp;стальной (4145Н, 40ХГМА, 4330V) и&nbsp;немагнитной стали (TWZ-3HS/4HS, PR140, P550/650, Magnadur&nbsp;601, ZYNM9, FHCTP650, 15-15HS Max, Inconel&nbsp;718, Incoloy&nbsp;925).</p>
               <a class="btn btn-line" href="#route" data-cur="Маршрут"><span class="roll" data-t="Как деталь проходит цех">Как деталь проходит цех</span></a>
             </div>
@@ -139,6 +143,12 @@
   </div>
 </section>
 
+<!-- кинетическая лента операций -->
+<section class="kin" data-theme="night" aria-label="Операции и услуги компании">
+  <div class="kin-row k1"><div class="kin-in"><span>Токарные услуги</span><span class="o">Лазерная наплавка</span><span>Дробеструйная обработка</span><span class="o">Хонингование</span><span>Фрезерование</span><span class="o">Шлифование</span><span>Высокоточное сверление</span><span class="o">Глубокое сверление</span><span>Инспекция</span></div></div>
+  <div class="kin-row k2"><div class="kin-in"><span>Ловильные&nbsp;/ фрезеровочные услуги</span><span class="o">Силовые вертлюги</span><span>Плазменные труборезы RCT</span><span class="o">Буровое оборудование</span><span>Бурильные&nbsp;/ ловильные ясы</span><span class="o">По ГОСТ, API и чертежам заказчика</span></div></div>
+</section>
+
 <!-- СИГНАТУРНАЯ СЦЕНА: маршрут детали -->
 <section class="route" id="route" data-theme="night" aria-labelledby="routeH">
   <div class="route-pin">
@@ -158,7 +168,7 @@
           <a class="link card-go" href="#contacts" data-cur="К форме" id="cGo">Запросить расчёт по&nbsp;этой операции</a>
         </article>
       </div>
-      <div class="route-ctl"><button class="rb" type="button" id="rPrev" aria-label="Предыдущая операция" data-cur="Назад"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5m6-6-6 6 6 6"/></svg></button><div class="rbar" aria-hidden="true"><i></i></div><button class="rb" type="button" id="rNext" aria-label="Следующая операция" data-cur="Дальше"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+      <div class="route-ctl"><button class="rb" type="button" id="rPrev" aria-label="Предыдущая операция" data-cur="Назад"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5m6-6-6 6 6 6"/></svg></button><p class="rcount num" aria-hidden="true"><b id="rcN">1</b>&nbsp;/&nbsp;9</p><div class="rbar" aria-hidden="true"><i></i></div><button class="rb" type="button" id="rNext" aria-label="Следующая операция" data-cur="Дальше"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
     </div>
   </div>
 </section>
@@ -180,41 +190,59 @@
       </div>
       <div class="dh-ph">
         <figure class="ph ph-a" data-img data-cur="Инструмент"><img src="img/tools.webp" alt="Ловильный и буровой инструмент в красной окраске на складе" width="521" height="689" loading="lazy" data-par></figure>
-        <figure class="ph ph-b" data-img data-cur="Резьба"><img src="img/subs.webp" alt="Переводники с нарезанной резьбой после токарной обработки" width="1400" height="642" loading="lazy"></figure>
+        <figure class="ph ph-b" data-img data-cur="Склад"><img src="img/stock.webp" alt="Склад инструмента: ряды корпусов в красной окраске" width="1600" height="782" loading="lazy"></figure>
       </div>
     </div>
     <div class="dh-more" id="dhMore">
-      <article class="dm" data-spot><h3>Силовые вертлюги</h3><p>Все узлы вертлюга — в&nbsp;отапливаемом 20-футовом контейнере с&nbsp;выносным пультом. Система антиобледенения, подогрев топливного и&nbsp;гидравлического баков, дизельные двигатели Caterpillar.</p><dl class="kv"><dt>Грузоподъёмность</dt><dd class="num">120&nbsp;т</dd></dl></article>
-      <article class="dm" data-spot><h3>Плазменные труборезы RCT</h3><p>Радиальный плазменный резак спускается в&nbsp;скважину на&nbsp;нужную глубину и&nbsp;режет трубу на&nbsp;любом этапе работы скважины.</p><dl class="kv"><dt>Температура</dt><dd class="num">до&nbsp;260&nbsp;°С</dd><dt>Давление</dt><dd class="num">до&nbsp;137,9&nbsp;МПа</dd><dt>Обсадные трубы</dt><dd class="num">до&nbsp;9&nbsp;7/8″</dd></dl></article>
-      <article class="dm" data-spot><h3>Бурильные / ловильные ясы</h3><p>Гидравлические и&nbsp;гидромеханические ясы работают самостоятельно или в&nbsp;компоновке с&nbsp;усилителем яса и&nbsp;отбойным переводником.</p><a class="link" href="#contacts" data-pick="Аренда: бурильные / ловильные ясы" data-cur="Взять в аренду">Взять в&nbsp;аренду</a></article>
+      <article class="dm" data-spot data-tilt><h3>Силовые вертлюги</h3><p>Все узлы вертлюга — в&nbsp;отапливаемом 20-футовом контейнере с&nbsp;выносным пультом. Система антиобледенения, подогрев топливного и&nbsp;гидравлического баков, дизельные двигатели Caterpillar.</p><dl class="kv"><dt>Грузоподъёмность</dt><dd class="num">120&nbsp;т</dd></dl></article>
+      <article class="dm" data-spot data-tilt><h3>Плазменные труборезы RCT</h3><p>Радиальный плазменный резак спускается в&nbsp;скважину на&nbsp;нужную глубину и&nbsp;режет трубу на&nbsp;любом этапе работы скважины.</p><dl class="kv"><dt>Температура</dt><dd class="num">до&nbsp;260&nbsp;°С</dd><dt>Давление</dt><dd class="num">до&nbsp;137,9&nbsp;МПа</dd><dt>Обсадные трубы</dt><dd class="num">до&nbsp;9&nbsp;7/8″</dd></dl></article>
+      <article class="dm" data-spot data-tilt><h3>Бурильные / ловильные ясы</h3><p>Гидравлические и&nbsp;гидромеханические ясы работают самостоятельно или в&nbsp;компоновке с&nbsp;усилителем яса и&nbsp;отбойным переводником.</p><a class="link" href="#contacts" data-pick="Аренда: бурильные / ловильные ясы" data-cur="Взять в аренду">Взять в&nbsp;аренду</a></article>
     </div>
   </div>
 </section>
 
-<!-- СТАНКИ -->
-<section class="sec park" id="park" data-theme="night">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 class="h2" data-split>Станочный парк, который постоянно расширяется</h2>
-      <p class="sec-lead" data-reveal>Более <span class="num" data-count>10</span> установок. Ниже — станки, характеристики которых опубликованы на&nbsp;сайте компании.</p>
+<!-- СТАНКИ: закреплённая галерея -->
+<section class="park" id="park" data-theme="night" aria-labelledby="parkH">
+  <div class="pk-pin">
+    <div class="pk-top wrap">
+      <h2 class="h2" id="parkH">Станочный парк, который постоянно расширяется</h2>
+      <p class="pk-lead">Более <span class="num" data-count>10</span> установок. Здесь — станки, характеристики которых опубликованы на&nbsp;сайте компании.</p>
     </div>
-    <div class="mach">
-      <article class="mc" data-spot data-reveal><p class="mc-k">Фрезерование · 5&nbsp;осей</p><h3>MCV4542-HV</h3>
-        <dl><dt>Стол</dt><dd class="num">4600×400&nbsp;мм</dd><dt>Ход X / Y / Z</dt><dd class="num">4500 / 420 / 420&nbsp;мм</dd><dt>Инструмент</dt><dd class="num">до&nbsp;24&nbsp;позиций</dd><dt>Точность позиционирования</dt><dd class="num">0,006°</dd></dl></article>
-      <article class="mc" data-spot data-reveal><p class="mc-k">Фрезерование · 6&nbsp;осей, ЧПУ</p><h3>Обрабатывающий центр</h3>
-        <dl><dt>Стол</dt><dd class="num">6000×800&nbsp;мм</dd><dt>Нагрузка на&nbsp;стол</dt><dd class="num">5000&nbsp;кг</dd><dt>Ход X / Y / Z</dt><dd class="num">6000 / 1500 / 900&nbsp;мм</dd><dt>Оси A / B / C</dt><dd class="num">360° / ±105° / ±360°</dd></dl></article>
-      <article class="mc" data-spot data-reveal><p class="mc-k">Хонингование глубоких отверстий</p><h3>2M2125×5000</h3>
-        <dl><dt>Диаметр отверстий</dt><dd class="num">Φ35–Φ190&nbsp;мм</dd><dt>Глубина</dt><dd class="num">5000&nbsp;мм</dd><dt>Шероховатость</dt><dd class="num">Ra&nbsp;0,2–0,8&nbsp;мкм</dd><dt>Точность</dt><dd class="num">IT6–IT8</dd></dl></article>
-      <article class="mc" data-spot data-reveal><p class="mc-k">Токарная группа</p><h3>Три станка с&nbsp;ЧПУ</h3>
-        <dl><dt>QK-1322</dt><dd>трубонарезной с&nbsp;ЧПУ</dd><dt>UT-400LХ3M</dt><dd>многоцелевой центр с&nbsp;ЧПУ</dd><dt>CX10/2000</dt><dd>токарный центр с&nbsp;ЧПУ</dd></dl></article>
+    <div class="pk-stage">
+      <article class="pk-s" data-i="0">
+        <figure class="pk-ph"><img src="img/cnc.webp" alt="Обработка детали на фрезерном центре с ЧПУ" width="1600" height="433" loading="lazy"></figure>
+        <div class="mc" data-tilt><p class="mc-k">Фрезерование · 5&nbsp;осей</p><h3>MCV4542-HV</h3><dl><dt>Стол</dt><dd class="num">4600×400&nbsp;мм</dd><dt>Ход X / Y / Z</dt><dd class="num">4500 / 420 / 420&nbsp;мм</dd><dt>Инструмент</dt><dd class="num">до&nbsp;24&nbsp;позиций</dd><dt>Точность позиционирования</dt><dd class="num">0,006°</dd></dl></div>
+      </article>
+      <article class="pk-s" data-i="1">
+        <figure class="pk-ph"><img src="img/chuck.webp" alt="Патрон станка с закреплённой деталью" width="900" height="1350" loading="lazy"></figure>
+        <div class="mc" data-tilt><p class="mc-k">Фрезерование · 6&nbsp;осей, ЧПУ</p><h3>Обрабатывающий центр</h3><dl><dt>Стол</dt><dd class="num">6000×800&nbsp;мм</dd><dt>Нагрузка на&nbsp;стол</dt><dd class="num">5000&nbsp;кг</dd><dt>Ход X / Y / Z</dt><dd class="num">6000 / 1500 / 900&nbsp;мм</dd><dt>Оси A / B / C</dt><dd class="num">360° / ±105° / ±360°</dd></dl></div>
+      </article>
+      <article class="pk-s" data-i="2">
+        <figure class="pk-ph"><img src="img/bore.webp" alt="Полированная поверхность длинной цилиндрической детали после обработки" width="1400" height="642" loading="lazy"></figure>
+        <div class="mc" data-tilt><p class="mc-k">Хонингование глубоких отверстий</p><h3>2M2125×5000</h3><dl><dt>Диаметр отверстий</dt><dd class="num">Φ35–Φ190&nbsp;мм</dd><dt>Глубина</dt><dd class="num">5000&nbsp;мм</dd><dt>Шероховатость</dt><dd class="num">Ra&nbsp;0,2–0,8&nbsp;мкм</dd><dt>Точность</dt><dd class="num">IT6–IT8</dd></dl></div>
+      </article>
+      <article class="pk-s" data-i="3">
+        <figure class="pk-ph"><img src="img/laser.webp" alt="Лазерная наплавка поверхности детали, яркое пятно и искры" width="1600" height="734" loading="lazy"></figure>
+        <div class="mc" data-tilt><p class="mc-k">Лазерная наплавка</p><h3>YASKAWA GP50</h3><dl><dt>Диаметр заготовки</dt><dd class="num">50–250&nbsp;мм</dd><dt>Длина</dt><dd class="num">до&nbsp;6000&nbsp;мм</dd><dt>Вес</dt><dd class="num">до&nbsp;3&nbsp;т</dd><dt>Вылет руки</dt><dd class="num">до&nbsp;2061&nbsp;мм</dd></dl></div>
+      </article>
+      <article class="pk-s" data-i="4">
+        <figure class="pk-ph"><img src="img/part.webp" alt="Обработанный корпус бурового инструмента на ложементах" width="1400" height="642" loading="lazy"></figure>
+        <div class="mc" data-tilt><p class="mc-k">Глубокое сверление и&nbsp;расточка</p><h3>TSK2120DC×10000</h3><dl><dt>Сверление</dt><dd class="num">Φ30–Φ100&nbsp;мм</dd><dt>Расточка</dt><dd class="num">Φ40–Φ200&nbsp;мм</dd><dt>Глубина</dt><dd class="num">1000–10&nbsp;000&nbsp;мм</dd><dt>Наружный Ø заготовки</dt><dd class="num">Φ89–Φ260&nbsp;мм</dd></dl></div>
+      </article>
+      <article class="pk-s" data-i="5">
+        <figure class="pk-ph"><img src="img/subs.webp" alt="Переводники с нарезанной резьбой после токарной обработки" width="1400" height="642" loading="lazy"></figure>
+        <div class="mc" data-tilt><p class="mc-k">Токарная группа</p><h3>Три станка с&nbsp;ЧПУ</h3><dl><dt>QK-1322</dt><dd class="num">трубонарезной</dd><dt>UT-400LХ3M</dt><dd class="num">многоцелевой центр</dd><dt>CX10/2000</dt><dd class="num">токарный центр</dd><dt>Всего в&nbsp;парке</dt><dd class="num">более 10&nbsp;установок</dd></dl></div>
+      </article>
+      <p class="pk-n num" aria-hidden="true"><b>1</b>&nbsp;/&nbsp;6</p>
     </div>
-    <figure class="park-ph" data-img data-cur="Деталь"><img src="img/bore.webp" alt="Полированная поверхность длинной цилиндрической детали после обработки" width="1400" height="642" loading="lazy" data-par></figure>
   </div>
 </section>
 
 <!-- КОМПАНИЯ -->
 <section class="sec sheet about" id="about">
+  <svg class="bp bp-l" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="250"/><circle cx="300" cy="300" r="190"/><circle cx="300" cy="300" r="70"/><path d="M20 300H580M300 20V580"/><path d="M110 560H490M110 548V572M490 548V572M110 560l14 -5v10zM490 560l-14 -5v10z"/><path d="M300 300L477 123M462 112l15 11l-11 15"/></svg>
   <div class="wrap">
+    <p class="mission" data-mask><span>Наша миссия&nbsp;— предоставлять</span> <em>высококачественные и&nbsp;инновационные решения</em> <span>для наших клиентов, удовлетворяя их&nbsp;потребности и&nbsp;требования.</span></p>
     <div class="ab-grid">
       <div class="ab-tx">
         <h2 class="h2" data-split>Отечественное оборудование и&nbsp;нефтесервис вместо зарубежных аналогов</h2>
@@ -292,6 +320,7 @@
   <p><a class="link" href="tel:+73496334842">+7&nbsp;(3496)&nbsp;33-48-42</a> · <a class="link" href="mailto:info@welltechnology.com">info@welltechnology.com</a></p>
 </div></footer>
 <div class="lb" hidden><div class="lb-panel" role="dialog" aria-modal="true" aria-label="Просмотр сертификата" tabindex="-1"><button type="button" class="lb-x" aria-label="Закрыть" data-cur="Закрыть">×</button><figure class="lb-fig"><img alt=""><figcaption class="lb-cap"></figcaption></figure><div class="lb-nav"><button type="button" class="rb lb-prev" aria-label="Предыдущий документ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5m6-6-6 6 6 6"/></svg></button><span class="lb-n num"></span><button type="button" class="rb lb-next" aria-label="Следующий документ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div></div></div>
+<nav class="rail" aria-label="Прогресс по разделам"><a href="#top"><i></i><span>Начало</span></a><a href="#services"><i></i><span>Услуги</span></a><a href="#route"><i></i><span>Маршрут детали</span></a><a href="#downhole"><i></i><span>Скважинные работы</span></a><a href="#park"><i></i><span>Станки</span></a><a href="#about"><i></i><span>Компания</span></a><a href="#contacts"><i></i><span>Контакты</span></a></nav>
 <div class="mbar"><a class="btn btn--ghost" href="tel:+73496334842">Позвонить</a><a class="btn" href="#contacts">Расчёт</a></div>
 
 <script src="../../kit/vendor/gsap.min.js" defer></script>

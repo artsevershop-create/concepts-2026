@@ -370,3 +370,115 @@ input.sr:focus-visible~.drop-zone{outline:3px solid var(--bronze-h);outline-offs
 .lb-x{position:absolute;right:-4px;top:-4px;z-index:2;width:48px;height:48px;font-size:30px;line-height:1;background:var(--night-2);color:var(--on-n);border:1px solid var(--line)}
 .lb .rb{color:var(--on-n);border-color:rgba(230,233,229,.25)}
 .lb.anim .lb-fig{animation:swap .45s var(--e-smooth)}
+
+/* ===== волна «больше премиума» ===== */
+/* hero: деталь в 3D, блик, резец, координаты */
+.part-tilt{perspective:1400px}
+.part-box{transform-style:preserve-3d;will-change:transform}
+.part .glint{mix-blend-mode:screen;pointer-events:none}
+.part .ins-r circle{fill:var(--night)}
+.dro{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;max-width:1000px;margin:10px auto 0;padding-top:10px;border-top:1px dashed rgba(201,147,74,.35);font-size:13px;color:var(--on-n-m)}
+.dro-k{display:inline-flex;align-items:center;gap:8px;text-transform:none}
+.dro-k::before{content:"";width:7px;height:7px;background:var(--bronze);transform:rotate(45deg);animation:pulse 2.4s ease-in-out infinite}
+.dro-x{color:var(--bronze-h);font-weight:600;min-width:6ch}
+.dro-op{color:var(--on-n);font-weight:500}
+@keyframes pulse{50%{opacity:.35}}
+/* чертёж на фоне листов */
+.sheet{overflow:clip}
+.bp{position:absolute;right:-90px;top:30px;width:min(560px,48vw);height:auto;fill:none;stroke:rgba(26,33,34,.13);stroke-width:1.2;pointer-events:none;z-index:0}
+.bp-l{right:auto;left:-140px;top:auto;bottom:120px}
+.sheet>.wrap,.sheet>.partners{position:relative;z-index:1}
+/* миссия: маска по словам */
+.mission{max-width:28ch;margin-bottom:clamp(48px,7vw,96px);font:750 clamp(26px,3.3vw,50px)/1.12 var(--f-display);letter-spacing:-.02em;text-wrap:balance}
+.mission em{font-style:normal;color:var(--bronze-d)}
+.mw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.mw>b{display:inline-block;font-weight:inherit}
+/* кинетическая лента операций */
+.kin{position:relative;z-index:1;overflow:hidden;padding:clamp(28px,5vw,64px) 0;border-top:1px solid var(--line)}
+.kin-row{overflow:hidden;white-space:nowrap}
+.kin-in{display:inline-flex;will-change:transform}
+.kin span{padding:0 .35em;font:800 clamp(34px,6.2vw,100px)/1.05 var(--f-display);letter-spacing:-.03em;color:var(--on-n)}
+.kin span.o{color:transparent;-webkit-text-stroke:1.4px rgba(201,147,74,.75)}
+.kin .k2{margin-top:10px}
+.kin .k2 span{font-size:clamp(20px,2.6vw,40px);color:var(--on-n-m);font-weight:600}
+.kin .k2 span.o{-webkit-text-stroke:1px rgba(230,233,229,.45)}
+.kin span::after{content:"";display:inline-block;width:.22em;height:.22em;margin-left:.7em;vertical-align:middle;background:var(--bronze);transform:rotate(45deg)}
+/* станочный парк: статичный вид (телефон, reduced motion) */
+.park{padding:0;margin-top:-28px;position:relative;z-index:1}
+.pk-pin{padding:calc(var(--sec) + 28px) 0 var(--sec)}
+.pk-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:16px 64px;align-items:end;margin-bottom:clamp(32px,5vw,56px)}
+.pk-lead{color:var(--on-n-m);max-width:46ch}
+.pk-stage{display:grid;gap:14px;max-width:calc(var(--wrap) + var(--gutter)*2);margin-inline:auto;padding-inline:var(--gutter)}
+.pk-s{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:14px}
+.pk-ph{overflow:hidden;clip-path:var(--chamfer);aspect-ratio:16/9}
+.pk-ph img{width:100%;height:100%;object-fit:cover}
+.pk-n{display:none}
+.mc dl{grid-template-columns:minmax(0,1fr)}
+@media (max-width:900px){.pk-top,.pk-s{grid-template-columns:minmax(0,1fr)}}
+/* станочный парк: закреплённая галерея (механика 21st Scroll Gallery) */
+.pk-on .pk-pin{height:100svh;padding:0;overflow:hidden;position:relative}
+.pk-on .pk-top{position:absolute;z-index:4;left:0;right:0;top:calc(var(--hdr-h) + 18px);margin:0}
+.pk-on .pk-stage{position:absolute;inset:0;max-width:none;padding:0;display:block}
+.pk-on .pk-s{position:absolute;inset:0;display:block}
+.pk-on .pk-ph{position:absolute;inset:0;aspect-ratio:auto;clip-path:none}
+.pk-on .pk-ph img{transform:scale(var(--sc,1));transform-origin:50% 60%}
+.pk-on .pk-s::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,28,29,.88) 0,rgba(22,28,29,.3) 32%,rgba(22,28,29,.15) 55%,rgba(22,28,29,.85) 100%),linear-gradient(90deg,rgba(22,28,29,0) 50%,rgba(22,28,29,.75))}
+.pk-on .pk-s .mc{position:absolute;z-index:2;right:var(--gutter);bottom:9vh;width:min(400px,36vw);background:rgba(31,39,39,.92)}
+.pk-on .pk-s .mc>*{opacity:0;transform:translateY(22px);transition:opacity .5s var(--e-smooth),transform .7s var(--e-smooth)}
+.pk-on .pk-s.in .mc>*{opacity:1;transform:none}
+.pk-on .pk-s.in .mc>*:nth-child(2){transition-delay:.06s}.pk-on .pk-s.in .mc>*:nth-child(3){transition-delay:.12s}
+.pk-on .pk-n{display:block;position:absolute;z-index:4;left:var(--gutter);bottom:8vh;font:750 clamp(40px,5vw,72px)/1 var(--f-display);color:var(--on-n-m)}
+.pk-on .pk-n b{color:var(--bronze-h);font-weight:inherit;display:inline-block}
+/* 3D-наклон и блик карточек (механика 21st 3D parallax hover) */
+[data-tilt]{transform-style:preserve-3d}
+[data-tilt]::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:linear-gradient(var(--ga,115deg),transparent 35%,rgba(255,236,205,.16) 50%,transparent 65%);transition:opacity .4s}
+[data-tilt].tilting::after{opacity:1}
+[data-tilt]>*{transform:translate3d(var(--px,0),var(--py,0),0);transition:transform .5s var(--e-smooth)}
+.mc{position:relative}
+/* рельс разделов */
+.rail{position:fixed;right:14px;top:50%;z-index:90;display:grid;transform:translateY(-50%)}
+.rail a{display:flex;align-items:center;justify-content:flex-end;gap:10px;min-width:44px;height:34px;text-decoration:none}
+.rail i{width:9px;height:9px;border:1.5px solid var(--bronze);transform:rotate(45deg);transition:background-color .3s,transform .4s var(--e-smooth)}
+.rail a.on i{background:var(--bronze);transform:rotate(45deg) scale(1.3)}
+.rail span{padding:3px 8px;font-size:12px;font-weight:500;background:var(--night);color:var(--on-n);opacity:0;transform:translateX(6px);transition:opacity .25s,transform .35s var(--e-smooth);pointer-events:none;white-space:nowrap}
+.rail a:hover span,.rail a:focus-visible span{opacity:1;transform:none}
+@media (max-width:1180px){.rail{display:none}}
+@media (max-width:560px){.bp{opacity:.6;width:90vw;right:-35vw}}
+
+[data-tilt]{transition:transform .5s var(--e-smooth)}
+[data-tilt].tilting{transition:transform .12s linear}
+@media (prefers-reduced-motion:reduce){.kin-row{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-left:var(--gutter)}}
+/* правки: контур вариативного шрифта даёт перехлёсты — акцентные слова заливкой */
+.kin span.o{color:var(--bronze);-webkit-text-stroke:0}
+.kin .k2 span.o{color:#7E8A88;-webkit-text-stroke:0}
+.rail{right:8px}.rail span{order:-1}
+.brand{min-height:44px;align-items:center}
+.dm .link{padding-block:10px;background-position:0 calc(100% - 8px)}
+.hdr nav a{white-space:nowrap}
+@media (max-width:1180px){.hdr-cta{display:none}.hdr nav a{padding-inline:9px}}
+
+/* ===== «Маршрут детали» в закреплённом виде: всё в 100svh, этапы колонкой слева ===== */
+.card h3{overflow:hidden}.card h3 span{display:inline-block}
+.rcount{font:750 20px/1 var(--f-display);color:var(--on-n-m);min-width:4.2em;overflow:hidden}
+.rcount b{display:inline-block;color:var(--bronze-h);font-weight:inherit}
+.rt-on .route-pin{height:100svh;min-height:0;padding:calc(var(--hdr-h) - 6px) 0 18px;align-items:stretch}
+.rt-on .route-in{height:100%;display:grid;grid-template-columns:clamp(200px,18vw,250px) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:12px clamp(24px,3vw,48px)}
+.rt-on .route-head{grid-column:1/-1;align-items:center}
+.rt-on .route-head .h2{font-size:clamp(24px,2.5vw,40px);max-width:none}
+.rt-on .route-note{font-size:14px;max-width:56ch}
+.rt-on .steps{grid-column:1;grid-row:2/4;margin:0;display:flex;flex-direction:column;flex-wrap:nowrap;gap:4px;overflow-y:auto;scrollbar-width:none;min-height:0;align-self:start;max-height:100%}
+.rt-on .steps::-webkit-scrollbar{display:none}
+.rt-on .steps button{flex:none;text-align:left;min-height:44px;padding:8px 12px}
+.rt-on .route-stage{grid-column:2;grid-row:2;margin:0;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:12px;min-height:0}
+.rt-on .route-part{min-height:0;height:100%;display:flex;align-items:center;justify-content:center;max-width:none}
+.rt-on .route-part .part{width:100%;height:100%;max-height:100%}
+.rt-on .card{min-height:0;padding:16px 22px;gap:4px 40px;align-content:start}
+.rt-on .card-n{display:none}
+.rt-on .card h3{font-size:clamp(20px,1.9vw,28px)}
+.rt-on .card dt,.rt-on .card dd{padding:6px 0}
+.rt-on .route-ctl{grid-column:2;grid-row:3;margin:0}
+.rt-on .rbar i{transition:none}
+@media (max-height:720px){.rt-on .route-note{display:none}.rt-on .card>p:not(.card-n){font-size:14px;line-height:1.45}}
+.rt-on .route-pin{padding-bottom:36px}
+@media (max-width:1380px){.hdr-tel{display:none}}
+.rt-on .route-pin{padding-top:calc(var(--hdr-h) + 12px)}

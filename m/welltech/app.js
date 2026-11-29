@@ -49,7 +49,7 @@
     b.addEventListener("pointerenter", function () { zone(heroSvg, i); }); b.addEventListener("focus", function () { zone(heroSvg, i); });
     b.addEventListener("pointerleave", function () { zone(heroSvg, -1); }); b.addEventListener("blur", function () { zone(heroSvg, -1); });
   });
-  var rSvg = heroSvg.cloneNode(true); rSvg.setAttribute("aria-label", "Переводник в продольном разрезе: подсвечена зона текущей операции"); $("#routePart").appendChild(rSvg);
+  var rSvg = heroSvg.cloneNode(true); rSvg.setAttribute("aria-label", "Переводник в продольном разрезе: подсвечена зона текущей операции"); $$("defs,.glint", rSvg).forEach(function (n) { n.parentNode.removeChild(n); }); $("#routePart").appendChild(rSvg);
   /* трасса маршрута: резец переходит от зоны к зоне в порядке операций */
   var trail = d.createElementNS("http://www.w3.org/2000/svg", "path"); trail.setAttribute("class", "trail");
   trail.setAttribute("d", OPS.map(function (o, i) { return (i ? "L" : "M") + o.hx + " " + o.hy; }).join(""));
@@ -69,12 +69,20 @@
     if (n === null) return; e.preventDefault(); n = (n + OPS.length) % OPS.length; sBtns[n].focus(); go(n);
   });
   function setStep(i) {
-    if (i === cur) return; cur = i; var o = OPS[i];
+    if (i === cur) return; var dir = i > cur ? 1 : -1; cur = i; var o = OPS[i];
     sBtns.forEach(function (b, j) { b.setAttribute("aria-pressed", j === i ? "true" : "false"); });
-    $("#cN").textContent = i + 1; $("#cT").textContent = o.n; $("#cD").textContent = nb(o.d);
+    $("#cN").textContent = i + 1; $("#rcN").textContent = i + 1; $("#cT").innerHTML = "<span></span>"; $("#cT span").textContent = o.n; $("#cD").textContent = nb(o.d);
     var dl = $("#cS"); dl.textContent = ""; o.s.forEach(function (r) { var a = d.createElement("dt"), b = d.createElement("dd"); a.textContent = r[0]; b.textContent = nb(r[1]); dl.append(a, b); });
-    $("#cGo").dataset.pick = o.n; zone(rSvg, i); bar.style.transform = "scaleX(" + ((i + 1) / OPS.length) + ")";
-    if (!still()) { card.classList.remove("swap"); void card.offsetWidth; card.classList.add("swap"); }
+    $("#cGo").dataset.pick = o.n; zone(rSvg, i); if (!st) bar.style.transform = "scaleX(" + ((i + 1) / OPS.length) + ")";
+    /* лента этапов сама подкручивается к активному (только внутри себя, страницу не двигает) */
+    if (steps.scrollHeight > steps.clientHeight + 2 || steps.scrollWidth > steps.clientWidth + 2) { var bt = sBtns[i]; steps.scrollTo({ top: bt.offsetTop - steps.clientHeight / 2 + bt.offsetHeight / 2, left: bt.offsetLeft - steps.clientWidth / 2 + bt.offsetWidth / 2, behavior: still() ? "auto" : "smooth" }); }
+    if (!still() && window.gsap && cur >= 0) {
+      /* смена этапа: название из маски по направлению, текст и характеристики станка выезжают */
+      gsap.fromTo("#cT span", { yPercent: 105 * dir }, { yPercent: 0, duration: .55, ease: "expo.out", overwrite: true });
+      gsap.fromTo(["#cD", "#cGo"], { y: 10 * dir, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .45, ease: "power3.out", stagger: .05, overwrite: true });
+      gsap.fromTo($$("#cS dt,#cS dd"), { x: 26, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: .5, ease: "power3.out", stagger: .035, overwrite: true });
+      gsap.fromTo("#rcN", { yPercent: 60 * dir, autoAlpha: 0 }, { yPercent: 0, autoAlpha: 1, duration: .4, ease: "power3.out", overwrite: true });
+    } else if (!still()) { card.classList.remove("swap"); void card.offsetWidth; card.classList.add("swap"); }
     if (!st || still()) placeIns(rSvg, o);
     pan();
   }
@@ -84,12 +92,11 @@
   function placeIns(svg, o) { var g = $(".ins", svg); if (window.gsap) gsap.set(g, { x: o.hx, y: o.hy, rotation: 0, autoAlpha: 1 }); else g.setAttribute("transform", "translate(" + o.hx + " " + o.hy + ")"); }
   function go(i) {
     i = Math.max(0, Math.min(OPS.length - 1, i));
-    if (st && st.isActive !== undefined && st.end > st.start) {
-      var y = st.start + (i + .5) / OPS.length * (st.end - st.start);
-      if (window.KIT && KIT.lenis) KIT.lenis.scrollTo(y, { duration: 1.1 }); else scrollTo({ top: y, behavior: still() ? "auto" : "smooth" });
-    }
+    /* в закреплённой сцене выбор = прокрутка к позиции этапа, этап включит сама прокрутка */
+    if (st && st.end > st.start) { var y = stepY(i); if (window.KIT && KIT.lenis) KIT.lenis.scrollTo(y, { duration: 1.1 }); else scrollTo({ top: y, behavior: "smooth" }); return; }
     setStep(i);
   }
+  function stepY(i) { return Math.round(st.start + i / (OPS.length - 1) * (st.end - st.start)); }
   $("#rPrev").addEventListener("click", function () { go(cur - 1); });
   $("#rNext").addEventListener("click", function () { go(cur + 1); });
   /* ссылки «на детали» из hero и вкладки: открыть нужный шаг */
@@ -301,17 +308,117 @@
   function fit() { var r = cv.getBoundingClientRect(); if (r.width < 2 || r.height < 2) return; cv.width = r.width * dpr; cv.height = r.height * dpr; }
   fit(); addEventListener("resize", fit);
   function tipXY() { var b = hIns.getBoundingClientRect(), r = cv.getBoundingClientRect(); return [(b.left + b.width / 2 - r.left) * dpr, (b.top + b.height / 2 - r.top) * dpr]; }
+  var mX = -1e4, mY = -1e4, spin = 0, ang = 0, insR0 = $(".ins-r", heroSvg), dro = { x: $(".dro-x"), op: $(".dro-op"), v: $(".dro-v") }, droLast = "";
+  addEventListener("pointermove", function (e) { var r = cv.getBoundingClientRect(), nx = (e.clientX - r.left) * dpr, ny = (e.clientY - r.top) * dpr; if (mX > -1e3) spin += Math.max(-30, Math.min(30, (nx - mX) * .05)); mX = nx; mY = ny; }, { passive: true });
+  function readout() {
+    if (!window.gsap) return; var x = gsap.getProperty(hIns, "x"), y = gsap.getProperty(hIns, "y"), bi = 0, bd = 1e9;
+    OPS.forEach(function (o, i) { var dd = (o.hx - x) * (o.hx - x) + (o.hy - y) * (o.hy - y); if (dd < bd) { bd = dd; bi = i; } });
+    var xs = "X " + String(Math.max(0, Math.round(x * 5))).padStart(4, "0"); if (xs + bi === droLast) return; droLast = xs + bi;
+    dro.x.textContent = xs; if (dro.op.textContent !== OPS[bi].n) { dro.op.textContent = OPS[bi].n; dro.v.textContent = nb(OPS[bi].s[0][1]); }
+  }
   function draw(t, dt) {
     if (!cv.width) return; cx2.clearRect(0, 0, cv.width, cv.height); if (!emit || still()) { P.length = 0; return; }
-    var k = dt / 16.7, tip = tipXY();
-    if (P.length < 36 && Math.random() < .55 * k) P.push({ x: tip[0], y: tip[1], vx: (Math.random() * 2.4 - .6) * dpr, vy: (-Math.random() * 2.2 - .4) * dpr, l: 1 });
+    var k = dt / 16.7, tip = tipXY(), dxm = mX - tip[0], dym = mY - tip[1], near = Math.hypot(dxm, dym) < 260 * dpr;
+    /* резец вращается от движения мыши и тормозит с инерцией */
+    spin *= Math.pow(.94, k); ang = (ang + (spin + .6) * k) % 360; insR0.setAttribute("transform", "rotate(" + ang.toFixed(1) + ")");
+    readout();
+    if (P.length < 36 && Math.random() < (near ? 1.3 : .55) * k) P.push({ x: tip[0], y: tip[1], vx: (Math.random() * 2.4 - .6) * dpr - (near ? dxm / 160 : 0), vy: (-Math.random() * 2.2 - .4) * dpr - (near ? dym / 200 : 0), l: 1 });
     for (var i = P.length - 1; i >= 0; i--) {
-      var p = P[i]; p.x += p.vx * k; p.y += p.vy * k; p.vy += .09 * dpr * k; p.l -= .022 * k; if (p.l <= 0) { P.splice(i, 1); continue; }
+      var p = P[i], qx = p.x - mX, qy = p.y - mY, q2 = qx * qx + qy * qy;
+      if (q2 < 14400 * dpr * dpr) { var f = 900 * dpr / Math.max(q2, 400); p.vx += qx * f * .01 * k; p.vy += qy * f * .01 * k; } /* искры уходят от курсора */
+      p.x += p.vx * k; p.y += p.vy * k; p.vy += .09 * dpr * k; p.l -= .022 * k; if (p.l <= 0) { P.splice(i, 1); continue; }
       cx2.strokeStyle = "rgba(" + (230 + 25 * p.l | 0) + "," + (150 + 80 * p.l | 0) + ",70," + p.l.toFixed(2) + ")"; cx2.lineWidth = 1.2 * dpr;
       cx2.beginPath(); cx2.moveTo(p.x, p.y); cx2.lineTo(p.x - p.vx * 2.2, p.y - p.vy * 2.2); cx2.stroke();
     }
   }
   function startSparks() { if (window.KIT && KIT.raf) KIT.raf(cv, draw, 30); }
+
+  /* ---------- кинетическая лента операций: скорость и наклон от прокрутки ---------- */
+  (function kinetic() {
+    var rows = $$(".kin-row"); if (!rows.length) return;
+    var R = rows.map(function (row, i) { var tr = $(".kin-in", row); $$("span", tr).forEach(function (sp) { var c2 = sp.cloneNode(true); c2.setAttribute("aria-hidden", "true"); tr.appendChild(c2); }); return { tr: tr, off: i ? -tr.scrollWidth / 4 : 0, dir: i ? 1 : -1, w: 0 }; });
+    var vel = 0, sk = 0, ly = scrollY, on = false, id = 0, last = 0;
+    function measure() { R.forEach(function (r) { r.w = r.tr.scrollWidth / 2; }); } measure(); addEventListener("resize", measure);
+    function tick(now) {
+      var dt = last ? Math.min((now - last) / 1000, .05) : 0; last = now;
+      vel *= Math.exp(-dt / .35); sk += (Math.max(-9, Math.min(9, vel * .02)) - sk) * Math.min(1, dt * 8);
+      R.forEach(function (r) { r.off += r.dir * (38 + Math.abs(vel) * .5) * dt; if (r.w) { r.off %= r.w; if (r.off > 0) r.off -= r.w; } r.tr.style.transform = "translate3d(" + r.off.toFixed(1) + "px,0,0) skewX(" + (-sk * r.dir).toFixed(2) + "deg)"; });
+      id = on && !still() ? requestAnimationFrame(tick) : 0; if (!id) last = 0;
+    }
+    function wake() { if (!id && on && !still()) id = requestAnimationFrame(tick); }
+    new IntersectionObserver(function (e) { on = e[e.length - 1].isIntersecting; wake(); }).observe($(".kin"));
+    addEventListener("scroll", function () { vel += (scrollY - ly) * 2; ly = scrollY; wake(); }, { passive: true });
+    mqR.addEventListener("change", function () { if (mqR.matches) R.forEach(function (r) { r.tr.style.transform = ""; }); wake(); }); d.addEventListener("kit:still", wake);
+  })();
+
+  /* ---------- 3D-наклон с бликом (механика 21st 3D parallax hover): мышь и перо; касание — без наклона ---------- */
+  $$("[data-tilt]").forEach(function (el) {
+    el.addEventListener("pointermove", function (e) {
+      if (e.pointerType === "touch" || mqR.matches) return; var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      el.style.transform = "perspective(900px) rotateX(" + (-y * 7).toFixed(2) + "deg) rotateY(" + (x * 9).toFixed(2) + "deg)";
+      el.style.setProperty("--px", (x * 8).toFixed(1) + "px"); el.style.setProperty("--py", (y * 6).toFixed(1) + "px"); el.style.setProperty("--ga", (100 + x * 60).toFixed(0) + "deg"); el.classList.add("tilting");
+    });
+    el.addEventListener("pointerleave", function () { el.style.transform = ""; el.style.removeProperty("--px"); el.style.removeProperty("--py"); el.classList.remove("tilting"); });
+  });
+
+  /* ---------- рельс разделов: подсветка текущего ---------- */
+  (function rail() {
+    var ra = $$(".rail a"); if (!ra.length) return;
+    var o = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) ra.forEach(function (a) { var on = a.hash === "#" + e.target.id; a.classList.toggle("on", on); if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); }); }); }, { rootMargin: "-45% 0px -50% 0px" });
+    ra.forEach(function (a) { var t = d.querySelector(a.hash); t && o.observe(t); });
+  })();
+
+  /* ---------- hero: 3D-наклон детали, блик по металлу ---------- */
+  function heroLive(c) {
+    var box = $("#heroPart"), gl = $(".glint", heroSvg);
+    var sweep = gsap.fromTo(gl, { attr: { x: -260 } }, { attr: { x: 1200 }, duration: 6, ease: "power1.inOut", repeat: -1, repeatDelay: 4, delay: 3.6 });
+    if (!c.fine) return;
+    var rx = gsap.quickTo(box, "rotationX", { duration: .9, ease: "power3" }), ry = gsap.quickTo(box, "rotationY", { duration: .9, ease: "power3" });
+    var hero = $(".hero");
+    hero.addEventListener("pointermove", function (e) {
+      var r = box.getBoundingClientRect(), nx = (e.clientX - r.left) / r.width, ny = (e.clientY - r.top) / r.height;
+      ry((nx - .5) * 10); rx(-(Math.max(-1, Math.min(2, ny)) - .5) * 7);
+      sweep.pause(); gsap.to(gl, { attr: { x: nx * 1200 - 130 }, duration: .8, ease: "power3", overwrite: true });
+    });
+    hero.addEventListener("pointerleave", function () { rx(0); ry(0); sweep.restart(true); });
+  }
+
+  /* ---------- дополнительные сцены (создаются внутри gsap.matchMedia — откатываются сами) ---------- */
+  var mission = $(".mission");
+  (function splitMission() { /* слова в маски, акцент <em> сохраняется */
+    $$("span,em", mission).forEach(function (el) {
+      var words = el.textContent.split(/\s+/).filter(Boolean); el.textContent = "";
+      words.forEach(function (w, i) { var m = d.createElement("span"), b = d.createElement("b"); m.className = "mw"; b.textContent = w; m.appendChild(b); el.appendChild(m); if (i < words.length - 1) el.appendChild(d.createTextNode(" ")); });
+    });
+    mission.setAttribute("aria-label", mission.textContent.replace(/\s+/g, " ").trim());
+  })();
+  function extras(c) {
+    /* миссия: слова выезжают из маски (механика 21st Text Reveal Mask) */
+    gsap.from($$(".mw>b", mission), { yPercent: 110, duration: .8, ease: "expo.out", stagger: .045, scrollTrigger: { trigger: mission, start: "top 80%", once: true } });
+    /* чертёж на фоне листов дорисовывается от прокрутки */
+    $$(".bp").forEach(function (svg) { gsap.fromTo($$("circle,path", svg), { drawSVG: "0%" }, { drawSVG: "100%", ease: "none", stagger: .15, scrollTrigger: { trigger: svg.parentNode, start: "top 85%", end: "bottom 35%", scrub: 1 } }); });
+    /* лист контактов раскрывается из скруглённой рамки */
+    gsap.fromTo(".contacts", { clipPath: "inset(0% 3% 0% 3% round 28px)" }, { clipPath: "inset(0% 0% 0% 0% round 0px)", ease: "none", scrollTrigger: { trigger: ".contacts", start: "top bottom", end: "top 25%", scrub: true } });
+    if (!c.wide) return null;
+    /* станочный парк: пин + полосы-шторки и масштаб (механика 21st Scroll Gallery) */
+    root.classList.add("pk-on");
+    var sl = $$(".pk-s"), n = sl.length, N = 8, nb2 = $(".pk-n b"), cur2 = 0, lastClip = [];
+    sl[0].classList.add("in");
+    function clip(f) { var pts = ["0% 100%"]; for (var j = 0; j < N; j++) { var fj = Math.max(0, Math.min(1, (f - j * .045) / .685)), top = ((1 - fj) * 100).toFixed(2) + "%"; pts.push((j / N * 100).toFixed(2) + "% " + top, ((j + 1) / N * 100).toFixed(2) + "% " + top); } pts.push("100% 100%"); return "polygon(" + pts.join(",") + ")"; }
+    function upd(pr) {
+      var a = .08, z = .1, ip = Math.max(0, Math.min(n - 1, (pr - a) / (1 - a - z) * (n - 1)));
+      sl.forEach(function (s2, i) {
+        if (i > 0) { var f = Math.max(0, Math.min(1, ip - (i - 1))), cp = f >= 1 ? "none" : clip(f); if (lastClip[i] !== cp) { s2.style.clipPath = cp; lastClip[i] = cp; } }
+        var diff = Math.max(0, Math.min(2, ip - i + 1)); s2.style.setProperty("--sc", (1.15 - .075 * diff).toFixed(3));
+      });
+      var idx = Math.min(n - 1, Math.floor(ip + .45));
+      if (idx !== cur2) { var dir = idx > cur2 ? 1 : -1; cur2 = idx; sl.forEach(function (s2, i) { s2.classList.toggle("in", i === idx); });
+        nb2.textContent = idx + 1; gsap.fromTo(nb2, { yPercent: 70 * dir, autoAlpha: 0 }, { yPercent: 0, autoAlpha: 1, duration: .45, ease: "power3.out", overwrite: true }); }
+    }
+    ScrollTrigger.create({ trigger: ".park", pin: ".pk-pin", start: "top top", end: function () { return "+=" + innerHeight * .85 * (n - 1); }, scrub: true, invalidateOnRefresh: true, onUpdate: function (s2) { upd(s2.progress); } });
+    upd(0);
+    return function () { root.classList.remove("pk-on"); sl.forEach(function (s2) { s2.style.clipPath = ""; s2.style.removeProperty("--sc"); s2.classList.remove("in"); }); };
+  }
 
   /* ---------- GSAP: вход hero, тихая жизнь, scrub-сцена, параллакс ---------- */
   function motion() {
@@ -319,7 +426,7 @@
     gsap.registerPlugin(ScrollTrigger, SplitText, DrawSVGPlugin, MotionPathPlugin);
     var cutH = $(".cut", heroSvg), cutR = $(".cut", rSvg), insR = $(".ins", rSvg);
     var mm = gsap.matchMedia();
-    mm.add({ ok: "(prefers-reduced-motion: no-preference)", wide: "(min-width: 901px) and (min-height: 680px)", fine: "(hover:hover) and (pointer:fine)" }, function (ctx) {
+    mm.add({ ok: "(prefers-reduced-motion: no-preference)", wide: "(min-width: 1024px) and (min-height: 600px)", fine: "(hover:hover) and (pointer:fine)" }, function (ctx) {
       var c = ctx.conditions;
       if (!c.ok) { /* reduced: собранная статичная версия */
         emit = false; gsap.set([cutH, cutR, trail], { drawSVG: "100%" }); placeIns(heroSvg, OPS[0]); placeIns(rSvg, OPS[cur]); return;
@@ -346,6 +453,7 @@
       /* тихая жизнь: резец медленно обходит контур (90 с) */
       tl.add(function () { ctx.add(function () { gsap.to(hIns, { motionPath: { path: cutH, align: cutH, alignOrigin: [.5, .5], start: 0, end: 1 }, duration: 90, ease: "none", repeat: -1 }); }); });
       startSparks();
+      heroLive(c);
       /* параллакс фото hero по мыши */
       if (c.fine) {
         var qx = gsap.quickTo(".hero-ph > *", "x", { duration: 1.2, ease: "power3" }), qy = gsap.quickTo(".hero-ph > *", "y", { duration: 1.2, ease: "power3" });
@@ -359,19 +467,29 @@
       gsap.utils.toArray(".flow li").forEach(function (li, i) { gsap.from(li, { y: 18, autoAlpha: 0, duration: .7, delay: i * .1, scrollTrigger: { trigger: ".flow", start: "top 85%", once: true } }); });
 
       /* сигнатурная scrub-сцена: пин, резец идёт по контуру, зона операции подсвечивается */
+      var undo = [];
       if (c.wide) {
-        gsap.set(insR, { autoAlpha: 1 });
+        gsap.set(insR, { autoAlpha: 1 }); root.classList.add("rt-on");
+        var snapT = 0, snapping = false;
+        function snap() {
+          if (!st || !st.isActive) return; var i = Math.round(st.progress * (OPS.length - 1)), y = stepY(i);
+          if (Math.abs(y - scrollY) < 3) return; snapping = true;
+          if (window.KIT && KIT.lenis) KIT.lenis.scrollTo(y, { duration: .6, easing: function (t) { return 1 - Math.pow(1 - t, 3); }, onComplete: function () { snapping = false; } });
+          else { scrollTo({ top: y, behavior: "smooth" }); setTimeout(function () { snapping = false; }, 600); }
+        }
         var stl = gsap.timeline({ defaults: { ease: "power1.inOut" } }), L = 0, acc = [0];
         for (var i = 1; i < OPS.length; i++) { L += Math.hypot(OPS[i].hx - OPS[i - 1].hx, OPS[i].hy - OPS[i - 1].hy); acc.push(L); }
         gsap.set(insR, { x: OPS[0].hx, y: OPS[0].hy });
         stl.fromTo(cutR, { drawSVG: "0%" }, { drawSVG: "100%", duration: OPS.length - 1, ease: "none" }, 0).fromTo(trail, { drawSVG: "0% 0%" }, { drawSVG: "0% 0%", duration: .01 }, 0);
         for (i = 1; i < OPS.length; i++) stl.to(insR, { x: OPS[i].hx, y: OPS[i].hy, duration: .6 }, i - .8).to(trail, { drawSVG: "0% " + (acc[i] / L * 100).toFixed(2) + "%", duration: .6 }, i - .8);
         st = ScrollTrigger.create({
-          trigger: ".route", pin: ".route-pin", start: "top top", end: function () { return "+=" + innerHeight * 3.2; }, scrub: .6, animation: stl, invalidateOnRefresh: true,
-          onUpdate: function (s) { setStep(Math.min(OPS.length - 1, Math.round(s.progress * (OPS.length - 1)))); }
+          trigger: ".route", pin: ".route-pin", start: "top top", end: function () { return "+=" + Math.round(innerHeight * .72 * (OPS.length - 1)); }, scrub: .6, animation: stl, invalidateOnRefresh: true,
+          onUpdate: function (s) { setStep(Math.min(OPS.length - 1, Math.round(s.progress * (OPS.length - 1)))); bar.style.transform = "scaleX(" + s.progress.toFixed(4) + ")"; clearTimeout(snapT); if (!snapping) snapT = setTimeout(snap, 220); }
         });
-        return function () { st = null; gsap.set([cutR, trail], { drawSVG: "100%" }); placeIns(rSvg, OPS[cur]); };
+        undo.push(function () { st = null; clearTimeout(snapT); root.classList.remove("rt-on"); gsap.set([cutR, trail], { drawSVG: "100%" }); placeIns(rSvg, OPS[cur]); bar.style.transform = "scaleX(" + ((cur + 1) / OPS.length) + ")"; });
       } else { gsap.set([cutR, trail], { drawSVG: "100%" }); placeIns(rSvg, OPS[cur]); }
+      undo.push(extras(c));
+      return function () { undo.forEach(function (f) { f && f(); }); };
     });
     d.fonts && d.fonts.ready.then(function () { ScrollTrigger.refresh(); });
   }
