@@ -60,3 +60,5 @@ h1{font:700 clamp(46px,7.1vw,150px)/.94 var(--f-display);letter-spacing:-.05em;c
   .tabs button{padding:12px 10px;font-size:15.500px;min-height:64px}.cview{order:-1}#cv{min-height:260px;height:260px}.row4{grid-template-columns:repeat(2,minmax(0,1fr))}.res{grid-template-columns:minmax(0,1fr)}.res .btn{justify-self:stretch}.ord-g,.cn-g{grid-template-columns:minmax(0,1fr)}.ord-g .btn{justify-self:stretch}.cn-g{gap:26px}.phone{font-size:min(9.4vw,60px)}.done dl{grid-template-columns:minmax(0,1fr)}.mbar .btn--ghost{background:#fff;color:var(--ink)}
 }
 @media (min-width:901px) and (max-height:780px){.brand img{height:88px}.plate{padding-block:4px 16px}h1{font-size:min(6vw,92px)}.h-w{bottom:64px}.sub{margin-top:8px}.hero .cta{margin-top:14px}}
+/* телефон: текст не мельче 12 px (проверка 30.11.2026) */
+@media (max-width:600px){.rev span{font-size:12px!important;letter-spacing:-.05em}}

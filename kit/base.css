@@ -87,3 +87,5 @@ html.still *,html.still *::before,html.still *::after{animation-play-state:pause
   .kit-tag{right:auto;left:50%;transform:translateX(-50%);bottom:10px}
   body{padding-bottom:0}
 }
+/* телефон: телефоны и почта нажимаются пальцем (поле нажатия больше, вёрстка не меняется) */
+@media (pointer:coarse){:where(a[href^="tel:"],a[href^="mailto:"]){display:inline-block;padding-block:10px;margin-block:-10px}}

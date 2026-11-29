@@ -369,3 +369,5 @@ h2 em,h1 em{font-style:normal;color:var(--accent)}
   .can .meta{flex-direction:column;gap:2px}
   .can-add{right:8px;top:8px}
 }
+/* телефон: текст не мельче 12 px (проверка 30.11.2026) */
+@media (max-width:600px){.now .s-k,.sh-b .sh-t,.len b,.meta span,dt{font-size:12px!important}}

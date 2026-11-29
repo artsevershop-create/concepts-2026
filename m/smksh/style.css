@@ -317,7 +317,7 @@ html.has-cur :is(input,textarea,select){cursor:auto}
 }
 @media (max-width:900px){
   :root{--hdr-h:64px;--ch:10px}
-  .hdr nav{position:fixed;inset:var(--hdr-h) 0 0;flex-direction:column;gap:0;padding:20px var(--gutter);background:var(--gr);margin:0;transform:translateX(100%);transition:transform .5s var(--e-smooth);visibility:hidden}
+  .hdr nav{position:fixed;inset:var(--hdr-h) 0 auto;height:calc(100svh - var(--hdr-h));overflow-y:auto;flex-direction:column;gap:0;padding:20px var(--gutter);background:var(--gr);margin:0;transform:translateX(100%);transition:transform .5s var(--e-smooth);visibility:hidden}
   .hdr nav.is-open{transform:none;visibility:visible}
   .hdr nav a{font:600 26px/1 var(--f-display);padding:16px 0;border-bottom:1px solid var(--line)}
   .nav-run{display:none}

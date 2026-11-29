@@ -303,3 +303,5 @@ html:not(.js) .curtain{display:none}
   .foot .big{font-size:30px}
   .m-lbl{font-size:22px}.m-lbl.big{font-size:28px}.m-tag{font-size:18px}
 }
+/* телефон: текст не мельче 12 px (проверка 30.11.2026) */
+@media (max-width:600px){small,.scene-map figcaption,.tank small,.legend span,.no small,.in .st{font-size:12px!important}}

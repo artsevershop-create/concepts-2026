@@ -321,3 +321,5 @@ section:not([data-theme]) .tap{text-decoration-color:rgba(20,32,56,.3)}
 .cur.is-scene .cur-ring::before{transform:scale(1.9);border-radius:4px;border-style:dashed}
 .cur.is-off{opacity:0}
 .cur.is-down .cur-ring::before{transform:scale(.8)}
+/* телефон: текст не мельче 12 px (проверка 30.11.2026) */
+@media (max-width:600px){.plan .tag,.tag b{font-size:12px!important}}
