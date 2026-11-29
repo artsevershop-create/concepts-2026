@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('yapg-seen')&&document.documentElement.classList.add('seen')}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ямалпромгеофизика — исследования скважин в Арктике</title>
+<meta name="description" content="Концепция редизайна сайта АО «Ямалпромгеофизика»: геофизические и геолого-технологические исследования скважин в условиях Арктики с 1997 года, Уренгой, ЯНАО.">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="../../kit/fonts/jost-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/tundra.webp" imagesrcset="img/tundra-m.webp 900w, img/tundra.webp 2000w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true">
+  <img src="img/logo.png" alt="" width="120" height="120">
+  <svg viewBox="0 0 400 40" preserveAspectRatio="none"><path d="M0 20 C20 8 30 30 50 18 S80 4 100 22 S140 34 160 16 S200 6 220 24 S260 30 280 14 S320 8 340 26 S380 18 400 20"/></svg>
+</div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><i class="cur-dot"></i><span class="cur-mark"><b></b></span></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="АО «Ямалпромгеофизика», в начало страницы">
+    <span class="brand-plate"><img src="img/logo.png" alt="" width="120" height="120"></span>
+    <span class="brand-name">Ямалпромгеофизика</span>
+  </a>
+  <nav class="menu" data-menu aria-label="Основное меню">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#methods">Направления</a>
+    <a href="#kedr">Разработки «Кедр»</a>
+    <a href="#fleet">Техника</a>
+    <a href="#about">О компании</a>
+    <a href="#jobs">Вакансии</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <a class="hdr-tel num" href="tel:+73494210600" data-cur="Позвонить"><i class="pulse" aria-hidden="true"></i>Диспетчерская 8-3494-21-06-00</a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" data-theme="night">
+  <div class="hero-media" data-cur-zone="photo">
+    <div class="hero-pic">
+      <img class="hero-img" src="img/tundra.webp" srcset="img/tundra-m.webp 900w, img/tundra.webp 2000w" sizes="100vw" alt="Буровая установка в осенней тундре Ямала, вид с высоты" width="2000" height="1263" fetchpriority="high">
+      <!-- видео-луп из того же кадра: файл img/hero.mp4; пока его нет, остаётся фото -->
+      <video class="hero-video" muted playsinline loop preload="none" poster="img/tundra.webp" data-src="img/hero.mp4" aria-hidden="true" tabindex="-1"></video>
+    </div>
+    <canvas class="ripple" aria-hidden="true"></canvas>
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="num">с&nbsp;1997&nbsp;года</span> · пгт&nbsp;Уренгой, ЯНАО</p>
+      <h1 class="hero-h">Точность данных. Надёжность решений.</h1>
+      <p class="hero-lead">АО&nbsp;«Ямалпромгеофизика» выполняет геофизические и&nbsp;геолого-технологические исследования скважин в&nbsp;условиях Арктики&nbsp;— от&nbsp;цифрового датчика на&nbsp;буровой до&nbsp;инженерной интерпретации.</p>
+      <div class="cta">
+        <a class="btn btn--main shimmer" href="#contacts" data-magnetic data-roll data-cur="Написать">Обсудить задачи скважины</a>
+        <a class="btn btn--ghost" href="#methods" data-roll data-cur="К&nbsp;разрезу">Пять направлений</a>
+      </div>
+      <ul class="trust">
+        <li><b class="num">1000+</b><span>исследованных скважин</span></li>
+        <li><b class="num">44</b><span>станции ГТИ на&nbsp;месторождениях ЯНАО</span></li>
+        <li><b class="num"><i class="pulse" aria-hidden="true"></i>24/7</b><span>контроль и&nbsp;удалённое управление</span></li>
+      </ul>
+    </div>
+    <figure class="strip" aria-label="Условная каротажная запись: три кривые по глубине">
+      <div class="strip-head"><span>ГК</span><span>КС</span><span>Газ</span></div>
+      <canvas class="strip-cv" aria-hidden="true"></canvas>
+      <figcaption>Запись идёт по&nbsp;глубине. Наведите&nbsp;— отметка пройдёт по&nbsp;всем трём кривым. <em>Условная кривая</em></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="band" aria-hidden="true"><div class="band-track">
+  <span>Геолого-технологические исследования</span><span>Геофизические исследования</span><span>Вертикальное сейсмическое профилирование</span><span>Прострелочно-взрывные работы</span><span>Обработка и&nbsp;интерпретация данных</span>
+  <span>Геолого-технологические исследования</span><span>Геофизические исследования</span><span>Вертикальное сейсмическое профилирование</span><span>Прострелочно-взрывные работы</span><span>Обработка и&nbsp;интерпретация данных</span>
+</div></div>
+
+<!-- SIGNATURE: one well, five methods -->
+<section class="sec methods" id="methods">
+  <div class="wrap methods-head">
+    <h2 data-split>Один ствол&nbsp;— пять направлений работы</h2>
+    <p>Прокрутите или выберите метод: на&nbsp;разрезе видно, где и&nbsp;как работает каждая служба компании, от&nbsp;бурения до&nbsp;заключения.</p>
+  </div>
+  <div class="scene" data-cur-zone="scene">
+    <div class="wrap scene-grid">
+      <div class="cut">
+        <svg class="cut-svg" viewBox="0 0 720 640" role="img" aria-labelledby="cutT">
+          <title id="cutT">Схематичный разрез скважины: буровая, станция ГТИ, лаборатория, пласты и&nbsp;пять методов исследования</title>
+          <defs>
+            <pattern id="hatchA" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v10" class="h1"/></pattern>
+            <pattern id="hatchB" width="14" height="8" patternUnits="userSpaceOnUse"><path d="M0 4h7M9 0v8" class="h2"/></pattern>
+            <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" class="h3"/></pattern>
+            <clipPath id="underground"><rect x="0" y="150" width="720" height="490"/></clipPath>
+          </defs>
+          <!-- layers -->
+          <g class="layers">
+            <rect x="0" y="150" width="720" height="70" class="ly ly1"/>
+            <rect x="0" y="220" width="720" height="110" class="ly ly2" fill="url(#hatchB)"/>
+            <rect x="0" y="330" width="720" height="120" class="ly ly3"/>
+            <rect x="0" y="450" width="720" height="70" class="ly ly4" fill="url(#hatchA)"/>
+            <rect x="0" y="520" width="720" height="56" class="ly res" fill="url(#dots)"/>
+            <rect x="0" y="576" width="720" height="64" class="ly ly5"/>
+            <text x="704" y="190" class="lyt" text-anchor="end">мерзлота</text>
+            <text x="704" y="552" class="lyt res-t" text-anchor="end">продуктивный пласт</text>
+          </g>
+          <line x1="0" y1="150" x2="720" y2="150" class="ground"/>
+          <!-- rig -->
+          <g class="rig">
+            <path d="M282 150 L296 40 L304 40 L318 150 M287 112 L313 112 M291 80 L309 80 M284 132 L300 112 L316 132 M289 96 L300 80 L311 96 M293 60 L300 50 L307 60"/>
+            <rect x="270" y="140" width="60" height="10"/>
+            <circle cx="300" cy="40" r="5" class="pulley"/>
+          </g>
+          <!-- station GTI -->
+          <g class="station">
+            <rect x="60" y="112" width="110" height="38" rx="3"/>
+            <path d="M74 124h20M74 132h32"/>
+            <text x="115" y="104" text-anchor="middle">станция ГТИ</text>
+          </g>
+          <!-- lab truck -->
+          <g class="truck">
+            <rect x="430" y="110" width="96" height="32" rx="3"/>
+            <path d="M526 120h22l10 12v10h-32z"/>
+            <circle cx="452" cy="146" r="6"/><circle cx="508" cy="146" r="6"/><circle cx="542" cy="146" r="6"/>
+            <text x="488" y="102" text-anchor="middle">лаборатория</text>
+          </g>
+          <!-- VSP source -->
+          <g class="source">
+            <rect x="606" y="128" width="40" height="22" rx="2"/>
+            <text x="626" y="118" text-anchor="middle">источник</text>
+          </g>
+          <!-- well -->
+          <g class="well">
+            <path d="M292 150V620M308 150V620" class="casing"/>
+            <path d="M292 620h16" class="casing"/>
+          </g>
+          <!-- 1 GTI: mud circuit -->
+          <g class="m m1">
+            <path id="mud" class="mud" d="M170 134 H250 Q300 134 300 160 V600 Q300 612 288 600 V170 Q288 150 260 146 H170"/>
+            <g class="sensors">
+              <circle cx="200" cy="134" r="5"/><circle cx="240" cy="146" r="5"/><circle cx="300" cy="112" r="5"/><circle cx="316" cy="140" r="5"/><circle cx="150" cy="150" r="5"/>
+            </g>
+            <g class="mud-dots"><circle r="3.5"/><circle r="3.5"/><circle r="3.5"/><circle r="3.5"/><circle r="3.5"/><circle r="3.5"/></g>
+            <text x="115" y="176" text-anchor="middle" class="tag">датчики и&nbsp;газ из&nbsp;раствора</text>
+          </g>
+          <!-- 2 GIS: cable + probe + log curve -->
+          <g class="m m2">
+            <path class="cable" d="M440 112 L305 40 L300 40 L300 560"/>
+            <path id="probePath" d="M300 170 V560" fill="none" stroke="none"/>
+            <g class="probe" transform="translate(300 420)"><rect x="-6" y="-26" width="12" height="52" rx="5"/><path d="M-6 -6h12M-6 8h12"/></g>
+            <path class="logcurve" d="M340 170 C352 190 336 205 348 222 S372 246 356 262 S334 290 350 306 S382 330 362 352 S340 380 356 398 S392 420 370 446 S346 470 360 492 S398 520 384 540 S356 556 366 560"/>
+            <text x="372" y="182" class="tag">каротажная кривая</text>
+          </g>
+          <!-- 3 VSP: waves + geophones -->
+          <g class="m m3" clip-path="url(#underground)">
+            <path class="wave" d="M626 150 m-80 0 a80 80 0 0 0 160 0"/>
+            <path class="wave" d="M626 150 m-170 0 a170 170 0 0 0 340 0"/>
+            <path class="wave" d="M626 150 m-270 0 a270 270 0 0 0 540 0"/>
+            <path class="wave" d="M626 150 m-380 0 a380 380 0 0 0 760 0"/>
+            <path class="ray" d="M626 150 L300 250"/><path class="ray" d="M626 150 L300 340"/><path class="ray" d="M626 150 L300 430"/><path class="ray" d="M626 150 L300 520"/>
+            <g class="geo"><path d="M300 244l-7 12h14z"/><path d="M300 334l-7 12h14z"/><path d="M300 424l-7 12h14z"/><path d="M300 514l-7 12h14z"/></g>
+          </g>
+          <!-- 4 PVR: perforations -->
+          <g class="m m4">
+            <rect class="perf" x="293" y="522" width="14" height="52" rx="4"/>
+            <g class="shots"><path d="M292 532H232M292 548H222M292 564H236M308 532H368M308 548H378M308 564H364"/></g>
+            <g class="inflow"><path d="M210 548h18l-6-5M210 548l12 5" /><path d="M390 548h-18l6-5M390 548l-12 5"/></g>
+            <text x="150" y="512" class="tag">вскрытие пласта</text>
+          </g>
+          <!-- 5 data: tablet -->
+          <g class="m m5">
+            <rect class="tab" x="478" y="230" width="210" height="300" rx="10"/>
+            <path class="tab-grid" d="M548 246V514M618 246V514M490 300H676M490 360H676M490 420H676M490 480H676"/>
+            <path class="tc tc1" d="M500 250 C512 270 494 286 508 304 S530 330 512 350 S494 380 512 400 S534 430 516 452 S500 486 514 512"/>
+            <path class="tc tc2" d="M584 250 C566 276 596 290 578 312 S560 344 592 366 S600 398 574 420 S566 460 590 480 S596 500 584 512"/>
+            <path class="tc tc3" d="M630 250 L640 290 L628 320 L660 336 L636 372 L644 404 L670 420 L640 450 L652 482 L646 512"/>
+            <text x="583" y="220" text-anchor="middle" class="tag">заключение для&nbsp;заказчика</text>
+          </g>
+        </svg>
+      </div>
+      <div class="panel">
+        <div class="tabs" role="tablist" aria-label="Направления работ">
+          <i class="tabs-ind" aria-hidden="true"></i>
+          <button role="tab" id="t1" aria-controls="p1" aria-selected="true" tabindex="0">ГТИ</button>
+          <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">ГИС</button>
+          <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">ВСП</button>
+          <button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">ПВР</button>
+          <button role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Данные</button>
+        </div>
+        <div class="panes">
+          <article class="pane is-on" role="tabpanel" id="p1" aria-labelledby="t1">
+            <h3>Геолого-технологические исследования</h3>
+            <p class="pane-sub">Комплексные исследования процесса бурения</p>
+            <p>Станция ГТИ следит за&nbsp;бурением на&nbsp;месте: датчики на&nbsp;буровой и&nbsp;газовый каротаж бурового раствора. На&nbsp;своей системе «Кедр» к&nbsp;одному УСО подключается до&nbsp;<b class="num">24</b>&nbsp;датчиков, контроль&nbsp;— удалённый.</p>
+            <p class="pane-fact"><b class="num">44</b> станции ГТИ на&nbsp;ключевых месторождениях ЯНАО</p>
+          </article>
+          <article class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+            <h3>Геофизические исследования</h3>
+            <p class="pane-sub">Каротажные исследования скважин</p>
+            <p>Прибор на&nbsp;кабеле опускают в&nbsp;ствол с&nbsp;каротажной лаборатории, и&nbsp;он записывает свойства пород по&nbsp;глубине&nbsp;— так получается каротажная диаграмма.</p>
+            <p class="pane-fact">Мобильные лаборатории с&nbsp;операторским, технологическим и&nbsp;бытовым отсеками</p>
+          </article>
+          <article class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+            <h3>Вертикальное сейсмическое профилирование</h3>
+            <p class="pane-sub">Контроль модели скважин</p>
+            <p>Источник на&nbsp;поверхности посылает упругие волны, приёмники в&nbsp;стволе ловят их&nbsp;на&nbsp;разных глубинах. Время прихода уточняет модель разреза вокруг скважины.</p>
+          </article>
+          <article class="pane" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+            <h3>Прострелочно-взрывные работы</h3>
+            <p class="pane-sub">Перфорация и&nbsp;специальные работы</p>
+            <p>Перфоратор спускают к&nbsp;продуктивному пласту и&nbsp;вскрывают колонну и&nbsp;цементное кольцо, чтобы скважина получила приток.</p>
+          </article>
+          <article class="pane" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+            <h3>Обработка и&nbsp;интерпретация данных</h3>
+            <p class="pane-sub">Современные технологии обработки</p>
+            <p>Записи всех методов сводятся в&nbsp;одну картину по&nbsp;глубине&nbsp;— «от&nbsp;цифрового датчика до&nbsp;инженерной интерпретации».</p>
+          </article>
+        </div>
+        <div class="scene-nav">
+          <button class="snav" data-dir="-1" aria-label="Предыдущий метод" data-cur="Назад">←</button>
+          <span class="snum num" aria-live="polite"><b>1</b>&thinsp;/&thinsp;5</span>
+          <button class="snav" data-dir="1" aria-label="Следующий метод" data-cur="Дальше">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEDR -->
+<section class="sec kedr" id="kedr" data-theme="night">
+  <div class="wrap">
+    <div class="kedr-head">
+      <h2 data-split>Свои разработки: экосистема «Кедр»</h2>
+      <p>Оборудование объединяет полевые датчики, защищённые линии связи, вычислительные модули и&nbsp;удалённый контроль.</p>
+    </div>
+    <div class="kedr-grid">
+      <article class="kcard spot" data-cur="Кедр">
+        <span class="kidx num">101</span>
+        <h3>Кедр-101</h3>
+        <p>Цифровая система сбора и&nbsp;обработки данных с&nbsp;самодиагностикой, горячим подключением и&nbsp;удалённой настройкой.</p>
+      </article>
+      <article class="kcard spot">
+        <span class="kidx num">102</span>
+        <h3>Кедр-102-АИМС</h3>
+        <p>Автономный комплекс для сбора, обработки, хранения и&nbsp;онлайн-передачи данных непосредственно с&nbsp;буровой. Поддерживает WITS-протоколы сторонних служб.</p>
+        <p class="kfig"><b class="num" data-reel="24">24</b><span>датчика на&nbsp;одно полевое УСО</span></p>
+      </article>
+      <article class="kcard spot">
+        <span class="kidx num">ГАХ</span>
+        <h3>Газовый каротаж</h3>
+        <p>Хроматограф, подготовка воздуха, обогреваемая линия, дегазатор и&nbsp;система защиты.</p>
+        <div class="kfigs">
+          <p class="kfig"><b class="num" data-reel="45">45</b><span>секунд&nbsp;— цикл газоанализатора Кедр ГАХ-ТКД</span></p>
+          <p class="kfig"><b class="num" data-reel="85">85%</b><span>эффективность дегазатора Кедр ДАЦ</span></p>
+        </div>
+      </article>
+      <figure class="kphoto" data-img data-cur-zone="photo"><img src="img/kedr-unit.webp" alt="Полевое устройство сопряжения системы «Кедр»" width="800" height="600" loading="lazy"><figcaption>Полевое УСО «Кедр»</figcaption></figure>
+      <figure class="kphoto kphoto--s" data-img data-cur-zone="photo"><img src="img/sensor.webp" alt="Цифровой взрывозащищённый датчик «Кедр» в разрезе" width="534" height="742" loading="lazy"><figcaption>Цифровой датчик</figcaption></figure>
+      <div class="kcaps">
+        <h3>Возможности «Кедр-101»</h3>
+        <ul>
+          <li>Параллельное и&nbsp;последовательное подключение нескольких УСО</li>
+          <li>Самодиагностика, контроль температуры и&nbsp;влажности</li>
+          <li>Автообнаружение и&nbsp;идентификация датчиков</li>
+          <li>«Горячее» подключение и&nbsp;отключение</li>
+          <li>Удалённая прошивка и&nbsp;конфигурирование</li>
+          <li>Передача данных на&nbsp;несколько серверов</li>
+          <li>Modbus поверх RS-485, взрывозащищённые разъёмы</li>
+          <li>Интеллектуальная защита линий питания</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sensors-row">
+      <figure data-img data-cur-zone="photo"><img src="img/field1.webp" alt="Датчик «Кедр» смонтирован на буровой" width="750" height="1000" loading="lazy"></figure>
+      <div class="sensors-text">
+        <h3>Достоверные данные без «нулевых значений»</h3>
+        <p>Каждый датчик связан со&nbsp;своим серийным номером, электронным паспортом, метрологией и&nbsp;калибровкой. Взрывозащищённые датчики ставятся на&nbsp;оригинальные заводские крепления.</p>
+        <ul class="chips"><li>Монтаж без сварки</li><li>Разъёмы push-pull</li><li>Учёт наработки и&nbsp;поверки</li><li>Низкая погрешность</li></ul>
+      </div>
+      <figure data-img data-cur-zone="photo"><img src="img/field2.webp" alt="Монтаж датчика на трубопроводе буровой" width="1000" height="750" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FLEET -->
+<section class="sec fleet" id="fleet">
+  <div class="wrap">
+    <div class="fleet-head">
+      <h2 data-split>Техника для&nbsp;работы там, где сложно</h2>
+      <p>Собственный парк: полевые лаборатории на&nbsp;шасси повышенной проходимости и&nbsp;вездеходная техника.</p>
+    </div>
+    <div class="fleet-grid">
+      <figure class="fl fl--big" data-cur-zone="photo">
+        <div class="fl-img" data-img><img src="img/lab.webp" alt="Мобильная геофизическая лаборатория на шасси КАМАЗ в снегу" width="1300" height="975" loading="lazy"></div>
+        <figcaption>
+          <h3>Полевые лаборатории</h3>
+          <p>Мобильные комплексы для геофизических исследований скважин с&nbsp;рабочими, техническими и&nbsp;бытовыми отсеками.</p>
+          <ol class="parts">
+            <li><b>Кабина экипажа</b> — транспортировка лаборатории к&nbsp;месту работ</li>
+            <li><b>Рабочее место оператора</b> — управление, контроль и&nbsp;регистрация</li>
+            <li><b>Рабочий отсек</b> — оборудование и&nbsp;подготовительные операции</li>
+            <li><b>Спуско-подъёмное оборудование</b> — спуск и&nbsp;подъём геофизических приборов</li>
+            <li><b>Грузоподъёмное устройство</b> — работа со&nbsp;вспомогательными грузами</li>
+            <li><b>Бытовой отсек</b> — отдых персонала</li>
+          </ol>
+        </figcaption>
+      </figure>
+      <figure class="fl" data-cur-zone="photo">
+        <div class="fl-img" data-img><img src="img/atv.webp" alt="Гусеничный вездеход с жилым модулем на снегу" width="1300" height="867" loading="lazy"></div>
+        <figcaption><h3>Вездеходная техника</h3><p>Гусеничные вездеходы с&nbsp;жилым модулем.</p></figcaption>
+      </figure>
+      <figure class="fl" data-cur-zone="photo">
+        <div class="fl-img" data-img><img src="img/data.webp" alt="Скважинный прибор и ноутбук оператора на снегу" width="1300" height="867" loading="lazy"></div>
+        <figcaption><h3>Оборудование</h3><p>Скважинная аппаратура и&nbsp;собственные разработки.</p></figcaption>
+      </figure>
+    </div>
+    <div class="quality">
+      <h3>Всё необходимое&nbsp;— внутри компании</h3>
+      <ul>
+        <li class="spot"><b>Мастерская-лаборатория</b><span>Ремонт и&nbsp;обслуживание оборудования станций ГТИ</span></li>
+        <li class="spot"><b>Метрология и&nbsp;поверка</b><span>Калибровка газоанализаторов, датчиков и&nbsp;приборов</span></li>
+        <li class="spot"><b>Склад ЗИП</b><span>Резервный парк для оперативного снабжения станций</span></li>
+        <li class="spot"><b>КИП ГТИ</b><span>Сопровождение на&nbsp;всём цикле строительства скважины</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec about" id="about" data-theme="night">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <h2 data-split>Опыт, проверенный Севером</h2>
+      <p class="about-lead">АО&nbsp;«Ямалпромгеофизика»&nbsp;— российская сервисная компания: полный комплекс геолого-технологических, геофизических исследований и&nbsp;сопровождения строительства нефтегазовых скважин в&nbsp;сложных климатических условиях.</p>
+      <p>Собственные разработки, производственная база рядом с&nbsp;месторождениями и&nbsp;специалисты, работающие в&nbsp;экстремальных условиях.</p>
+      <dl class="facts">
+        <div><dt class="num" data-reel="1997">1997</dt><dd>начало истории компании</dd></div>
+        <div><dt class="num">1000+</dt><dd>исследованных скважин</dd></div>
+        <div><dt class="num" data-reel="44">44</dt><dd>станции ГТИ в&nbsp;зоне основных месторождений</dd></div>
+        <div><dt>ЯНАО</dt><dd>ключевой регион работ</dd></div>
+      </dl>
+    </div>
+    <figure class="history" data-img data-cur-zone="photo"><img src="img/history.webp" alt="Историческая фотография буровой в тундре" width="1000" height="714" loading="lazy"><figcaption>Из истории предприятия</figcaption></figure>
+    <div class="fields">
+      <h3>Месторождения</h3>
+      <ul class="fields-list">
+        <li>Уренгойское</li><li>Северо-Уренгойское</li><li>Юрхаровское</li><li>Береговое</li><li>Термокарстовое</li><li>Восточно-Тазовское</li><li>Западно-Ярояхинское</li><li>Фестивальное</li><li>Северо-Харампурское</li><li>Южно-Харампурское</li>
+      </ul>
+      <p class="lic">Лицензионные участки: Ево-Яхинский, Восточно-Уренгойский и&nbsp;Усть-Ямсовейский.</p>
+    </div>
+  </div>
+  <div class="clients">
+    <p class="clients-t wrap">Нам доверяют</p>
+    <div class="clients-run" aria-label="Клиенты: Газпромнефть, Роснефть, НОВАТЭК, Арктикгаз, Нортгаз, Ачимгаз, Восток Ойл, Газпром и другие"><div class="clients-track" aria-hidden="true">
+      <span>Газпромнефть</span><span>Роснефть</span><span>НОВАТЭК</span><span>Арктикгаз</span><span>Нортгаз</span><span>Ачимгаз</span><span>Восток Ойл</span><span>Газпром</span><span>Харампурнефтегаз</span><span>Башнефтегеофизика</span>
+      <span>Газпромнефть</span><span>Роснефть</span><span>НОВАТЭК</span><span>Арктикгаз</span><span>Нортгаз</span><span>Ачимгаз</span><span>Восток Ойл</span><span>Газпром</span><span>Харампурнефтегаз</span><span>Башнефтегеофизика</span>
+    </div></div>
+  </div>
+</section>
+
+<!-- LEADER -->
+<section class="sec leader" id="leader">
+  <div class="wrap leader-grid">
+    <figure class="leader-photo" data-img data-cur-zone="photo"><img src="img/director.webp" alt="Генеральный директор Любомир Васильевич Самашко в рабочем кабинете" width="1400" height="953" loading="lazy"></figure>
+    <div class="leader-text">
+      <p class="role">Генеральный директор</p>
+      <h2 data-split>Самашко Любомир Васильевич</h2>
+      <ol class="path">
+        <li><b class="num">2003</b><span>Окончил Ивано-Франковский национальный технический университет нефти и&nbsp;газа, инженер-геофизик. Первая должность на&nbsp;предприятии&nbsp;— инженер-геофизик.</span></li>
+        <li><b class="num">2010</b><span>Опытно-методическая партия: внедрение нового оборудования и&nbsp;аппаратуры, разработка методик.</span></li>
+        <li><b class="num">2016</b><span>Первый заместитель генерального директора&nbsp;— главный инженер.</span></li>
+        <li><b class="num">2019</b><span>С&nbsp;апреля&nbsp;— генеральный директор АО&nbsp;«Ямалпромгеофизика».</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- JOBS -->
+<section class="sec jobs" id="jobs">
+  <div class="wrap">
+    <div class="jobs-head">
+      <h2 data-split>Вакансии в&nbsp;Уренгое</h2>
+      <ul class="offer"><li>Официальное трудоустройство</li><li>Компенсация проезда и&nbsp;проживания</li><li>Медицинское страхование и&nbsp;соцпакет</li><li>Обучение и&nbsp;развитие персонала</li></ul>
+    </div>
+    <ul class="job-list">
+      <li><a class="alink" href="#contacts" data-cur="Откликнуться"><span class="dep">Производственно-технический отдел</span><b>Начальник ПТО</b><svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 9 9 1m0 0v8m0-8H1"/></svg></a></li>
+      <li><a class="alink" href="#contacts" data-cur="Откликнуться"><span class="dep">Производственно-технический отдел</span><b>Заместитель начальника ПТО</b><svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 9 9 1m0 0v8m0-8H1"/></svg></a></li>
+      <li><a class="alink" href="#contacts" data-cur="Откликнуться"><span class="dep">Производственно-технический отдел</span><b>Ведущий геофизик ПТО</b><svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 9 9 1m0 0v8m0-8H1"/></svg></a></li>
+      <li><a class="alink" href="#contacts" data-cur="Откликнуться"><span class="dep">Отдел внедрения и&nbsp;эксплуатации оборудования</span><b>Заместитель начальника отдела</b><svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 9 9 1m0 0v8m0-8H1"/></svg></a></li>
+      <li><a class="alink" href="#contacts" data-cur="Откликнуться"><span class="dep">Отдел внедрения и&nbsp;эксплуатации оборудования</span><b>Ведущий геофизик</b><svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 9 9 1m0 0v8m0-8H1"/></svg></a></li>
+      <li><a class="alink" href="#contacts" data-cur="Откликнуться"><span class="dep">Лаборатория ремонта аппаратуры</span><b>Начальник лаборатории ремонта аппаратуры</b><svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 9 9 1m0 0v8m0-8H1"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="sec contacts" id="contacts" data-theme="night">
+  <div class="wrap contacts-grid">
+    <div class="contacts-info">
+      <h2 data-split>Обсудим задачи вашей скважины?</h2>
+      <dl class="phones">
+        <div><dt>Приёмная</dt><dd><a class="tel num" href="tel:+73494210500" data-cur="Позвонить">8-3494-21-05-00</a></dd></div>
+        <div><dt><i class="pulse" aria-hidden="true"></i>Диспетчерская · 24/7</dt><dd><a class="tel num" href="tel:+73494210600" data-cur="Позвонить">8-3494-21-06-00</a></dd></div>
+      </dl>
+      <p><a class="mail ul" href="mailto:info@yapg.ru" data-cur="Написать">info@yapg.ru</a></p>
+      <p class="addr">ЯНАО, пгт&nbsp;Уренгой, микрорайон&nbsp;2, дом&nbsp;12А</p>
+      <p><a class="alink alink--out" href="https://yandex.ru/maps/?text=%D0%AF%D0%9D%D0%90%D0%9E%20%D0%A3%D1%80%D0%B5%D0%BD%D0%B3%D0%BE%D0%B9%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%202%20%D0%B4%D0%BE%D0%BC%2012%D0%90" target="_blank" rel="noopener" data-cur="Карта"><span class="ul">Открыть на&nbsp;Яндекс Картах</span><svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 9 9 1m0 0v8m0-8H1"/></svg></a></p>
+      <figure class="map"><img src="img/map.webp" alt="Карта России с выделенным Ямало-Ненецким автономным округом" width="900" height="600" loading="lazy"><figcaption>ЯНАО&nbsp;— основной регион работ</figcaption></figure>
+    </div>
+    <form class="form" data-demo-form>
+      <h3>Заявка на&nbsp;работы</h3>
+      <label class="field"><span>Что нужно</span><select name="Направление"><option>Геолого-технологические исследования</option><option>Геофизические исследования</option><option>Вертикальное сейсмическое профилирование</option><option>Прострелочно-взрывные работы</option><option>Обработка и интерпретация данных</option><option>Отклик на вакансию</option></select></label>
+      <label class="field"><span>Месторождение, куст, скважина</span><input name="Объект" autocomplete="off"></label>
+      <label class="field full"><span>Сроки и&nbsp;детали</span><textarea name="Детали"></textarea></label>
+      <label class="field"><span>Имя и&nbsp;организация</span><input name="Имя" required autocomplete="name"></label>
+      <label class="field"><span>Телефон или почта</span><input name="Контакт" required></label>
+      <label class="agree full"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn btn--main shimmer full" data-magnetic data-roll data-cur="Отправить">Отправить заявку</button>
+      <div class="done full" role="status"><svg class="ok" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M14 25l7 7 14-15"/></svg><h3>Так выглядит заявка</h3><dl></dl><p>Это макет: письмо никуда не&nbsp;ушло.</p></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night"><div class="wrap ftr-grid">
+  <p>АО&nbsp;«Ямалпромгеофизика»</p>
+  <p class="num">ОГРН 1028900859074 · ИНН 8911019089 · КПП 891101001</p>
+  <p><a class="ul" href="#top">Наверх</a></p>
+</div></footer>
+<div class="mbar"><a class="btn btn--ghost" href="tel:+73494210600">Позвонить</a><a class="btn btn--main" href="#contacts">Заявка</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
