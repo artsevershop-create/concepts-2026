@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>АО «Чукотснаб» — поставка нефтепродуктов в Чукотский автономный округ</title>
+<meta name="description" content="Концепция редизайна сайта АО «Чукотснаб»: закупка и поставка нефтепродуктов в Чукотский АО, северный завоз танкерами из Находки и Мурманска, пункты заправки по районам, авиакеросин ТС-1 в аэропортах округа, прайсы и заявки на завоз.">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="../../kit/fonts/sofia-sans-extra-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../kit/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width:701px)">
+<link rel="preload" as="image" href="img/hero-m.webp" media="(max-width:700px)">
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><span>Чукотснаб</span><i></i></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><i class="cur-dot"></i><i class="cur-ring"><b></b></i></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="АО «Чукотснаб», на главную"><img src="img/logo.png" alt="Логотип АО «Чукотснаб»" width="111" height="138"><span>Чукотснаб<small>акционерное общество</small></span></a>
+  <nav data-menu aria-label="Основное меню"><i class="runner" aria-hidden="true"></i>
+    <a href="#route">Завоз</a><a href="#fuel">Нефтепродукты</a><a href="#points">Пункты заправки</a><a href="#avia">Авиатопливо</a><a href="#price">Прайс</a><a href="#logistics">Грузы</a><a href="#purchases">Закупки</a><a href="#contacts">Контакты</a>
+  </nav>
+  <a class="hdr-tel num" href="tel:+74272226721" data-cur="Позвонить">+7&nbsp;(42722)&nbsp;2-67-21</a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" data-theme="night">
+  <div class="hero-ph" data-cur-ph="Певек, Чаунская губа">
+    <picture><source media="(max-width:700px)" srcset="img/hero-m.webp"><img src="img/hero.webp" alt="Певек на закате: порт с кранами на косе и Чаунская губа" width="2000" height="1333" fetchpriority="high"></picture>
+    <svg class="hero-sea" viewBox="0 0 2000 1333" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path id="hRoute" d="M2080 918 C 1760 914, 1420 926, 1180 940 S 1010 954, 975 957" fill="none"/>
+      <mask id="hm" maskUnits="userSpaceOnUse" x="900" y="800" width="1300" height="250"><path class="hm" d="M2080 918 C 1760 914, 1420 926, 1180 940 S 1010 954, 975 957" fill="none" stroke="#fff" stroke-width="10"/></mask><path class="hr-trace" mask="url(#hm)" d="M2080 918 C 1760 914, 1420 926, 1180 940 S 1010 954, 975 957" fill="none"/>
+      <g class="tanker"><path d="M-30 0 L26 0 L34 -6 L30 -6 L30 -13 L22 -13 L22 -8 L-24 -8 L-30 -4Z"/><rect x="-18" y="-11" width="30" height="3" rx="1"/></g>
+    </svg>
+  </div>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <p class="kicker"><span class="tag">Анадырь · Чукотский АО</span> закупка и поставка нефтепродуктов</p>
+    <h1 class="h1"><span class="ln"><span>Нефтепродукты</span></span> <span class="ln"><span>для Чукотки —</span></span> <span class="ln"><span>от&nbsp;танкера <em>до&nbsp;села</em></span></span></h1>
+    <p class="lead">Завозим топливо в&nbsp;округ двумя морскими маршрутами — из&nbsp;Находки и&nbsp;из&nbsp;Мурманска, дальше мелкотоннажными судами и&nbsp;автотранспортом по&nbsp;отдалённым сёлам.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#zavoz" data-magnetic data-cur="К заявке">Заявка на завоз<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <a class="btn btn--ghost" href="#price" data-magnetic>Действующий прайс</a>
+    </div>
+    <ul class="trust">
+      <li><b class="num">2</b><span>морских маршрута северного завоза</span></li>
+      <li><b class="num" data-k="points">20</b><span>АЗС и&nbsp;складов ГСМ в&nbsp;<i data-k="areas">5</i> районах</span></li>
+      <li><b class="num" data-k="air">6</b><span>аэропортов с&nbsp;авиакеросином ТС-1</span></li>
+    </ul>
+  </div>
+  <div class="hero-board" aria-label="Маршруты завоза">
+    <p class="mono">Маршрут</p>
+    <p class="flap" aria-live="off"><span data-flap>Находка → Анадырь</span></p>
+    <p class="mono dim" data-flap-sub>танкеры · восточное побережье</p>
+  </div>
+  <a class="hero-down" href="#route" aria-label="К схеме завоза"><i></i></a>
+</section>
+
+<!-- бегущая строка -->
+<div class="marq" aria-hidden="true"><div class="marq-in" data-marq></div></div>
+
+<!-- СЦЕНА: СЕВЕРНЫЙ ЗАВОЗ -->
+<section class="scene" id="route" data-theme="night" aria-labelledby="route-h">
+  <div class="scene-pin">
+    <div class="wrap scene-grid">
+      <div class="scene-txt">
+        <p class="eyebrow">Северный завоз</p>
+        <h2 id="route-h" class="h2">Как топливо доходит до&nbsp;каждого села</h2>
+        <ol class="steps">
+          <li class="is-on"><b>01</b><div><h3>Восточное побережье</h3><p>Из&nbsp;Находки — танкерами, порт приписки которых г.&nbsp;Находка.</p></div></li>
+          <li><b>02</b><div><h3>Северный морской путь</h3><p>Из&nbsp;Мурманска — танкерами мурманской приписки, преимущественно для&nbsp;Чаунского и&nbsp;Билибинского районов.</p></div></li>
+          <li><b>03</b><div><h3>Мелкотоннажный флот</h3><p>Дальше топливо развозят мелкотоннажными судами по&nbsp;всем отдалённым сёлам округа.</p></div></li>
+          <li><b>04</b><div><h3>Автотранспорт</h3><p>Там, где морской и&nbsp;речной транспорт не&nbsp;востребован, завоз идёт машинами.</p></div></li>
+          <li><b>05</b><div><h3>Пункты заправки</h3><p><span class="num" data-k="points">20</span> АЗС, складов ГСМ и&nbsp;нефтескладов — в&nbsp;Анадыре и&nbsp;районах.</p></div></li>
+        </ol>
+      </div>
+      <figure class="scene-map">
+        <svg viewBox="0 0 1000 720" role="img" aria-labelledby="map-t" data-map="scene"><title id="map-t">Схема северного завоза по Чукотскому автономному округу</title></svg>
+        <figcaption class="mono">Схема: маршруты по&nbsp;описанию компании, линии условные</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- НЕФТЕПРОДУКТЫ -->
+<section class="sec sheet" id="fuel" aria-labelledby="fuel-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Нефтепродукты</p>
+      <h2 id="fuel-h" class="h2" data-split>С&nbsp;чем работает «Чукотснаб»</h2>
+      <p class="sec-lead" data-reveal>АО «Чукотснаб» производит операции с&nbsp;<span class="num" data-k="fuels">15</span> группами нефтепродуктов — от&nbsp;бензина и&nbsp;дизельного топлива до&nbsp;турбинных масел и&nbsp;СОЖ.</p>
+    </div>
+    <div class="tanks" data-tanks></div>
+    <div class="sales" data-reveal>
+      <p class="mono">В&nbsp;прайсе компании</p>
+      <ul><li>Оптовые цены на&nbsp;наливные нефтепродукты</li><li>Розничные цены</li><li>Цены на&nbsp;нефтепродукты по&nbsp;смарт-картам</li><li>Нефтепродукты в&nbsp;бочкотаре</li><li>Услуги лаборатории «Певек»</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ПУНКТЫ ЗАПРАВКИ -->
+<section class="sec points" id="points" data-theme="night" aria-labelledby="points-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Пункты заправки</p>
+      <h2 id="points-h" class="h2" data-split>Где заправиться в&nbsp;Чукотском АО</h2>
+    </div>
+    <div class="pt-grid">
+      <div class="pt-side">
+        <div class="tabs" role="tablist" aria-label="Районы" data-tabs></div>
+        <ul class="pt-list" data-ptlist aria-live="polite"></ul>
+      </div>
+      <figure class="pt-map"><svg viewBox="0 0 1000 720" role="img" aria-label="Карта пунктов заправки выбранного района" data-map="points"></svg>
+        <figcaption class="legend mono"><span><i class="lg-azs"></i>АЗС</span><span><i class="lg-st"></i>Склад ГСМ, нефтесклад</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- АВИАТОПЛИВО -->
+<section class="sec avia" id="avia" data-theme="night" aria-labelledby="avia-h">
+  <div class="avia-ph" data-img><img src="img/provideniya.webp" alt="Порт Провидения с моря: краны у причала и сопка" width="1400" height="933" loading="lazy"></div>
+  <div class="wrap avia-in">
+    <div class="sec-head">
+      <p class="eyebrow">Авиатопливообеспечение</p>
+      <h2 id="avia-h" class="h2" data-split>Авиакеросин в&nbsp;аэропортах округа</h2>
+      <p class="sec-lead" data-reveal>Качество топлива соответствует стандартам, установленным в&nbsp;РФ. Всем воздушным судам, прибывающим в&nbsp;аэропорты Чукотского АО, — заправка авиакеросином ТС-1 и&nbsp;обеспечение жидкостью «И-М».</p>
+    </div>
+    <div class="board" role="table" aria-label="Аэропорты и авиатопливо">
+      <div class="board-h" role="row"><span role="columnheader">Аэропорт</span><span role="columnheader">Топливо и услуги</span><span role="columnheader">Условия</span></div>
+      <div data-board></div>
+    </div>
+    <div class="avia-docs">
+      <ul class="spec" data-reveal>
+        <li><b>Авиакеросин ТС-1</b><span>ГОСТ 10227-86</span></li>
+        <li><b>Авиабензин Б-70</b><span>ТУ 38.101913-82</span></li>
+        <li><b>Бензин авиационный 100 LL</b><span>ГОСТ 1012-72</span></li>
+        <li><b>Жидкость «И-М»</b><span>ОСТ 54-3-175-73-99</span></li>
+      </ul>
+      <div class="note" data-reveal>
+        <p>Для заключения договора направьте заявку на&nbsp;оказание услуг субъектов естественных монополий в&nbsp;аэропортах (приказ Минтранса №&nbsp;137 от&nbsp;21.06.10). Продажа топлива — по&nbsp;договору, оплата — 100&nbsp;% предоплата.</p>
+        <p class="mono">тел./факс <a class="link num" href="tel:+74272226721">(42722) 2-67-21</a>, <a class="link num" href="tel:+74272226643">2-66-43</a> · <a class="link num" href="tel:+74273229524">(42732) 2-95-24</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ПРАЙС -->
+<section class="sec sheet price" id="price" aria-labelledby="price-h">
+  <div class="wrap price-grid">
+    <div class="price-l">
+      <p class="eyebrow">Прайс</p>
+      <h2 id="price-h" class="h2" data-split>Действующий прайс и&nbsp;история цен</h2>
+      <p class="sec-lead" data-reveal>Действующая редакция всегда первой, а&nbsp;история изменений — лентой с&nbsp;пояснениями: что и&nbsp;с&nbsp;какой даты поменялось. Опубликовано <span class="num">37</span> редакций с&nbsp;2022 года.</p>
+      <div class="price-now" data-reveal>
+        <p class="mono">Действует</p>
+        <p class="pn-d num">с&nbsp;01.11.2026</p>
+        <p>Прайс-лист предоставляется по&nbsp;запросу</p>
+        <div class="pn-c">
+          <div><span>Нефтепродукты</span><a class="link num" href="tel:+74272229524">+7 (42722) 2-95-24</a><a class="link" href="mailto:kav@chsnab.chukotka.ru">kav@chsnab.chukotka.ru</a></div>
+          <div><span>Товарно-материальные ценности</span><a class="link num" href="tel:+74272229507">+7 (42722) 2-95-07</a><a class="link" href="mailto:artiulov@chsnab.chukotka.ru">artiulov@chsnab.chukotka.ru</a></div>
+        </div>
+      </div>
+    </div>
+    <ol class="tline" data-tline aria-label="История изменений прайса"></ol>
+  </div>
+</section>
+
+<!-- ЗАЯВКА НА ЗАВОЗ -->
+<section class="sec zavoz" id="zavoz" data-theme="night" aria-labelledby="zavoz-h">
+  <div class="wrap zv-grid">
+    <div>
+      <p class="eyebrow">Для организаций</p>
+      <h2 id="zavoz-h" class="h2" data-split>Заявка в&nbsp;план завоза на&nbsp;навигацию</h2>
+      <p class="sec-lead" data-reveal>Для формирования плана завоза нефтепродуктов «Чукотснаб» принимает заявки по&nbsp;установленной форме. Пункт доставки, нефтепродукт и&nbsp;объём — одной формой, без пересылки таблиц.</p>
+      <p class="zv-mail mono" data-reveal>Заявки: <a class="link" href="mailto:tms@chsnab.chukotka.ru">tms@chsnab.chukotka.ru</a></p>
+      <figure class="zv-ph" data-img><img src="img/ice.webp" alt="Ледоход на слиянии рек Анадырь и Белая" width="1600" height="960" loading="lazy"></figure>
+    </div>
+    <form class="zv-form" data-demo-form novalidate>
+      <label class="field"><span>Организация</span><input name="org" autocomplete="organization" required></label>
+      <label class="field"><span>Пункт доставки</span><select name="pt" data-ptselect required></select></label>
+      <label class="field"><span>Нефтепродукт</span><select name="fuel" data-fuelselect required></select></label>
+      <div class="zv-row">
+        <label class="field"><span>Объём, т</span><input name="vol" inputmode="decimal" required></label>
+        <label class="field"><span>Навигация</span><select name="nav"><option>Ближайшая навигация</option></select></label>
+      </div>
+      <label class="field"><span>Телефон или e-mail</span><input name="contact" autocomplete="email" required></label>
+      <label class="agree"><input type="checkbox" required> <span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn" type="submit" data-magnetic>Отправить в&nbsp;план завоза</button>
+      <p class="done"><b>Заявка принята.</b> Это демонстрация: форма ничего не&nbsp;отправляет.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ГРУЗЫ -->
+<section class="sec sheet logi" id="logistics" aria-labelledby="logi-h">
+  <div class="wrap logi-grid">
+    <figure class="logi-ph" data-img><img src="img/anadyr.webp" alt="Суда у причалов в гавани Анадыря" width="1400" height="1050" loading="lazy"></figure>
+    <div>
+      <p class="eyebrow">Транспортно-экспедиционные услуги</p>
+      <h2 id="logi-h" class="h2" data-split>Груз из&nbsp;любой точки России — на&nbsp;Чукотку</h2>
+      <p class="sec-lead" data-reveal>Перевозим грузы в&nbsp;Чукотский АО морским, железнодорожным и&nbsp;автомобильным транспортом, страхуем груз, храним и&nbsp;перерабатываем его во&nbsp;Владивостоке и&nbsp;Анадыре.</p>
+      <ol class="chain" data-chain>
+        <li><i>1</i><b>Любая точка РФ</b><span>ж/д и&nbsp;автотранспорт</span></li>
+        <li><i>2</i><b>Владивосток</b><span>хранение и&nbsp;переработка</span></li>
+        <li><i>3</i><b>Море</b><span>страхование груза</span></li>
+        <li><i>4</i><b>Анадырь</b><span>хранение и&nbsp;переработка</span></li>
+      </ol>
+      <p class="fine" data-reveal>В&nbsp;прайсе — тарифы перевозки на&nbsp;СБ «Славянка-020», в&nbsp;том числе легковых автомобилей. Договоры и&nbsp;услуги на&nbsp;сайте не&nbsp;являются публичной офертой.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ЗАКУПКИ -->
+<section class="sec purch" id="purchases" aria-labelledby="purch-h">
+  <div class="wrap">
+    <div class="sec-head row">
+      <div><p class="eyebrow">Закупки</p><h2 id="purch-h" class="h2" data-split>Запросы предложений</h2></div>
+      <p class="sec-lead" data-reveal>Аукционы, запросы предложений и&nbsp;цен, в&nbsp;том числе в&nbsp;электронной форме. Поставщик видит предмет, сроки и&nbsp;статус в&nbsp;одной строке.</p>
+    </div>
+    <ul class="pur" data-pur></ul>
+  </div>
+</section>
+
+<!-- НОВОСТИ -->
+<section class="sec news" aria-labelledby="news-h">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Новости</p><h2 id="news-h" class="h2" data-split>Что важно знать сейчас</h2></div>
+    <ul class="nw">
+      <li data-reveal><time class="mono" datetime="2025-06-16">16 июня 2025</time><h3>Изменения прайса с&nbsp;01.07.2025</h3><p>Оптовые цены на&nbsp;наливные нефтепродукты, розничные цены, цены по&nbsp;смарт-картам, нефтепродукты в&nbsp;бочкотаре.</p></li>
+      <li data-reveal><time class="mono" datetime="2024-10-23">23 октября 2024</time><h3>Формирование плана завоза нефтепродуктов</h3><p>Для плана завоза на&nbsp;навигацию 2025 года принимаются заявки по&nbsp;прилагаемой форме на&nbsp;tms@chsnab.chukotka.ru.</p></li>
+      <li data-reveal><time class="mono" datetime="2023-03-24">24 марта 2023</time><h3>О&nbsp;дооборудовании КАЗС г.&nbsp;Анадырь</h3><p>Установлена дополнительная КАЗС с&nbsp;АИ-92 для&nbsp;сокращения очереди и&nbsp;повышения удобства граждан.</p></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="contacts" data-theme="night">
+  <div class="wrap">
+    <h2 class="foot-h" data-split>Свяжитесь с&nbsp;«Чукотснабом»</h2>
+    <div class="foot-grid">
+      <div><p class="mono">Офис</p><p>689000, Чукотский АО, г.&nbsp;Анадырь, ул.&nbsp;Южная, д.&nbsp;4</p><p>Режим работы с&nbsp;9:00 до&nbsp;18:00</p></div>
+      <div><p class="mono">Телефон и&nbsp;факс</p><p><a class="link big num" href="tel:+74272226721" data-cur="Позвонить">+7 (42722) 2-67-21</a></p><p><a class="link" href="mailto:snab@chsnab.chukotka.ru">snab@chsnab.chukotka.ru</a></p></div>
+      <div><p class="mono">Сообщить о&nbsp;фактах коррупции, мошенничества, хищений</p><p>Служба безопасности: <a class="link num" href="tel:+79246660335">+7 924 666-03-35</a>, <a class="link num" href="tel:+74272229505">(42722) 2-95-05</a></p><p><a class="link" href="mailto:zam02@chsnab.chukotka.ru">zam02@chsnab.chukotka.ru</a></p></div>
+    </div>
+    <div class="foot-b">
+      <p>Акционерное общество «Чукотснаб» · ИНН <span class="num">8709908421</span></p>
+      <p>© 2001–2026 АО «Чукотснаб»</p>
+      <p>Фото: Wikimedia Commons, см. CREDITS.md</p>
+    </div>
+  </div>
+</footer>
+<div class="mbar"><a class="btn btn--ghost" href="tel:+74272226721">Позвонить</a><a class="btn" href="#zavoz">Заявка</a></div>
+
+<script src="geo.js" defer></script>
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

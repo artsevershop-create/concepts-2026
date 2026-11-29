@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('nm-seen')&&document.documentElement.classList.add('seen')}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Находкинский морской торговый порт — стивидорная компания в бухте Находка</title>
+<meta name="description" content="Концепция сайта АО «Находкинский морской торговый порт»: терминалы и причалы, путь груза от вагона до судна, заявка на перевалку, пропуск в порт, экология, работа в порту.">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="../../kit/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../kit/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div><span class="c-sun"><img src="img/logo.png" alt="" width="256" height="256"></span><b>Находкинский МТП</b><i></i></div></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur is-hide" aria-hidden="true"><i class="cur-dot"></i><i class="cur-ring"><b></b></i></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="Находкинский морской торговый порт, в начало"><img src="img/logo.png" alt="" width="40" height="40"><span><b>Находкинский МТП</b><small>морской торговый порт</small></span></a>
+  <nav data-menu aria-label="Разделы"><i class="runner" aria-hidden="true"></i><a href="#terminals">Терминалы</a><a href="#route">Путь груза</a><a href="#request">Перевалка</a><a href="#pass">Пропуск</a><a href="#eco">Экология</a><a href="#job">Работа</a><a href="#contacts">Контакты</a></nav>
+  <a class="hdr-tel num" href="tel:+74236619800" data-cur="Позвонить">+7 (4236) 619‑800</a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO: арка из эмблемы порта — «солнце» над бухтой; внутри фото по местному времени Находки -->
+<section class="hero" id="top" data-theme="night">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="kicker" data-h>АО «Находкинский морской торговый порт» · с&nbsp;1947&nbsp;года</p>
+      <h1 data-hsplit><span class="ln">Порт в&nbsp;бухте Находка:</span> <span class="ln"><em>навигация</em></span> <span class="ln"><em>круглый год</em></span></h1>
+      <p class="lead" data-h>Одна из&nbsp;крупнейших стивидорных компаний на&nbsp;Дальнем Востоке России. Мощности порта позволяют перерабатывать более 10&nbsp;млн&nbsp;т грузов в&nbsp;год и&nbsp;выгружать до&nbsp;612&nbsp;вагонов с&nbsp;разными грузами в&nbsp;сутки.</p>
+      <div class="cta" data-h>
+        <a class="btn btn--sun" href="#request" data-magnetic data-cur="Заявка"><span class="bt">Заявка на перевалку</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="#pass" data-cur="Пропуск"><span class="bt">Пропуск в порт</span></a>
+      </div>
+    </div>
+    <figure class="arch" data-cur="photo">
+      <div class="arch-win">
+        <img class="ph-day" src="img/ph/t1.webp" srcset="img/ph/t1-s.webp 960w, img/ph/t1.webp 1920w" sizes="(max-width:900px) 92vw, 46vw" alt="Портальные краны и вагоны на причалах Находкинского МТП днём" width="1920" height="1280" fetchpriority="high">
+        <img class="ph-night" src="img/ph/night-s.webp" srcset="img/ph/night-s.webp 960w, img/ph/night.webp 1920w" sizes="(max-width:900px) 92vw, 46vw" alt="Вечерняя бухта Находка: огни порта и краны" width="1920" height="1280">
+        <i class="arch-shade" aria-hidden="true"></i>
+      </div>
+      <svg class="arch-rim" viewBox="0 0 200 200" aria-hidden="true"><path id="rim" d="M8 196V100a92 92 0 0 1 184 0v96"/><circle class="sun" r="5.5" cx="8" cy="100"/></svg>
+      <figcaption>
+        <span class="clock"><b class="num" id="nk-time">--:--</b> <span id="nk-label">Находка, UTC+10</span></span>
+        <button class="dn" type="button" aria-pressed="false" data-cur="Сменить"><i aria-hidden="true"></i><span>Показать вечер</span></button>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <ul class="facts">
+      <li data-h><b class="num">15</b><span>грузовых причалов и&nbsp;два вспомогательных</span></li>
+      <li data-h><b class="num">8,5–11&nbsp;м</b><span>глубина у&nbsp;причалов</span></li>
+      <li data-h><b class="num">3,5&nbsp;км</b><span>территория по&nbsp;обоим берегам бухты</span></li>
+      <li data-h><b>ISO 14001</b><span>экологический менеджмент с&nbsp;2021 года</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- сцена «бухта»: арка раскрывается на весь экран при прокрутке -->
+<section class="bay" aria-label="Бухта Находка" data-theme="night">
+  <div class="bay-pin">
+    <div class="bay-win"><img src="img/ph/bay-s.webp" srcset="img/ph/bay-s.webp 960w, img/ph/bay.webp 1920w" sizes="100vw" alt="Бухта Находка: суда у причалов порта, город на склонах сопок" width="1920" height="1280" loading="lazy"></div>
+    <div class="bay-txt wrap">
+      <p class="bay-k">Северо‑западное побережье Японского моря</p>
+      <p class="bay-h">Восточная незамерзающая часть залива Петра Великого. Порт соединён Транссибом с&nbsp;любой точкой Евразии.</p>
+    </div>
+  </div>
+</section>
+
+<!-- цифры -->
+<section class="sec sheet nums" id="nums">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-split>Находкинский МТП в&nbsp;цифрах</h2>
+      <p data-reveal>Итоги 2025 года&nbsp;— по&nbsp;сообщению пресс‑службы порта от&nbsp;20&nbsp;января 2026&nbsp;года.</p>
+    </div>
+    <div class="bento">
+      <article class="b b-main" data-reveal>
+        <p class="b-k">Грузооборот 2025</p>
+        <p class="b-v"><span class="num">10,3</span> <small>млн&nbsp;т</small></p>
+        <p class="b-d">На&nbsp;5% или 446&nbsp;тыс.&nbsp;т выше 2024 года. Импорт&nbsp;+8%, навалочные и&nbsp;генеральные грузы&nbsp;+4%.</p>
+        <div class="goal" aria-label="Цель стратегии: рост перевалки с 10 до 12–14 млн тонн в год">
+          <div class="goal-bar"><i class="g-now"></i><i class="g-aim"></i></div>
+          <div class="goal-l"><span>сейчас ≈&nbsp;10&nbsp;млн&nbsp;т</span><span>цель стратегии&nbsp;— 12–14&nbsp;млн&nbsp;т в&nbsp;год</span></div>
+        </div>
+      </article>
+      <article class="b b-mix" data-reveal>
+        <p class="b-k">Структура грузооборота</p>
+        <svg class="donut" viewBox="0 0 120 120" role="img" aria-label="Уголь 80 процентов, другие грузы, в первую очередь металлы, 20 процентов"><circle class="d-bg" cx="60" cy="60" r="46"/><circle class="d-coal" cx="60" cy="60" r="46" pathLength="100"/><circle class="d-met" cx="60" cy="60" r="46" pathLength="100"/></svg>
+        <ul class="legend"><li><i class="lc"></i><b class="num">80%</b> уголь</li><li><i class="lm"></i><b class="num">20%</b> другие грузы, в&nbsp;первую очередь металлы</li></ul>
+      </article>
+      <article class="b" data-reveal><p class="b-k">Обработано судов</p><p class="b-v"><span class="num">398</span></p><p class="b-d">из&nbsp;них 110&nbsp;— класса «панамакс»</p></article>
+      <article class="b" data-reveal><p class="b-k">Выгрузка</p><p class="b-v"><small>до</small> <span class="num">612</span></p><p class="b-d">вагонов с&nbsp;разными грузами в&nbsp;сутки</p></article>
+      <article class="b" data-reveal><p class="b-k">Склады</p><p class="b-v"><small>более</small> <span class="num">300</span> <small>тыс.&nbsp;м²</small></p><p class="b-d">складских площадей</p></article>
+      <article class="b" data-reveal><p class="b-k">Новая техника 2025</p><p class="b-v"><span class="num">9</span> <small>единиц</small></p><p class="b-d">портальный кран «Витязь», 4&nbsp;перегружателя‑манипулятора, пылесос «Ураган», 3&nbsp;ковшевых погрузчика</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- сигнатурная сцена: путь груза -->
+<section class="route" id="route" data-theme="night" aria-labelledby="route-t">
+  <div class="route-pin">
+    <div class="wrap route-head">
+      <h2 id="route-t">Путь груза: от&nbsp;вагона до&nbsp;трюма</h2>
+      <ol class="route-rail" aria-hidden="true"><li>Транссиб</li><li>Выгрузка</li><li>Склад</li><li>Причал</li><li>Судно</li><i class="rail-fill"></i><i class="rail-car"><svg viewBox="0 0 40 18"><rect x="2" y="2" width="36" height="10" rx="1"/><circle cx="10" cy="15" r="2.4"/><circle cx="30" cy="15" r="2.4"/></svg></i></ol>
+    </div>
+    <div class="route-stage">
+      <article class="st is-on" data-step="0">
+        <figure><img src="img/ph/wagons-s.webp" srcset="img/ph/wagons-s.webp 960w, img/ph/wagons.webp 1920w" sizes="(max-width:900px) 100vw, 55vw" alt="Портальный кран над составом полувагонов" width="1920" height="1280" loading="lazy"></figure>
+        <div class="st-t"><p class="st-n num">01</p><h3>Транссиб приводит составы к&nbsp;причалам</h3><p>Порт&nbsp;— конечная точка Транссибирской магистрали, обслуживающей грузопоток Азия&nbsp;— Европа&nbsp;— Азия.</p><p class="st-big"><span class="num">612</span> вагонов в&nbsp;сутки&nbsp;— предельная выгрузка порта</p></div>
+      </article>
+      <article class="st" data-step="1">
+        <figure><img src="img/ph/unimog-s.webp" srcset="img/ph/unimog-s.webp 960w, img/ph/unimog.webp 1920w" sizes="(max-width:900px) 100vw, 55vw" alt="Маневровая машина у полувагонов на путях порта" width="1920" height="1280" loading="lazy"></figure>
+        <div class="st-t"><p class="st-n num">02</p><h3>Выгрузка на&nbsp;двух терминалах</h3><p>Угольный терминал №&nbsp;1 выгружает более 272&nbsp;вагонов угля в&nbsp;сутки. На&nbsp;мысе Астафьева&nbsp;— 12&nbsp;км путей и&nbsp;фронты выгрузки не&nbsp;менее чем на&nbsp;245&nbsp;вагонов с&nbsp;металлом и&nbsp;углём.</p><p class="st-big"><span class="num">20</span> вагонов в&nbsp;час&nbsp;— проектная мощность вагоноопрокидывателя для закрытой выгрузки угля</p></div>
+      </article>
+      <article class="st" data-step="2">
+        <figure><img src="img/ph/stock-s.webp" srcset="img/ph/stock-s.webp 960w, img/ph/stock.webp 1920w" sizes="(max-width:900px) 100vw, 55vw" alt="Угольный штабель и портальные краны у причала" width="1920" height="1280" loading="lazy"></figure>
+        <div class="st-t"><p class="st-n num">03</p><h3>Склад у&nbsp;кромки причала</h3><p>Вместимость складов под навалочный груз на&nbsp;основном терминале&nbsp;— 300&nbsp;тыс.&nbsp;т, на&nbsp;мысе Астафьева&nbsp;— около 120&nbsp;тыс.&nbsp;м² открытых площадок, или 300&nbsp;тыс.&nbsp;т навалочных грузов.</p><p class="st-big"><span class="num">6</span> км металлических упоров ограждают угольные штабели</p></div>
+      </article>
+      <article class="st" data-step="3">
+        <figure><img src="img/ph/hold-s.webp" srcset="img/ph/hold-s.webp 960w, img/ph/hold.webp 1920w" sizes="(max-width:900px) 100vw, 55vw" alt="Грейфер портального крана опускается в трюм судна" width="1920" height="1280" loading="lazy"></figure>
+        <div class="st-t"><p class="st-n num">04</p><h3>Погрузка в&nbsp;трюм</h3><p>До&nbsp;15&nbsp;морских судов одновременно: осадка до&nbsp;11&nbsp;м, длина до&nbsp;230&nbsp;м. На&nbsp;глубоководных причалах №&nbsp;8 и&nbsp;9 обработка достигает 10&nbsp;тыс.&nbsp;т угля в&nbsp;сутки. Грейфер раскрывают не&nbsp;выше 1–2&nbsp;м над трюмом.</p><p class="st-big"><span class="num">26 + 31</span> портальный кран на&nbsp;терминалах №&nbsp;1 и&nbsp;№&nbsp;2</p></div>
+      </article>
+      <article class="st" data-step="4">
+        <figure><img src="img/ph/ship-s.webp" srcset="img/ph/ship-s.webp 960w, img/ph/ship.webp 1920w" sizes="(max-width:900px) 100vw, 55vw" alt="Балкер с буксиром выходит из бухты Находка" width="1920" height="1280" loading="lazy"></figure>
+        <div class="st-t"><p class="st-n num">05</p><h3>Буксиры выводят судно в&nbsp;море</h3><p>Портофлот ставит, швартует и&nbsp;отводит суда от&nbsp;причалов. Дальше&nbsp;— страны Азиатско‑Тихоокеанского региона, Америки, Ближнего Востока и&nbsp;Африки.</p><p class="st-big"><span class="num">110</span> «панамаксов» из&nbsp;398 судов в&nbsp;2025 году</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- география -->
+<section class="sec geo" id="geo" data-theme="night" aria-labelledby="geo-t">
+  <div class="wrap geo-g">
+    <div>
+      <h2 id="geo-t" data-split>От&nbsp;причалов Находки&nbsp;— в&nbsp;20&nbsp;направлений</h2>
+      <p class="geo-l" data-reveal>Широкая география поставок охватывает не&nbsp;только российские территории, но&nbsp;и&nbsp;страны Азиатско‑Тихоокеанского региона, Америки, Ближнего Востока и&nbsp;Африки.</p>
+      <ul class="geo-list" data-reveal>
+        <li data-to="cn">Китай</li><li data-to="jp">Япония</li><li data-to="kp">Северная Корея</li><li data-to="kr">Южная Корея</li><li data-to="tw">Тайвань</li><li data-to="ph">Филиппины</li><li data-to="vn">Вьетнам</li><li data-to="th">Таиланд</li><li data-to="my">Малайзия</li><li data-to="id">Индонезия</li><li data-to="bd">Бангладеш</li><li data-to="in">Индия</li><li data-to="sa">Саудовская Аравия</li><li data-to="tr">Турция</li><li data-to="ke">Кения</li><li data-to="tz">Танзания</li><li data-to="us">США</li><li data-to="ca">Канада</li><li data-to="mx">Мексика</li><li data-to="pe">Перу</li>
+      </ul>
+    </div>
+    <figure class="geo-map">
+      <svg id="geo-svg" viewBox="-130 -58 280 80" role="img" aria-label="Схема направлений поставок из Находки"></svg>
+      <figcaption>Схема направлений, не&nbsp;морские маршруты. Список стран&nbsp;— со&nbsp;страницы «О&nbsp;нас» сайта порта.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- терминалы -->
+<section class="sec sheet terms" id="terminals" aria-labelledby="terms-t">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="terms-t" data-split>Два терминала, все причалы универсальны</h2>
+      <p data-reveal>Причалы перерабатывают различную номенклатуру грузов, кроме наливных. Выберите терминал&nbsp;— схема и&nbsp;техника обновятся.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Терминалы" data-reveal>
+      <button role="tab" id="tab-1" aria-controls="tp-1" aria-selected="true" data-cur="Терминал">№&nbsp;1&nbsp;· Угольный, основной</button>
+      <button role="tab" id="tab-2" aria-controls="tp-2" aria-selected="false" tabindex="-1" data-cur="Терминал">№&nbsp;2&nbsp;· Мыс Астафьева</button>
+    </div>
+    <div class="tpanels">
+      <div class="tp" role="tabpanel" id="tp-1" aria-labelledby="tab-1">
+        <figure class="tp-ph" data-img><img src="img/ph/t1-s.webp" srcset="img/ph/t1-s.webp 960w, img/ph/t1.webp 1920w" sizes="(max-width:900px) 100vw, 50vw" alt="Угольный терминал № 1: краны вдоль причалов, вагоны на путях" width="1920" height="1280" loading="lazy"></figure>
+        <div class="tp-t">
+          <p class="tp-lead">На&nbsp;основной стороне порта, у&nbsp;Находкинского проспекта. Восемь грузовых причалов общей протяжённостью свыше 1,5&nbsp;км.</p>
+          <svg class="berths" viewBox="0 0 320 70" role="img" aria-label="Причалы терминала № 1: с 8 по 15"><path class="shore" d="M0 22H320"/><g class="bth"></g></svg>
+          <dl class="specs">
+            <div><dt>Выгрузка</dt><dd><span class="num">272+</span> вагона угля в&nbsp;сутки</dd></div>
+            <div><dt>Средняя перевалка</dt><dd><span class="num">20&nbsp;тыс.&nbsp;т</span> в&nbsp;сутки</dd></div>
+            <div><dt>Причалы № 8 и 9</dt><dd>до&nbsp;<span class="num">10&nbsp;тыс.&nbsp;т</span> угля в&nbsp;сутки, на&nbsp;остальных&nbsp;— <span class="num">7&nbsp;тыс.&nbsp;т</span></dd></div>
+            <div><dt>Крытые склады</dt><dd>более <span class="num">30&nbsp;тыс.&nbsp;м²</span></dd></div>
+            <div><dt>Техника</dt><dd>26 портальных кранов, 11 углесортировочных машин, 4 экскаватора‑манипулятора</dd></div>
+            <div><dt>Люди</dt><dd>свыше 280 человек, четыре бригады</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="tp" role="tabpanel" id="tp-2" aria-labelledby="tab-2" hidden>
+        <figure class="tp-ph"><img src="img/ph/t2-s.webp" srcset="img/ph/t2-s.webp 960w, img/ph/t2.webp 1920w" sizes="(max-width:900px) 100vw, 50vw" alt="Грузовой универсальный терминал № 2: металлопрокат на причале и портальные краны" width="1920" height="1280" loading="lazy"></figure>
+        <div class="tp-t">
+          <p class="tp-lead">Грузовой универсальный терминал на&nbsp;мысе Астафьева: около 2&nbsp;км, восемь погрузочных причалов&nbsp;— три под металл и&nbsp;пять под уголь, глубины до&nbsp;11&nbsp;м.</p>
+          <svg class="berths" viewBox="0 0 320 70" role="img" aria-label="Причалы терминала № 2 по схеме порта: с 70 по 78"><path class="shore" d="M0 22H320"/><g class="bth"></g></svg>
+          <dl class="specs">
+            <div><dt>Грузы</dt><dd>уголь, кокс, чугун, металлопрокат</dd></div>
+            <div><dt>Перегрузка</dt><dd>более <span class="num">20&nbsp;тыс.&nbsp;т</span> угля и&nbsp;металла в&nbsp;сутки</dd></div>
+            <div><dt>Железная дорога</dt><dd><span class="num">12&nbsp;км</span> путей, фронты не&nbsp;менее чем на&nbsp;<span class="num">245</span> вагонов</dd></div>
+            <div><dt>Открытые склады</dt><dd>около <span class="num">120&nbsp;тыс.&nbsp;м²</span></dd></div>
+            <div><dt>Техника</dt><dd>31 портальный кран, 3 мостовых перегружателя, 5 углесортировочных машин, 46 погрузчиков 13–37&nbsp;т, 11 тягачей</dd></div>
+            <div><dt>Люди</dt><dd>300 человек, четыре сменные бригады</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+
+    <!-- проверка судна -->
+    <form class="vessel" id="vessel" data-reveal aria-labelledby="ves-t">
+      <div class="ves-h"><h3 id="ves-t">Подойдёт ли судно к&nbsp;причалам?</h3><p>Сравним с&nbsp;возможностями порта: длина до&nbsp;230&nbsp;м, осадка до&nbsp;11&nbsp;м, ширина в&nbsp;среднем 32&nbsp;м.</p></div>
+      <label class="field"><span>Длина, м</span><input name="len" type="number" inputmode="decimal" min="0" step="0.1" value="225"></label>
+      <label class="field"><span>Осадка, м</span><input name="draft" type="number" inputmode="decimal" min="0" step="0.1" value="10.5"></label>
+      <label class="field"><span>Ширина, м</span><input name="beam" type="number" inputmode="decimal" min="0" step="0.1" value="32.2"></label>
+      <div class="ves-out" aria-live="polite">
+        <svg class="hull" viewBox="0 0 300 90" aria-hidden="true"><path class="lim" d="M20 20H280M20 20V70"/><path class="water" d="M0 52H300"/><rect class="kmax" x="20" y="52" width="260" height="22"/><path class="sh" d=""/></svg>
+        <p class="verdict"></p>
+        <a class="lnk" href="#request" data-cur="В заявку">Перенести в&nbsp;заявку →</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- заявка на перевалку -->
+<section class="sec req" id="request" data-theme="night" aria-labelledby="req-t">
+  <div class="wrap req-g">
+    <div class="req-txt">
+      <h2 id="req-t" data-split>Заявка на&nbsp;перевалку</h2>
+      <p data-reveal>Опишите груз и&nbsp;судно&nbsp;— коммерческий отдел получит готовую заявку и&nbsp;свяжется с&nbsp;вами.</p>
+      <ul class="req-c" data-reveal>
+        <li><span>Приёмная</span><a class="lnk num" href="tel:+74236619800">+7 (4236) 619‑800</a></li>
+        <li><span>Почта</span><a class="lnk" href="mailto:ncsp@nmtport.ru">ncsp@nmtport.ru</a></li>
+      </ul>
+    </div>
+    <form class="form" data-demo-form novalidate>
+      <fieldset class="chips"><legend>Груз</legend>
+        <label><input type="radio" name="Груз" value="Уголь" checked><span>Уголь</span></label><label><input type="radio" name="Груз" value="Кокс"><span>Кокс</span></label><label><input type="radio" name="Груз" value="Чугун"><span>Чугун</span></label><label><input type="radio" name="Груз" value="Металлопрокат"><span>Металлопрокат</span></label><label><input type="radio" name="Груз" value="Другое"><span>Другое</span></label>
+      </fieldset>
+      <fieldset class="chips"><legend>Направление</legend>
+        <label><input type="radio" name="Направление" value="Экспорт" checked><span>Экспорт</span></label><label><input type="radio" name="Направление" value="Импорт"><span>Импорт</span></label>
+      </fieldset>
+      <div class="f2">
+        <label class="field"><span>Объём, т</span><input name="Объём, т" inputmode="numeric" placeholder="например, 70 000"></label>
+        <label class="field"><span>Период</span><input name="Период" placeholder="месяц или даты"></label>
+      </div>
+      <label class="field"><span>Судно</span><input name="Судно" id="f-ship" placeholder="тип, длина, осадка"></label>
+      <div class="f2">
+        <label class="field"><span>Компания</span><input name="Компания" autocomplete="organization"></label>
+        <label class="field"><span>Телефон или почта</span><input name="Контакт" autocomplete="email"></label>
+      </div>
+      <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn btn--sun" type="submit" data-cur="Отправить"><span class="bt">Отправить в&nbsp;коммерческий отдел</span></button>
+      <div class="done" role="status"><p class="done-h">Готово. Так заявка выглядела бы в&nbsp;почте отдела:</p><dl></dl><p class="done-n">Это макет: данные никуда не&nbsp;отправлены.</p></div>
+    </form>
+  </div>
+</section>
+
+<!-- пропуск в порт -->
+<section class="sec sheet pass" id="pass" aria-labelledby="pass-t">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="pass-t" data-split>Пропуск в&nbsp;порт за&nbsp;четыре шага</h2>
+      <p data-reveal>Территория порта&nbsp;— пункт пропуска через государственную границу и&nbsp;объект транспортной инфраструктуры. Выберите, что нужно оформить,&nbsp;— покажем документы и&nbsp;сроки по&nbsp;правилам порта.</p>
+    </div>
+    <div class="pass-g">
+      <div class="pass-pick" role="radiogroup" aria-label="Вид пропуска" data-reveal>
+        <button type="button" role="radio" aria-checked="true" data-p="once" data-cur="Выбрать"><b>Разовый</b><span>для посещения территории порта</span></button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-p="perm" data-cur="Выбрать"><b>Постоянный</b><span>для работников и&nbsp;подрядчиков, до&nbsp;5&nbsp;лет</span></button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-p="car" data-cur="Выбрать"><b>На&nbsp;транспорт</b><span>для автомобиля или техники</span></button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-p="mat" data-cur="Выбрать"><b>Материальный</b><span>на&nbsp;ввоз или вывоз груза</span></button>
+      </div>
+      <div class="pass-out" aria-live="polite">
+        <div class="pass-time"><p class="pt-k">Срок рассмотрения</p><p class="pt-v" id="pt-v">до 24 часов</p><div class="pt-bar"><i id="pt-bar"></i></div><p class="pt-n" id="pt-n">включая согласование с&nbsp;пограничным контролем</p></div>
+        <div class="pass-docs"><p class="pt-k">Что приложить</p><ul id="pass-docs"></ul></div>
+      </div>
+    </div>
+    <ol class="steps">
+      <li data-reveal><b class="num">1</b><h3>Письмо на&nbsp;бланке</h3><p>Обращение руководителя организации с&nbsp;подписью и&nbsp;печатью, без сокращений и&nbsp;исправлений. Фото 3×4 в&nbsp;JPG на&nbsp;электронном носителе.</p></li>
+      <li data-reveal><b class="num">2</b><h3>Инструктаж</h3><p>Вводный инструктаж о&nbsp;порядке нахождения в&nbsp;порту&nbsp;— каб.&nbsp;101, с&nbsp;09:00 до&nbsp;11:00.</p></li>
+      <li data-reveal><b class="num">3</b><h3>Согласование</h3><p>Проверка оснований и&nbsp;согласование заявления&nbsp;— каб.&nbsp;202, ул.&nbsp;Портовая,&nbsp;22. Приём и&nbsp;выдача&nbsp;— по&nbsp;вторникам и&nbsp;четвергам.</p></li>
+      <li data-reveal><b class="num">4</b><h3>Бюро пропусков</h3><p>Оформленный пропуск передаётся на&nbsp;согласование в&nbsp;подразделение пограничного контроля.</p></li>
+    </ol>
+    <p class="pass-note" data-reveal>Работа в&nbsp;постоянной зоне таможенного контроля согласуется с&nbsp;портом (<a class="lnk" href="mailto:sue&amp;to@nmtport.ru">sue&amp;to@nmtport.ru</a>), затем&nbsp;— с&nbsp;таможенным постом «Морской порт Находка».</p>
+  </div>
+</section>
+
+<!-- экология -->
+<section class="sec eco" id="eco" aria-labelledby="eco-t">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="eco-t" data-split>Экология перевалки&nbsp;— в&nbsp;цифрах и&nbsp;правилах</h2>
+      <p data-reveal>Программа закреплена соглашением с&nbsp;Минтрансом, Росприроднадзором, Росморпортом и&nbsp;администрацией Приморского края, подписанным на&nbsp;ПМЭФ в&nbsp;мае 2018 года.</p>
+    </div>
+    <div class="eco-g">
+      <figure class="eco-ph" data-img><img src="img/ph/screens-s.webp" srcset="img/ph/screens-s.webp 960w, img/ph/screens.webp 1920w" sizes="(max-width:900px) 100vw, 50vw" alt="Ветропылезащитные экраны у угольного склада" width="1920" height="1280" loading="lazy"></figure>
+      <div class="eco-n">
+        <div class="inv" data-reveal>
+          <p class="b-k">Инвестиции по&nbsp;соглашению</p>
+          <p class="inv-v"><span class="num">4,3</span> млрд&nbsp;₽</p>
+          <div class="inv-bar"><i></i></div>
+          <p class="inv-d">из&nbsp;них уже вложено более 1,5&nbsp;млрд&nbsp;₽</p>
+        </div>
+        <ul class="eco-l">
+          <li data-reveal><b class="num">≈ 2,3 км</b><span>ветропылезащитных экранов высотой от&nbsp;8 до&nbsp;20&nbsp;м</span></li>
+          <li data-reveal><b class="num">12</b><span>стационарных и&nbsp;мобильных водяных и&nbsp;снегогенераторных установок</span></li>
+          <li data-reveal><b class="num">800+ м³</b><span>воды в&nbsp;сутки на&nbsp;пылеподавление</span></li>
+          <li data-reveal><b class="num">≈ 10 км</b><span>сетей очистных сооружений, построены в&nbsp;2021 году</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wind" data-reveal>
+      <div class="wind-t"><h3>Правило ветра</h3><p>Когда скорость ветра достигает 15&nbsp;м/с, перевалка, дробление и&nbsp;сортировка угля прекращаются. Подвиньте ползунок.</p></div>
+      <div class="wind-ui">
+        <canvas class="wind-cv" aria-hidden="true"></canvas>
+        <label class="wind-l"><span>Ветер: <b class="num" id="w-v">7</b>&nbsp;м/с</span><input id="w-in" type="range" min="0" max="25" step="1" value="7" aria-describedby="w-st"></label>
+        <p class="wind-st" id="w-st" aria-live="polite">Работы по&nbsp;перевалке угля идут</p>
+      </div>
+    </div>
+    <div class="air" data-reveal>
+      <div class="air-t"><h3>Мониторинг воздуха</h3><p>Круглосуточно, анализаторами пыли E‑BAM. 131 протокол исследований с&nbsp;2021 года&nbsp;— по&nbsp;годам.</p></div>
+      <div class="air-y" role="list">
+        <button type="button" role="listitem" data-cur="2021"><b class="num">2021</b><span>16 протоколов</span></button>
+        <button type="button" role="listitem" data-cur="2022"><b class="num">2022</b><span>25 протоколов</span></button>
+        <button type="button" role="listitem" data-cur="2023"><b class="num">2023</b><span>26 протоколов</span></button>
+        <button type="button" role="listitem" data-cur="2024"><b class="num">2024</b><span>24 протокола</span></button>
+        <button type="button" role="listitem" data-cur="2025"><b class="num">2025</b><span>24 протокола</span></button>
+        <button type="button" role="listitem" class="on" data-cur="2026"><b class="num">2026</b><span>16 протоколов, последний&nbsp;— 11.11.2026</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- портофлот -->
+<section class="sec fleet" id="fleet" data-theme="night" aria-labelledby="fleet-t">
+  <div class="wrap fleet-g">
+    <figure class="fleet-ph" data-img data-cur="photo"><img src="img/ph/petr-s.webp" srcset="img/ph/petr-s.webp 960w, img/ph/petr.webp 1000w" sizes="(max-width:900px) 100vw, 45vw" alt="Буксир «Петр» у причала" width="1000" height="667" loading="lazy"></figure>
+    <div>
+      <h2 id="fleet-t" data-split>Портофлот: три буксира</h2>
+      <p class="fleet-l" data-reveal>Ставят, швартуют и&nbsp;отводят грузовые суда от&nbsp;причалов. Флагман «Петр» построен на&nbsp;верфи Damen под надзором Российского морского регистра судоходства и&nbsp;работает с&nbsp;мая 2019 года; экипаж&nbsp;— 13&nbsp;человек.</p>
+      <ul class="tugs">
+        <li data-reveal style="--p:1"><span>«Петр»<small>флагман</small></span><i></i><b class="num">2600 кВт</b></li>
+        <li data-reveal style="--p:.9923"><span>«Гелий»</span><i></i><b class="num">2580 кВт</b></li>
+        <li data-reveal style="--p:.8077"><span>«Ермак»<small>азимутальный</small></span><i></i><b class="num">2100 кВт</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- история -->
+<section class="hist" id="history" aria-labelledby="hist-t">
+  <div class="hist-pin">
+    <div class="wrap hist-head"><h2 id="hist-t">С&nbsp;1947 года в&nbsp;бухте Находка</h2><p>17&nbsp;июня 1947 года Совет министров СССР принял постановление «Об&nbsp;организации порта в&nbsp;бухте Находка».</p></div>
+    <div class="hist-track">
+      <article class="h-i"><img src="img/ph/hist1.webp" alt="Бухта Находка в первые годы порта, архивное фото" width="838" height="460" loading="lazy"><b class="num">1947</b><p>Первое торговое судно у&nbsp;причала&nbsp;— датский пароход «Грета Мерск».</p></article>
+      <article class="h-i"><img src="img/ph/hist2.webp" alt="Пароход у причала порта, архивное фото" width="838" height="460" loading="lazy"><b class="num">1950</b><p>Через три года после основания порта посёлок Находка получает статус города.</p></article>
+      <article class="h-i"><img src="img/ph/hist3.webp" alt="Контейнеры на причале, архивное фото" width="838" height="460" loading="lazy"><b class="num">СССР</b><p>В&nbsp;порту создан первый в&nbsp;Советском Союзе контейнерный терминал.</p></article>
+      <article class="h-i"><img src="img/ph/hist4.webp" alt="Бригада портовиков, архивное фото" width="838" height="460" loading="lazy"><b class="num">1960–1966</b><p>Крановщица Мария Попова&nbsp;— Герой Социалистического Труда. Порт награждён орденом Трудового Красного Знамени.</p></article>
+      <article class="h-i"><img src="img/ph/screens2-s.webp" alt="Ветропылезащитные экраны на терминале" width="960" height="640" loading="lazy"><b class="num">2018</b><p>Соглашение об&nbsp;экологической модернизации на&nbsp;ПМЭФ.</p></article>
+      <article class="h-i"><img src="img/ph/tug2-s.webp" alt="Буксир в акватории порта" width="960" height="640" loading="lazy"><b class="num">2021–2022</b><p>Очистные сооружения и&nbsp;сертификат ISO&nbsp;14001:2015. Первый вагон на&nbsp;вагоноопрокидывателе.</p></article>
+      <article class="h-i"><img src="img/ph/crane67-s.webp" alt="Портальный кран у борта судна" width="960" height="640" loading="lazy"><b class="num">2025</b><p>Третий год роста подряд: 10,3&nbsp;млн&nbsp;т, 398 судов.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- работа -->
+<section class="sec sheet job" id="job" aria-labelledby="job-t">
+  <div class="wrap">
+    <div class="job-g">
+      <div>
+        <h2 id="job-t" data-split>Работа в&nbsp;порту</h2>
+        <p class="job-l" data-reveal>Практически в&nbsp;каждой семье Находки есть родственники, друзья или знакомые, занятые в&nbsp;порту. Особая гордость&nbsp;— трудовые династии.</p>
+        <ul class="job-n">
+          <li data-reveal><b class="num">1300+</b><span>сотрудников, предпочтение&nbsp;— местным жителям</span></li>
+          <li data-reveal><b class="num">1 из 10</b><span>работников моложе 30 лет</span></li>
+          <li data-reveal><b class="num">85%</b><span>стоимости путёвок в&nbsp;санатории и&nbsp;детские лагеря оплачивает порт</span></li>
+        </ul>
+        <p class="job-c" data-reveal>Свой учебно‑курсовой комбинат, наставничество, практика и&nbsp;оплачиваемая стажировка для студентов. Трудоустройство: ул.&nbsp;Портовая,&nbsp;22, каб.&nbsp;109, тел.&nbsp;<a class="lnk num" href="tel:+74236619532">61‑95‑32</a>.</p>
+      </div>
+      <form class="form form--light" data-demo-form novalidate data-reveal>
+        <h3>Отклик</h3>
+        <fieldset class="chips"><legend>Кем хотите работать</legend>
+          <label><input type="radio" name="Профессия" value="Докер-механизатор" checked><span>Докер‑механизатор</span></label><label><input type="radio" name="Профессия" value="Слесарь"><span>Слесарь</span></label><label><input type="radio" name="Профессия" value="Электромонтёр"><span>Электромонтёр</span></label><label><input type="radio" name="Профессия" value="Технолог транспортных процессов"><span>Технолог</span></label><label><input type="radio" name="Профессия" value="Практика или стажировка"><span>Практика</span></label>
+        </fieldset>
+        <label class="field"><span>Имя</span><input name="Имя" autocomplete="name"></label>
+        <label class="field"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel"></label>
+        <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+        <button class="btn" type="submit" data-cur="Отправить"><span class="bt">Отправить отклик</span></button>
+        <div class="done" role="status"><p class="done-h">Отклик попал бы в&nbsp;отдел кадров:</p><dl></dl><p class="done-n">Это макет: данные никуда не&nbsp;отправлены.</p></div>
+      </form>
+    </div>
+    <div class="city" data-reveal>
+      <img src="img/ph/people-s.webp" srcset="img/ph/people-s.webp 960w, img/ph/people.webp 1920w" sizes="(max-width:900px) 100vw, 40vw" alt="Портовики и жители Находки на городском празднике" width="1920" height="1280" loading="lazy">
+      <div><p class="b-k">Порт и&nbsp;город</p><p>Ежегодно&nbsp;— 1,5&nbsp;млрд&nbsp;₽ налоговых отчислений в&nbsp;бюджеты разного уровня. С&nbsp;2019 по&nbsp;2021 год на&nbsp;социальные проекты направлено почти 200&nbsp;млн&nbsp;₽, большинство&nbsp;— через социальный фонд «Находка», который учредили 6&nbsp;стивидорных компаний города.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- пресс-центр -->
+<section class="sec news" id="news" aria-labelledby="news-t">
+  <div class="wrap">
+    <div class="head"><h2 id="news-t" data-split>Пресс‑центр</h2><p data-reveal>Пресс‑служба: <a class="lnk" href="mailto:4people@nmtport.ru">4people@nmtport.ru</a></p></div>
+    <div class="news-g">
+      <article class="nw" data-reveal><time class="num" datetime="2026-03-19">19.03.2026</time><h3>Стартовали работы по&nbsp;возведению дополнительных пыле‑ветро‑защитных экранов</h3><p>111&nbsp;метров ограждения на&nbsp;ГУТ‑2 на&nbsp;мысе Астафьева&nbsp;— до&nbsp;конца первого полугодия.</p></article>
+      <article class="nw" data-reveal><time class="num" datetime="2026-01-20">20.01.2026</time><h3>Порт нарастил грузооборот на&nbsp;5% в&nbsp;2025 году</h3><p>10,3&nbsp;млн&nbsp;т, 398 судов, 9 новых единиц техники.</p></article>
+      <article class="nw" data-reveal><time class="num" datetime="2025-12-02">02.12.2025</time><h3>Надзорная проверка по&nbsp;системе экологического менеджмента</h3><p>Аудиторы «Русского Регистра» подтвердили соответствие ISO&nbsp;14001:2015.</p></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" id="contacts" data-theme="night">
+  <div class="wrap">
+    <p class="ftr-big" data-split>Находка, ул.&nbsp;Портовая,&nbsp;22</p>
+    <div class="ftr-g">
+      <div><p class="b-k">Приёмная</p><a class="lnk num" href="tel:+74236619800">+7 (4236) 619‑800</a><a class="lnk" href="mailto:ncsp@nmtport.ru">ncsp@nmtport.ru</a></div>
+      <div><p class="b-k">Отдел закупок</p><a class="lnk num" href="tel:+74236619944">+7 (4236) 619‑944</a><span class="ftr-s">Закупки по&nbsp;223‑ФЗ</span></div>
+      <div><p class="b-k">Сообщить о&nbsp;нарушениях</p><a class="lnk" href="mailto:vopros@nmtport.ru">vopros@nmtport.ru</a><span class="ftr-s">Можно анонимно</span></div>
+      <div><p class="b-k">Пресс‑служба</p><a class="lnk" href="mailto:4people@nmtport.ru">4people@nmtport.ru</a></div>
+    </div>
+    <div class="ftr-b">
+      <span class="ftr-logo"><img src="img/logo-full.png" alt="Находкинский морской торговый порт" width="386" height="69" loading="lazy"></span>
+      <span>АО «Находкинский морской торговый порт» · 692904, Россия, г.&nbsp;Находка, ул.&nbsp;Портовая,&nbsp;22 · ИНН&nbsp;2508001449</span>
+      <span>Член Ассоциации морских торговых портов</span>
+    </div>
+  </div>
+</footer>
+<div class="mbar"><a class="btn btn--sun" href="#request"><span class="bt">Заявка</span></a><a class="btn btn--ghost" href="tel:+74236619800"><span class="bt">Позвонить</span></a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
