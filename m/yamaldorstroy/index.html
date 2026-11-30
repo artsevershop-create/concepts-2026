@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('yds-seen')&&document.documentElement.classList.add('seen')}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ямалдорстрой — дороги, площадки и нефтегазопроводы за полярным кругом</title>
+<meta name="description" content="Концепция редизайна сайта АО «Ямалдорстрой»: дорожное строительство, инженерная подготовка площадок, нефтегазопроводы и временные жилые городки на Крайнем Севере. Парк свыше 1500 единиц техники.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../../kit/fonts/tektur-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../kit/fonts/commissioner-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><img src="img/logo.svg" alt="" width="118" height="131"><i></i></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><i class="cur-dot"></i><span class="cur-ring"><b class="cur-label"></b></span></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="plate" href="#top" aria-label="«Ямалдорстрой», на главную"><img src="img/logo.svg" alt="Ямалдорстрой" width="118" height="131"></a>
+  <nav data-menu aria-label="Основное меню">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#services" data-roll>Услуги</a><a href="#fleet" data-roll>Парк техники</a><a href="#projects" data-roll>Проекты</a><a href="#camps" data-roll>Городки</a><a href="#about" data-roll>О&nbsp;компании</a><a href="#contacts" data-roll>Контакты</a>
+  </nav>
+  <a class="hdr-tel" href="tel:+74956696742" data-cursor="Позвонить"><small>Главный офис, пн–пт 9:00–18:00</small><b class="num">+7&nbsp;495&nbsp;669-67-42</b></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO: слоган слева, кадр раскрывается из треугольника логотипа справа -->
+<section class="hero" id="top" data-theme="night">
+  <canvas class="drift" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="kicker">АО «Ямалдорстрой» · инфраструктура Крайнего Севера под&nbsp;ключ</p>
+      <h1 class="h1"><span class="ln">Север покоряется</span> <span class="ln">только <em>сильным</em></span></h1>
+      <p class="lead">Инженерная подготовка площадок, дороги с&nbsp;мостами, паромами и&nbsp;зимниками, нефтегазопроводы, линии электропередачи, электрохимзащита, автоматизация и&nbsp;пожарная безопасность&nbsp;— на&nbsp;объекте под&nbsp;ключ.</p>
+      <div class="cta">
+        <a class="btn" href="#contacts" data-magnetic data-cursor="Написать">Обсудить объект<svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a>
+        <a class="btn btn--ghost" href="#fleet" data-cursor="Смотреть">Парк техники</a>
+      </div>
+    </div>
+    <figure class="hero-frame" data-tilt>
+      <div class="tri"><img src="img/hero.webp" alt="Дорожный указатель «АО «Ямалдорстрой» →» у зимней дороги в тайге" width="943" height="824" fetchpriority="high"></div>
+      <figcaption><span class="pk num">ПК&nbsp;0+00</span> Сюда приходит дорога, потом&nbsp;— всё остальное</figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <dl class="trust">
+      <div><dt>свыше <span class="num">1500</span></dt><dd>единиц техники в&nbsp;собственности</dd></div>
+      <div><dt>более <span class="num">4000</span></dt><dd>сотрудников</dd></div>
+      <div><dt>более <span class="num">300</span></dt><dd>реализованных проектов</dd></div>
+      <div><dt>с&nbsp;<span class="num">2007</span></dt><dd>года нам доверяют лучшие</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- бегущая строка заказчиков: скорость от прокрутки -->
+<div class="ticker" aria-label="Заказчики: «Роснефть», «Газпром», «Лукойл», «Татнефть», «Башнефть», «Восток Ойл» и другие">
+  <div class="ticker-in" aria-hidden="true"><span>«Роснефть»</span><span>«Газпром»</span><span>«Лукойл»</span><span>«Татнефть»</span><span>«Башнефть»</span><span>«Восток Ойл»</span><span>«Зарубежнефть»</span><span>СК «Русвьетпетро»</span><span>«Роснефть»</span><span>«Газпром»</span><span>«Лукойл»</span><span>«Татнефть»</span><span>«Башнефть»</span><span>«Восток Ойл»</span><span>«Зарубежнефть»</span><span>СК «Русвьетпетро»</span></div>
+</div>
+
+<!-- УСЛУГИ: три направления, раскрываются полным перечнем работ -->
+<section class="sec sheet" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-split>Три направления, одна площадка</h2>
+      <p class="sec-lead" data-reveal>Строительство дорог в&nbsp;сложных природных условиях&nbsp;— наш конёк. Мы проложим дорожное полотно до&nbsp;точки назначения, включая мосты, паромы и&nbsp;зимники.</p>
+    </div>
+    <div class="dirs">
+      <article class="dir is-open" data-reveal>
+        <button class="dir-head" aria-expanded="true" aria-controls="d1" data-cursor="Свернуть"><span class="dir-tag">Дороги</span><span class="dir-title">Дорожно-строительные работы</span><span class="dir-n">полотно · мосты · переправы</span><i class="plus" aria-hidden="true"></i></button>
+        <div class="dir-body" id="d1">
+          <div class="dir-in">
+            <figure class="ph" data-img><img src="img/road.webp" alt="Отсыпка земляного полотна: экскаватор, бульдозеры и самосвалы на площадке" width="500" height="320" loading="lazy"></figure>
+            <ul class="works">
+              <li>Расчистка дорожной полосы и&nbsp;площадок от&nbsp;леса, кустарника, пней, камней</li><li>Разбивка земляного полотна</li><li>Удаление растительного слоя</li><li>Водопонижение, организация поверхностного стока и&nbsp;водоотвода</li><li>Возведение земляного полотна, в&nbsp;том числе в&nbsp;скальных грунтах, на&nbsp;болотах и&nbsp;в&nbsp;зимних условиях</li><li>Предохранение грунтов от&nbsp;промерзания, рыхление мёрзлых грунтов</li><li>Асфальтобетонные, песчано-гравийные и&nbsp;лежнёвые дороги</li><li>Укрепление откосов земляного полотна</li><li>Водопропускные трубы, переезды через коммуникации</li><li>Мосты, паромные и&nbsp;ледовые переправы</li><li>Благоустройство, техническая и&nbsp;биологическая рекультивация земель</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="dir" data-reveal>
+        <button class="dir-head" aria-expanded="false" aria-controls="d2" data-cursor="Раскрыть"><span class="dir-tag">Трубопроводы</span><span class="dir-title">Строительство и&nbsp;капитальный ремонт нефтегазопроводов</span><span class="dir-n">сваи · ННБ · ЭХЗ · испытания</span><i class="plus" aria-hidden="true"></i></button>
+        <div class="dir-body" id="d2" hidden>
+          <div class="dir-in">
+            <figure class="ph" data-img><img src="img/pipe.webp" alt="Надземный участок трубопровода на опорах у дороги" width="500" height="320" loading="lazy"></figure>
+            <ul class="works">
+              <li>Геодезические работы, разбивка оси трубопровода</li><li>Земляные работы, разработка траншеи, срезка грунта</li><li>Свайные работы в&nbsp;мёрзлых и&nbsp;вечномёрзлых грунтах, забивные и&nbsp;буронабивные сваи, ростверки</li><li>Термическое укрепление грунтов</li><li>Монолитные и&nbsp;сборные бетонные и&nbsp;железобетонные конструкции, металлоконструкции</li><li>Буровзрывные работы</li><li>Монтаж магистральных и&nbsp;промысловых подземных и&nbsp;наземных трубопроводов</li><li>Замена изоляции, ремонт и&nbsp;переукладка участков трубопровода</li><li>Капремонт газораспределительных станций и&nbsp;подключающих шлейфов</li><li>Переходы методом наклонно-направленного бурения</li><li>Электрохимическая защита трубопроводов</li><li>Гидравлические и&nbsp;пневматические испытания в&nbsp;три этапа: после сварки плетей, после укладки, со&nbsp;всем трубопроводом</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="dir" data-reveal>
+        <button class="dir-head" aria-expanded="false" aria-controls="d3" data-cursor="Раскрыть"><span class="dir-tag">Монтаж</span><span class="dir-title">Строительно-монтажные и&nbsp;пусконаладочные работы</span><span class="dir-n">ВЛ · ЭХЗ · АТ · АПС</span><i class="plus" aria-hidden="true"></i></button>
+        <div class="dir-body" id="d3" hidden>
+          <div class="dir-in">
+            <figure class="ph" data-img><img src="img/kust2.webp" alt="Кустовая площадка с буровой установкой зимой, вид сверху" width="500" height="320" loading="lazy"></figure>
+            <ul class="works">
+              <li>Высоковольтные линии электропередачи до&nbsp;35&nbsp;кВ, электрохимзащита (ВЛ, ЭХЗ)</li><li>Автоматизация и&nbsp;телемеханизация (АТ)</li><li>Системы автоматической пожарной сигнализации (АПС)</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- СИГНАТУРНАЯ СЦЕНА: парк техники, одна точка — одна машина -->
+<section class="fleet" id="fleet" data-theme="night">
+  <div class="fleet-pin">
+    <div class="wrap fleet-grid">
+      <div class="fleet-side">
+        <h2 class="fleet-h">Парк, который не&nbsp;ждёт подрядчика</h2>
+        <ol class="steps" aria-hidden="true">
+          <li class="on">Одна точка&nbsp;— одна машина. В&nbsp;перечне на&nbsp;сайте <b class="num">1375</b> единиц, а&nbsp;всего в&nbsp;собственности свыше <b class="num">1500</b>.</li>
+          <li>Пять семейств: земляные работы, дорога, перевозки, трубопровод и&nbsp;монтаж, северная техника.</li>
+          <li><b class="num">31</b> тип машин. Выберите семейство или тип&nbsp;— покажем модели.</li>
+        </ol>
+        <p class="sr">В перечне технических ресурсов 31 тип машин, всего 1375 единиц; в собственности компании свыше 1500 единиц техники. Ниже — кнопки семейств и типов с количеством и моделями.</p>
+        <div class="chips" role="group" aria-label="Семейства техники"></div>
+        <div class="readout" aria-live="polite">
+          <p class="ro-name">Весь перечень</p>
+          <p class="ro-count"><span class="reel num" data-value="1375">1375</span> <small>ед.</small></p>
+          <p class="ro-models"></p>
+        </div>
+      </div>
+      <div class="fleet-stage" data-cursor-zone="scene">
+        <canvas class="dots" role="img" aria-label="Диаграмма парка техники: каждая точка — одна машина"></canvas>
+        <p class="tip" aria-hidden="true"></p>
+      </div>
+    </div>
+    <div class="wrap types-wrap"><div class="types" role="group" aria-label="Типы машин"></div></div>
+  </div>
+</section>
+
+<!-- ПРОЕКТЫ: диаграмма Ганта по заказчикам и годам -->
+<section class="sec sheet" id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-split>Проекты 2015–2024: от&nbsp;Хоседаю до&nbsp;Енисея</h2>
+      <p class="sec-lead" data-reveal>Шестнадцать объектов с&nbsp;нашего сайта по&nbsp;годам и&nbsp;заказчикам. Наведите или пройдите стрелками&nbsp;— откроется описание.</p>
+    </div>
+    <figure class="stake" aria-label="Подъездная автодорога к кусту скважин № 2 Южно-Сюрхаратинского месторождения: участок от ПК0+00,00 до ПК90+78,04">
+      <svg viewBox="0 0 1000 90" aria-hidden="true">
+        <path class="stake-base" d="M10 60 C 220 60, 300 22, 500 34 S 820 70, 990 40"/>
+        <path class="stake-line" id="stakePath" d="M10 60 C 220 60, 300 22, 500 34 S 820 70, 990 40"/>
+      </svg>
+      <span class="stake-mark" aria-hidden="true"><b class="num">ПК&nbsp;0+00</b></span>
+      <figcaption><span>Подъездная автодорога к&nbsp;кусту скважин №&nbsp;2 Южно-Сюрхаратинского н.&nbsp;м., «Зарубежнефть», 2020</span><span class="num">ПК0+00,00&nbsp;→&nbsp;ПК90+78,04</span></figcaption>
+    </figure>
+    <div class="gantt" data-reveal>
+      <div class="g-axis" aria-hidden="true"></div>
+      <div class="g-rows" role="listbox" tabindex="0" aria-label="Проекты по годам; стрелки вверх и вниз — переход между проектами"></div>
+      <aside class="g-info" aria-live="polite"></aside>
+    </div>
+  </div>
+</section>
+
+<!-- ГОРОДКИ: быт на объекте -->
+<section class="sec camps" id="camps" data-theme="night">
+  <div class="wrap camps-grid">
+    <div class="camps-text">
+      <h2 data-split>Временные жилые городки</h2>
+      <p data-reveal>Комфортные бытовые условия&nbsp;— один из&nbsp;рецептов успеха эффективной работы в&nbsp;северных широтах. Работники живут в&nbsp;домиках-вагончиках на&nbsp;<b>два, четыре или восемь</b> человек.</p>
+      <p data-reveal>Места временных поселений оборудованы телефонной связью и&nbsp;интернетом&nbsp;— для связи с&nbsp;большой землёй. Уют как дома&nbsp;— наш ответ холодному Крайнему Северу.</p>
+    </div>
+    <figure class="ph c1 sp" data-img><img src="img/camp.webp" alt="Городок из синих вагончиков на снегу" width="960" height="834" loading="lazy"></figure>
+    <figure class="ph c2 sp" data-img><img src="img/room.webp" alt="Жилая комната в вагончике: кровати и стол" width="900" height="781" loading="lazy"></figure>
+    <figure class="ph c3 sp" data-img><img src="img/sauna.webp" alt="Парная с деревянными полками" width="900" height="782" loading="lazy"></figure>
+    <figure class="ph c4 sp" data-img><img src="img/hangar.webp" alt="Арочный ангар с надписью «АО «Ямалдорстрой»" width="960" height="834" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- О КОМПАНИИ -->
+<section class="sec sheet" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <h2 data-split>Нам доверяют лучшие с&nbsp;2007&nbsp;года</h2>
+        <p class="sec-lead" data-reveal>С&nbsp;первого крупного проекта за&nbsp;полярным кругом мы&nbsp;реализовали более 300 проектов таких компаний, как «Роснефть», «Газпром», «Лукойл», «Татнефть», «Башнефть», «Восток Ойл» и&nbsp;другие.</p>
+      </div>
+      <figure class="ph about-ph" data-img><img src="img/pier.webp" alt="Причал с модульными зданиями и портовыми кранами" width="500" height="320" loading="lazy"></figure>
+    </div>
+    <ul class="pros">
+      <li class="sp" data-reveal><b class="num">1500+</b><h3>Большой парк строительной техники</h3><p>Более 1500 единиц в&nbsp;собственности компании. За&nbsp;полярным кругом нет мастерских на&nbsp;каждом шагу&nbsp;— поэтому на&nbsp;качестве техники не&nbsp;экономим.</p></li>
+      <li class="sp" data-reveal><b class="num">4000+</b><h3>Квалифицированный коллектив</h3><p>Более 4000 сотрудников, десятки успешных проектов и&nbsp;обширный перечень инструментов и&nbsp;установок для работ любой сложности.</p></li>
+      <li class="sp" data-reveal><b class="num">300+</b><h3>Проработанные проекты</h3><p>Минимизация рисков благодаря обширному практическому опыту на&nbsp;кустах, дорогах, карьерах и&nbsp;трубопроводах.</p></li>
+    </ul>
+    <div class="board">
+      <div class="lead-card sp" data-reveal><small>Председатель совета директоров</small><b>Гайнутдинов Марс Ахметович</b></div>
+      <div class="lead-card sp" data-reveal><small>Президент</small><b>Днепровский Максим Алексеевич</b></div>
+      <div class="docs sp" data-reveal>
+        <h3>Документы</h3>
+        <ul><li>Сертификаты соответствия ISO&nbsp;9001, ISO&nbsp;14001, ISO&nbsp;45001</li><li>Акт о&nbsp;прохождении ежегодного инспекционного контроля</li><li>Свидетельство о&nbsp;регистрации электролаборатории</li><li>Уведомление №&nbsp;3147 о&nbsp;предоставлении лицензии</li></ul>
+        <p class="docs-links"><a class="link" href="https://yamaldorstroy.ru/doc/" data-cursor="Открыть">Все документы</a><a class="link" href="https://yamaldorstroy.ru/events/" data-cursor="Открыть">Реестр доверенностей</a></p>
+      </div>
+    </div>
+    <div class="jobs sp" data-reveal>
+      <div><h3>Работа за&nbsp;полярным кругом</h3><p>Ищем специалистов, которые готовы хорошо зарабатывать, пройти испытание северными широтами и&nbsp;набраться уникального опыта среди профессионалов.</p></div>
+      <a class="btn" href="https://yamaldorstroy.ru/vacancy/" data-cursor="Открыть">Вакансии<svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="sec contacts" id="contacts" data-theme="night">
+  <div class="wrap contacts-grid">
+    <div>
+      <h2 data-split>Обсудим ваш объект</h2>
+      <ul class="offices">
+        <li class="sp"><small>Главный офис АО «Ямалдорстрой»</small><p>105064, г.&nbsp;Москва, ул.&nbsp;Земляной Вал, д.&nbsp;9, эт.&nbsp;6, БЦ&nbsp;«Ситидел»</p><p class="o-row"><a class="num link" href="tel:+74956696742">+7&nbsp;495&nbsp;669-67-42</a><a class="link" href="mailto:info@yamaldorstroy.ru">info@yamaldorstroy.ru</a></p><p class="muted">пн–пт: 9:00–18:00</p></li>
+        <li class="sp"><small>Обособленное подразделение «Дудинка»</small><p>647000, Красноярский край, г.&nbsp;Дудинка, ул.&nbsp;Морозова, 2Б</p><p class="muted">пн–пт: 9:00–18:00</p></li>
+      </ul>
+    </div>
+    <form class="form sp" data-demo-form>
+      <h3>Заявка на&nbsp;работы</h3>
+      <label class="field"><span>Направление</span><select name="Направление"><option>Дорожно-строительные работы</option><option>Инженерная подготовка площадок</option><option>Нефтегазопроводы</option><option>ВЛ, ЭХЗ, автоматизация, АПС</option><option>Аренда техники и&nbsp;городков</option><option>Другое</option></select></label>
+      <label class="field"><span>Объект или месторождение</span><input name="Объект" placeholder="Например, куст скважин, подъездная дорога"></label>
+      <label class="field full"><span>Задача</span><textarea name="Задача"></textarea></label>
+      <label class="field"><span>Имя и&nbsp;компания</span><input name="Имя" required autocomplete="name"></label>
+      <label class="field"><span>Телефон или почта</span><input name="Контакт" required></label>
+      <label class="agree full"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn full" data-magnetic data-cursor="Отправить"><span class="b-label">Отправить заявку</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></button>
+      <div class="done full" role="status"><svg class="ok" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M24 4L45 42H3z"/><path d="M15 30l6 6 12-14"/></svg><h3>Так выглядит заявка</h3><dl></dl><p>Это макет: письмо никуда не&nbsp;ушло. Пишите на&nbsp;info@yamaldorstroy.ru или звоните +7&nbsp;495&nbsp;669-67-42.</p></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night">
+  <figure class="ftr-band" aria-hidden="true"><img src="img/band.webp" alt="" width="1920" height="400" loading="lazy"></figure>
+  <div class="wrap ftr-grid">
+    <div class="ftr-brand"><img src="img/logo.svg" alt="Ямалдорстрой" width="118" height="131" loading="lazy"><p>Акционерное общество «Ямалдорстрой»<br><span class="muted">Север покоряется только сильным</span></p></div>
+    <nav aria-label="Разделы"><a class="link" href="#services">Услуги</a><a class="link" href="#fleet">Парк техники</a><a class="link" href="#projects">Проекты</a><a class="link" href="#camps">Городки</a><a class="link" href="#about">О&nbsp;компании</a></nav>
+    <p class="ftr-tel"><a class="num" href="tel:+74956696742">+7&nbsp;495&nbsp;669-67-42</a><a class="link" href="mailto:info@yamaldorstroy.ru">info@yamaldorstroy.ru</a></p>
+  </div>
+</footer>
+<div class="mbar"><a class="btn btn--ghost" href="tel:+74956696742">Позвонить</a><a class="btn" href="#contacts">Заявка</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+<script src="fx.js" defer></script>
+</body>
+</html>
