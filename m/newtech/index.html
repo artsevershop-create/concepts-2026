@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('nws-seen')&&document.documentElement.classList.add('seen')}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ньютех Велл Сервис — ГРП и ГНКТ на трудноизвлекаемых запасах</title>
+<meta name="description" content="Концепция редизайна сайта ООО «Ньютех Велл Сервис»: интенсификация нефтяных и газовых скважин методом ГРП, комплекс услуг с ГНКТ, технологии CTAF, Plug&amp;Perf и PDP. Нефтеюганск.">
+<link rel="icon" href="img/logo.svg">
+<link rel="preload" href="../../kit/fonts/montserrat-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/heli.webp">
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><img src="img/logo-w.svg" alt="" width="260" height="44"></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><i class="cur-dot"></i><i class="cur-ring"><b></b></i></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="Ньютех Велл Сервис, на главную"><img class="lg lg-d" src="img/logo.svg" alt="NEWTECK Well Service" width="209" height="35"><img class="lg lg-w" src="img/logo-w.svg" alt="" width="209" height="35"></a>
+  <nav data-menu aria-label="Основное меню"><i class="runner" aria-hidden="true"></i>
+    <a href="#services">Услуги</a><a href="#select">Подбор технологии</a><a href="#fleet">Флот</a><a href="#path">Опыт</a><a href="#company">Компания</a><a href="#contacts">Контакты</a>
+  </nav>
+  <a class="hdr-tel num" href="tel:+73463283000" data-cur="Позвонить">+7&nbsp;(3463)&nbsp;28-30-00</a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" data-theme="night">
+  <div class="hero-ph" data-cur-ph="Модульный флот"><img src="img/heli.webp" alt="Вертолёт переносит модуль флота ГРП на внешней подвеске над кустовой площадкой" width="2200" height="1300" fetchpriority="high"></div>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <p class="kicker"><span class="tag">Нефтеюганск · ХМАО-Югра</span> нефтесервисное предприятие</p>
+    <h1 class="h1"><span class="ln"><span>Гидроразрыв пласта</span></span> <span class="ln"><span>там, где запасы</span></span> <span class="ln"><span><em>трудно</em> извлечь</span></span></h1>
+    <p class="lead">Интенсификация нефтяных и&nbsp;газовых скважин методом ГРП, комплекс услуг с&nbsp;ГНКТ и&nbsp;оборудование заканчивания для&nbsp;МСГРП с&nbsp;инженерным сопровождением — на&nbsp;объектах с&nbsp;трудноизвлекаемыми и&nbsp;нетрадиционными запасами.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="#select" data-magnetic data-cur="Подобрать"><span class="roll" data-t="Подобрать технологию">Подобрать технологию</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+      <a class="btn btn--ghost" href="tel:+73463283000" data-cur="Позвонить"><span class="roll" data-t="+7 (3463) 28-30-00">+7&nbsp;(3463)&nbsp;28-30-00</span></a>
+    </div>
+    <ul class="trust">
+      <li><b>1-е место</b> в&nbsp;рейтинге «Лучший подрядчик по&nbsp;ГРП»</li>
+      <li><b>Модульный флот</b> с&nbsp;доставкой вертолётом</li>
+      <li><b>С&nbsp;2017 года</b> — в&nbsp;национальном проекте отечественных технологий</li>
+    </ul>
+  </div>
+  <div class="hero-band">
+    <div class="wrap band-in">
+      <dl class="specs">
+        <div><dt>давление насосной установки</dt><dd><b class="num" data-count>15&nbsp;000</b> <small>PSI · 1000&nbsp;атм</small></dd></div>
+        <div><dt>насосов ГРП под одной станцией контроля</dt><dd><b class="num" data-count>20</b></dd></div>
+        <div><dt>гибкой трубы на катушке колтюбинга</dt><dd><b class="num" data-count>7&nbsp;500</b> <small>м</small></dd></div>
+        <div><dt>разборная ёмкость для воды</dt><dd><b class="num" data-count>2&nbsp;000</b> <small>м³</small></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" data-split>Четыре направления работ</h2>
+      <p class="sub" data-reveal>От&nbsp;гидроразрыва до&nbsp;перфорации за&nbsp;одну спускоподъёмную операцию — всё, что компания делает на&nbsp;скважине.</p>
+    </div>
+    <ol class="svc">
+      <li class="svc-i" data-reveal data-task="plug" tabindex="-1">
+        <span class="svc-n">ГРП</span>
+        <h3>Интенсификация скважин методом гидроразрыва пласта</h3>
+        <p>Высокорасходный ГРП и&nbsp;МГРП, гибридный ГРП. Под&nbsp;высоким давлением в&nbsp;пласт закачивается смесь жидкости и&nbsp;проппанта — трещины соединяют ствол с&nbsp;пластом.</p>
+        <a class="more link" href="#select" data-pick="plug">Подобрать под задачу</a>
+      </li>
+      <li class="svc-i" data-reveal>
+        <span class="svc-n">ГНКТ</span>
+        <h3>Комплекс услуг с гибкой трубой</h3>
+        <p>ГИС на&nbsp;ГНКТ, технологии CTAF и&nbsp;Plug&nbsp;&amp;&nbsp;Perf, промывка забоя и&nbsp;освоение, фрезерование фрак-портов после МГРП.</p>
+        <a class="more link" href="#select" data-pick="clean">Подобрать под задачу</a>
+      </li>
+      <li class="svc-i" data-reveal>
+        <span class="svc-n">МСГРП</span>
+        <h3>Оборудование заканчивания с&nbsp;инженерным сопровождением</h3>
+        <p>Сдвижные равнопроходные муфты ГРП многоразового использования: открытие и&nbsp;закрытие без&nbsp;ограничения числа операций.</p>
+        <a class="more link" href="#select" data-pick="ctaf">Подобрать под задачу</a>
+      </li>
+      <li class="svc-i" data-reveal>
+        <span class="svc-n">PDP</span>
+        <h3>Пробки и&nbsp;перфорация за&nbsp;одну СПО</h3>
+        <p>Pump down Perforator: изолирующие пробки на&nbsp;геофизическом кабеле и&nbsp;перфорация за&nbsp;один спуск — преимущественно для&nbsp;высокорасходных МГРП.</p>
+        <a class="more link" href="#select" data-pick="pdp">Подобрать под задачу</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- INTERLUDE: что такое ГРП -->
+<section class="frac" id="frac" data-theme="night" aria-labelledby="fracT">
+  <div class="frac-media" aria-hidden="true">
+    <img class="frac-poster" src="img/frac.webp" alt="" width="1600" height="684" loading="lazy">
+    <video class="frac-video" muted playsinline loop preload="none" poster="img/frac.webp"></video>
+  </div>
+  <div class="wrap frac-in">
+    <h2 class="h2" id="fracT" data-split>Трещины, по&nbsp;которым нефти проще идти к&nbsp;скважине</h2>
+    <p data-reveal>Под&nbsp;высоким давлением в&nbsp;пласт закачивается смесь жидкости и&nbsp;расклинивающего агента — проппанта. Формируются высокопроводящие каналы — трещины ГРП, которые соединяют ствол скважины с&nbsp;пластом и&nbsp;закрепляются проппантом.</p>
+    <p data-reveal>Многостадийный ГРП — несколько операций в&nbsp;одном стволе горизонтальной скважины: зона охвата пласта увеличивается многократно.</p>
+    <div class="frac-m" data-reveal>
+      <p class="frac-k">Методы активации фрак-портов</p>
+      <ul><li>Абразивная перфорация с&nbsp;ГНКТ/НКТ</li><li>Кумулятивная перфорация с&nbsp;ГНКТ или на&nbsp;кабеле</li><li>Сдвижные порты, активируемые шарами</li><li>Сдвижные порты, активируемые ГНКТ</li><li>Разрывные порты с&nbsp;пакерной компоновкой</li></ul>
+    </div>
+  </div>
+  <p class="frac-note">Иллюстрация создана нейросетью, это не&nbsp;снимок пласта</p>
+</section>
+
+<!-- SIGNATURE: SELECTOR -->
+<section class="sel" id="select" data-theme="night">
+  <canvas class="grains" aria-hidden="true"></canvas>
+  <div class="sel-pin">
+    <div class="wrap sel-grid">
+      <div class="sel-side">
+        <h2 class="h2">Подбор технологии под&nbsp;вашу скважину</h2>
+        <p class="sel-lead">Выберите задачу — схема кустовой площадки покажет, какие установки выйдут на&nbsp;скважину и&nbsp;по&nbsp;какой технологии пойдёт работа.</p>
+
+        <ol class="stepper" aria-label="Шаги подбора">
+          <li><button type="button" class="st is-on" data-step="0" aria-current="step"><i>1</i><span>Задача</span></button></li>
+          <li aria-hidden="true" class="chev"></li>
+          <li><button type="button" class="st" data-step="1"><i>2</i><span>Доступ</span></button></li>
+          <li aria-hidden="true" class="chev"></li>
+          <li><button type="button" class="st" data-step="2"><i>3</i><span>Решение</span></button></li>
+        </ol>
+
+        <div class="panes">
+          <fieldset class="pane is-on" data-pane="0">
+            <legend class="sr">Задача на скважине</legend>
+            <label class="opt"><input type="radio" name="task" value="pdp" checked><span><b>Многостадийный ГРП с&nbsp;высоким расходом</b><small>горизонтальная скважина, ТРИЗ</small></span></label>
+            <label class="opt"><input type="radio" name="task" value="ctaf"><span><b>Быстрый МГРП с&nbsp;контролем забойного давления</b><small>сдвижные муфты в хвостовике</small></span></label>
+            <label class="opt"><input type="radio" name="task" value="plug"><span><b>ГРП и&nbsp;ГНКТ одним сервисом</b><small>в т.ч. жидкость на&nbsp;углеводородной основе</small></span></label>
+            <label class="opt"><input type="radio" name="task" value="clean"><span><b>Освоение после МГРП, пробки, осложнения</b><small>промывка, фрезерование, ГИС</small></span></label>
+            <label class="opt"><input type="radio" name="task" value="acid"><span><b>Кислотная обработка скважины</b><small>растворы кислот, щелочей, солей</small></span></label>
+          </fieldset>
+          <fieldset class="pane" data-pane="1">
+            <legend class="sr">Доступ к площадке</legend>
+            <label class="opt"><input type="radio" name="access" value="road" checked><span><b>Есть дороги или&nbsp;зимник</b><small>флот заходит своим ходом</small></span></label>
+            <label class="opt"><input type="radio" name="access" value="air"><span><b>Только по&nbsp;воздуху</b><small>отдалённое месторождение, автономия</small></span></label>
+          </fieldset>
+          <div class="pane res" data-pane="2" aria-live="polite">
+            <p class="res-k">Технология</p>
+            <h3 class="res-t"></h3>
+            <ul class="res-l"></ul>
+            <p class="res-air"></p>
+            <p class="res-src"></p>
+          </div>
+        </div>
+        <div class="sel-nav">
+          <button type="button" class="btn btn--ghost sm" data-back disabled>Назад</button>
+          <button type="button" class="btn sm" data-next data-cur="Дальше"><span class="roll" data-t="Дальше">Дальше</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+
+      <figure class="pad" data-cur-ph="Узел">
+        <svg class="pad-svg" viewBox="0 0 1000 640" role="img" aria-labelledby="padT">
+          <title id="padT">Схема кустовой площадки: подготовка жидкости, блендер, насосы высокого давления, станция контроля, колтюбинг, кислотная установка и устье скважины</title>
+          <defs>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0v40" fill="none" stroke="currentColor" stroke-width=".6" opacity=".14"/></pattern>
+            <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="640"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <radialGradient id="lamp"><stop offset="0" stop-color="#FFE7B0" stop-opacity=".55"/><stop offset="1" stop-color="#FFE7B0" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="1000" height="640" fill="url(#grid)" class="pad-grid"/>
+          <rect class="ground" x="14" y="8" width="972" height="626" rx="28"/>
+          <g class="lamps" aria-hidden="true"><circle cx="34" cy="28" r="46"/><circle cx="966" cy="28" r="46"/><circle cx="34" cy="614" r="46"/><circle cx="966" cy="614" r="46"/></g>
+          <g class="legend" aria-hidden="true"><path class="lg-on" d="M44 592h34"/><text x="88" y="597">задействовано</text><path class="lg-off" d="M44 616h34"/><text x="88" y="621">не участвует</text></g>
+          <!-- линии -->
+          <g class="lines" fill="none">
+            <path id="pFlow" class="ln-flow" d="M170 150H262M372 150H438M548 150H600V120H640M600 150V230H640M600 150V340H640M748 120H800M748 230H800M748 340H800M800 120V340M800 300H880"/>
+            <path id="pMain" class="ln-main" d="M170 150H262M372 150H438M548 150H600V230H640M748 230H800V300H880"/>
+            <path class="ln-sand" d="M493 92V118"/>
+            <path class="ln-chem" d="M317 292V250H493V182"/>
+            <path class="ln-heat" d="M110 292V212"/>
+            <path class="ln-ctl" d="M548 470H694V372M548 470H493V182"/>
+            <path class="ln-coil" d="M816 530H930V340"/>
+            <path class="ln-acid" d="M688 590H905V340"/>
+            <path class="ln-wire" d="M960 200V262"/>
+          </g>
+          <g class="flow" fill="none" aria-hidden="true"></g>
+          <!-- узлы -->
+          <g class="units">
+            <g class="u" data-u="tank" tabindex="0" aria-label="Разборная ёмкость для воды, 2000 кубометров"><circle cx="110" cy="150" r="62"/><text x="110" y="146">ЁМКОСТЬ</text><text x="110" y="166" class="s">2 000 м³</text></g>
+            <g class="u" data-u="heat" tabindex="0" aria-label="Агрегат для нагрева жидкостей АДПМ, 2500 киловатт"><rect x="50" y="292" width="120" height="70" rx="6"/><text x="110" y="324">АДПМ</text><text x="110" y="344" class="s">нагрев</text></g>
+            <g class="u" data-u="hydra" tabindex="0" aria-label="Гидратационная установка, ёмкость 31,6 кубометра"><rect x="262" y="112" width="110" height="76" rx="6"/><text x="317" y="146">ГИДРАТАЦИЯ</text><text x="317" y="166" class="s">31,6 м³</text></g>
+            <g class="u" data-u="chem" tabindex="0" aria-label="Установка подачи химреагентов: 10 насосов, 10 ёмкостей"><rect x="262" y="292" width="110" height="70" rx="6"/><text x="317" y="324">ХИМИЯ</text><text x="317" y="344" class="s">10 насосов</text></g>
+            <g class="u" data-u="sand" tabindex="0" aria-label="Силосы проппанта"><rect x="438" y="30" width="110" height="62" rx="6"/><text x="493" y="58">ПРОППАНТ</text><text x="493" y="77" class="s">силосы</text></g>
+            <g class="u" data-u="blender" tabindex="0" aria-label="Смесительная установка блендер, расход от 1 до 19 кубометров в минуту"><rect x="438" y="118" width="110" height="64" rx="6"/><text x="493" y="146">БЛЕНДЕР</text><text x="493" y="166" class="s">1–19 м³/мин</text></g>
+            <g class="u pump" data-u="pumps" tabindex="0" aria-label="Насосные установки высокого давления, до 15000 PSI">
+              <rect x="640" y="96" width="108" height="48" rx="6"/><rect x="640" y="206" width="108" height="48" rx="6"/><rect x="640" y="316" width="108" height="48" rx="6"/>
+              <text x="694" y="125">НАСОС ВД</text><text x="694" y="235">НАСОС ВД</text><text x="694" y="345">НАСОС ВД</text>
+            </g>
+            <g class="u" data-u="control" tabindex="0" aria-label="Станция контроля ГРП с лабораторией"><rect x="438" y="436" width="110" height="70" rx="6"/><text x="493" y="467">СТАНЦИЯ</text><text x="493" y="487" class="s">контроль · лаб.</text></g>
+            <g class="u" data-u="coil" tabindex="0" aria-label="Колтюбинговая установка, катушка 7500 метров"><rect x="706" y="500" width="110" height="60" rx="6"/><text x="761" y="527">ГНКТ</text><text x="761" y="546" class="s">7 500 м</text></g>
+            <g class="u" data-u="acid" tabindex="0" aria-label="Насосная установка для кислотной обработки СИН-32"><rect x="578" y="562" width="110" height="56" rx="6"/><text x="633" y="587">СИН-32</text><text x="633" y="605" class="s">кислота</text></g>
+            <g class="u" data-u="wire" tabindex="0" aria-label="Геофизическая партия, кабель"><rect x="906" y="150" width="88" height="50" rx="6"/><text x="950" y="173">КАБЕЛЬ</text><text x="950" y="190" class="s">геофизика</text></g>
+            <g class="u well" data-u="well" tabindex="0" aria-label="Устье скважины"><circle cx="920" cy="300" r="40"/><circle cx="920" cy="300" r="14" class="core"/><text x="920" y="372">УСТЬЕ</text></g>
+          </g>
+          <rect class="modz" x="240" y="16" width="530" height="364" rx="14" fill="none"/>
+          <text class="modz-t" x="252" y="406">модульный флот · доставка вертолётом</text>
+          <g class="dots" aria-hidden="true"><circle r="5"/><circle r="5"/><circle r="5"/><circle r="5"/><circle r="5"/></g>
+        </svg>
+        <span class="pad-hint" aria-hidden="true">Схема листается вбок →</span>
+        <figcaption class="pad-cap" aria-hidden="true">
+          <span class="cap is-on">Вода из&nbsp;ёмкости идёт на&nbsp;гидратацию: здесь из&nbsp;реагентов готовят жидкость ГРП</span>
+          <span class="cap">Блендер смешивает жидкость с&nbsp;проппантом и&nbsp;химией — от&nbsp;1 до&nbsp;19&nbsp;м³ в&nbsp;минуту</span>
+          <span class="cap">Насосы высокого давления нагнетают смесь в&nbsp;скважину — до&nbsp;15&nbsp;000&nbsp;PSI</span>
+          <span class="cap">Станция контроля ведёт до&nbsp;20&nbsp;насосов, блендер и&nbsp;пишет все параметры ГРП</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- FLEET -->
+<section class="sec fleet" id="fleet">
+  <div class="wrap">
+    <div class="sec-head row">
+      <h2 class="h2" data-split>Собственный флот</h2>
+      <div class="flt" role="group" aria-label="Фильтр оборудования">
+        <button type="button" class="chip" aria-pressed="true" data-f="all">Все</button>
+        <button type="button" class="chip" aria-pressed="false" data-f="frac">Флот ГРП</button>
+        <button type="button" class="chip" aria-pressed="false" data-f="prep">Подготовка и&nbsp;нагрев</button>
+        <button type="button" class="chip" aria-pressed="false" data-f="well">Работы на&nbsp;скважине</button>
+      </div>
+    </div>
+    <ul class="units-grid" id="units"></ul>
+    <p class="fleet-note" data-reveal>Карточка открывает полные характеристики, как на&nbsp;сайте компании. В&nbsp;списке оборудования там же: насосно-цементировочная установка Crown CRW-920 и&nbsp;азотная установка Surefire.</p>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-labelledby="lbT">
+  <div class="lb-in">
+    <div class="lb-ph"><img alt="" width="900" height="454"></div>
+    <div class="lb-tx">
+      <p class="lb-k"></p>
+      <h3 id="lbT"></h3>
+      <ul class="lb-l"></ul>
+    </div>
+    <div class="lb-nav">
+      <button type="button" class="lb-b" data-lb="-1" aria-label="Предыдущая установка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5m6-6-6 6 6 6"/></svg></button>
+      <span class="lb-c num"></span>
+      <button type="button" class="lb-b" data-lb="1" aria-label="Следующая установка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+      <button type="button" class="lb-b lb-x" data-lb="0" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+</dialog>
+
+<!-- PATH / TIMELINE -->
+<section class="path" id="path" data-theme="night">
+  <div class="path-pin">
+    <div class="wrap path-head">
+      <h2 class="h2">Как строился свой флот</h2>
+      <p class="sub">Из&nbsp;новостей компании: от&nbsp;участия в&nbsp;национальном проекте до&nbsp;«вертолётного» ГРП.</p>
+    </div>
+    <div class="rail-vp">
+      <ol class="rail">
+        <li class="ms up"><i class="stem"></i><i class="dot"></i><div class="ms-tx"><span class="yr num">2017</span><h3>Участник национального проекта</h3><p>Цель — комплекс отечественных технологий и&nbsp;оборудования; компания проектирует и&nbsp;собирает оборудование ГРП.</p></div></li>
+        <li class="ms dn"><i class="stem"></i><i class="dot"></i><div class="ms-tx"><span class="yr num">ноябрь 2019</span><h3>Первый Plug&amp;Perf на&nbsp;ТРИЗ</h3><p>Средне-Назымское месторождение ООО «РИТЭК», объект ЮК&nbsp;0-1: пакер-пробка выдерживает перепад не&nbsp;менее 700&nbsp;атм.</p></div></li>
+        <li class="ms up"><i class="stem"></i><i class="dot"></i><div class="ms-tx"><span class="yr num">декабрь 2019</span><h3>Модульный флот ГРП в&nbsp;работе</h3><p>Облегчённые модули можно перевозить вертолётом на&nbsp;месторождения без&nbsp;наземных дорог.</p></div></li>
+        <li class="ms dn"><i class="stem"></i><i class="dot"></i><div class="ms-tx"><span class="yr num">август — декабрь 2020</span><h3>Первый «вертолётный» проект</h3><p>Мобилизация оборудования и&nbsp;материалов вертолётной техникой для&nbsp;заказчика.</p></div></li>
+        <li class="ms up ph"><i class="stem"></i><i class="dot"></i><figure class="ms-ph"><img src="img/pad.webp" alt="Кустовая площадка с оборудованием ГРП и ГНКТ" width="1062" height="594" loading="lazy"></figure><div class="ms-tx"><span class="yr num">март 2021</span><h3>Интегрированный ГРП + ГНКТ</h3><p>Вынгапуровское месторождение, лицензионный участок ООО «Газпром добыча Ноябрьск»: МГРП по&nbsp;Plug&nbsp;&amp;&nbsp;Perf на&nbsp;ГНКТ с&nbsp;жидкостью на&nbsp;углеводородной основе.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANY -->
+<section class="sec company" id="company">
+  <div class="wrap co-grid">
+    <figure class="co-ph" data-img data-cur-ph="Площадка"><img src="img/aerial.webp" alt="Кустовая площадка сверху: разборная ёмкость для воды и флот ГРП" width="900" height="600" loading="lazy"></figure>
+    <div class="co-tx">
+      <h2 class="h2" data-split>Российский нефтесервис с&nbsp;собственными технологиями</h2>
+      <p data-reveal>ООО «Ньютех Велл Сервис» занимает лидирующее положение в&nbsp;сфере высокотехнологичных услуг по&nbsp;интенсификации нефтяных и&nbsp;газовых скважин на&nbsp;объектах с&nbsp;трудноизвлекаемыми и&nbsp;нетрадиционными запасами. Компания использует международный опыт и&nbsp;передовые практики, разрабатывает и&nbsp;внедряет отечественные технологии.</p>
+      <p class="award" data-reveal><span class="aw-k">Первое место</span> в&nbsp;рейтинге «Лучший подрядчик по&nbsp;ГРП» на&nbsp;платформе деловых отзывов «Газпром нефть Мнения»</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <ul class="adv">
+      <li class="adv-i" data-reveal><h3>Разработка и&nbsp;внедрение технологий</h3><p>Передовые технологии интенсификации добычи нефти и&nbsp;газа под&nbsp;требования энергетического комплекса.</p></li>
+      <li class="adv-i" data-reveal><h3>Инвестиции в&nbsp;НИОКР</h3><p>Создание оборудования и&nbsp;химических реагентов для&nbsp;добычи трудноизвлекаемых запасов.</p></li>
+      <li class="adv-i" data-reveal><h3>Индивидуальный подход</h3><p>Лояльная ценовая политика и&nbsp;решение под&nbsp;каждого заказчика.</p></li>
+      <li class="adv-i" data-reveal><h3>Команда с&nbsp;опытом</h3><p>Специалисты с&nbsp;большим международным и&nbsp;российским опытом интенсификации скважин.</p></li>
+    </ul>
+  </div>
+  <div class="mq" aria-label="Партнёры компании">
+    <p class="mq-k wrap">Партнёры, указанные на&nbsp;сайте компании</p>
+    <div class="mq-track"><div class="mq-row"><span>Газпром</span><span>Роснефть</span><span>Газпром нефть</span><span>ЛУКОЙЛ</span><span>РуссНефть</span><span>Imperial Energy</span><span>РИТЭК</span><span>Нефтиса</span><span>Арктикгаз</span><span>Ачим Девелопмент</span><span>НОВАТЭК</span><span>Stimul-T</span><span>Eriell</span></div><div class="mq-row" aria-hidden="true"><span>Газпром</span><span>Роснефть</span><span>Газпром нефть</span><span>ЛУКОЙЛ</span><span>РуссНефть</span><span>Imperial Energy</span><span>РИТЭК</span><span>Нефтиса</span><span>Арктикгаз</span><span>Ачим Девелопмент</span><span>НОВАТЭК</span><span>Stimul-T</span><span>Eriell</span></div></div>
+  </div>
+</section>
+
+<!-- SAFETY + CAREER -->
+<section class="sec safe" id="safety">
+  <div class="wrap safe-grid">
+    <figure class="safe-ph" data-img data-cur-ph="Устье"><img src="img/wellhead.webp" alt="Специалист в люльке подъёмника работает с арматурой устья скважины" width="900" height="600" loading="lazy"></figure>
+    <div class="safe-card sheet" data-reveal>
+      <h2 class="h3">Безопасность — ответственность каждого</h2>
+      <p>На&nbsp;предприятии действует «Система управления охраной труда и&nbsp;промышленной безопасностью» (СУОТ). Компания руководствуется принципами производственной безопасности нефтегазовой отрасли и&nbsp;политиками своих заказчиков и&nbsp;партнёров.</p>
+    </div>
+    <div class="career" data-reveal>
+      <figure class="car-ph"><img src="img/hero.webp" alt="Инженер с рацией у силосов проппанта на площадке ГРП" width="900" height="600" loading="lazy"></figure>
+      <div class="car-tx">
+        <h2 class="h3">Карьера</h2>
+        <p>Компания вкладывается в&nbsp;профессиональный рост сотрудников и&nbsp;привлекает в&nbsp;штат грамотных специалистов. По&nbsp;вопросам трудоустройства:</p>
+        <p class="car-tel"><a class="tap num" href="tel:+79825002558" data-cur="Позвонить">+7&nbsp;(982)&nbsp;500-25-58</a><a class="tap num" href="tel:+79825301475" data-cur="Позвонить">+7&nbsp;(982)&nbsp;530-14-75</a><a class="tap num" href="tel:+79825600048" data-cur="Позвонить">+7&nbsp;(982)&nbsp;560-00-48</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="sec contacts" id="contacts" data-theme="night">
+  <div class="wrap ct-grid">
+    <div class="ct-tx">
+      <h2 class="h2" data-split>Обсудим вашу скважину</h2>
+      <dl class="ct-dl">
+        <dt>Телефон</dt><dd><a class="big num" href="tel:+73463283000" data-cur="Позвонить">+7&nbsp;(3463)&nbsp;28-30-00</a></dd>
+        <dt>Почта</dt><dd><a class="link" href="mailto:info@newteckws.com" data-cur="Написать">info@newteckws.com</a></dd>
+        <dt>Адрес</dt><dd>628305, ХМАО-Югра, г.&nbsp;Нефтеюганск, ул.&nbsp;Сургутская, стр.&nbsp;14/1</dd>
+      </dl>
+    </div>
+    <form class="form" data-demo-form>
+      <h3>Запрос на&nbsp;работы</h3>
+      <label class="field full"><span>Задача</span><select name="Задача" id="fTask"><option>Многостадийный ГРП с высоким расходом</option><option>Быстрый МГРП с контролем забойного давления</option><option>ГРП и ГНКТ одним сервисом</option><option>Освоение, пробки, осложнения</option><option>Кислотная обработка</option><option>Оборудование заканчивания для МСГРП</option><option>Другое</option></select></label>
+      <label class="field"><span>Компания</span><input name="Компания" autocomplete="organization"></label>
+      <label class="field"><span>Месторождение</span><input name="Месторождение"></label>
+      <label class="field"><span>Имя</span><input name="Имя" required autocomplete="name"></label>
+      <label class="field"><span>Телефон или почта</span><input name="Контакт" required></label>
+      <label class="agree full"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn btn-main full" data-magnetic data-cur="Отправить"><span class="roll" data-t="Отправить запрос">Отправить запрос</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+      <div class="done full" role="status"><svg class="ok" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M14 25l7 7 14-15"/></svg><h3>Так выглядит запрос</h3><dl></dl><p>Это макет: письмо никуда не&nbsp;ушло.</p></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night"><div class="wrap ftr-in">
+  <img src="img/logo-w.svg" alt="NEWTECK Well Service" width="209" height="35">
+  <p>© ООО «Ньютех Велл Сервис» · 628305, г.&nbsp;Нефтеюганск, ул.&nbsp;Сургутская, стр.&nbsp;14/1</p>
+  <p><a class="link" href="tel:+73463283000">+7&nbsp;(3463)&nbsp;28-30-00</a> · <a class="link" href="mailto:info@newteckws.com">info@newteckws.com</a></p>
+</div></footer>
+<div class="mbar"><a class="btn btn--ghost" href="tel:+73463283000">Позвонить</a><a class="btn" href="#select">Подбор</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

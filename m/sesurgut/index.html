@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('ses-seen')&&document.documentElement.classList.add('seen')}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Сургутэнергосбыт — электроэнергия для предприятий с оптового рынка</title>
+<meta name="description" content="Концепция редизайна сайта ООО «Сургутэнергосбыт»: путь клиента от договора до расчёта, архив цен 2011–2026, документы и контакты офиса в Сургуте.">
+<meta name="theme-color" content="#10172E">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="../../kit/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<div class="curtain" aria-hidden="true"><img src="img/logo.png" alt="" width="280" height="47"><i></i></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><div class="cur__disk"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17"/><path d="M20 3a17 17 0 0 1 5 .8"/></svg></div><span class="cur__lbl"></span><div class="cur__dot"></div></div>
+
+<header class="hdr" data-header>
+  <div class="hdr__in wrap">
+    <a class="hdr__logo" href="#top" aria-label="Сургутэнергосбыт — в начало"><img src="img/logo.png" alt="Сургутэнергосбыт" width="280" height="47"></a>
+    <nav class="hdr__nav" data-menu aria-label="Разделы">
+      <a href="#services">Услуги</a>
+      <a href="#path">Путь клиента</a>
+      <a href="#prices">Цены</a>
+      <a href="#about">О&nbsp;компании</a>
+      <a href="#docs">Документы</a>
+      <a href="#contacts">Контакты</a>
+      <span class="hdr__mark" aria-hidden="true"></span>
+      <a class="hdr__m-only" href="tel:+73462425978">+7 (3462) 42-59-78</a>
+    </nav>
+    <a class="hdr__tel ul" href="tel:+73462425978" data-cur="Позвонить">+7&nbsp;(3462)&nbsp;42-59-78</a>
+    <a class="btn btn--sm hdr__lk" href="https://surgutenergosbyt.ru/personal/" data-cur="Войти"><span class="btn__t" data-t="Личный кабинет">Личный кабинет</span></a>
+    <button class="hdr__burger" data-burger aria-expanded="false" aria-label="Меню"></button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" data-theme="night">
+  <div class="hero__media" data-cur-shape="photo">
+    <img class="hero__poster" src="img/viz-lines.webp" srcset="img/viz-lines-s.webp 900w, img/viz-lines.webp 2000w" sizes="100vw" alt="" width="2000" height="1116" fetchpriority="high">
+    <video class="hero__video" muted playsinline loop preload="none" poster="img/viz-lines.webp" aria-hidden="true" data-src="img/hero-lines.mp4"></video>
+    <span class="viz-tag">Визуализация</span>
+  </div>
+  <div class="hero__grid wrap">
+    <div class="hero__text">
+      <span class="hero__plate"><img class="hero__logo" src="img/logo.png" alt="ООО «Сургутэнергосбыт»" width="280" height="47"></span>
+      <p class="hero__eyebrow">Сургутская энергосбытовая компания · с&nbsp;2009&nbsp;года</p>
+      <h1 class="hero__h">Электроэнергия и&nbsp;мощность для&nbsp;предприятий —&nbsp;с&nbsp;оптового рынка</h1>
+      <p class="hero__lead">Представляем интересы своих клиентов перед сетевыми компаниями, системным оператором и&nbsp;другими инфраструктурными организациями.</p>
+      <div class="hero__cta">
+        <a class="btn" href="#path" data-magnetic data-cur="Шаги →"><span class="btn__t" data-t="Заключить договор">Заключить договор</span><span class="btn__arr" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="https://surgutenergosbyt.ru/personal/" data-cur="Войти"><span class="btn__t" data-t="Личный кабинет">Личный кабинет</span></a>
+      </div>
+      <ul class="hero__trust">
+        <li><b class="num">01.11.2010</b><span>покупаем электроэнергию и&nbsp;мощность на&nbsp;оптовом рынке</span></li>
+        <li><b>НП «Совет рынка»</b><span>член партнёрства с&nbsp;2010&nbsp;года</span></li>
+        <li><b>4&nbsp;территории</b><span>ХМАО, ЯНАО, Тюменская область, Якутия</span></li>
+      </ul>
+    </div>
+    <div class="hero__panel">
+      <div class="quick">
+        <p class="quick__h">Клиенту</p>
+        <a class="quick__a" href="https://surgutenergosbyt.ru/personal/statement/" data-cur="Открыть"><span>Передать показания</span><small>личный кабинет</small><i aria-hidden="true">↗</i></a>
+        <a class="quick__a" href="https://surgutenergosbyt.ru/personal/documents/" data-cur="Открыть"><span>Документы к&nbsp;расчёту</span><small>раздел личного кабинета</small><i aria-hidden="true">↗</i></a>
+        <a class="quick__a" href="#prices" data-cur="Цены"><span>Цены на&nbsp;электроэнергию</span><small>архив 2011–2026</small><i aria-hidden="true">↓</i></a>
+        <a class="quick__a" href="#contacts" data-cur="Офис"><span>Офис и&nbsp;график</span><small>Сургут, ул.&nbsp;Г.&nbsp;Кукуевицкого,&nbsp;5</small><i aria-hidden="true">↓</i></a>
+      </div>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="ticker__row"><span>Ханты-Мансийский автономный округ — Югра</span><span>Ямало-Ненецкий автономный округ</span><span>Тюменская область</span><span>Республика Саха (Якутия)</span><span>Ханты-Мансийский автономный округ — Югра</span><span>Ямало-Ненецкий автономный округ</span><span>Тюменская область</span><span>Республика Саха (Якутия)</span></div></div>
+</section>
+
+<section class="warn" data-theme="night" aria-labelledby="warn-h">
+  <div class="wrap warn__in">
+    <h2 id="warn-h" class="warn__h">Осторожно: мошенники звонят от&nbsp;имени энергосбыта</h2>
+    <ul class="warn__list">
+      <li>Мы не&nbsp;заключаем договоры энергоснабжения с&nbsp;населением и&nbsp;не&nbsp;меняем, не&nbsp;поверяем счётчики жителям.</li>
+      <li>Сотрудники не&nbsp;звонят жителям и&nbsp;не&nbsp;пишут в&nbsp;WhatsApp, Viber, Telegram.</li>
+      <li>Никому не&nbsp;сообщайте код из&nbsp;SMS для доступа к&nbsp;«Госуслугам».</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec svc" id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="svc-h" data-split>Что получает клиент</h2>
+      <p data-reveal>Субъект оптового рынка на&nbsp;основании свидетельства НП «Совет рынка» от&nbsp;29.09.2010 №&nbsp;12/2010. Работаем на&nbsp;оптовом и&nbsp;розничном рынках электроэнергии и&nbsp;мощности.</p>
+    </div>
+    <div class="bento">
+      <article class="card card--big" data-reveal>
+        <figure class="card__img"><img src="img/viz-desk.webp" alt="Рабочее место аналитика с графиком почасового потребления" width="1400" height="1045" loading="lazy"><span class="viz-tag">Визуализация</span></figure>
+        <div class="card__body"><svg class="hours24" viewBox="0 0 240 60" aria-hidden="true"></svg><h3>Почасовое планирование потребления</h3><p>По&nbsp;правилам оптового рынка электроэнергии и&nbsp;мощности.</p></div>
+      </article>
+      <article class="card" data-reveal><span class="card__glyph" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 36h36M10 30l8-8 7 5 13-13"/><circle cx="38" cy="14" r="3"/></svg></span><h3>Конкурентная сбытовая надбавка</h3></article>
+      <article class="card" data-reveal><span class="card__glyph" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M16 16h16M16 23h16M16 30h10"/></svg></span><h3>Комплексное сопровождение договора</h3><p>и&nbsp;иные услуги, неразрывно связанные с&nbsp;процессом энергоснабжения.</p></article>
+      <article class="card card--wide" data-reveal>
+        <figure class="card__img card__img--sub"><img src="img/viz-substation.webp" alt="Подстанция в инее зимним вечером" width="1600" height="679" loading="lazy"><span class="viz-tag">Визуализация</span></figure>
+        <div class="card__body"><h3>Анализ режимов потребления</h3><p>электроэнергии и&nbsp;мощности для&nbsp;оптимизации расходов.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="path" id="path" data-theme="night" aria-labelledby="path-h">
+  <div class="path__pin">
+    <div class="path__bg" aria-hidden="true"><img src="img/viz-register.webp" alt="" width="1800" height="1005" loading="lazy"><span class="viz-tag">Визуализация</span></div>
+    <div class="wrap path__in">
+      <div class="path__head">
+        <h2 id="path-h">Путь клиента: от&nbsp;договора до&nbsp;расчёта</h2>
+        <p>Пять этапов работы с&nbsp;компанией. Шаг выбирается кликом, касанием или стрелками, а&nbsp;на&nbsp;большом экране счётный механизм проворачивается и&nbsp;при прокрутке.</p>
+      </div>
+
+      <div class="reg" aria-hidden="true">
+        <div class="reg__win">
+          <div class="reg__drum"><ul class="reg__strip"><li>ДОГОВОР</li><li>ПОКАЗАНИЯ</li><li>ЦЕНА</li><li>ОПЛАТА</li><li>СВЯЗЬ</li></ul></div>
+          <span class="reg__unit">этап</span>
+          <span class="reg__no num"><b>1</b>/5</span>
+        </div>
+        <svg class="reg__trace" viewBox="0 0 1000 80" preserveAspectRatio="none">
+          <path class="reg__base" d="M0 40 H1000"/>
+          <path class="reg__wave" id="pulse" d="M0 40 H80 l20 -26 l20 52 l20 -26 H280 l20 -26 l20 52 l20 -26 H480 l20 -26 l20 52 l20 -26 H680 l20 -26 l20 52 l20 -26 H880 l20 -26 l20 52 l20 -26 H1000"/>
+                  </svg>
+        <i class="reg__dot"></i>
+      </div>
+
+      <div class="steps" role="tablist" aria-label="Этапы работы с клиентом">
+        <span class="steps__thumb" aria-hidden="true"></span>
+        <button role="tab" id="st-0" aria-controls="sp-0" aria-selected="true" tabindex="0" data-cur="Этап"><i class="num">1</i>Договор</button>
+        <button role="tab" id="st-1" aria-controls="sp-1" aria-selected="false" tabindex="-1" data-cur="Этап"><i class="num">2</i>Показания</button>
+        <button role="tab" id="st-2" aria-controls="sp-2" aria-selected="false" tabindex="-1" data-cur="Этап"><i class="num">3</i>Цена</button>
+        <button role="tab" id="st-3" aria-controls="sp-3" aria-selected="false" tabindex="-1" data-cur="Этап"><i class="num">4</i>Оплата</button>
+        <button role="tab" id="st-4" aria-controls="sp-4" aria-selected="false" tabindex="-1" data-cur="Этап"><i class="num">5</i>Связь</button>
+      </div>
+
+      <div class="panes">
+        <div class="pane is-on" role="tabpanel" id="sp-0" aria-labelledby="st-0">
+          <div class="pane__lead"><h3>Заключить договор энергоснабжения</h3><p>Подготовьте документы по&nbsp;перечню и&nbsp;отправьте заявку&nbsp;— менеджер свяжется для&nbsp;сопровождения договора.</p><a class="btn btn--sm" href="#contacts" data-cur="Заявка"><span class="btn__t" data-t="Оставить заявку">Оставить заявку</span></a></div>
+          <ul class="pane__docs"><li>Перечень документов, необходимых для&nbsp;заключения договора энергоснабжения</li><li>Банковские реквизиты</li><li>Порядок определения цен (тарифов) для&nbsp;обслуживаемых категорий потребителей</li></ul>
+        </div>
+        <div class="pane" role="tabpanel" id="sp-1" aria-labelledby="st-1" hidden>
+          <div class="pane__lead"><h3>Передавать показания приборов учёта</h3><p>В&nbsp;личном кабинете есть раздел «Передача показаний». Формы&nbsp;— интегральная и&nbsp;интервальная.</p><a class="btn btn--sm" href="https://surgutenergosbyt.ru/personal/statement/" data-cur="Войти"><span class="btn__t" data-t="Передать показания">Передать показания</span></a></div>
+          <ul class="pane__docs"><li>Порядок снятия и&nbsp;передачи показаний приборов учёта</li><li>Интегральная форма снятия показаний</li><li>Интервальная форма снятия показаний</li><li>Порядок оснащения энергопринимающих устройств приборами учёта</li></ul>
+        </div>
+        <div class="pane" role="tabpanel" id="sp-2" aria-labelledby="st-2" hidden>
+          <div class="pane__lead"><h3>Понять, из&nbsp;чего складывается цена</h3><p>Регулируемые и&nbsp;нерегулируемые цены, прогноз и&nbsp;факт по&nbsp;месяцам&nbsp;— в&nbsp;архиве с&nbsp;2011&nbsp;года.</p><a class="btn btn--sm" href="#prices" data-cur="Цены"><span class="btn__t" data-t="Открыть архив цен">Открыть архив цен</span></a></div>
+          <ul class="pane__docs"><li>Сведения о&nbsp;действующих тарифах на&nbsp;электрическую энергию</li><li>Порядок расчёта стоимости</li><li>Расчётные способы определения объёма потреблённой электроэнергии</li></ul>
+        </div>
+        <div class="pane" role="tabpanel" id="sp-3" aria-labelledby="st-3" hidden>
+          <div class="pane__lead"><h3>Оплатить по&nbsp;договору</h3><p>Документы к&nbsp;расчёту&nbsp;— в&nbsp;личном кабинете, порядок оплаты и&nbsp;последствия просрочки&nbsp;— в&nbsp;документах для&nbsp;потребителя.</p><a class="btn btn--sm" href="https://surgutenergosbyt.ru/personal/documents/" data-cur="Войти"><span class="btn__t" data-t="Документы к расчёту">Документы к&nbsp;расчёту</span></a></div>
+          <ul class="pane__docs"><li>Порядок оплаты электрической энергии (мощности) по&nbsp;договору энергоснабжения</li><li>Последствия нарушения обязательств по&nbsp;оплате электрической энергии</li><li>Последствия бездоговорного и&nbsp;безучётного потребления</li></ul>
+        </div>
+        <div class="pane" role="tabpanel" id="sp-4" aria-labelledby="st-4" hidden>
+          <div class="pane__lead"><h3>Написать, если есть вопрос</h3><p>Обращения, претензии и&nbsp;жалобы&nbsp;— по&nbsp;установленному порядку или через «Обратную связь» в&nbsp;кабинете. Уведомления об&nbsp;ограничении приходят только с&nbsp;адреса <a class="ul" href="mailto:ogranichenie@surgutenergosbyt.ru">ogranichenie@surgutenergosbyt.ru</a>.</p><a class="btn btn--sm" href="https://surgutenergosbyt.ru/personal/feedback/" data-cur="Войти"><span class="btn__t" data-t="Обратная связь">Обратная связь</span></a></div>
+          <ul class="pane__docs"><li>Порядок подачи обращений, претензий и&nbsp;жалоб</li><li>Ограничение режима потребления&nbsp;— по&nbsp;Правилам, утв. Постановлением Правительства РФ от&nbsp;04.05.2012 №&nbsp;442</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec prices" id="prices" aria-labelledby="pr-h">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="pr-h" data-split>Цены на&nbsp;электроэнергию по&nbsp;годам</h2>
+      <p data-reveal>Цены по&nbsp;договорам энергоснабжения на&nbsp;территории Тюменской области, ХМАО, ЯНАО и&nbsp;Республики Саха (Якутия). Сейчас на&nbsp;сайте это 16&nbsp;лет файлов списком&nbsp;— в&nbsp;новом сайте год выбирается одним касанием.</p>
+    </div>
+    <div class="years" role="radiogroup" aria-label="Год" data-reveal>
+      <span class="years__pill" aria-hidden="true"></span>
+    </div>
+    <div class="ycard" aria-live="polite">
+      <div class="ycard__head"><b class="ycard__y num">2026</b><span class="ycard__note"></span></div>
+      <ul class="ycard__types"></ul>
+      <div class="months" hidden><p class="months__h">Нерегулируемая цена. Прогноз по&nbsp;месяцам</p><ol class="months__grid"></ol></div>
+      <a class="ycard__src ul" href="https://surgutenergosbyt.ru/taxes/">Файлы цен&nbsp;— на&nbsp;действующем сайте ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec about" id="about" data-theme="night" aria-labelledby="ab-h">
+  <div class="wrap about__grid">
+    <div class="about__text">
+      <h2 id="ab-h" data-split>Торговля электроэнергией и&nbsp;мощностью с&nbsp;2009&nbsp;года</h2>
+      <p data-reveal>Вся деятельность основывается на&nbsp;соблюдении законодательства РФ и&nbsp;нормативно-правовых актов. Член НП «Совет рынка» по&nbsp;решению Совета директоров от&nbsp;22.06.2010.</p>
+      <dl class="facts">
+        <div data-reveal><dt>Год основания</dt><dd class="num">2009</dd></div>
+        <div data-reveal><dt>Оптовый рынок</dt><dd class="num">с&nbsp;01.11.2010</dd></div>
+        <div data-reveal><dt>Отчётность на&nbsp;сайте</dt><dd class="num">2010–2025</dd></div>
+      </dl>
+      <div class="gov" data-reveal>
+        <p><span>Высший орган управления</span>Общее собрание участников</p>
+        <p><span>Генеральный директор</span>Плотников Геннадий Игоревич</p>
+      </div>
+    </div>
+    <figure class="cert" data-tilt data-cur-shape="photo">
+      <img src="img/cert.webp" alt="Свидетельство НП «Совет рынка» о включении в реестр субъектов оптового рынка" width="640" height="912" loading="lazy">
+      <figcaption>Свидетельство НП «Совет рынка» от&nbsp;29.09.2010 №&nbsp;12/2010</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec docs" id="docs" aria-labelledby="dc-h">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="dc-h" data-split>Документы и&nbsp;раскрытие информации</h2>
+      <p data-reveal>Наведите на&nbsp;строку&nbsp;— рядом появится, что внутри раздела.</p>
+    </div>
+    <div class="dlist">
+      <ul class="dlist__rows">
+        <li><a href="https://surgutenergosbyt.ru/documents/" data-cur="Открыть" data-k="Устав · изменения 2012, 2017, 2018 · Положение об обработке персональных данных"><span>Учредительные документы</span><small>Устав и&nbsp;изменения</small></a></li>
+        <li><a href="https://surgutenergosbyt.ru/documents/disclosure-info/" data-cur="Открыть" data-k="Бухгалтерская отчётность за 2010–2025 годы · объёмы покупки электроэнергии по месяцам с 2019 года"><span>Раскрытие информации</span><small>отчётность 2010–2025</small></a></li>
+        <li><a href="https://surgutenergosbyt.ru/customer/" data-cur="Открыть" data-k="Договор, показания, цены, оплата, обращения — документы для потребителя, можно одним архивом"><span>Потребителю</span><small>договор, учёт, оплата</small></a></li>
+        <li><a href="https://surgutenergosbyt.ru/documents/reg-legal-fw/" data-cur="Открыть" data-k="Федеральные законы № 35-ФЗ и № 36-ФЗ от 26.03.2003 · постановления Правительства РФ"><span>Нормативно-правовая база</span><small>законы и&nbsp;постановления</small></a></li>
+        <li><a href="https://surgutenergosbyt.ru/documents/refusing-info/" data-cur="Открыть" data-k="Порядок по Постановлению № 442 · уведомления только с ogranichenie@surgutenergosbyt.ru"><span>Уведомления об&nbsp;ограничении</span><small>режим потребления</small></a></li>
+        <li><a href="https://surgutenergosbyt.ru/details/" data-cur="Открыть" data-k="ОГРН 1098602003510 · ИНН 8602153048 · расчётный счёт в АО БАНК «СНГБ»"><span>Реквизиты</span><small>ОГРН, ИНН, банк</small></a></li>
+      </ul>
+      <div class="dlist__peek" aria-hidden="true"><span class="dlist__k"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contacts" id="contacts" data-theme="night" aria-labelledby="ct-h">
+  <div class="wrap contacts__grid">
+    <div class="contacts__info">
+      <h2 id="ct-h" data-split>Офис в&nbsp;Сургуте</h2>
+      <address>
+        <p class="contacts__addr">628416, ХМАО&nbsp;— Югра, г.&nbsp;Сургут, ул.&nbsp;Григория Кукуевицкого,&nbsp;5</p>
+        <p><a class="contacts__big ul" href="tel:+73462425978" data-cur="Позвонить">+7&nbsp;(3462)&nbsp;42-59-78</a></p>
+        <p class="contacts__row"><span>Факс</span>+7&nbsp;(3462)&nbsp;42-59-88</p>
+        <p class="contacts__row"><span>Почта</span><a class="ul" href="mailto:info@surgutenergosbyt.ru">info@surgutenergosbyt.ru</a></p>
+      </address>
+      <div class="hours" data-hours>
+        <p class="hours__now"><i></i><span>Пн–Пт 08:30–17:48</span></p>
+        <p class="contacts__row"><span>Обед</span>12:42–14:00</p>
+      </div>
+      <p class="contacts__req">ОГРН 1098602003510 · ИНН 8602153048 · КПП 785150001</p>
+    </div>
+    <form class="form" data-demo-form>
+      <h3>Заявка на&nbsp;договор или вопрос</h3>
+      <label class="field"><span>Тема</span><select name="Тема"><option>Заключение договора энергоснабжения</option><option>Вопрос по&nbsp;расчёту</option><option>Обращение или претензия</option><option>Другое</option></select></label>
+      <label class="field"><span>Организация</span><input name="Организация" required autocomplete="organization"></label>
+      <label class="field"><span>Имя</span><input name="Имя" required autocomplete="name"></label>
+      <label class="field"><span>Телефон или почта</span><input name="Контакт" required></label>
+      <label class="field full"><span>Сообщение</span><textarea name="Сообщение" rows="3"></textarea></label>
+      <label class="agree full"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn full" data-magnetic data-cur="Отправить"><span class="btn__t" data-t="Отправить заявку">Отправить заявку</span><span class="btn__arr" aria-hidden="true">→</span></button>
+      <div class="done full" role="status"><svg class="ok" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M14 25l7 7 14-15"/></svg><h3>Так выглядит заявка</h3><dl></dl><p>Это макет: письмо никуда не&nbsp;ушло.</p></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr" data-theme="night">
+  <div class="wrap ftr__in">
+    <p class="ftr__name">ООО «Сургутская энергосбытовая компания»</p>
+    <nav class="ftr__nav" aria-label="Подвал"><a class="ul" href="#services">Услуги</a><a class="ul" href="#path">Путь клиента</a><a class="ul" href="#prices">Цены</a><a class="ul" href="#docs">Документы</a><a class="ul" href="https://surgutenergosbyt.ru/vacancies/">Вакансии</a></nav>
+    <p class="ftr__small">Тексты и&nbsp;фото&nbsp;— с&nbsp;сайта surgutenergosbyt.ru. Концепция редизайна.</p>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn btn--ghost" href="tel:+73462425978">Позвонить</a><a class="btn" href="https://surgutenergosbyt.ru/personal/">Кабинет</a></div>
+</body>
+</html>
