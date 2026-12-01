@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('kh-seen')&&document.documentElement.classList.add('seen')}catch(e){}setTimeout(function(){document.documentElement.classList.add('no-anim')},7000)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Хабаровские авиалинии — рейсы по Хабаровскому краю</title>
+<meta name="description" content="Концепция редизайна сайта АО «Хабаровские авиалинии»: найти рейс в один вопрос «Откуда — Куда — Когда», карта маршрутов, тарифы, льготы, флот и кассы.">
+<link rel="icon" href="img/fav.png">
+<link rel="preload" href="fonts/ysabeau-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/sky.webp" as="image" media="(min-width:901px)"><link rel="preload" href="img/sky-wide.webp" as="image" media="(max-width:900px)">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div class="ct-in"><img src="img/logo.png" alt="" width="560" height="160"><i class="ct-perf"></i><span>Посадка открыта</span></div></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><svg class="cur-plane" viewBox="0 0 24 24"><path d="M3 4 21 12 3 20 7.5 12z"/></svg><b class="cur-tag"></b></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="«Хабаровские авиалинии», в начало"><img src="img/logo.png" alt="ХабАвиа" width="560" height="160"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#flights">Рейсы</a><a href="#map">Карта</a><a href="#tariffs">Тарифы</a><a href="#fleet">Флот</a><a href="#services">Услуги</a><a href="#history">История</a><a href="#contacts">Кассы</a>
+    <a class="nav-tel num" href="tel:+74212251773">+7 (4212) 25‑17‑73</a>
+  </nav>
+  <button class="lv" type="button" aria-pressed="false" data-cur="Шрифт">Версия для слабовидящих</button>
+  <a class="btn btn--sm hdr-buy" href="http://khabavia.ru/купить-билет/" data-cur="Купить"><span class="roll" data-t="Купить билет">Купить билет</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO: вопрос в первом экране — посадочный талон и есть форма -->
+<section class="hero" id="top">
+  <div class="sky-bg" aria-hidden="true"></div>
+  <svg class="contrail" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true"><path id="trail" d="M-40 560 C 260 520 420 300 760 250 S 1220 150 1500 60"/></svg>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="kicker" data-h><span class="kdot"></span>Хабаровск · Николаевск‑на‑Амуре · север края</p>
+      <h1 class="h1"><span class="ln">Откуда, куда</span> <span class="ln">и&nbsp;когда летим?</span></h1>
+      <p class="lead" data-h>«Хабаровские авиалинии» — единственный внутрирегиональный перевозчик Хабаровского края: регулярные рейсы по&nbsp;8&nbsp;межрайонным направлениям, чартеры, грузы и&nbsp;авиаработы.</p>
+    </div>
+    <figure class="porthole" data-h data-cur="Небо">
+      <div class="ph-in"><picture><source media="(max-width:900px)" srcset="img/sky-wide.webp"><img src="img/sky.webp" width="720" height="857" alt="Самолёт «Хабаровских авиалиний» в утреннем небе" fetchpriority="high"></picture></div>
+      <figcaption>Фото с&nbsp;сайта авиакомпании</figcaption>
+    </figure>
+
+    <form class="pass" id="ask" data-h aria-label="Найти рейс" novalidate>
+      <div class="pass-main">
+        <div class="pass-top"><span>Посадочный талон</span><span class="mono">ХабАвиа · эконом</span></div>
+        <div class="pass-route">
+          <label class="pf"><span class="pf-k">Откуда</span>
+            <select id="qFrom" name="from" aria-label="Откуда"></select>
+            <b class="pf-v" aria-hidden="true"></b>
+          </label>
+          <button class="swap" type="button" aria-label="Поменять местами" data-cur="Обратно"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h17M14 6l6 6-6 6"/></svg></button>
+          <label class="pf"><span class="pf-k">Куда</span>
+            <select id="qTo" name="to" aria-label="Куда"></select>
+            <b class="pf-v" aria-hidden="true"></b>
+          </label>
+        </div>
+        <div class="pass-meta">
+          <label class="pm"><span class="pf-k">Когда</span><input id="qDate" type="date" name="date" min="2026-10-26" max="2026-12-31"></label>
+          <div class="pm"><span class="pf-k">Тариф, взрослый</span><b class="mono" id="qFare">—</b></div>
+          <div class="pm"><span class="pf-k">Рейсов в&nbsp;этот день</span><b class="mono" id="qCount">—</b></div>
+        </div>
+      </div>
+      <div class="pass-stub">
+        <i class="perf" aria-hidden="true"></i>
+        <div class="bars" aria-hidden="true"></div>
+        <button class="btn btn--go" type="submit" data-magnetic data-cur="Найти"><span class="roll" data-t="Найти рейс">Найти рейс</span><i class="arr" aria-hidden="true">→</i></button>
+        <a class="stub-link link" href="https://checkin.khabavia.ru/websky-check-in/">Онлайн‑регистрация</a>
+      </div>
+    </form>
+
+    <ul class="trust" data-h>
+      <li><b class="mono">1934</b><span>8&nbsp;августа — дата рождения Николаевского авиаотряда</span></li>
+      <li><b class="mono">&gt; 85 %</b><span>доля на&nbsp;рынке перевозок местных воздушных линий края</span></li>
+      <li><b class="mono">2 + 4</b><span>два аэропорта и&nbsp;четыре посадочные площадки в&nbsp;составе предприятия</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- РЕЗУЛЬТАТ: рейсы на выбранный день -->
+<section class="sec flights" id="flights" aria-live="polite">
+  <div class="wrap">
+    <div class="fl-head">
+      <h2 class="h2" id="flTitle">Рейсы</h2>
+      <p class="fl-note">Осенне‑зимнее расписание с&nbsp;25&nbsp;октября 2026&nbsp;года. Время местное; на&nbsp;сайте опубликовано по&nbsp;31&nbsp;декабря. Возможны изменения — авиакомпания сообщает о&nbsp;них оперативно.</p>
+    </div>
+    <div class="days" role="group" aria-label="Выбрать день"><button class="d-nav" type="button" data-d="-1" aria-label="Раньше">←</button><div class="d-strip" id="dStrip"></div><button class="d-nav" type="button" data-d="1" aria-label="Позже">→</button></div>
+    <div class="fl-list" id="flList"></div>
+    <p class="fl-src">Источник расписания — новости авиакомпании от&nbsp;17&nbsp;августа и&nbsp;26&nbsp;октября 2026&nbsp;года; тарифы — страница «Тарифы на&nbsp;авиационные перевозки» (с&nbsp;1.10.2026, без НДС).</p>
+  </div>
+</section>
+
+<!-- СИГНАТУРА: карта маршрутов дугами -->
+<section class="map" id="map">
+  <div class="wrap map-grid">
+    <div class="map-copy">
+      <h2 class="h2" data-split>Карта полётов</h2>
+      <ol class="map-steps">
+        <li class="ms is-on"><b class="mono">8</b> межрайонных направлений из&nbsp;аэропорта Хабаровск (Новый)</li>
+        <li class="ms"><b class="mono">6</b> направлений из&nbsp;Николаевска‑на‑Амуре — второй узел сети</li>
+        <li class="ms">Для Охотского, Аяно‑Майского и&nbsp;Тугуро‑Чумиканского районов воздушное сообщение — основное</li>
+      </ol>
+      <div class="cities" role="group" aria-label="Выбрать пункт на карте" id="cities"></div>
+      <div class="city-card" id="cityCard" aria-live="polite"></div>
+    </div>
+    <div class="map-stage">
+      <svg class="chart" id="chart" viewBox="0 0 870 1250" role="img" aria-label="Схема маршрутов «Хабаровских авиалиний»: дуги от Хабаровска и Николаевска‑на‑Амуре к пунктам севера края">
+        <g class="grat" id="grat"></g>
+        <text class="sea" x="745" y="430">Охотское</text><text class="sea" x="745" y="458">море</text>
+        <g id="arcs"></g>
+        <g id="pts"></g>
+        <g class="mplane" id="mplane"><path d="M-11 0 11 -8 6 0 11 8z"/></g>
+      </svg>
+      <p class="map-cap">Схема, не навигационная карта. Расположение пунктов — по&nbsp;географическим координатам.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ТАРИФЫ -->
+<section class="sec tariffs" id="tariffs">
+  <div class="wrap">
+    <div class="t-head">
+      <h2 class="h2" data-split>Тарифы экономического класса</h2>
+      <p data-reveal>Предельные максимальные тарифы с&nbsp;1&nbsp;октября 2026&nbsp;года, рублей, без НДС. Платный багаж считается как 1&nbsp;% полной стоимости билета.</p>
+    </div>
+    <div class="t-filter" role="group" aria-label="Фильтр по пункту" id="tFilter" data-reveal></div>
+    <div class="t-table" data-reveal>
+      <table>
+        <thead><tr><th scope="col">Маршрут</th><th scope="col">Взрослый</th><th scope="col">Ребёнок 2–12&nbsp;лет</th><th scope="col">1&nbsp;кг багажа</th></tr></thead>
+        <tbody id="tBody"></tbody>
+      </table>
+    </div>
+    <div class="perks">
+      <article class="perk" data-reveal>
+        <p class="perk-k mono">Льготный · жителям шести районов</p>
+        <p class="perk-v"><b class="num">5 000 ₽</b> <span>взрослый</span> <b class="num">3 500 ₽</b> <span>ребёнок 2–12&nbsp;лет</span></p>
+        <p>Для жителей Охотского, Аяно‑Майского, Тугуро‑Чумиканского, Ульчского, Николаевского районов и&nbsp;района имени Полины Осипенко — четыре перелёта в&nbsp;год в&nbsp;одну сторону до&nbsp;Хабаровска или Николаевска‑на‑Амуре и&nbsp;обратно.</p>
+      </article>
+      <article class="perk" data-reveal>
+        <p class="perk-k mono">Специальный · 50 % от тарифа</p>
+        <p class="perk-v"><b class="num">−50 %</b> <span>с&nbsp;1&nbsp;января по&nbsp;31&nbsp;декабря 2026</span></p>
+        <p>Молодёжь 12–23&nbsp;лет, женщины от&nbsp;55 и&nbsp;мужчины от&nbsp;60&nbsp;лет, инвалиды I&nbsp;группы и&nbsp;сопровождающие, дети‑инвалиды до&nbsp;18&nbsp;лет, инвалиды с&nbsp;детства II–III группы.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ПАССАЖИРАМ -->
+<section class="sec pax" id="pax">
+  <div class="wrap pax-grid">
+    <h2 class="h2" data-split>Перед вылетом</h2>
+    <div class="pax-cards">
+      <article class="pc" data-reveal><p class="pc-k mono">Онлайн‑регистрация</p><p>Нужны только фамилия и&nbsp;номер билета; место в&nbsp;самолёте — любое; не&nbsp;нужно приезжать в&nbsp;аэропорт за&nbsp;3&nbsp;часа. У&nbsp;услуги есть ограничения.</p><a class="link" href="https://checkin.khabavia.ru/websky-check-in/">Пройти регистрацию</a></article>
+      <article class="pc" data-reveal><p class="pc-k mono">Бесплатный багаж</p><p class="pc-big"><b class="num">20 кг</b> на&nbsp;Ан‑24</p><p class="pc-big"><b class="num">10 кг</b> на&nbsp;Ан‑28, L‑410 и&nbsp;Ми‑8</p></article>
+      <article class="pc" data-reveal><p class="pc-k mono">Обмен и&nbsp;возврат</p><p>Билет годен 12&nbsp;месяцев с&nbsp;даты продажи. Добровольный обмен или возврат — не&nbsp;позднее чем за&nbsp;40&nbsp;минут до&nbsp;вылета, сбор 15&nbsp;% стоимости; с&nbsp;детей до&nbsp;2&nbsp;лет без места сбор не&nbsp;берётся.</p></article>
+      <article class="pc" data-reveal><p class="pc-k mono">Справки</p><p>Бланк заполнить, подписать и&nbsp;отправить на&nbsp;<a class="link" href="mailto:info@khabavia.ru">info@khabavia.ru</a> или принести в&nbsp;кассу — ответ за&nbsp;10–20 рабочих дней. Справка — 1&nbsp;220&nbsp;₽, о&nbsp;задержке или отмене рейса — бесплатно.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ФЛОТ -->
+<section class="sec fleet" id="fleet" data-theme="night">
+  <div class="wrap">
+    <div class="fleet-head">
+      <h2 class="h2" data-split>Флот</h2>
+      <div class="fleet-nav"><button type="button" class="fn" data-f="-1" aria-label="Предыдущий борт">←</button><button type="button" class="fn" data-f="1" aria-label="Следующий борт">→</button></div>
+    </div>
+    <div class="fleet-track" id="fleetTrack" tabindex="0" aria-label="Типы воздушных судов, листается свайпом или стрелками">
+      <article class="ac" data-cur="Борт">
+        <figure class="ac-ph"><img src="img/an24.webp" srcset="img/an24-s.webp 640w, img/an24.webp 1024w" sizes="(max-width:900px) 86vw, 560px" width="1024" height="683" alt="Ан‑24 «Хабаровских авиалиний» на разбеге" loading="lazy"></figure>
+        <h3>Ан‑24РВ и&nbsp;Ан‑24Б</h3>
+        <dl><dt>Кресел</dt><dd class="num">до 48</dd><dt>Экипаж</dt><dd class="num">4 чел.</dd><dt>Загрузка</dt><dd class="num">5 000 кг</dd><dt>Крейсерская</dt><dd class="num">400 км/ч</dd><dt>Базирование</dt><dd>Хабаровск</dd></dl>
+      </article>
+      <article class="ac" data-cur="Борт">
+        <figure class="ac-ph"><img src="img/an26.webp" srcset="img/an26-s.webp 640w, img/an26.webp 1024w" sizes="(max-width:900px) 86vw, 560px" width="1024" height="683" alt="Ан‑26 «Хабаровских авиалиний» на взлёте" loading="lazy"></figure>
+        <h3>Ан‑26‑100 и&nbsp;Ан‑26Б</h3>
+        <dl><dt>Кресел</dt><dd class="num">до 48 / до 19</dd><dt>Экипаж</dt><dd class="num">6 / 5 чел.</dd><dt>Загрузка</dt><dd class="num">5 000 / 5 500 кг</dd><dt>Крейсерская</dt><dd class="num">400 км/ч</dd><dt>Базирование</dt><dd>Хабаровск, Николаевск‑на‑Амуре</dd></dl>
+      </article>
+      <article class="ac" data-cur="Борт">
+        <figure class="ac-ph"><img src="img/l410.webp" width="768" height="512" alt="Самолёт L‑410 «Хабаровских авиалиний» на рулении" loading="lazy"></figure>
+        <h3>L‑410 UVP‑E20</h3>
+        <dl><dt>Кресел</dt><dd class="num">до 19</dd><dt>Экипаж</dt><dd class="num">2 чел.</dd><dt>Загрузка</dt><dd class="num">1 500 кг</dd><dt>Крейсерская</dt><dd class="num">380 км/ч</dd><dt>Базирование</dt><dd>Хабаровск, Николаевск‑на‑Амуре</dd></dl>
+      </article>
+      <article class="ac" data-cur="Борт">
+        <figure class="ac-ph"><img src="img/mi8.webp" width="768" height="512" alt="Вертолёт Ми‑8 «Хабаровских авиалиний» на площадке" loading="lazy"></figure>
+        <h3>Ми‑8МТВ‑1</h3>
+        <dl><dt>Пассажиров</dt><dd class="num">до 22</dd><dt>Экипаж</dt><dd class="num">2–3 чел.</dd><dt>Загрузка</dt><dd class="num">4 000 кг</dd><dt>Крейсерская</dt><dd class="num">230 км/ч</dd><dt>Базирование</dt><dd>Николаевск‑на‑Амуре</dd></dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="sec services" id="services">
+  <div class="wrap">
+    <h2 class="h2" data-split>Не только пассажиры</h2>
+    <div class="sv-grid">
+      <article class="sv sv--wide" data-reveal>
+        <figure class="sv-ph" data-img><img src="img/cargo.webp" width="768" height="512" alt="Загрузка Ан‑26 через грузовую рампу" loading="lazy"></figure>
+        <div class="sv-tx"><h3>Грузовые перевозки</h3><p>За&nbsp;10&nbsp;месяцев 2026&nbsp;года перевезено <b class="num" data-count>343</b>&nbsp;тонны груза с&nbsp;платным багажом — на&nbsp;11&nbsp;% больше, чем годом раньше. Около 100&nbsp;тонн продуктов и&nbsp;лекарств доставлено в&nbsp;Охотск по&nbsp;субсидированным тарифам, в&nbsp;том числе на&nbsp;грузовом Ан‑26.</p></div>
+      </article>
+      <article class="sv" data-reveal>
+        <figure class="sv-ph" data-img><img src="img/dusk.webp" srcset="img/dusk-s.webp 640w, img/dusk.webp 1400w" sizes="(max-width:900px) 100vw, 440px" width="1400" height="933" alt="Самолёт «ХабАвиа» в закатном небе" loading="lazy"></figure>
+        <div class="sv-tx"><h3>Чартерные рейсы</h3><p>По&nbsp;Хабаровскому краю и&nbsp;за&nbsp;его пределами, в&nbsp;разных регионах Дальнего Востока.</p></div>
+      </article>
+      <article class="sv" data-reveal>
+        <figure class="sv-ph" data-img><img src="img/winter.webp" width="768" height="503" alt="Самолёты L‑410 на заснеженном перроне" loading="lazy"></figure>
+        <div class="sv-tx"><h3>Авиационные работы</h3><p>Спасение людей, ликвидация чрезвычайных ситуаций, поисковые и&nbsp;аварийно‑спасательные работы на&nbsp;суше и&nbsp;на&nbsp;море — для здравоохранения, МЧС, аэронавигации.</p></div>
+      </article>
+      <article class="sv" data-reveal>
+        <figure class="sv-ph" data-img><img src="img/apron.webp" srcset="img/apron-s.webp 640w, img/apron.webp 1100w" sizes="(max-width:900px) 100vw, 440px" width="1100" height="1101" alt="Перрон аэропорта с самолётами авиакомпании" loading="lazy"></figure>
+        <div class="sv-tx"><h3>Аэропорты</h3><p>Авиакомпания сама ведёт аэропортовую деятельность: аэропорты Николаевск‑на‑Амуре и&nbsp;Советская Гавань, наземное обслуживание и&nbsp;завоз топлива на&nbsp;север.</p></div>
+      </article>
+      <article class="sv sv--fuel" data-reveal>
+        <div class="sv-tx"><h3>Топливо до&nbsp;следующей навигации</h3><p>Авиакеросин везут танкером до&nbsp;побережья Охотского моря, затем автоцистернами в&nbsp;аэропорты. Осенью 2026&nbsp;года доставлено:</p>
+          <ul class="fuel"><li><span>Аян</span><i style="--v:1"></i><b class="num">110 т</b></li><li><span>Нелькан</span><i style="--v:.818"></i><b class="num">90 т</b></li><li><span>Чумикан</span><i style="--v:.364"></i><b class="num">40 т</b></li><li><span>Богородское</span><i style="--v:.291"></i><b class="num">32 т</b></li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ИСТОРИЯ: бортовой журнал -->
+<section class="sec history" id="history">
+  <div class="wrap hist-grid">
+    <div class="hist-copy">
+      <h2 class="h2" data-split>Бортовой журнал с&nbsp;1934&nbsp;года</h2>
+      <p data-reveal>Край вытянут с&nbsp;юга на&nbsp;север на&nbsp;1&nbsp;800&nbsp;км, развитой сети дорог нет — поэтому самолёт здесь главный транспорт. Предприятие обслуживает семь северных районов: Николаевский, Ульчский, им.&nbsp;П.&nbsp;Осипенко, Тугуро‑Чумиканский, Аяно‑Майский, Охотский и&nbsp;Верхнебуреинский.</p>
+    </div>
+    <ol class="log" id="log">
+      <li data-reveal><b class="mono">1934</b><p>8&nbsp;августа — дата рождения Николаевского авиаотряда: три самолёта Ш‑2.</p></li>
+      <li data-reveal><b class="mono">1951</b><p>144‑й объединённый авиаотряд, первый Ан‑2.</p></li>
+      <li data-reveal><b class="mono">1956</b><p>Як‑12Т и&nbsp;первый вертолёт Ми‑1.</p></li>
+      <li data-reveal><b class="mono">1971</b><p>Над Николаевском‑на‑Амуре появился Ми‑8.</p></li>
+      <li data-reveal><b class="mono">1984</b><p>Турбовинтовые Л‑410УВП.</p></li>
+      <li data-reveal><b class="mono">2004</b><p>Создано КГУП «Хабаровские авиалинии» на&nbsp;базе Николаевского объединённого авиаотряда.</p></li>
+      <li data-reveal><b class="mono">2005 · 2009</b><p>Ан‑26‑100, затем пассажирские Ан‑24.</p></li>
+      <li data-reveal><b class="mono">2013–2015</b><p>Четыре новых L‑410 УВП Е‑20 на&nbsp;19&nbsp;мест.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ДОКУМЕНТЫ + НОВОСТИ -->
+<section class="sec docs" id="docs">
+  <div class="wrap docs-grid">
+    <div>
+      <h2 class="h2" data-split>Допуски</h2>
+      <ul class="certs">
+        <li data-reveal><b class="mono">№ 601</b><span>Сертификат эксплуатанта на&nbsp;коммерческие воздушные перевозки, 11.10.2022</span></li>
+        <li data-reveal><b class="mono">№ АР‑127</b><span>Сертификат эксплуатанта на&nbsp;авиационные работы, 14.10.2022</span></li>
+        <li data-reveal><b class="mono">№ 11/14</b><span>Сертификат соответствия аэродрома Николаевск‑на‑Амуре, 06.10.2022</span></li>
+        <li data-reveal><b class="mono">ФАВТ ОА.11‑017</b><span>Сертификат оператора аэродрома Николаевск‑на‑Амуре, 10.01.2023</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="h2" data-split>Новости</h2>
+      <ul class="news">
+        <li data-reveal><time class="mono" datetime="2026-11-10">10.11.2026</time><a class="link" href="http://khabavia.ru/2026/11/10/">За&nbsp;10&nbsp;месяцев «ХабАвиа» увеличила перевозку грузов на&nbsp;11&nbsp;%</a></li>
+        <li data-reveal><time class="mono" datetime="2026-10-26">26.10.2026</time><a class="link" href="http://khabavia.ru/2026/10/26/%d1%85%d0%b0%d0%b1%d0%b0%d1%80%d0%be%d0%b2%d1%81%d0%ba%d0%b8%d0%b5-%d0%b0%d0%b2%d0%b8%d0%b0%d0%bb%d0%b8%d0%bd%d0%b8%d0%b8-%d0%bf%d0%b5%d1%80%d0%b5%d1%85%d0%be%d0%b4%d1%8f%d1%82-%d0%bd-2/">Переход на&nbsp;осенне‑зимнее расписание 2026/2027</a></li>
+        <li data-reveal><time class="mono" datetime="2026-10-05">05.10.2026</time><a class="link" href="http://khabavia.ru/2026/10/05/%d1%85%d0%b0%d0%b1%d0%b0%d1%80%d0%be%d0%b2%d1%81%d0%ba%d0%b8%d0%b5-%d0%b0%d0%b2%d0%b8%d0%b0%d0%bb%d0%b8%d0%bd%d0%b8%d0%b8-%d0%be%d1%80%d0%b3%d0%b0%d0%bd%d0%b8%d0%b7%d0%be%d0%b2%d0%b0%d0%bb%d0%b8/">Авиатопливо завезено в&nbsp;северные аэропорты края</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- КАССЫ И КОНТАКТЫ -->
+<section class="sec contacts" id="contacts" data-theme="night">
+  <div class="wrap">
+    <h2 class="h2" data-split>Кассы и&nbsp;контакты</h2>
+    <div class="tabs" role="tablist" aria-label="Город">
+      <button role="tab" aria-selected="true" aria-controls="k-hab" id="t-hab">Хабаровск</button>
+      <button role="tab" aria-selected="false" aria-controls="k-nik" id="t-nik" tabindex="-1">Николаевск‑на‑Амуре</button>
+      <button role="tab" aria-selected="false" aria-controls="k-sov" id="t-sov" tabindex="-1">Советская Гавань</button>
+      <button role="tab" aria-selected="false" aria-controls="k-ohk" id="t-ohk" tabindex="-1">Охотск</button>
+    </div>
+    <div class="k-panels">
+      <div class="kp" role="tabpanel" id="k-hab" aria-labelledby="t-hab">
+        <div class="kc"><h3>Кассы в&nbsp;аэропорту</h3><p>Международный аэропорт Хабаровск, 3&nbsp;этаж<br>Ежедневно 7.20–18.20, перерыв 12.30–13.30</p><a class="tel num" href="tel:+79243008565">+7 (924) 300‑85‑65</a><a class="link" href="mailto:a.kassa2@khabavia.ru">a.kassa2@khabavia.ru</a></div>
+        <div class="kc"><h3>Касса в&nbsp;центре</h3><p>ул. Муравьёва‑Амурского, 32<br>9.00–18.00, перерыв 12.30–13.30</p><a class="tel num" href="tel:+79243008562">+7 (924) 300‑85‑62</a><a class="link" href="mailto:kassa3@khabavia.ru">kassa3@khabavia.ru</a></div>
+        <div class="kc"><h3>Центральный офис</h3><p>680031, Матвеевское шоссе, 47<br>Пн–чт 9.00–18.00, пт 9.00–16.45 · вопросы, не&nbsp;связанные с&nbsp;продажей билетов</p><a class="tel num" href="tel:+74212251773">+7 (4212) 25‑17‑73</a><a class="link" href="mailto:info@khabavia.ru">info@khabavia.ru</a></div>
+      </div>
+      <div class="kp" role="tabpanel" id="k-nik" aria-labelledby="t-nik" hidden>
+        <div class="kc"><h3>Агентство</h3><p>ул. Горького, 94<br>Ежедневно 8.00–18.00, перерыв 12.00–13.00</p><a class="tel num" href="tel:+74213522492">+7 (42135) 2‑24‑92</a><a class="tel num" href="tel:+79243038650">+7 (924) 303‑86‑50</a></div>
+        <div class="kc"><h3>Аэровокзал, касса и&nbsp;справочная</h3><p>Касса 8.00–18.00, справочная 7.30–19.30 без перерыва</p><a class="tel num" href="tel:+74213530555">+7 (42135) 3‑05‑55</a><a class="link" href="mailto:kassa_nkl@khabavia.ru">kassa_nkl@khabavia.ru</a></div>
+      </div>
+      <div class="kp" role="tabpanel" id="k-sov" aria-labelledby="t-sov" hidden>
+        <div class="kc"><h3>Аэропорт (Май‑Гатка)</h3><p>Советская Гавань</p><a class="tel num" href="tel:+74213844580">+7 (42138) 4‑45‑80</a></div>
+      </div>
+      <div class="kp" role="tabpanel" id="k-ohk" aria-labelledby="t-ohk" hidden>
+        <div class="kc"><h3>Агентство</h3><p>ул. Белолипского, 19<br>8.30–15.30, перерыв 13.00–14.00, сб и&nbsp;вс выходные</p><a class="tel num" href="tel:+74214191046">+7 (42141) 9‑10‑46</a><a class="link" href="mailto:kassa@khabavia.ru">kassa@khabavia.ru</a></div>
+      </div>
+    </div>
+
+    <div class="c-bottom">
+    <form class="cform" data-demo-form>
+      <h3>Написать авиакомпании</h3>
+      <div class="cf-row">
+        <label class="field"><span>Имя</span><input name="Имя" autocomplete="name" required></label>
+        <label class="field"><span>Телефон или почта</span><input name="Контакт" autocomplete="email" required></label>
+      </div>
+      <label class="field"><span>Тема</span><select name="Тема"><option>Вопрос о рейсе</option><option>Чартерный рейс</option><option>Грузовая перевозка</option><option>Справка</option><option>Предложение или жалоба</option></select></label>
+      <label class="field"><span>Сообщение</span><textarea name="Сообщение"></textarea></label>
+      <label class="agree"><input type="checkbox" name="agree" required> Согласен на&nbsp;обработку персональных данных</label>
+      <button class="btn btn--go" type="submit" data-cur="Отправить"><span class="roll" data-t="Отправить">Отправить</span><i class="arr" aria-hidden="true">→</i></button>
+      <div class="done"><p><b>Готово.</b> В&nbsp;концепции форма ничего не&nbsp;отправляет — вот что получил бы отдел:</p><dl></dl></div>
+    </form>
+    <figure class="c-ph" data-img><img src="img/pale.webp" srcset="img/pale-s.webp 640w, img/pale.webp 1280w" sizes="(max-width:900px) 100vw, 560px" width="1280" height="853" alt="Самолёт «Хабаровских авиалиний» заходит на посадку" loading="lazy"><figcaption>Предложение, благодарность или жалобу авиакомпания просит присылать на&nbsp;специальном бланке — он есть на&nbsp;её сайте.</figcaption></figure>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" data-theme="night">
+  <div class="wrap foot-in">
+    <img class="foot-logo" src="img/logo.png" alt="" width="560" height="160" loading="lazy">
+    <p>АО «Хабаровские авиалинии» · 680031, г. Хабаровск, Матвеевское шоссе, 47 · ИНН 2724248264 · ОГРН 1222700003063</p>
+    <p><a class="link" href="http://khabavia.ru/">Действующий сайт khabavia.ru</a></p>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn btn--go" href="#top">Найти рейс</a><a class="btn btn--ghost" href="tel:+74212251773">Позвонить</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

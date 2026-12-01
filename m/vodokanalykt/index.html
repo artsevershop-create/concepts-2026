@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{sessionStorage.getItem('vk-seen')&&r.classList.add('seen');var a=JSON.parse(localStorage.getItem('vk-a11y')||'null');if(a&&a.on){r.classList.add('a11y');r.dataset.fs=a.fs||1;r.dataset.scheme=a.scheme||'base';r.dataset.ls=a.ls||'0';r.dataset.img=a.img||'on'}}catch(e){}})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>АО «Водоканал», Якутск — вода от Лены до вашего крана</title>
+<meta name="description" content="Концепция редизайна сайта АО «Водоканал» г. Якутска: показания счётчиков, график отключений, подключение к сетям, оплата без комиссии и путь воды от водозабора до очистных.">
+<link rel="icon" href="img/logo.webp">
+<link rel="preload" href="fonts/spectral-300-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div class="curtain-in"><img src="img/logo.webp" alt="" width="468" height="100"><i></i></div></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur is-idle" aria-hidden="true"><i class="cur-drop"></i><i class="cur-ring"><b></b></i></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<div class="util">
+  <div class="wrap util-in">
+    <button class="a11y-btn" type="button" data-a11y-open aria-controls="a11y" aria-expanded="false" aria-label="Версия для слабовидящих"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.2"/></svg><span class="t">Версия для слабовидящих</span></button>
+    <span class="util-sep" aria-hidden="true"></span>
+    <a class="util-alarm" href="tel:+74112509453" aria-label="Центральная диспетчерская: +7 (4112) 509-453" data-cur="Позвонить"><i aria-hidden="true"></i><span class="ul-t">Центральная диспетчерская&nbsp;—</span><b class="num">+7&nbsp;(4112)&nbsp;509-453</b></a>
+    <a class="util-lk link" href="https://vodokanal-ykt.ru/lichnyj-kabinet/" target="_blank" rel="noopener">Личный кабинет</a>
+  </div>
+</div>
+
+<div class="ap" id="a11y" role="dialog" aria-modal="false" aria-labelledby="a11y-h" hidden>
+  <div class="wrap a11y-in">
+    <p class="a11y-h" id="a11y-h">Настройки для слабовидящих</p>
+    <fieldset><legend>Размер текста</legend>
+      <label><input type="radio" name="fs" value="1"><span>А</span></label><label><input type="radio" name="fs" value="1.25"><span class="big1">А</span></label><label><input type="radio" name="fs" value="1.5"><span class="big2">А</span></label>
+    </fieldset>
+    <fieldset><legend>Цвета</legend>
+      <label><input type="radio" name="scheme" value="bw"><span class="sw sw-bw">Ч/Б</span></label><label><input type="radio" name="scheme" value="wb"><span class="sw sw-wb">Б/Ч</span></label><label><input type="radio" name="scheme" value="blue"><span class="sw sw-blue">Синяя</span></label><label><input type="radio" name="scheme" value="base"><span class="sw">Обычная</span></label>
+    </fieldset>
+    <fieldset><legend>Интервал</legend>
+      <label><input type="radio" name="ls" value="0"><span>Обычный</span></label><label><input type="radio" name="ls" value="1"><span>Широкий</span></label>
+    </fieldset>
+    <fieldset><legend>Изображения</legend>
+      <label><input type="radio" name="img" value="on"><span>Показать</span></label><label><input type="radio" name="img" value="off"><span>Скрыть</span></label>
+    </fieldset>
+    <div class="a11y-act"><button type="button" class="btn btn--ghost" data-a11y-off>Обычная версия</button><button type="button" class="a11y-x" data-a11y-close aria-label="Закрыть настройки">×</button></div>
+  </div>
+</div>
+
+<header class="hdr" data-header>
+  <a class="plate" href="#top" aria-label="АО «Водоканал», Якутск — на главную"><img src="img/logo.webp" alt="Водоканал Якутск" width="468" height="100"></a>
+  <nav data-menu aria-label="Основное меню"><i class="runner" aria-hidden="true"></i><a href="#readings">Показания</a><a href="#outages">Отключения</a><a href="#connect">Подключение</a><a href="#pay">Оплата</a><a href="#route">Путь воды</a><a href="#about">О предприятии</a><a href="#contacts">Контакты</a>
+    <button class="a11y-btn menu-a11y" type="button" data-a11y-open aria-controls="a11y">Версия для слабовидящих</button>
+  </nav>
+  <a class="hdr-tel" href="tel:+74112507248" data-cur="Позвонить"><small>Абонентам</small><span class="num">507-248</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <canvas class="frost" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <p class="eyebrow">АО «Водоканал» · Якутск · с&nbsp;27&nbsp;марта 1941&nbsp;года</p>
+      <h1 class="h1">Чистая вода <span class="nw">Якутска&nbsp;—</span> от&nbsp;Лены до&nbsp;вашего крана и&nbsp;обратно</h1>
+      <p class="lead">Поднимаем воду из&nbsp;реки, очищаем до&nbsp;питьевой и&nbsp;доставляем в&nbsp;город. Принимаем стоки и&nbsp;возвращаем Лене очищенную воду. Всё, что нужно жителю,&nbsp;— в&nbsp;четырёх кнопках.</p>
+    </div>
+    <ul class="quick" aria-label="Быстрые действия">
+      <li><a class="q" href="#readings" data-cur="Передать"><span class="q-k">01</span><b>Передать показания</b><small data-window>Приём с&nbsp;20 по&nbsp;25 число</small><i class="q-a" aria-hidden="true">→</i></a></li>
+      <li><a class="q" href="#outages" data-cur="Найти"><span class="q-k">02</span><b>Отключения воды</b><small data-today>График ремонтных работ</small><i class="q-a" aria-hidden="true">→</i></a></li>
+      <li><a class="q" href="#connect" data-cur="Этапы"><span class="q-k">03</span><b>Подключение к&nbsp;сетям</b><small>Технические условия за&nbsp;14 рабочих дней</small><i class="q-a" aria-hidden="true">→</i></a></li>
+      <li><a class="q" href="#pay" data-cur="Оплатить"><span class="q-k">04</span><b>Оплата без&nbsp;комиссии</b><small>Личный кабинет, приложение, QR</small><i class="q-a" aria-hidden="true">→</i></a></li>
+    </ul>
+    <aside class="today" aria-label="Вода сегодня">
+      <p class="today-h">Вода в&nbsp;сети</p>
+      <dl class="qual">
+        <div><dt>pH</dt><dd class="num">7,62 <small>± 0,20</small></dd></div>
+        <div><dt>Жёсткость</dt><dd class="num">3,18 <small>± 0,48 ммоль/дм³</small></dd></div>
+        <div><dt>Контроль качества</dt><dd><span class="num">80</span> <small>параметров</small></dd></div>
+      </dl>
+      <a class="today-call" href="tel:+74112509453" data-cur="Позвонить"><span>Авария, нет воды, открытый люк</span><b class="num">509-453</b></a>
+    </aside>
+  </div>
+  <div class="river" aria-hidden="true">
+    <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="river-a" d="M0 64 C 160 40 320 88 480 64 S 800 40 960 64 S 1280 88 1440 60"/><path class="river-b" d="M0 84 C 180 70 340 100 520 84 S 860 66 1040 84 S 1300 98 1440 82"/></svg>
+    <span class="river-l">р.&nbsp;Лена</span>
+  </div>
+</section>
+
+<div class="route" id="route">
+  <svg class="pipe" aria-hidden="true"><defs><linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="0" y2="1000"><stop offset="0" class="s-w"/><stop offset=".5" class="s-w" data-a/><stop offset=".5" class="s-g" data-b/><stop offset=".8" class="s-g" data-c/><stop offset=".8" class="s-w" data-d/><stop offset="1" class="s-w"/></linearGradient></defs><path class="pipe-track"/><path class="pipe-flow" stroke="url(#flow)"/><g class="pipe-drop"><circle r="13" class="pd-halo"/><path d="M0-11 C 5 -4 7 0 7 3.5 A7 7 0 1 1 -7 3.5 C -7 0 -5 -4 0 -11Z" class="pd"/></g></svg>
+
+  <section class="mission sec">
+    <div class="wrap rail">
+      <span class="stop" data-stop="Водозабор" aria-hidden="true"></span>
+      <div>
+        <p class="kick">Главная задача</p>
+        <p class="words" data-words>Обеспечить Якутск качественным и&nbsp;надёжным водоснабжением, сохранить чистой реку Лену и&nbsp;возвращать в&nbsp;неё воду, не&nbsp;уступающую по&nbsp;качеству речной.</p>
+        <p class="src">По&nbsp;словам предприятия на&nbsp;странице «О&nbsp;предприятии»</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec station" id="intake">
+    <div class="wrap rail">
+      <span class="stop" data-stop="Очистка" aria-hidden="true"></span>
+      <div class="st-grid">
+        <header class="st-h">
+          <p class="kick">Шаг&nbsp;1 · Водозабор и&nbsp;очистка</p>
+          <h2 class="h2" data-split>Воду поднимают из&nbsp;Лены и&nbsp;очищают в&nbsp;несколько ступеней</h2>
+        </header>
+        <div class="st-big"><span class="big num" data-count>110</span><span class="big-u">тыс.&nbsp;м³ в&nbsp;сутки</span><p>мощность комплекса водозаборных и&nbsp;водоочистных сооружений, запущенного в&nbsp;2018&nbsp;году. Это вдвое больше нынешних потребностей города; при необходимости мощность можно довести до&nbsp;140&nbsp;тыс.&nbsp;м³.</p></div>
+        <ol class="steps" data-reveal>
+          <li><b>Подъём речной воды</b><span>на&nbsp;берегу Лены, в&nbsp;северо-восточной части города</span></li>
+          <li><b>Многоступенчатая очистка</b><span>с&nbsp;2018 года вместо жидкого хлора&nbsp;— гипохлорит натрия</span></li>
+          <li><b>Ультрафиолет</b><span>очищенная вода проходит УФ-обработку</span></li>
+          <li><b>80 параметров</b><span>по&nbsp;которым контролируют качество, вода соответствует СанПиН</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec station station--net" id="net">
+    <div class="wrap rail">
+      <span class="stop" data-stop="Магистраль" aria-hidden="true"></span>
+      <div class="st-grid st-grid--net">
+        <header class="st-h">
+          <p class="kick">Шаг&nbsp;2 · Магистраль</p>
+          <h2 class="h2" data-split>Зимой воду подогревают, чтобы она дошла до&nbsp;каждого квартала</h2>
+          <p class="st-p">Во&nbsp;избежание замерзания внутриквартальные трубопроводы холодной воды прокладывают вместе с&nbsp;тепловыми сетями. Магистраль ведёт воду до&nbsp;«входа» в&nbsp;квартал, дальше&nbsp;— сети компаний-транспортировщиков и&nbsp;внутридомовые сети управляющих компаний и&nbsp;ТСЖ.</p>
+        </header>
+        <ul class="nums">
+          <li class="spot"><span class="num" data-count>138</span><small>км магистральных сетей водоснабжения</small></li>
+          <li class="spot"><span class="num" data-count>12</span><small>водоузлов</small></li>
+          <li class="spot"><span class="num" data-count>25</span><small>ёмкостей чистой воды</small></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec home" id="readings">
+    <div class="wrap rail">
+      <span class="stop stop--home" data-stop="Ваш дом" aria-hidden="true"></span>
+      <div class="home-grid">
+        <header class="st-h">
+          <p class="kick">Шаг&nbsp;3 · Ваш кран</p>
+          <h2 class="h2" data-split>Показания счётчиков</h2>
+          <p class="st-p">Передать показания приборов учёта можно строго с&nbsp;20 по&nbsp;25 число по&nbsp;номеру лицевого счёта.</p>
+          <div class="window" data-window-card>
+            <div class="win-days" aria-hidden="true"></div>
+            <p class="win-t" aria-live="polite">Приём показаний: с&nbsp;20 по&nbsp;25 число каждого месяца</p>
+          </div>
+        </header>
+        <div class="ways">
+          <p class="ways-h">Четыре способа</p>
+          <ul>
+            <li><a href="https://vodokanal-ykt.ru/lichnyj-kabinet/" target="_blank" rel="noopener" class="way"><b>Личный кабинет</b><span>на&nbsp;сайте, там же история платежей и&nbsp;оплата</span></a></li>
+            <li><a href="#quick" class="way"><b>Быстрая форма</b><span>без регистрации, по&nbsp;номеру лицевого счёта</span></a></li>
+            <li><a href="tel:+74112507248" class="way" data-cur="Позвонить"><b>Голосовой помощник</b><span class="num">+7&nbsp;(4112)&nbsp;507-248</span></a></li>
+            <li><a href="https://max.ru/vodokanalykt_bot" target="_blank" rel="noopener" class="way"><b>Чат-бот в&nbsp;МАХ</b><span>и&nbsp;приложение «Водоканал Якутск»</span></a></li>
+          </ul>
+          <form class="quickform" id="quick" data-demo-form>
+            <p class="qf-h">Быстрая подача показаний</p>
+            <label class="field"><span>Номер лицевого счёта</span><input name="Лицевой счёт" inputmode="numeric" autocomplete="off" required></label>
+            <div class="qf-row">
+              <label class="field"><span>Холодная вода, м³</span><input name="ХВС" inputmode="decimal" required></label>
+              <label class="field"><span>Горячая вода, м³</span><input name="ГВС" inputmode="decimal"></label>
+            </div>
+            <button class="btn" type="submit" data-roll data-fill><span class="bt" data-t="Передать показания">Передать показания</span></button>
+            <div class="done"><p><b>Показания приняты (демо).</b> В&nbsp;рабочем сайте они уйдут в&nbsp;систему начислений:</p><dl></dl></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec outages" id="outages">
+    <div class="wrap rail">
+      <span class="stop stop--home" data-stop="Отключения" aria-hidden="true"></span>
+      <div class="out-grid">
+        <header class="st-h">
+          <p class="kick">Ваш кран · Отключения</p>
+          <h2 class="h2" data-split>Будет ли вода в&nbsp;вашем доме</h2>
+          <p class="st-p">Наберите улицу&nbsp;— покажем, попадает ли дом в&nbsp;график ремонтных работ. Если адреса в&nbsp;графике нет, а&nbsp;воды нет&nbsp;— звоните в&nbsp;диспетчерскую.</p>
+          <a class="alarm" href="tel:+74112509453" data-cur="Позвонить"><small>Центральная диспетчерская</small><b class="num">+7&nbsp;(4112)&nbsp;509-453</b></a>
+        </header>
+        <div class="out">
+          <label class="field out-search"><span>Улица или микрорайон</span><input type="search" placeholder="Например, Лонгинова" data-out-q autocomplete="off" aria-controls="out-list"></label>
+          <div class="out-days" role="tablist" aria-label="Дни" data-out-days></div>
+          <div class="out-list" id="out-list" aria-live="polite"></div>
+          <p class="out-src">Источник: графики ремонтных работ на&nbsp;сайте АО&nbsp;«Водоканал» с&nbsp;30&nbsp;ноября по&nbsp;4&nbsp;декабря (по&nbsp;состоянию на&nbsp;19.11.2026) и&nbsp;с&nbsp;7 по&nbsp;11&nbsp;декабря 2026&nbsp;года (по&nbsp;состоянию на&nbsp;01.12.2026).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec connect" id="connect">
+    <div class="wrap rail">
+      <span class="stop stop--home" data-stop="Подключение" aria-hidden="true"></span>
+      <div class="con-grid">
+        <header class="st-h">
+          <p class="kick">Ваш кран · Подключение</p>
+          <h2 class="h2" data-split>Подключить дом к&nbsp;воде и&nbsp;канализации</h2>
+          <p class="st-p">Заявление на&nbsp;технологическое присоединение к&nbsp;сетям холодного водоснабжения и&nbsp;водоотведения можно подать в&nbsp;электронной форме.</p>
+          <div class="cta"><a class="btn" href="https://vodokanal-ykt.ru/podklyuchenie-k-setyam/" target="_blank" rel="noopener" data-magnetic data-roll data-fill><span class="bt" data-t="Подать заявление">Подать заявление</span><b class="arr" aria-hidden="true">→</b></a><a class="link" href="tel:+74112507242">ПТС: 507-242</a></div>
+        </header>
+        <ol class="con" data-con>
+          <li class="con-i"><button type="button" class="con-b" aria-expanded="true"><span class="con-n">1</span>Запрос технических условий</button><div class="con-p"><div><p>Запрос подают органы власти и&nbsp;правообладатели земельных участков. К&nbsp;форме прикладывают документы на&nbsp;участок, его границы и&nbsp;разрешённое использование, нужные виды ресурсов и&nbsp;планируемую нагрузку.</p></div></div></li>
+          <li class="con-i"><button type="button" class="con-b" aria-expanded="false"><span class="con-n">2</span>Выдача за&nbsp;14 рабочих дней</button><div class="con-p"><div><p>Технические условия и&nbsp;информацию о&nbsp;плате за&nbsp;подключение выдают в&nbsp;течение 14 рабочих дней <b>без&nbsp;взимания платы</b>.</p></div></div></li>
+          <li class="con-i"><button type="button" class="con-b" aria-expanded="false"><span class="con-n">3</span>Что в&nbsp;технических условиях</button><div class="con-p"><div><p>Максимальная нагрузка в&nbsp;точках подключения, сроки подключения и&nbsp;срок действия условий: не&nbsp;менее 3&nbsp;лет, а&nbsp;при комплексном освоении участков под жильё&nbsp;— не&nbsp;менее 5&nbsp;лет.</p></div></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pay" id="pay">
+    <div class="wrap rail">
+      <span class="stop stop--home" data-stop="Оплата" aria-hidden="true"></span>
+      <div class="pay-grid">
+        <header class="st-h">
+          <p class="kick">Ваш кран · Оплата</p>
+          <h2 class="h2" data-split>Оплатить без&nbsp;комиссии</h2>
+          <p class="st-p">В&nbsp;личном кабинете: платёжный документ на&nbsp;почту каждый месяц, показания, история платежей, заявка на&nbsp;приёмку прибора учёта и&nbsp;оплата без&nbsp;комиссии. Номер лицевого счёта подскажут по&nbsp;телефону 507-248.</p>
+          <div class="cta"><a class="btn" href="https://vodokanal-ykt.ru/lichnyj-kabinet/" target="_blank" rel="noopener" data-magnetic data-roll data-fill><span class="bt" data-t="Личный кабинет">Личный кабинет</span><b class="arr" aria-hidden="true">→</b></a><a class="link" href="https://vodokanal-ykt.ru/instruktsiya-po-oplate-cherez-sberonlajn-dlya-individualnyh-predprinimatelej/" target="_blank" rel="noopener">Инструкция для ИП</a></div>
+        </header>
+        <div class="phones" aria-label="Мобильное приложение «Водоканал Якутск»">
+          <figure class="ph ph1"><img src="img/app1.webp" alt="Приложение: показания по лицевому счёту" width="169" height="300" loading="lazy"></figure>
+          <figure class="ph ph2"><img src="img/app2.webp" alt="Приложение: заявки и обращения" width="169" height="300" loading="lazy"></figure>
+          <figure class="ph ph3"><img src="img/app3.webp" alt="Приложение: лицевые счета и оплата" width="169" height="300" loading="lazy"></figure>
+          <p class="ph-c">Приложение «Водоканал Якутск» в&nbsp;App&nbsp;Store и&nbsp;Google&nbsp;Play</p>
+        </div>
+        <div class="offices">
+          <p class="ways-h">Заключить договор и&nbsp;оплатить лично</p>
+          <ul>
+            <li class="spot"><b>Орджоникидзе, 50</b><span>пн–пт 9:00–18:00, обед 13:00–14:00</span></li>
+            <li class="spot"><b>Богдана Чижика, 19, стр.&nbsp;1</b><span>заезд с&nbsp;ул.&nbsp;Бестужева-Марлинского · пн–пт 9:00–18:00, сб 10:00–15:00, без&nbsp;обеда</span></li>
+            <li class="spot"><b>Курнатовского, 1/2а</b><span>ТЦ «Соседи», 2&nbsp;этаж · пн–пт 9:00–18:00, обед 13:00–14:00, сб 10:00–15:00</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec back" id="back" data-theme="night">
+    <div class="wrap rail">
+      <span class="stop stop--waste" data-stop="Канализация" aria-hidden="true"></span>
+      <div class="back-grid">
+        <header class="st-h">
+          <p class="kick">Шаг&nbsp;4 · Обратный путь</p>
+          <h2 class="h2" data-split>Всё, что ушло в&nbsp;слив, проходит очистку</h2>
+          <p class="st-p">Стоки по&nbsp;сетям и&nbsp;насосным станциям идут на&nbsp;станцию биологической очистки. Канализация&nbsp;— не&nbsp;мусорное ведро.</p>
+        </header>
+        <ul class="nums nums--dark">
+          <li class="spot"><span class="num">204+</span><small>км канализационных сетей</small></li>
+          <li class="spot"><span class="num" data-count>109</span><small>канализационных насосных станций</small></li>
+          <li class="spot"><span class="num">3&nbsp;790</span><small>канализационных колодцев и&nbsp;камер</small></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec back back--sbos" data-theme="night">
+    <div class="wrap rail">
+      <span class="stop stop--clean" data-stop="Очистные" aria-hidden="true"></span>
+      <div class="sbos">
+        <div class="sbos-big"><span class="big num" data-count>90</span><span class="big-u">тыс.&nbsp;м³ в&nbsp;сутки</span></div>
+        <div>
+          <h2 class="h2" data-split>Очистные на&nbsp;вечной мерзлоте</h2>
+          <p class="st-p">Станцию биологической очистки сточных вод запустили в&nbsp;2006&nbsp;году. Это единственный в&nbsp;мире подобный проект, построенный в&nbsp;условиях вечной мерзлоты. Стоки проходят многоступенчатую очистку, в&nbsp;том числе живыми бактериями.</p>
+          <p class="st-p">Сливная станция принимает жидкие бытовые отходы круглосуточно, слив бесплатный.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec returned" id="returned">
+    <div class="wrap rail">
+      <span class="stop stop--clean stop--end" data-stop="Лена" aria-hidden="true"></span>
+      <div class="ret">
+        <p class="ret-t">…и&nbsp;в&nbsp;Лену возвращается вода, не&nbsp;уступающая по&nbsp;качеству речной.</p>
+        <p class="ret-w"><b>Зимой:</b> не&nbsp;выходите и&nbsp;не&nbsp;выезжайте на&nbsp;лёд в&nbsp;районе выпуска сточных вод на&nbsp;Лене&nbsp;— там опасно.</p>
+      </div>
+    </div>
+    <div class="river river--end" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="river-a" d="M0 64 C 160 40 320 88 480 64 S 800 40 960 64 S 1280 88 1440 60"/><path class="river-b" d="M0 84 C 180 70 340 100 520 84 S 860 66 1040 84 S 1300 98 1440 82"/></svg></div>
+  </section>
+</div>
+
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div class="about-top">
+      <h2 class="h2" data-split>Водопровод Якутска с&nbsp;1941&nbsp;года</h2>
+      <p class="st-p">Одно из&nbsp;крупнейших предприятий Якутска и&nbsp;Республики Саха (Якутия). Над водой для города ежедневно трудятся чуть больше 1&nbsp;тыс. специалистов.</p>
+    </div>
+    <ol class="years" data-years>
+      <li class="spot"><span class="y num">1941</span><p>27 марта создан Якутский Горводопровод. В&nbsp;первом коллективе&nbsp;— 21 человек, сети за&nbsp;год выросли до&nbsp;2,9&nbsp;км.</p></li>
+      <li class="spot"><span class="y num">1958</span><p>Заработали первые водоочистные сооружения мощностью более 3&nbsp;тыс.&nbsp;м³ в&nbsp;сутки.</p></li>
+      <li class="spot"><span class="y num">1968</span><p>Запущена централизованная хозфекальная канализация.</p></li>
+      <li class="spot"><span class="y num">2006</span><p>Пущена станция биологической очистки сточных вод на&nbsp;90&nbsp;тыс.&nbsp;м³ в&nbsp;сутки.</p></li>
+      <li class="spot"><span class="y num">2018</span><p>Новый комплекс водозаборных и&nbsp;водоочистных сооружений на&nbsp;110&nbsp;тыс.&nbsp;м³, отказ от&nbsp;жидкого хлора.</p></li>
+    </ol>
+    <div class="work">
+      <figure class="wk wk1" data-img><img src="img/dig.webp" alt="Экскаватор и бригада на зимних работах на сетях" width="225" height="300" loading="lazy" data-speed=".06"></figure>
+      <figure class="wk wk2" data-img><img src="img/weld.webp" alt="Сварка трубы на аварийно-восстановительных работах" width="300" height="275" loading="lazy" data-speed="-.05"></figure>
+      <figure class="wk wk3" data-img><img src="img/well.webp" alt="Работы в колодце на водопроводной сети" width="300" height="200" loading="lazy" data-speed=".04"></figure>
+      <p class="wk-c">Служба водоснабжения: диспетчерская, участок водопроводных сетей, насосные станции и&nbsp;пожарные гидранты. Фото с&nbsp;сайта предприятия.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <div class="wrap faq-grid">
+    <h2 class="h2" data-split>Частые вопросы</h2>
+    <div class="acc" data-acc>
+      <div class="acc-i"><h3><button type="button" aria-expanded="false">Как узнать номер лицевого счёта?</button></h3><div class="acc-p"><div><p>По многоканальному номеру <a href="tel:+74112507248">507-248</a> или через ссылку на&nbsp;странице вопросов на&nbsp;сайте предприятия.</p></div></div></div>
+      <div class="acc-i"><h3><button type="button" aria-expanded="false">Кто может зарегистрироваться в&nbsp;личном кабинете?</button></h3><div class="acc-p"><div><p>Потребители, начисления которым производит непосредственно АО&nbsp;«Водоканал». По&nbsp;иным лицевым счетам (прямые расчёты) можно оплатить без&nbsp;регистрации.</p></div></div></div>
+      <div class="acc-i"><h3><button type="button" aria-expanded="false">Какие документы нужны для договора?</button></h3><div class="acc-p"><div><p>Документ, удостоверяющий личность, и&nbsp;ИНН или СНИЛС всех собственников; документы о&nbsp;праве собственности; акты приёмки (опломбировки) приборов учёта и&nbsp;свидетельство об&nbsp;их поверке, если они есть.</p></div></div></div>
+      <div class="acc-i"><h3><button type="button" aria-expanded="false">Что нужно для справки об&nbsp;отсутствии задолженности?</button></h3><div class="acc-p"><div><p>Паспорт собственника, квитанции об&nbsp;оплате, свидетельство о&nbsp;праве собственности. Если в&nbsp;квартире есть приборы учёта&nbsp;— фото приборов с&nbsp;показаниями и&nbsp;пломбами.</p></div></div></div>
+      <div class="acc-i"><h3><button type="button" aria-expanded="false">Где скачать приложение?</button></h3><div class="acc-p"><div><p>Приложение «Водоканал Якутск» есть в&nbsp;App&nbsp;Store и&nbsp;Google&nbsp;Play: показания, заявки, лицевые счета и&nbsp;оплата.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contacts" id="contacts">
+  <div class="wrap con-wrap">
+    <div class="ct">
+      <h2 class="h2" data-split>Контакты</h2>
+      <p class="ct-a">677001, Республика Саха (Якутия), г.&nbsp;Якутск, ул.&nbsp;Богдана Чижика,&nbsp;19</p>
+      <dl class="ct-l">
+        <div><dt>Центральная диспетчерская</dt><dd><a href="tel:+74112509453" class="num">8&nbsp;(4112)&nbsp;509-453</a></dd></div>
+        <div><dt>Центр обслуживания абонентов, показания</dt><dd><a href="tel:+74112507248" class="num">8&nbsp;(4112)&nbsp;507-248</a></dd></div>
+        <div><dt>Подключение к&nbsp;сетям (ПТС)</dt><dd><a href="tel:+74112507242" class="num">8&nbsp;(4112)&nbsp;507-242</a></dd></div>
+        <div><dt>Договорной отдел, юрлица</dt><dd><a href="tel:+74112507022" class="num">8&nbsp;(4112)&nbsp;507-022</a></dd></div>
+        <div><dt>Группа по&nbsp;работе с&nbsp;УК и&nbsp;ТСЖ</dt><dd><a href="tel:+74112507021" class="num">8&nbsp;(4112)&nbsp;507-021</a></dd></div>
+        <div><dt>Приёмная</dt><dd><a href="tel:+74112507030" class="num">8&nbsp;(4112)&nbsp;507-030</a></dd></div>
+        <div><dt>Почта</dt><dd><a href="mailto:yvdk@mail.ru">yvdk@mail.ru</a></dd></div>
+        <div><dt>Техподдержка, физлица</dt><dd><a href="mailto:support@vodokanal-ykt.ru">support@vodokanal-ykt.ru</a></dd></div>
+      </dl>
+      <p class="soc"><a class="link" href="https://vk.com/vodokanal_yakutsk" target="_blank" rel="noopener">ВКонтакте</a><a class="link" href="https://t.me/vodokanal_yakutsk" target="_blank" rel="noopener">Телеграм</a><a class="link" href="https://max.ru/vodokanalykt_bot" target="_blank" rel="noopener">Чат-бот в&nbsp;МАХ</a></p>
+    </div>
+    <form class="ask" data-demo-form>
+      <p class="qf-h">Обращение</p>
+      <label class="field"><span>ФИО</span><input name="ФИО" autocomplete="name" required></label>
+      <label class="field"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel" required></label>
+      <label class="field"><span>Тема</span><select name="Тема"><option>Вопросы оплаты</option><option>Передача показаний приборов учёта</option><option>Технологическое присоединение</option><option>Другое</option></select></label>
+      <label class="field"><span>Вопрос</span><textarea name="Вопрос"></textarea></label>
+      <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn" type="submit" data-roll data-fill><span class="bt" data-t="Отправить">Отправить</span></button>
+      <div class="done"><p><b>Обращение принято (демо).</b> Абонентская служба получила бы:</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <img src="img/logo.webp" alt="Водоканал Якутск" width="234" height="50" loading="lazy">
+    <p>© 2026 АО «Водоканал», г.&nbsp;Якутск. Тексты, цифры и&nbsp;фото&nbsp;— с&nbsp;сайта vodokanal-ykt.ru.</p>
+    <button class="a11y-btn" type="button" data-a11y-open aria-controls="a11y">Версия для слабовидящих</button>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn" href="#readings">Показания</a><a class="btn btn--ghost" href="tel:+74112509453">509-453</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
