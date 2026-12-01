@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{sessionStorage.getItem('vc-seen')&&r.classList.add('seen');var a=JSON.parse(localStorage.getItem('vc-a11y')||'null');if(a&&a.on){r.classList.add('a11y');r.dataset.fs=a.fs||'1';r.dataset.scheme=a.scheme||'bw';r.dataset.ls=a.ls||'0';r.dataset.img=a.img||'on'}}catch(e){}})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>АО «Водоканал-Чита» — вода и водоотведение города Читы</title>
+<meta name="description" content="Концепция редизайна сайта АО «Водоканал-Чита»: передать показания, оплатить, вызвать аварийную службу и подключиться к сетям — с первого экрана.">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="fonts/jost-cyrillic-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><img src="img/logo.png" alt="" width="1024" height="150"><i class="curtain-w"></i></div>
+<div class="cur" aria-hidden="true"><i class="cur-dot"></i><i class="cur-ring"><b></b></i></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<!-- ватерлиния: поднимается с прокруткой и показывает, сколько страницы пройдено -->
+<div class="wl" aria-hidden="true">
+  <svg class="wl-wave" viewBox="0 0 2400 24" preserveAspectRatio="none"><path d="M0 12 Q150 0 300 12 T600 12 T900 12 T1200 12 T1500 12 T1800 12 T2100 12 T2400 12"/></svg>
+  <span class="wl-tag"><b>0</b>&nbsp;%</span>
+</div>
+
+<div class="ap" id="a11y" role="region" aria-labelledby="a11y-h" hidden>
+  <div class="wrap ap-in">
+    <p class="ap-h" id="a11y-h">Версия для слабовидящих</p>
+    <fieldset><legend>Размер текста</legend>
+      <label><input type="radio" name="fs" value="1"><span>А</span></label><label><input type="radio" name="fs" value="1.2"><span style="font-size:1.2em">А</span></label><label><input type="radio" name="fs" value="1.4"><span style="font-size:1.4em">А</span></label>
+    </fieldset>
+    <fieldset><legend>Цвета</legend>
+      <label><input type="radio" name="scheme" value="bw"><span class="sw-bw">Чёрным по&nbsp;белому</span></label><label><input type="radio" name="scheme" value="wb"><span class="sw-wb">Белым по&nbsp;чёрному</span></label><label><input type="radio" name="scheme" value="blue"><span class="sw-blue">Синим по&nbsp;голубому</span></label>
+    </fieldset>
+    <fieldset><legend>Интервал между буквами</legend>
+      <label><input type="radio" name="ls" value="0"><span>Обычный</span></label><label><input type="radio" name="ls" value="1"><span>Широкий</span></label>
+    </fieldset>
+    <fieldset><legend>Изображения</legend>
+      <label><input type="radio" name="img" value="on"><span>Показать</span></label><label><input type="radio" name="img" value="off"><span>Скрыть</span></label>
+    </fieldset>
+    <button type="button" class="ap-off" data-a11y-off>Обычная версия сайта</button>
+  </div>
+</div>
+
+<header class="hdr" data-header>
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="АО «Водоканал-Чита» — на главную"><img src="img/logo.png" alt="Водоканал" width="1024" height="150"></a>
+    <nav data-menu aria-label="Основное меню"><i class="runner" aria-hidden="true"></i><a href="#readings">Показания</a><a href="#pay">Оплата и&nbsp;тарифы</a><a href="#connect">Подключение</a><a href="#history">История</a><a href="#about">О&nbsp;предприятии</a><a href="#contacts">Контакты</a>
+      <a class="menu-lk" href="https://vodokanalchita.ru/personal/" target="_blank" rel="noopener">Личный кабинет ↗</a>
+      <a class="menu-tel" href="tel:+73022266269"><small>Аварийная служба, круглосуточно</small>8&nbsp;(3022)&nbsp;26-62-69</a>
+    </nav>
+    <button class="eye" type="button" data-a11y-on aria-label="Версия для слабовидящих" data-cur="Крупнее"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.2"/></svg><span>Для слабовидящих</span></button>
+    <a class="hdr-lk link" href="https://vodokanalchita.ru/personal/" target="_blank" rel="noopener">Личный кабинет</a>
+    <a class="hdr-tel" href="tel:+73022266269" data-cur="Позвонить"><i aria-hidden="true"></i><small>Аварийная, 24 часа</small><span class="num">26-62-69</span></a>
+    <button data-burger aria-label="Меню" aria-expanded="false"></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-l">
+    <p class="eyebrow">АО «Водоканал-Чита» · работаем для&nbsp;города с&nbsp;1935&nbsp;года</p>
+    <h1 class="h1">Вода и&nbsp;водоотведение города Читы</h1>
+    <p class="lead">Бесперебойно подаём воду и&nbsp;отводим стоки. Всё, за&nbsp;чем приходят жители,&nbsp;— в&nbsp;четырёх кнопках.</p>
+    <ul class="acts" aria-label="Четыре действия жителя">
+      <li><a class="act" href="#readings" data-cur="Передать"><span class="act-t">Передать показания</span><span class="act-s">Рекомендуем с&nbsp;1 по&nbsp;25&nbsp;число <b data-today></b></span><i class="act-a" aria-hidden="true">→</i></a></li>
+      <li><a class="act" href="#pay" data-cur="Оплатить"><span class="act-t">Оплатить</span><span class="act-s">До&nbsp;15-го числа следующего месяца</span><i class="act-a" aria-hidden="true">→</i></a></li>
+      <li><a class="act act--alarm" href="tel:+73022266269" data-cur="Позвонить"><span class="act-t">Аварийная служба</span><span class="act-s"><b class="num">8&nbsp;(3022)&nbsp;26-62-69</b> · круглосуточно</span><i class="act-a" aria-hidden="true">☏</i></a></li>
+      <li><a class="act" href="#connect" data-cur="Этапы"><span class="act-t">Подключение к&nbsp;сетям</span><span class="act-s">Пять этапов · <b class="num">+7&nbsp;(3022)&nbsp;26-45-41</b></span><i class="act-a" aria-hidden="true">→</i></a></li>
+    </ul>
+  </div>
+  <div class="hero-r">
+    <figure class="hero-ph" data-cur-shape="photo">
+      <picture><source media="(max-width:900px)" srcset="img/hero-m.webp"><img src="img/hero.webp" alt="Автомобили «Водоканал-Читы» на улице города: оранжевый КамАЗ с цистерной и белый ГАЗон" width="1800" height="960" fetchpriority="high"></picture>
+      <figcaption>Техника предприятия на&nbsp;улице Читы</figcaption>
+    </figure>
+    <div class="hero-news">
+      <svg class="hero-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path class="hw-fill" d="M0 20 Q75 2 150 20 T300 20 T450 20 T600 20 T750 20 T900 20 T1050 20 T1200 20 V40 H0Z"/><path class="hw-line" d="M0 20 Q75 2 150 20 T300 20 T450 20 T600 20 T750 20 T900 20 T1050 20 T1200 20"/></svg>
+      <p class="hn-h">Новости <a class="link" href="https://vodokanalchita.ru/news/info/" target="_blank" rel="noopener">все&nbsp;↗</a></p>
+      <ul class="hn">
+        <li><a href="https://vodokanalchita.ru/news/info/1291.html" target="_blank" rel="noopener"><time datetime="2026-12-01">1&nbsp;декабря</time>К&nbsp;сетям подключены четыре новых жилых объекта</a></li>
+        <li><a href="https://vodokanalchita.ru/news/info/" target="_blank" rel="noopener"><time datetime="2026-11-06">6&nbsp;ноября</time>Три новых дома на&nbsp;Кайдаловской, Богомягкова и&nbsp;Кочеткова получили воду</a></li>
+        <li><a href="https://vodokanalchita.ru/news/info/" target="_blank" rel="noopener"><time datetime="2026-10-15">15&nbsp;октября</time>Сети на&nbsp;Проезжей и&nbsp;Ползунова обновляют без&nbsp;траншей</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec read" id="readings">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 class="h2" data-split>Показания счётчиков — четырьмя способами</h2>
+      <p class="sec-p" data-reveal>Сообщите адрес, ФИО, номер лицевого счёта, показания, дату снятия и&nbsp;контактный телефон. Рекомендуем передавать с&nbsp;1 по&nbsp;25&nbsp;число каждого месяца.</p>
+    </div>
+    <div class="month" data-reveal><div class="month-scale" aria-hidden="true"></div><p class="month-t"></p></div>
+
+    <div class="tabs" data-tabs data-reveal>
+      <div class="tabs-list" role="tablist" aria-label="Способ передачи показаний">
+        <i class="tabs-ind" aria-hidden="true"></i>
+        <button role="tab" id="t-sms" aria-controls="p-sms" aria-selected="true">СМС или&nbsp;Max</button>
+        <button role="tab" id="t-lk" aria-controls="p-lk" aria-selected="false" tabindex="-1">Личный кабинет</button>
+        <button role="tab" id="t-tel" aria-controls="p-tel" aria-selected="false" tabindex="-1">По&nbsp;телефону</button>
+        <button role="tab" id="t-mail" aria-controls="p-mail" aria-selected="false" tabindex="-1">Электронной почтой</button>
+      </div>
+
+      <div class="tab-p" role="tabpanel" id="p-sms" aria-labelledby="t-sms">
+        <div class="sms">
+          <form class="sms-form" onsubmit="return false" aria-label="Сборщик сообщения с показаниями">
+            <p class="sms-lead">Заполните четыре поля&nbsp;— соберём сообщение в&nbsp;том виде, в&nbsp;каком его принимает абонентский отдел. Данные никуда не&nbsp;отправляются и&nbsp;остаются в&nbsp;вашем браузере.</p>
+            <label class="field"><span>Лицевой счёт</span><input name="acc" inputmode="numeric" autocomplete="off" placeholder="123456"></label>
+            <label class="field"><span>Адрес квартиры</span><input name="addr" autocomplete="off" placeholder="ул. Ленина д.1 кв.1"></label>
+            <div class="sms-2">
+              <label class="field"><span>Холодная вода, м³</span><input name="hv" inputmode="numeric" autocomplete="off" placeholder="125"></label>
+              <label class="field"><span>Горячая вода, м³</span><input name="gv" inputmode="numeric" autocomplete="off" placeholder="87"></label>
+            </div>
+          </form>
+          <div class="phone" aria-live="polite">
+            <p class="phone-to">Кому: <b class="num">+7&nbsp;(914)&nbsp;458-39-61</b></p>
+            <p class="bubble"><span data-k="acc">123456</span> <span data-k="addr">ул. Ленина д.1 кв.1</span> <span data-k="hv">125</span> <span data-k="gv">87</span></p>
+            <p class="phone-n">Через пробел: лицевой счёт, адрес, показания холодной и&nbsp;горячей воды</p>
+            <div class="phone-act">
+              <a class="btn" data-sms href="sms:+79144583961" data-magnetic data-cur="Написать"><span class="btn-t" data-t="Открыть СМС">Открыть СМС</span></a>
+              <button class="btn btn--ghost" type="button" data-copy><span class="btn-t" data-t="Скопировать">Скопировать</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tab-p" role="tabpanel" id="p-lk" aria-labelledby="t-lk" hidden>
+        <div class="way"><p class="way-big">Онлайн, 24/7</p><div><p>Самый удобный способ. В&nbsp;личном кабинете также можно оплатить услуги, посмотреть баланс лицевого счёта и&nbsp;распечатать квитанцию.</p><p class="way-n">Для&nbsp;регистрации заполните заявление и&nbsp;отправьте его скан на&nbsp;<a class="link" href="mailto:reg@vodokanalchita.ru">reg@vodokanalchita.ru</a> или&nbsp;принесите в&nbsp;любой абонентский отдел. Вопросы по&nbsp;доступу: <a class="link num" href="tel:+73022357266">35-72-66</a>.</p><a class="btn" href="https://vodokanalchita.ru/personal/" target="_blank" rel="noopener"><span class="btn-t" data-t="Войти в личный кабинет">Войти в&nbsp;личный кабинет</span></a></div></div>
+      </div>
+      <div class="tab-p" role="tabpanel" id="p-tel" aria-labelledby="t-tel" hidden>
+        <div class="way"><p class="way-big num">205-205 <small>доб.&nbsp;1</small></p><div><p>Абонентский отдел принимает показания по&nbsp;телефону в&nbsp;рабочие часы&nbsp;— с&nbsp;08:00 до&nbsp;17:00.</p><a class="btn" href="tel:+73022205205"><span class="btn-t" data-t="Позвонить">Позвонить</span></a></div></div>
+      </div>
+      <div class="tab-p" role="tabpanel" id="p-mail" aria-labelledby="t-mail" hidden>
+        <div class="way"><p class="way-big way-big--s">fiz@vodokanalchita.ru</p><div><p>В&nbsp;письме укажите адрес, ФИО, номер лицевого счёта, показания, дату их&nbsp;снятия и&nbsp;контактный телефон.</p><a class="btn" href="mailto:fiz@vodokanalchita.ru"><span class="btn-t" data-t="Написать письмо">Написать письмо</span></a></div></div>
+      </div>
+    </div>
+    <p class="note" data-reveal>Если показания не&nbsp;переданы, расчёт три месяца ведётся по&nbsp;среднемесячному объёму, затем&nbsp;— по&nbsp;нормативу (п.&nbsp;59, 60 Правил, утв. постановлением Правительства РФ от&nbsp;06.05.2011 №&nbsp;354). <a class="link" href="https://vodokanalchita.ru/useful-info/podat-pokazaniya/" target="_blank" rel="noopener">Подробнее на&nbsp;сайте предприятия&nbsp;↗</a></p>
+  </div>
+</section>
+
+<section class="sec pay" id="pay">
+  <div class="wrap">
+    <div class="sec-h sec-h--r">
+      <h2 class="h2" data-split>Оплата — до&nbsp;15-го числа</h2>
+      <p class="sec-p" data-reveal>Плата за&nbsp;водоснабжение и&nbsp;водоотведение вносится ежемесячно до&nbsp;15-го числа месяца, следующего за&nbsp;истекшим (ч.&nbsp;1 ст.&nbsp;155 ЖК&nbsp;РФ).</p>
+    </div>
+    <div class="xp" data-xp data-reveal>
+      <article class="xp-c is-on" tabindex="0"><p class="xp-k">Онлайн</p><h3>Личный кабинет</h3><div class="xp-b"><div><p>Оплата банковскими картами и&nbsp;электронными деньгами. Там&nbsp;же&nbsp;— баланс счёта и&nbsp;квитанция.</p><a class="btn" href="https://vodokanalchita.ru/personal/" target="_blank" rel="noopener"><span class="btn-t" data-t="Войти">Войти</span></a></div></div></article>
+      <article class="xp-c" tabindex="0"><p class="xp-k">Онлайн</p><h3>Система «ВсеПлатежи»</h3><div class="xp-b"><div><p>Быстрая оплата банковскими картами и&nbsp;электронными деньгами&nbsp;— без&nbsp;входа в&nbsp;кабинет.</p><a class="btn" href="https://vodokanalchita.ru/useful-info/oplatadrsp/index.php" target="_blank" rel="noopener"><span class="btn-t" data-t="Оплатить">Оплатить</span></a></div></div></article>
+      <article class="xp-c" tabindex="0"><p class="xp-k">Онлайн</p><h3>Сбербанк Онлайн</h3><div class="xp-b"><div><p>Автоплатёж&nbsp;— автоматическое списание&nbsp;— или&nbsp;ручная оплата. На&nbsp;сайте предприятия есть инструкция.</p><a class="btn" href="https://vodokanalchita.ru/useful-info/oplatadrsp/index.php" target="_blank" rel="noopener"><span class="btn-t" data-t="Инструкция">Инструкция</span></a></div></div></article>
+      <article class="xp-c" tabindex="0"><p class="xp-k">Лично</p><h3>Рядом с&nbsp;домом</h3><div class="xp-b"><div><p>Абонентские отделы, банкоматы Сбербанка, отделения Почты России и&nbsp;пункты «Читаэнергосбыта».</p><a class="btn" href="#offices"><span class="btn-t" data-t="Адреса отделов">Адреса отделов</span></a></div></div></article>
+    </div>
+
+    <div class="tarif">
+      <div class="calc" data-calc data-reveal>
+        <h3 class="h3">Сколько выйдет за&nbsp;месяц</h3>
+        <p class="calc-n">Ориентировочно, по&nbsp;тарифам для&nbsp;населения с&nbsp;1&nbsp;октября 2026&nbsp;года (с&nbsp;НДС). Точную сумму считает абонентский отдел.</p>
+        <label class="rng"><span>Холодная вода <output data-o="w">6</output>&nbsp;м³</span><input type="range" name="w" min="0" max="30" step="1" value="6"></label>
+        <label class="rng"><span>Водоотведение <output data-o="s">10</output>&nbsp;м³</span><input type="range" name="s" min="0" max="50" step="1" value="10"></label>
+        <div class="tank" aria-hidden="true"><div class="tank-w"><svg viewBox="0 0 600 20" preserveAspectRatio="none"><path d="M0 10 Q37.5 0 75 10 T150 10 T225 10 T300 10 T375 10 T450 10 T525 10 T600 10 V20 H0Z"/></svg></div><i></i><i></i><i></i><i></i></div>
+        <p class="calc-sum" aria-live="polite"><span class="num" data-sum>625,84</span>&nbsp;₽</p>
+        <p class="calc-f"><span data-f></span></p>
+      </div>
+      <div class="tbl" data-reveal>
+        <h3 class="h3">Тарифы 2026&nbsp;года, ₽ за&nbsp;м³</h3>
+        <div class="tbl-s" tabindex="0" role="region" aria-label="Таблица тарифов 2026 года">
+        <table>
+          <thead><tr><th scope="col">Группа потребителей</th><th scope="col">с&nbsp;01.01.2026</th><th scope="col">с&nbsp;01.10.2026</th></tr></thead>
+          <tbody>
+            <tr class="g"><th colspan="3" scope="colgroup">Централизованное холодное водоснабжение</th></tr>
+            <tr><th scope="row">Население (с&nbsp;НДС)</th><td>46,13</td><td><b>49,54</b></td></tr>
+            <tr><th scope="row">Бюджетные потребители*</th><td>36,60</td><td>40,61</td></tr>
+            <tr><th scope="row">Прочие потребители*</th><td>57,18</td><td>57,18</td></tr>
+            <tr class="g"><th colspan="3" scope="colgroup">Подвоз воды</th></tr>
+            <tr><th scope="row">Население (с&nbsp;НДС)</th><td>425,21</td><td>468,43</td></tr>
+            <tr><th scope="row">Бюджетные потребители*</th><td>347,32</td><td>383,96</td></tr>
+            <tr><th scope="row">Прочие потребители*</th><td>367,90</td><td>400,54</td></tr>
+            <tr class="g"><th colspan="3" scope="colgroup">Водоотведение</th></tr>
+            <tr><th scope="row">Население (с&nbsp;НДС)</th><td>29,34</td><td><b>32,86</b></td></tr>
+            <tr><th scope="row">Бюджетные потребители*</th><td>32,13</td><td>35,25</td></tr>
+            <tr><th scope="row">Прочие потребители*</th><td>74,98</td><td>74,98</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="note">* Без&nbsp;НДС. Тарифы утверждены приказами РСТ Забайкальского края от&nbsp;19.12.2025 №&nbsp;563-НПА и&nbsp;№&nbsp;564-НПА. <a class="link" href="https://vodokanalchita.ru/useful-info/tarif_norma.php" target="_blank" rel="noopener">Тарифы прошлых лет&nbsp;↗</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alarm" id="alarm" data-theme="night">
+  <div class="wrap alarm-in">
+    <p class="alarm-k" data-reveal><i aria-hidden="true"></i>Аварийно-диспетчерская служба · круглосуточно</p>
+    <a class="alarm-n num" href="tel:+73022266269" data-cur="Позвонить" aria-label="Позвонить в аварийную службу: 8 (3022) 26-62-69"><span class="alarm-c">8&nbsp;(3022)</span> 26-62-69</a>
+    <p class="alarm-p" data-reveal>Прорыв трубы, вода на&nbsp;улице, засор канализации&nbsp;— звоните в&nbsp;любое время. Справки по&nbsp;начислениям и&nbsp;счётчикам&nbsp;— в&nbsp;абонентском отделе: <a class="link num" href="tel:+73022205205">8&nbsp;(3022)&nbsp;205-205</a>, с&nbsp;08:00 до&nbsp;17:00.</p>
+  </div>
+  <div class="mq" aria-hidden="true"><div class="mq-t"><span>вода · водоотведение · очистка стоков · подключение к&nbsp;сетям · </span><span>вода · водоотведение · очистка стоков · подключение к&nbsp;сетям · </span></div></div>
+</section>
+
+<section class="sec conn" id="connect">
+  <div class="wrap conn-in">
+    <div class="conn-l">
+      <h2 class="h2" data-split>Подключение к&nbsp;сетям — пять этапов</h2>
+      <p class="sec-p" data-reveal>Порядок определён Правилами подключения, утверждёнными постановлением Правительства РФ от&nbsp;30&nbsp;ноября 2021&nbsp;года №&nbsp;2130. О&nbsp;ходе рассмотрения заявки и&nbsp;готовности документов можно узнать по&nbsp;телефону.</p>
+      <a class="conn-tel num" href="tel:+73022264541" data-cur="Позвонить" data-reveal>+7&nbsp;(3022)&nbsp;26-45-41</a>
+      <figure class="conn-ph" data-img data-cur-shape="photo"><img src="img/kamaz.webp" alt="Грузовой автомобиль предприятия с трубами на улице Читы" width="605" height="396" loading="lazy"></figure>
+      <p class="conn-news" data-reveal>В&nbsp;ноябре 2026&nbsp;года предприятие подключило к&nbsp;сетям четыре новых жилых объекта&nbsp;— на&nbsp;Проезжей, в&nbsp;Серебряном бору, в&nbsp;Парковом переулке и&nbsp;на&nbsp;Кочеткова.</p>
+    </div>
+    <div class="conn-r">
+      <ol class="steps">
+        <li data-reveal><b>Запрос технических условий</b><span>При&nbsp;необходимости. Порядок выдачи&nbsp;— раздел&nbsp;II Правил.</span></li>
+        <li data-reveal><b>Заявление о&nbsp;подключении</b><span>Типовые формы с&nbsp;примерами заполнения и&nbsp;перечень документов есть на&nbsp;сайте.</span></li>
+        <li data-reveal><b>Договор о&nbsp;подключении</b><span>Порядок заключения&nbsp;— раздел&nbsp;III Правил.</span></li>
+        <li data-reveal><b>Мероприятия по&nbsp;подключению</b><span>Выполняются по&nbsp;договору.</span></li>
+        <li data-reveal><b>Акт о&nbsp;подключении</b><span>Подписывают заявитель и&nbsp;исполнитель.</span></li>
+      </ol>
+      <div class="sub" data-reveal>
+        <p class="sub-h">Как подать заявку</p>
+        <ul><li>В&nbsp;здании управления: ул.&nbsp;Забайкальского Рабочего,&nbsp;63</li><li>Почтой или&nbsp;с&nbsp;курьером</li><li>Через личный кабинет на&nbsp;сайте&nbsp;— для&nbsp;физических лиц</li><li>С&nbsp;квалифицированной электронной подписью&nbsp;— для&nbsp;юридических лиц</li></ul>
+        <div class="sub-a">
+          <a class="btn" href="https://vodokanalchita.ru/connecting/tickets/" target="_blank" rel="noopener" data-magnetic><span class="btn-t" data-t="Заявка физического лица">Заявка физического лица</span></a>
+          <a class="btn btn--ghost" href="https://vodokanalchita.ru/connecting/zayavka.php" target="_blank" rel="noopener"><span class="btn-t" data-t="Юридического лица">Юридического лица</span></a>
+        </div>
+        <p class="sub-l"><a class="link" href="https://vodokanalchita.ru/connecting/kalkulyator-podklyuchenie/" target="_blank" rel="noopener">Калькулятор ориентировочной платы&nbsp;↗</a> <a class="link" href="https://vodokanalchita.ru/connecting/skachat-blanki-i-obraztsy.php" target="_blank" rel="noopener">Типовые формы документов&nbsp;↗</a> <a class="link" href="https://vodokanalchita.ru/connecting/svedeniya-o-dostupnoy-moshchnosti.php" target="_blank" rel="noopener">Доступная мощность&nbsp;↗</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hist" id="history" data-theme="night" aria-labelledby="hist-h">
+  <div class="hist-pin">
+    <div class="hist-water" aria-hidden="true"><svg viewBox="0 0 2400 30" preserveAspectRatio="none"><path class="hwt-f" d="M0 15 Q150 0 300 15 T600 15 T900 15 T1200 15 T1500 15 T1800 15 T2100 15 T2400 15 V30 H0Z"/><path class="hwt-l" d="M0 15 Q150 0 300 15 T600 15 T900 15 T1200 15 T1500 15 T1800 15 T2100 15 T2400 15"/></svg></div>
+    <div class="wrap hist-in">
+      <div class="hist-top">
+        <h2 class="h2" id="hist-h">Уровень воды в&nbsp;городе: от&nbsp;первого колодца до&nbsp;очистных</h2>
+        <p class="hist-hint" aria-hidden="true">Прокручивайте или&nbsp;выберите год</p>
+      </div>
+      <div class="hist-year num" aria-hidden="true"><span>1892</span></div>
+      <div class="hist-rod" aria-hidden="true"></div>
+      <ol class="hist-list">
+        <li data-y="1892"><b class="hy">1892</b><h3>Первый колодец</h3><p>В&nbsp;ноябре Читинская городская дума решает обустроить колодец возле Банного озера. Реки и&nbsp;ключи к&nbsp;тому времени признаны негодными для&nbsp;питья.</p></li>
+        <li data-y="1904"><b class="hy">1904</b><h3>Первый участок водопровода</h3><p>Его провели при&nbsp;строительстве завода, куда воду подавали насосами. На&nbsp;углу Амурской и&nbsp;Мариинской (ныне Богомягкова) поставили первый в&nbsp;городе водозаборный колодец.</p></li>
+        <li data-y="1907"><b class="hy">1907</b><h3>Восемь водокачек</h3><p>Сеть из&nbsp;восьми водокачек глубиной от&nbsp;2 до&nbsp;20&nbsp;саженей с&nbsp;ручными насосами. Половина&nbsp;— в&nbsp;бесплатном пользовании горожан.</p></li>
+        <li data-y="1935"><b class="hy">1935</b><h3>«Горколодцы»</h3><p>22&nbsp;декабря создано предприятие&nbsp;— предшественник нынешнего «Водоканал-Читы». В&nbsp;Кузнечных рядах смонтирована первая городская водопроводная насосная станция.</p></li>
+        <li data-y="1969"><b class="hy">1969</b><h3>Первая очередь очистных</h3><p>Городские очистные сооружения производительностью 80&nbsp;тыс.&nbsp;м³ в&nbsp;сутки. В&nbsp;эти&nbsp;же десятилетия сдан Ингодинский водозабор и&nbsp;проложены сотни километров трубопроводов.</p></li>
+        <li data-y="1981"><b class="hy">1981</b><h3>Вторая очередь очистных</h3><p>Ещё 20,5&nbsp;тыс.&nbsp;м³ в&nbsp;сутки.</p></li>
+        <li data-y="2005"><b class="hy">2005</b><h3>Акционерное общество</h3><p>1&nbsp;ноября завершена реорганизация муниципального предприятия. 100&nbsp;% акций&nbsp;— в&nbsp;собственности городского округа «Город Чита».</p></li>
+        <li data-y="2012"><b class="hy">2012</b><h3>Новый цех обезвоживания осадка</h3><p>В&nbsp;декабре на&nbsp;очистных запущены декантеры Flottweg вместо фильтр-прессов 2004&nbsp;года: влажность осадка ниже на&nbsp;5–10&nbsp;%.</p></li>
+      </ol>
+      <div class="hist-nav" role="group" aria-label="Выбор года">
+        <button type="button" class="hn-b" data-h="-1" aria-label="Предыдущая дата">←</button>
+        <div class="hist-yrs"></div>
+        <button type="button" class="hn-b" data-h="1" aria-label="Следующая дата">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 class="h2" data-split>Предприятие, которое принадлежит городу</h2>
+      <p class="sec-p" data-reveal>АО «Водоканал-Чита» оказывает услуги водоснабжения, водоотведения и&nbsp;очистки сточных вод. Источник воды в&nbsp;Чите&nbsp;— подземные водозаборы; стоки поступают на&nbsp;биологические очистные сооружения.</p>
+    </div>
+    <ul class="facts">
+      <li class="spot" data-reveal><b class="num">6</b><span>подземных водозаборов подают питьевую воду потребителям</span></li>
+      <li class="spot" data-reveal><b class="num">80 + 20,5</b><span>тыс.&nbsp;м³ в&nbsp;сутки&nbsp;— две очереди городских очистных сооружений</span></li>
+      <li class="spot" data-reveal><b class="num">100&nbsp;%</b><span>акций в&nbsp;собственности городского округа «Город Чита»</span></li>
+      <li class="spot" data-reveal><b class="num">1935</b><span>год создания предприятия-предшественника&nbsp;— «Горколодцы»</span></li>
+    </ul>
+    <div class="gal">
+      <figure class="gal-a" data-img data-cur-shape="photo"><img data-par src="img/filters.webp" alt="Синие фильтры водоподготовки в цехе предприятия" width="605" height="396" loading="lazy"></figure>
+      <div class="gal-t" data-reveal>
+        <h3 class="h3">Очистные: декантеры вместо фильтр-прессов</h3>
+        <p>Новое оборудование полностью закрыто и&nbsp;почти втрое меньше прежнего&nbsp;— освободившуюся площадь заняли под&nbsp;отдельный диспетчерский пункт управления. Работает с&nbsp;декабря 2012&nbsp;года.</p>
+        <p class="gal-dir">Руководитель&nbsp;— исполняющий обязанности генерального директора Наталья Николаевна Филиппова.</p>
+      </div>
+      <figure class="gal-b" data-img data-cur-shape="photo"><img src="img/dec1.webp" alt="Декантеры Flottweg в цехе обезвоживания осадка" width="666" height="500" loading="lazy"></figure>
+      <figure class="gal-c" data-img data-cur-shape="photo"><img src="img/control.webp" alt="Диспетчерский пункт управления в цехе" width="666" height="500" loading="lazy"></figure>
+      <figure class="gal-d" data-img data-cur-shape="photo"><img src="img/truck.webp" alt="Синяя автоцистерна «Вода» на базе «Урала»" width="605" height="396" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec off" id="offices">
+  <div class="wrap off-in">
+    <div>
+      <h2 class="h2" data-split>Шесть абонентских отделов</h2>
+      <p class="sec-p" data-reveal>Принимают оплату, заявления и&nbsp;документы для&nbsp;регистрации в&nbsp;личном кабинете. Режим работы каждого офиса&nbsp;— <a class="link" href="https://vodokanalchita.ru/about/pageold.php" target="_blank" rel="noopener">на&nbsp;карте предприятия&nbsp;↗</a></p>
+      <ul class="addr">
+        <li data-reveal>ул.&nbsp;Ленина,&nbsp;27</li><li data-reveal>ул.&nbsp;Забайкальского Рабочего,&nbsp;61</li><li data-reveal>ул.&nbsp;Профсоюзная,&nbsp;23</li><li data-reveal>ул.&nbsp;Онискевича,&nbsp;8</li><li data-reveal>пос.&nbsp;Текстильщиков, пр.&nbsp;Фадеева,&nbsp;2</li><li data-reveal>пос.&nbsp;Восточный, ул.&nbsp;Маяковского,&nbsp;8</li>
+      </ul>
+    </div>
+    <aside class="jobs" data-reveal>
+      <figure data-cur-shape="photo"><img src="img/office.webp" alt="Здание управления «Водоканал-Читы»" width="605" height="396" loading="lazy"></figure>
+      <h3 class="h3">Работа в&nbsp;«Водоканале»</h3>
+      <p>Открытые вакансии: электрогазосварщик, электромонтёр, инженер производственно-технического отдела, пробоотборщик, водитель, слесарь-ремонтник.</p>
+      <p>Отдел кадров: <a class="link num" href="tel:+73022321844">8&nbsp;(3022)&nbsp;32-18-44</a>, <a class="link" href="mailto:sup@vodokanalchita.ru">sup@vodokanalchita.ru</a></p>
+      <a class="link" href="https://vodokanalchita.ru/about/vakansy.php" target="_blank" rel="noopener">Все вакансии и&nbsp;условия&nbsp;↗</a>
+    </aside>
+  </div>
+</section>
+
+<section class="sec cont" id="contacts">
+  <div class="wrap cont-in">
+    <div class="cont-l">
+      <h2 class="h2" data-split>Контакты</h2>
+      <dl class="cl">
+        <div data-reveal><dt>Аварийно-диспетчерская служба</dt><dd><a class="num" href="tel:+73022266269">8&nbsp;(3022)&nbsp;26-62-69</a><small>круглосуточно</small></dd></div>
+        <div data-reveal><dt>Абонентский отдел</dt><dd><a class="num" href="tel:+73022205205">8&nbsp;(3022)&nbsp;205-205</a><small>с&nbsp;08:00 до&nbsp;17:00</small></dd></div>
+        <div data-reveal><dt>Приёмная</dt><dd><a class="num" href="tel:+73022355897">8&nbsp;(3022)&nbsp;35-58-97</a><small>с&nbsp;08:00 до&nbsp;17:00 · <a class="link" href="mailto:priem@vodokanalchita.ru">priem@vodokanalchita.ru</a></small></dd></div>
+        <div data-reveal><dt>Подключение к&nbsp;сетям</dt><dd><a class="num" href="tel:+73022264541">+7&nbsp;(3022)&nbsp;26-45-41</a></dd></div>
+        <div data-reveal><dt>Адрес</dt><dd class="cl-a">672000, г.&nbsp;Чита, ул.&nbsp;Забайкальского Рабочего,&nbsp;63</dd></div>
+      </dl>
+    </div>
+    <form class="ask spot" data-demo-form data-reveal>
+      <h3 class="h3">Обращение в&nbsp;предприятие</h3>
+      <label class="field"><span>Как к&nbsp;вам обращаться</span><input name="Имя" required autocomplete="name"></label>
+      <label class="field"><span>Телефон или&nbsp;почта для&nbsp;ответа</span><input name="Контакт" required></label>
+      <label class="field"><span>Тема</span><select name="Тема"><option>Начисления и&nbsp;оплата</option><option>Приборы учёта</option><option>Подключение к&nbsp;сетям</option><option>Качество услуги</option><option>Другое</option></select></label>
+      <label class="field"><span>Сообщение</span><textarea name="Сообщение" required></textarea></label>
+      <label class="agree"><input type="checkbox" name="agree" required><span>Согласен(на) на&nbsp;обработку персональных данных</span></label>
+      <button class="btn" type="submit" data-magnetic><span class="btn-t" data-t="Отправить обращение">Отправить обращение</span></button>
+      <div class="done"><p class="done-h">Обращение собрано</p><p>Это концепция: форма ничего не&nbsp;отправляет. В&nbsp;рабочем сайте такое письмо получит приёмная.</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night">
+  <div class="wrap ftr-in">
+    <div class="ftr-b"><span class="ftr-logo"><img src="img/logo.png" alt="Водоканал" width="1024" height="150" loading="lazy"></span><p>Акционерное общество «Производственное управление водоснабжения и&nbsp;водоотведения города Читы»</p></div>
+    <nav aria-label="Разделы сайта предприятия"><a class="link" href="https://vodokanalchita.ru/useful-info/" target="_blank" rel="noopener">Абонентам</a><a class="link" href="https://vodokanalchita.ru/documents/" target="_blank" rel="noopener">Акционерам</a><a class="link" href="https://vodokanalchita.ru/useful-info/info-r/" target="_blank" rel="noopener">Раскрытие информации</a><a class="link" href="https://vodokanalchita.ru/trends/" target="_blank" rel="noopener">Закупки</a><a class="link" href="https://vodokanalchita.ru/about/polit.php" target="_blank" rel="noopener">Политика конфиденциальности</a></nav>
+    <p class="ftr-c">ИНН 7536064538 · ОГРН 1057536112633 · © 2009–2026</p>
+  </div>
+</footer>
+<div class="mbar"><a class="btn" href="#readings">Показания</a><a class="btn btn--ghost" href="tel:+73022266269">Авария: 26-62-69</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

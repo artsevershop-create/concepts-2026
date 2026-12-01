@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('anim');if(sessionStorage.getItem('mmz-seen'))r.classList.add('seen')}catch(e){}setTimeout(function(){r.classList.add('no-anim')},7000)})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>АО «ММЗ» — Магаданский механический завод: оборудование и запчасти для золотодобычи</title>
+<meta name="description" content="Концепция редизайна сайта АО «ММЗ»: заявка на запчасти с первого экрана, зал оборудования с переключателем «Галерея / Список», каталог запчастей и контакты отдела сбыта.">
+<link rel="icon" href="img/fav.png">
+<link rel="preload" href="fonts/kaffeesatz-700-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image" media="(min-width:901px)" fetchpriority="high"><link rel="preload" href="img/hero-m.webp" as="image" media="(max-width:900px)" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div class="ct-in"><img src="img/logo-white.png" alt="" width="173" height="56"><span>заводской каталог</span></div></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><i class="cur-x"></i><b class="cur-tag"></b></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="Магаданский механический завод, в начало"><img class="lg-d" src="img/logo.png" alt="Магаданский механический завод" width="173" height="56"><img class="lg-w" src="img/logo-white.png" alt="" width="173" height="56"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#hall">Оборудование</a><a href="#parts">Запчасти</a><a href="#plant">Завод</a><a href="#history">История</a><a href="#contacts">Контакты</a>
+    <a class="nav-tel num" href="tel:+74132623523">+7 (4132) 62‑35‑23</a>
+  </nav>
+  <a class="hdr-tel num" href="tel:+74132623523" data-cur="Позвонить"><small>Отдел сбыта</small>+7 (4132) 62‑35‑23</a>
+  <a class="btn btn--sm" href="#request" data-magnetic data-cur="Заявка"><span class="roll" data-t="Заявка">Заявка</span><span class="x-d">&nbsp;на запчасти</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO: заявка на запчасти — их главный призыв — прямо в первом экране -->
+<section class="hero" id="top">
+  <figure class="hero-ph" data-cur="ГГМ‑3">
+    <picture><source media="(max-width:900px)" srcset="img/hero-m.webp" width="820" height="820"><img src="img/hero.webp" alt="Промывочный прибор ГГМ‑3 с надписью «Магаданский механический завод» на полигоне, бульдозер подаёт пески" width="1500" height="1000" fetchpriority="high"></picture>
+    <figcaption class="mono"><b>ГГМ‑3</b> на полигоне · фото завода</figcaption>
+  </figure>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="kick mono"><i class="punch" aria-hidden="true"></i>АО «ММЗ» · Магадан · ул. Пушкина, 16</p>
+      <h1 id="h1">Принимаем заявки на&nbsp;запчасти и&nbsp;комплектующие</h1>
+      <p class="lead">Магаданский механический завод уже 85&nbsp;лет поставляет золотодобытчикам промывочно-обогатительное оборудование для&nbsp;россыпей и&nbsp;изготавливает к&nbsp;нему полный комплекс запасных частей.</p>
+      <ul class="trust">
+        <li><b class="num">85</b><span>лет завод работает для&nbsp;золотодобычи</span></li>
+        <li><b class="num">300+</b><span>золотодобывающих предприятий — клиенты завода</span></li>
+        <li><b class="num">40–150</b><span>м³/ч — производительность промприборов</span></li>
+      </ul>
+    </div>
+    <form class="ask" id="ask" novalidate aria-labelledby="askT">
+      <i class="rivet r1"></i><i class="rivet r2"></i><i class="rivet r3"></i><i class="rivet r4"></i>
+      <p class="ask-t" id="askT"><span class="mono">Бланк заявки</span>Что нужно на&nbsp;участок?</p>
+      <label class="field"><span>К какому оборудованию</span><select id="askM" name="Оборудование"><option value="">Выберите прибор или узел</option></select></label>
+      <fieldset class="chips"><legend>Что требуется</legend>
+        <label><input type="checkbox" value="перфорация"><span>Перфорация</span></label>
+        <label><input type="checkbox" value="ковры и шлюзовое покрытие"><span>Ковры и&nbsp;покрытия</span></label>
+        <label><input type="checkbox" value="гидроцилиндры и гидравлика"><span>Гидравлика</span></label>
+        <label><input type="checkbox" value="подшипники и манжеты"><span>Подшипники</span></label>
+        <label><input type="checkbox" value="насосы и рабочие колёса"><span>Насосы</span></label>
+        <label><input type="checkbox" value="электрика"><span>Электрика</span></label>
+        <label><input type="checkbox" value="прибор в сборе"><span>Прибор в&nbsp;сборе</span></label>
+      </fieldset>
+      <button class="btn" type="submit" data-cur="Далее"><span class="roll" data-t="Далее — к заявке">Далее — к&nbsp;заявке</span><i class="arr" aria-hidden="true"></i></button>
+      <p class="ask-n">Или сразу в&nbsp;отдел сбыта: <a class="link num" href="tel:+74132623523">62‑35‑23</a>, <a class="link num" href="tel:+74132624993">62‑49‑93</a></p>
+    </form>
+  </div>
+</section>
+
+<!-- бегущая строка: обозначения изделий, как в заводском каталоге -->
+<div class="tape" aria-hidden="true"><div class="tape-in"><span>ГГМ‑3</span><span>ППМ‑5</span><span>ПБШ‑40</span><span>ПБШ‑75</span><span>ПБШ‑100</span><span>ПКБШ‑100</span><span>ПГБ‑75</span><span>ПГШ‑30 · 50 · 75</span><span>РС‑400</span><span>ШД‑400 · 580</span><span>КЛПК‑1000</span><span>ОЗП‑800 · 650</span><span>БПК‑1000</span><span>ПШО‑1500</span></div></div>
+
+<!-- ЗАЛ ОБОРУДОВАНИЯ: идём вперёд между машинами; обычный список — рядом -->
+<section class="hall" id="hall" data-view="gallery" aria-labelledby="hallT">
+  <div class="hall-stick">
+    <div class="hall-top wrap">
+      <div class="hall-h">
+        <h2 id="hallT">Зал оборудования</h2>
+        <p class="hall-sub"><span class="num" id="hallN">20</span> изделий из&nbsp;каталога завода. К&nbsp;каждому — полный комплекс запчастей.</p>
+      </div>
+      <div class="hall-ctl">
+        <div class="seg" role="group" aria-label="Вид каталога"><i class="seg-th" aria-hidden="true"></i><button type="button" data-view="gallery" aria-pressed="true" data-cur="Зал">Галерея</button><button type="button" data-view="list" aria-pressed="false" data-cur="Список">Список</button></div>
+        <a class="link hall-skip" href="#parts">Пропустить зал&nbsp;↓</a>
+      </div>
+      <div class="filt" id="filt" role="group" aria-label="Тип оборудования"></div>
+    </div>
+    <div class="stage" id="stage" tabindex="0" role="group" aria-roledescription="галерея" aria-label="Зал оборудования: стрелки влево и вправо листают изделия" data-cur="Тяните">
+      <div class="floor" aria-hidden="true"><i></i></div>
+      <div class="lane" id="lane"></div>
+      <p class="hint mono" id="hint" aria-hidden="true"><i></i>крутите или тяните</p>
+    </div>
+    <div class="plate-w wrap">
+      <article class="plate" id="plate" aria-live="polite">
+        <i class="rivet r1"></i><i class="rivet r2"></i><i class="rivet r3"></i><i class="rivet r4"></i>
+        <div class="pl-code"><span class="mono" id="plCat"></span><b id="plCode"></b></div>
+        <div class="pl-main"><h3 id="plName"></h3><dl id="plSpecs"></dl></div>
+        <div class="pl-act">
+          <button class="btn btn--sm" type="button" id="plAsk" data-cur="В заявку"><span class="roll" data-t="Запчасти к нему">Запчасти к&nbsp;нему</span></button>
+          <a class="link" id="plUrl" href="https://mmzco.ru/" target="_blank" rel="noopener">Описание на&nbsp;mmzco.ru&nbsp;↗</a>
+        </div>
+        <div class="pl-nav"><button type="button" id="plPrev" aria-label="Предыдущее изделие" data-cur="Назад">←</button><span class="mono num" id="plPos">01 / 20</span><button type="button" id="plNext" aria-label="Следующее изделие" data-cur="Дальше">→</button></div>
+      </article>
+    </div>
+  </div>
+  <div class="wrap list-w"><ul class="list" id="list"></ul><noscript><p>Каталог оборудования — на <a href="https://mmzco.ru/">mmzco.ru</a>.</p></noscript></div>
+</section>
+
+<!-- КАТАЛОГ ЗАПЧАСТЕЙ: собираем заявку щелчками -->
+<section class="sec parts" id="parts" aria-labelledby="partsT">
+  <div class="wrap">
+    <div class="parts-h">
+      <h2 id="partsT" data-split>Каталог запчастей: соберите заявку по&nbsp;позициям</h2>
+      <p data-reveal>Отмечайте позиции из&nbsp;каталога завода — они попадут в&nbsp;заявку для&nbsp;отдела сбыта. Наличие и&nbsp;цену подтвердит менеджер.</p>
+    </div>
+    <div class="pt" data-reveal>
+      <div class="pt-groups" id="ptG" role="tablist" aria-label="Группы запчастей"></div>
+      <div class="pt-panel" id="ptP" role="tabpanel" aria-live="polite"></div>
+      <figure class="pt-ph" data-img><img src="img/perf.webp" alt="Перфорированный барабан грохота‑дезинтегратора" width="1000" height="560" loading="lazy"></figure>
+    </div>
+    <div class="cart" id="cart" hidden><p><b class="num" id="cartN">0</b> <span id="cartW">позиций</span> в&nbsp;заявке<small id="cartL"></small></p><button class="btn btn--sm" type="button" id="cartGo" data-cur="Оформить"><span class="roll" data-t="Оформить заявку">Оформить заявку</span></button><button class="link" type="button" id="cartX">Очистить</button></div>
+  </div>
+</section>
+
+<!-- ЗАВОД -->
+<section class="sec plant" id="plant" aria-labelledby="plantT">
+  <div class="wrap">
+    <div class="plant-top">
+      <h2 id="plantT" data-split>Основное предприятие по&nbsp;промывочному оборудованию для&nbsp;россыпей золота и&nbsp;платины</h2>
+      <div class="plant-tx">
+        <p data-reveal>Акционерное общество «Магаданский механический завод» разрабатывает и&nbsp;изготавливает промывочно-обогатительное оборудование для&nbsp;россыпных месторождений. Клиенты завода — более 300&nbsp;золотодобывающих предприятий России, ближнего и&nbsp;дальнего зарубежья.</p>
+        <p data-reveal>Приборы выпускаются в&nbsp;полной комплектации, готовыми к&nbsp;эксплуатации, или поагрегатно — в&nbsp;составе, который определяет заказчик.</p>
+      </div>
+    </div>
+    <ul class="types">
+      <li class="spot" data-reveal><span class="mono">тип 1</span><h3>Скрубберные</h3><p>ПБШ‑40, ПБШ‑75, ПБШ‑100, ПКБШ‑100</p><button class="link" type="button" data-go="scrub">Показать в&nbsp;зале&nbsp;→</button></li>
+      <li class="spot" data-reveal><span class="mono">тип 2</span><h3>Гидроэлеваторные</h3><p>ПГБ‑75, ПГШ‑30, ПГШ‑50, ПГШ‑75</p><button class="link" type="button" data-go="hydro">Показать в&nbsp;зале&nbsp;→</button></li>
+      <li class="spot" data-reveal><span class="mono">тип 3</span><h3>На&nbsp;базе пластинчатых грохотов</h3><p>ГГМ‑3, ППМ‑5</p><button class="link" type="button" data-go="grohot">Показать в&nbsp;зале&nbsp;→</button></li>
+      <li class="spot" data-reveal><span class="mono">тип 4</span><h3>На&nbsp;базе вибрационных грохотов</h3><p>Состав и&nbsp;комплектацию уточняйте в&nbsp;отделе сбыта.</p><a class="link" href="#request">Спросить&nbsp;→</a></li>
+    </ul>
+    <div class="plant-ph">
+      <figure class="ph-a" data-img><img data-par src="img/night.webp" alt="Прибор ППМ‑5 работает ночью при свете прожекторов" width="1400" height="900" loading="lazy"></figure>
+      <div class="facts">
+        <p><b class="num" data-count>3</b><span>часа, не&nbsp;более — перестановка ГГМ‑3 и&nbsp;ППМ‑5 вместе со&nbsp;шлюзом и&nbsp;водоводом</span></p>
+        <p><b class="num">1,5&nbsp;м</b><span>— валуны такой крупности промывает ППМ‑5</span></p>
+        <p><b class="num">2‑е</b><span>место во&nbsp;всероссийском конкурсе «Экспортёр года» в&nbsp;сфере машиностроения, категория МСП (новость завода от&nbsp;17.10.2025)</span></p>
+      </div>
+      <figure class="ph-b" data-img><img src="img/yard.webp" alt="Бункеры-питатели БПК‑1000 в суриковой окраске на площадке завода" width="1100" height="740" loading="lazy"></figure>
+      <div class="ship" data-reveal>
+        <h3>Разборные конструкции — в&nbsp;стандартных контейнерах</h3>
+        <p>Для&nbsp;потребителей на&nbsp;большом удалении завод предлагает разборные приборы: перевозка в&nbsp;стандартных контейнерах сокращает транспортные издержки и&nbsp;время доставки.</p>
+      </div>
+      <figure class="ph-c" data-img><img src="img/drum.webp" alt="Барабан прибора ПКБШ‑100, вид сверху" width="1000" height="700" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ИСТОРИЯ: только даты, которые есть на сайте завода -->
+<section class="sec hist" id="history" aria-labelledby="histT">
+  <div class="wrap">
+    <h2 id="histT" data-split>85&nbsp;лет рядом с&nbsp;золотодобытчиками</h2>
+    <div class="ruler" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path id="rulerL" d="M0 20H1200"/></svg></div>
+    <ol class="marks">
+      <li data-reveal><b class="num">1945</b><h3>Автобус «АРЗ»</h3><p>23&nbsp;декабря газета «Советская Колыма» сообщила: магаданский авторемонтный завод — нынешний ММЗ — выпустил первый автобус. Кузов на&nbsp;18&nbsp;пассажиров поставили на&nbsp;шасси «Студебеккера».</p></li>
+      <li data-reveal><b class="num">2025</b><h3>«Экспортёр года»</h3><p>Второе призовое место во&nbsp;всероссийском конкурсе в&nbsp;номинации «Экспортёр года в&nbsp;сфере машиностроения», категория «Малое и&nbsp;среднее предпринимательство».</p></li>
+      <li data-reveal><b class="num">2026</b><h3>«Старательский фарт»</h3><p>Завод принял участие в&nbsp;XX юбилейном Золотом фестивале в&nbsp;Магадане.</p></li>
+    </ol>
+    <p class="hist-n" data-reveal>Новости, сообщения акционерам, охрана труда и&nbsp;вакансии — в&nbsp;<a class="link" href="https://mmzco.ru/blog/" target="_blank" rel="noopener">блоге завода&nbsp;↗</a></p>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ И ЗАЯВКА -->
+<section class="sec contacts" id="contacts" data-theme="night" aria-labelledby="ctT">
+  <div class="wrap ct">
+    <div class="ct-info">
+      <h2 id="ctT" data-split>Отдел сбыта на&nbsp;связи в&nbsp;будни с&nbsp;9 до&nbsp;18</h2>
+      <dl class="ct-list">
+        <div data-reveal><dt>Отдел сбыта</dt><dd><a class="num big" href="tel:+74132623523" data-cur="Позвонить">8 (4132) 62‑35‑23</a><a class="num big" href="tel:+74132624993" data-cur="Позвонить">8 (4132) 62‑49‑93</a><a class="link" href="mailto:sales@mmzco.ru" data-cur="Написать">sales@mmzco.ru</a></dd></div>
+        <div data-reveal><dt>Приёмная</dt><dd><a class="num" href="tel:+74132624961">8 (4132) 62‑49‑61</a><a class="link" href="mailto:mmz@mmzco.ru">mmz@mmzco.ru</a></dd></div>
+        <div data-reveal><dt>Снабжение</dt><dd><a class="num" href="tel:+74132624973">8 (4132) 62‑49‑73</a><a class="link" href="mailto:snab@mmzco.ru">snab@mmzco.ru</a></dd></div>
+        <div data-reveal><dt>Отдел кадров</dt><dd><a class="num" href="tel:+74132631955">8 (4132) 63‑19‑55</a><a class="link" href="mailto:kadry@mmzco.ru">kadry@mmzco.ru</a></dd></div>
+        <div data-reveal><dt>Адрес</dt><dd>685000, г.&nbsp;Магадан, ул.&nbsp;Пушкина,&nbsp;16<br>Пн–Пт 9:00–18:00</dd></div>
+      </dl>
+      <p class="ct-more" data-reveal>Реквизиты, акционерам, бухгалтерия — на&nbsp;<a class="link" href="https://mmzco.ru/contact-us/" target="_blank" rel="noopener">странице контактов завода&nbsp;↗</a></p>
+    </div>
+    <form class="req" id="request" data-demo-form novalidate>
+      <i class="rivet r1"></i><i class="rivet r2"></i><i class="rivet r3"></i><i class="rivet r4"></i>
+      <p class="req-t"><span class="mono">Заявка в&nbsp;отдел сбыта</span>Запчасти и&nbsp;комплектующие</p>
+      <label class="field"><span>Оборудование</span><select id="reqM" name="Оборудование"><option value="">Не выбрано</option></select></label>
+      <label class="field"><span>Что нужно: позиции, количество</span><textarea id="reqT" name="Позиции" rows="4" placeholder="Например: лист перфорированный Ф30 1096 × 1105 — 4 шт."></textarea></label>
+      <div class="req-2">
+        <label class="field"><span>Ваше имя и&nbsp;предприятие</span><input id="reqN" name="Имя и предприятие" autocomplete="organization" required></label>
+        <label class="field"><span>Телефон или почта</span><input name="Контакт" autocomplete="tel" required></label>
+      </div>
+      <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn" type="submit" data-cur="Отправить"><span class="roll" data-t="Отправить заявку">Отправить заявку</span><i class="arr" aria-hidden="true"></i></button>
+      <div class="done"><p class="req-t"><span class="mono">Демонстрация</span>Так заявку увидит отдел сбыта</p><dl></dl><p class="done-n">Это макет: форма ничего не&nbsp;отправляет. Действующие контакты — слева.</p></div>
+    </form>
+  </div>
+  <footer class="ft wrap">
+    <img src="img/logo-white.png" alt="Магаданский механический завод" width="173" height="56" loading="lazy">
+    <p>АО «ММЗ» — Акционерное общество «Магаданский механический завод»</p>
+    <nav aria-label="Разделы сайта завода"><a class="link" href="https://mmzco.ru/category/business/" target="_blank" rel="noopener">Акционерам</a><a class="link" href="https://mmzco.ru/category/ohranatruda/" target="_blank" rel="noopener">Охрана труда</a><a class="link" href="https://mmzco.ru/category/vacant/" target="_blank" rel="noopener">Вакансии</a></nav>
+  </footer>
+</section>
+</main>
+
+<div class="mbar"><a class="btn" href="#request">Заявка</a><a class="btn btn--ghost" href="tel:+74132623523">Позвонить</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

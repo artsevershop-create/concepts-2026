@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('mk-seen')&&document.documentElement.classList.add('seen');sessionStorage.setItem('mk-seen',1)}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Молокозавод Петропавловский — молочная продукция Камчатки с 1960 года</title>
+<meta name="description" content="Концепция редизайна сайта АО «Молокозавод Петропавловский»: семь линеек продукции на цветных плашках, магазины завода, статистика приёма молока, условия для оптовиков и контакты.">
+<link rel="icon" href="img/fav.png">
+<link rel="preload" href="fonts/rubik-900-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/bear.webp" as="image">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><img src="img/logo.png" alt="" width="366" height="223"></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><svg viewBox="0 0 60 60"><circle class="cur-crimp" cx="30" cy="30" r="26"/><circle class="cur-disc" cx="30" cy="30" r="21"/></svg><b></b></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="Петропавловский молокозавод, в начало"><img class="lg-d" src="img/logo.png" alt="Петропавловский молокозавод, с 1960" width="366" height="223"><img class="lg-w" src="img/logo-w.png" alt="" width="366" height="223"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <a href="#lines">Продукция</a><a href="#shops">Магазины</a><a href="#stats">Приём молока</a><a href="#plant">Завод</a><a href="#opt">Оптовикам</a><a href="#contacts">Контакты</a>
+    <a class="nav-tel num" href="tel:+74152304494">8 (4152) 304‑494</a>
+  </nav>
+  <a class="btn btn--sm hdr-cta" href="#shops" data-cur="Адреса"><span class="roll"><span data-t="Где купить">Где купить</span></span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<!-- упаковка, которая перелетает между плашками (на телефоне и при reduced motion — статичные фото в разделах) -->
+<div class="fly" aria-hidden="true"><div class="fly-in"></div></div>
+<nav class="caps" aria-label="Линейки продукции"></nav>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="hand" data-h>Петропавловск‑Камчатский · с 1960 года</p>
+      <h1 class="h1"><span class="ln"><span>Для тех,</span></span> <span class="ln"><span>кто выбирает</span></span> <span class="ln"><span><em>настоящее!</em></span></span></h1>
+      <p class="lead" data-h>АО «Молокозавод Петропавловский» — одно из&nbsp;старейших предприятий молочной отрасли Камчатского края. Только натуральное сырое молоко, без&nbsp;консервантов и&nbsp;добавок.</p>
+      <div class="hero-act" data-h>
+        <a class="btn btn--ink" href="#lines" data-magnetic data-cur="Смотреть"><span class="roll"><span data-t="Вся продукция">Вся продукция</span></span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 13l7 7 7-7"/></svg></a>
+        <a class="btn btn--ghost" href="#shops" data-cur="Адреса"><span class="roll"><span data-t="Где купить">Где купить</span></span></a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <i class="sun" aria-hidden="true"></i>
+      <img class="bear" src="img/bear.webp" width="538" height="1100" alt="Медведь в синем шарфе с молочным бидоном — персонаж завода" fetchpriority="high">
+      <div class="seal" aria-hidden="true"><span class="seal-ring"></span><b>с&nbsp;1960</b></div>
+      <div class="slot slot--hero" data-slot><img src="img/p02.webp" width="217" height="620" alt="Молоко цельное в ПЭТ‑бутылке"></div>
+    </div>
+  </div>
+</section>
+
+<div id="lines">
+  <section class="plate" data-theme="night" style="--prev:#ffc81e;--bg:#1447e6;--ink:#fff;--pop:#ffd21f">
+    <div class="wrap plate-in"><div class="plate-copy"><h2 class="big">Молоко</h2><div class="chips" role="tablist" aria-label="Молоко: виды"></div><div class="spec" aria-live="polite"></div></div><div class="slot" data-slot><img src="img/p01.webp" width="370" height="620" alt="Молоко 3,2 % в плёнке" loading="lazy"></div></div>
+  </section>
+  <section class="plate plate--rev" data-theme="night" style="--prev:#1447e6;--bg:#0b7d3c;--ink:#fff;--pop:#d9ff5b">
+    <div class="wrap plate-in"><div class="plate-copy"><h2 class="big">Кефир</h2><div class="chips" role="tablist" aria-label="Кефир: виды"></div><div class="spec" aria-live="polite"></div></div><div class="slot" data-slot><img src="img/p10.webp" width="620" height="605" alt="Биокефир 3,2 %" loading="lazy"></div></div>
+  </section>
+  <section class="plate" style="--prev:#0b7d3c;--bg:#ff7a1a;--ink:#2a1206;--pop:#fff">
+    <div class="wrap plate-in"><div class="plate-copy"><h2 class="big">Ряженка и&nbsp;варенец</h2><div class="chips" role="tablist" aria-label="Ряженка и варенец: виды"></div><div class="spec" aria-live="polite"></div></div><div class="slot" data-slot><img src="img/p14.webp" width="620" height="591" alt="Ряженка 3,2 %" loading="lazy"></div></div>
+  </section>
+  <section class="plate plate--rev" data-theme="night" style="--prev:#ff7a1a;--bg:#d4156f;--ink:#fff;--pop:#ffe14a">
+    <div class="wrap plate-in"><div class="plate-copy"><h2 class="big">Йогурт</h2><div class="chips" role="tablist" aria-label="Йогурт: виды"></div><div class="spec" aria-live="polite"></div></div><div class="slot" data-slot><img src="img/p19.webp" width="620" height="427" alt="Йогурт фруктовый" loading="lazy"></div></div>
+  </section>
+  <section class="plate" data-theme="night" style="--prev:#d4156f;--bg:#5b2bc4;--ink:#fff;--pop:#ffb8f0">
+    <div class="wrap plate-in"><div class="plate-copy"><h2 class="big">Творог</h2><div class="chips" role="tablist" aria-label="Творог: виды"></div><div class="spec" aria-live="polite"></div></div><div class="slot" data-slot><img src="img/p22.webp" width="620" height="450" alt="Творог 9 %" loading="lazy"></div></div>
+  </section>
+  <section class="plate plate--rev" data-theme="night" style="--prev:#5b2bc4;--bg:#d42a1a;--ink:#fff;--pop:#ffe9c9">
+    <div class="wrap plate-in"><div class="plate-copy"><h2 class="big">Сметана</h2><div class="chips" role="tablist" aria-label="Сметана и сыворотка: виды"></div><div class="spec" aria-live="polite"></div></div><div class="slot" data-slot><img src="img/p25.webp" width="620" height="479" alt="Сметана 20 %" loading="lazy"></div></div>
+  </section>
+  <section class="plate" data-theme="night" style="--prev:#d42a1a;--bg:#4a2315;--ink:#ffe9d2;--pop:#ff9ec4">
+    <div class="wrap plate-in"><div class="plate-copy"><h2 class="big">Мороженое и&nbsp;коктейли</h2><div class="chips" role="tablist" aria-label="Мороженое и коктейли: виды"></div><div class="spec" aria-live="polite"></div></div><div class="slot" data-slot><img src="img/p27.webp" width="620" height="543" alt="Пломбир «Российское»" loading="lazy"></div></div>
+  </section>
+</div>
+
+<div class="mq" aria-hidden="true"><div class="mq-in"><span>Для тех, кто выбирает настоящее</span><i></i><span>Молоко с местных ферм</span><i></i><span>Для тех, кто выбирает настоящее</span><i></i><span>Молоко с местных ферм</span><i></i></div></div>
+
+<section class="shops sec" id="shops" data-theme="night">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" data-split>Свежее — в&nbsp;магазинах завода</h2>
+      <p class="sub" data-reveal>Собственная розничная сеть: Петропавловск‑Камчатский, Елизово, Вилючинск и&nbsp;посёлок Рыбачий. Выберите город или&nbsp;наберите улицу.</p>
+    </div>
+    <div class="shop-tools" data-reveal>
+      <div class="tabs" role="tablist" aria-label="Город" id="cityTabs"><i class="pill" aria-hidden="true"></i></div>
+      <label class="find"><span class="sr">Поиск по адресу</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="shopQ" placeholder="Улица или торговый центр" autocomplete="off"></label>
+    </div>
+    <p class="shop-n" id="shopN" aria-live="polite"></p>
+    <ul class="shop-list" id="shopList"></ul>
+    <p class="shop-more"><a class="link" href="http://molkam.ru/https/molkamru/magaziny/" target="_blank" rel="noopener">Карта торговых точек на&nbsp;сайте завода</a></p>
+  </div>
+</section>
+
+<section class="stats sec" id="stats">
+  <div class="wrap stats-in">
+    <div class="stats-copy">
+      <p class="hand" data-reveal>Откуда молоко</p>
+      <h2 class="h2" data-split>Приём сырого молока — открытыми цифрами</h2>
+      <p class="sub" data-reveal>Завод публикует статистику приёмки с&nbsp;2020&nbsp;года: сколько килограммов молока сдали камчатские хозяйства и&nbsp;частники. Выберите год — и&nbsp;увидите каждого поставщика.</p>
+      <svg class="spark" viewBox="0 0 520 150" role="img" aria-label="Итого принято молока по годам, 2020–2025"><path id="sparkLine" d=""/><g id="sparkDots"></g></svg>
+      <p class="src"><a class="link" href="http://molkam.ru/statistika" target="_blank" rel="noopener">Таблицы на&nbsp;сайте завода</a></p>
+    </div>
+    <div class="chart" data-reveal>
+      <div class="tabs tabs--ink" role="tablist" aria-label="Период" id="yearTabs"><i class="pill" aria-hidden="true"></i></div>
+      <p class="chart-total"><b id="chTotal" class="num"></b><span id="chNote"></span></p>
+      <div class="bars" id="bars" role="list"></div>
+    </div>
+  </div>
+</section>
+
+<section class="plant sec" id="plant" data-theme="night">
+  <div class="wrap">
+    <h2 class="h2" data-split>Завод на&nbsp;проспекте Победы, 16</h2>
+    <div class="plant-grid">
+      <figure class="ph ph--a" data-img data-cur="Завод"><img src="img/f1.webp" width="1400" height="933" alt="Здание Молокозавода Петропавловского со скульптурами коров у входа" loading="lazy"></figure>
+      <p class="glow" id="glow">При производстве своей продукции завод применяет только натуральное сырое молоко, не&nbsp;использует никаких консервантов и&nbsp;добавок.</p>
+      <ul class="facts">
+        <li data-reveal><b class="num">1960</b><span>в&nbsp;мае завод введён в&nbsp;эксплуатацию</span></li>
+        <li data-reveal><b class="num" data-count>26</b><span>видов наименований продукции</span></li>
+        <li data-reveal><b class="num">≈&nbsp;<i data-count>190</i></b><span>человек в&nbsp;коллективе</span></li>
+        <li data-reveal><b class="num">до&nbsp;7</b><span>суток хранится молоко в&nbsp;ПЭТ‑бутылке — линия Ultra Clean, 2015&nbsp;год</span></li>
+      </ul>
+      <figure class="ph ph--b" data-img><img src="img/f2.webp" width="1400" height="933" alt="Вход в фирменный магазин при заводе" loading="lazy"></figure>
+      <ol class="story">
+        <li data-reveal><b>Сначала</b> фляжная продукция: молоко, сметана, творог.</li>
+        <li data-reveal><b>Затем</b> кефир, ряженка и&nbsp;ацидофилин — в&nbsp;стеклянных бутылках по&nbsp;0,5&nbsp;литра.</li>
+        <li data-reveal><b>Позднее</b> линии мороженого, творожных изделий и&nbsp;сладких сырков.</li>
+        <li data-reveal><b>С&nbsp;2010&nbsp;года</b> в&nbsp;магазине в&nbsp;здании завода ветеранам ВОВ — скидка 20&nbsp;% на&nbsp;всю молочную продукцию.</li>
+      </ol>
+    </div>
+    <div class="taste" data-reveal>
+      <img src="img/t1.webp" width="800" height="800" alt="Кефир 1 % на столе" loading="lazy"><img src="img/t2.webp" width="800" height="800" alt="Варенец с лактулозой и глиняный кувшин" loading="lazy"><img src="img/t3.webp" width="800" height="800" alt="Творог с фруктами" loading="lazy"><img src="img/t4.webp" width="800" height="800" alt="Тесто для сырников и готовые сырники" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="opt sec" id="opt">
+  <div class="wrap opt-in">
+    <div>
+      <p class="hand" data-reveal>Магазинам, кафе, учреждениям</p>
+      <h2 class="h2" data-split>Оптовикам: три шага до&nbsp;отгрузки</h2>
+      <p class="sub" data-reveal>Документы подаются в&nbsp;юридический отдел завода — и&nbsp;для&nbsp;отпуска с&nbsp;оптового склада, и&nbsp;для&nbsp;договора с&nbsp;доставкой транспортом завода. Без&nbsp;них оптовая продукция не&nbsp;отпускается.</p>
+      <div class="opt-act" data-reveal>
+        <a class="btn btn--ink" href="tel:+74152304343" data-cur="Позвонить"><span class="roll"><span data-t="Отдел реализации: 304‑343">Отдел реализации: 304‑343</span></span></a>
+        <a class="link" href="http://molkam.ru/price" target="_blank" rel="noopener">Прайс‑лист на&nbsp;2026&nbsp;год — на&nbsp;сайте завода</a>
+      </div>
+    </div>
+    <div>
+      <ol class="steps">
+        <li data-reveal><b>1</b><p>Заполнить заявление о&nbsp;прикреплении к&nbsp;площадке «СКЛАД АО „Молокозавод Петропавловский“» во&nbsp;ФГИС «Меркурий» — для&nbsp;получения электронного ветеринарного документа (эВСД).</p></li>
+        <li data-reveal><b>2</b><p>Предоставить идентификатор абонента ЭДО — для&nbsp;передачи кодов обязательной цифровой маркировки.</p></li>
+        <li data-reveal><b>3</b><p>Предоставить копии учредительных документов для&nbsp;внесения в&nbsp;программу 1С.</p></li>
+      </ol>
+      <div class="docs" data-reveal>
+        <div class="tabs tabs--ink" role="tablist" aria-label="Кто покупает" id="docTabs"><i class="pill" aria-hidden="true"></i></div>
+        <ul class="doc-list" id="docList"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contacts sec" id="contacts" data-theme="night">
+  <div class="wrap ct-in">
+    <div class="ct-copy">
+      <h2 class="h2" data-split>Позвонить на&nbsp;завод</h2>
+      <address class="addr" data-reveal>683023, Камчатский край, г.&nbsp;Петропавловск‑Камчатский, пр.&nbsp;Победы,&nbsp;16<br><a class="link" href="mailto:mail@molkam.ru">mail@molkam.ru</a></address>
+      <ul class="tels">
+        <li data-reveal><a href="tel:+74152304494" data-cur="Позвонить"><span>Приёмная, секретарь руководителя</span><b class="num">8 (4152) 304‑494</b></a></li>
+        <li data-reveal><a href="tel:+74152304343" data-cur="Позвонить"><span>Отдел реализации (диспетчеры)</span><b class="num">8 (4152) 304‑343</b></a></li>
+        <li data-reveal><a href="tel:+74152304646" data-cur="Позвонить"><span>Коммерческий отдел</span><b class="num">8 (4152) 304‑646</b></a></li>
+        <li data-reveal><a href="tel:+74152304496" data-cur="Позвонить"><span>Бухгалтерия</span><b class="num">8 (4152) 304‑496</b></a></li>
+        <li data-reveal><a href="tel:+74152304492" data-cur="Позвонить"><span>Отдел кадров и&nbsp;юридический отдел</span><b class="num">8 (4152) 304‑492</b></a></li>
+        <li data-reveal><a href="tel:+74152304493" data-cur="Позвонить"><span>Начальник производства</span><b class="num">8 (4152) 304‑493</b></a></li>
+        <li data-reveal><a href="tel:+74152304497" data-cur="Позвонить"><span>Техническая служба</span><b class="num">8 (4152) 304‑497</b></a></li>
+      </ul>
+      <p class="ct-links" data-reveal><a class="link" href="http://molkam.ru/vakansii" target="_blank" rel="noopener">Вакансии завода</a><a class="link" href="http://molkam.ru/dokumenty" target="_blank" rel="noopener">Документы и&nbsp;закупки</a><a class="link" href="mailto:support@molkam.ru">Технический e‑mail: support@molkam.ru</a></p>
+    </div>
+    <div class="ct-form">
+      <img class="bear-sit" src="img/bear-sit.webp" width="301" height="368" alt="" loading="lazy">
+      <form class="cform" data-demo-form>
+        <h3>Задать вопрос или отправить обращение</h3>
+        <label class="field"><span>Как к&nbsp;вам обращаться</span><input name="Имя" required autocomplete="name"></label>
+        <label class="field"><span>Телефон</span><input name="Телефон" type="tel" required autocomplete="tel" inputmode="tel"></label>
+        <label class="field"><span>Тема</span><select name="Тема"><option>Вопрос о&nbsp;продукции</option><option>Оптовая закупка</option><option>Работа на&nbsp;заводе</option><option>Другое</option></select></label>
+        <label class="field"><span>Сообщение</span><textarea name="Сообщение"></textarea></label>
+        <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+        <button class="btn btn--pop" type="submit" data-cur="Отправить"><span class="roll"><span data-t="Отправить обращение">Отправить обращение</span></span></button>
+        <div class="done"><h3>Это демонстрация формы</h3><p>На&nbsp;рабочем сайте такое письмо получит приёмная завода:</p><dl></dl></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" data-theme="night">
+  <div class="wrap foot-in">
+    <img src="img/logo-w.png" width="366" height="223" alt="Петропавловский молокозавод" loading="lazy">
+    <p>АО «Молокозавод Петропавловский»<br>Для тех, кто выбирает настоящее</p>
+    <nav aria-label="Внизу страницы"><a class="link" href="#lines">Продукция</a><a class="link" href="#shops">Магазины</a><a class="link" href="#stats">Приём молока</a><a class="link" href="#opt">Оптовикам</a><a class="link" href="#contacts">Контакты</a></nav>
+  </div>
+</footer>
+<div class="mbar"><a class="btn btn--ink" href="#shops">Где купить</a><a class="btn btn--ghost" href="tel:+74152304494">Позвонить</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

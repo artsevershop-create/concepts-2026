@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('yg-seen')&&document.documentElement.classList.add('seen')}catch(e){}setTimeout(function(){document.documentElement.classList.add('no-anim')},7000)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Якутский гормолзавод — «Молочный дождик» и «Якутянка»</title>
+<meta name="description" content="Концепция редизайна сайта ООО «Якутский Гормолзавод»: вся продукция «Молочный дождик» кольцом вокруг упаковки, где купить и как сделать заказ, детское питание, рецепты и история завода с 1933 года.">
+<link rel="icon" href="img/fav.png">
+<link rel="preload" href="fonts/manrope-cyrillic-800.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/manrope-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/p-moloko.webp" as="image">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div class="ct-in"><i class="ct-drop"></i><img src="img/logo.svg" alt="" width="246" height="80"></div></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><i class="cur-drop"></i><b class="cur-tag"></b></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="Якутский гормолзавод, в начало"><img class="lg-d" src="img/logo.svg" alt="Якутский Гормолзавод" width="246" height="80"><img class="lg-l" src="img/logo-light.svg" alt="" width="246" height="80"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#products">Продукция</a><a href="#buy">Где купить</a><a href="#kids">Детям</a><a href="#recipes">Рецепты</a><a href="#about">О заводе</a><a href="#contacts">Контакты</a>
+    <a class="nav-tel num" href="tel:+74112459715">+7 (4112) 45‑97‑15</a>
+  </nav>
+  <a class="hdr-tel num" href="tel:+74112459715" data-cur="Позвонить"><small>Горячая линия</small>+7 (4112) 45‑97‑15</a>
+  <a class="btn btn--sm" href="#order" data-cur="Заказать"><span class="roll" data-t="Сделать заказ">Сделать заказ</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO: упаковка в центре «молочной лужицы», идёт молочный дождик -->
+<section class="hero" id="top">
+  <canvas class="rain" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="kicker" data-h><i class="kdot"></i>Якутск · работаем с&nbsp;1933&nbsp;года</p>
+      <h1 class="h1"><span class="ln"><span>Молоко, кефир</span></span> <span class="ln"><span>и&nbsp;творог для</span></span> <span class="ln"><span>жителей Якутии</span></span></h1>
+      <p class="slogan" data-h role="img" aria-label="Молодость и здоровье на каждый день!"></p>
+      <p class="lead" data-h>Якутский гормолзавод выпускает более 40&nbsp;видов молочной, кисломолочной и&nbsp;сырной продукции под&nbsp;марками «Молочный дождик» и&nbsp;«Якутянка».</p>
+      <div class="hero-cta" data-h>
+        <a class="btn" href="#products" data-magnetic data-cur="Смотреть"><span class="roll" data-t="Вся продукция">Вся продукция</span><i class="arr" aria-hidden="true"></i></a>
+        <a class="btn btn--ghost" href="#buy" data-cur="Адреса"><span class="roll" data-t="Где купить">Где купить</span></a>
+      </div>
+    </div>
+    <div class="hero-pack" data-cur="Молочный дождик">
+      <img class="splash" src="img/gen-splash.webp" alt="" width="900" height="900" fetchpriority="high">
+      <video class="splash splash-v" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" width="900" height="900"></video>
+      <img class="fl fl-1" src="img/p-kefir.webp" alt="" width="600" height="640" data-depth="14">
+      <img class="fl fl-2" src="img/p-yogurt.webp" alt="" width="608" height="640" data-depth="-10">
+      <img class="fl fl-3" src="img/p-tvorog.webp" alt="" width="640" height="376" data-depth="18">
+      <img class="pack" src="img/p-moloko.webp" alt="Молоко «Молочный дождик» 2,5 % в упаковке Тетра Пак" width="705" height="900" fetchpriority="high" data-depth="6">
+    </div>
+  </div>
+  <ul class="hero-facts wrap" data-h>
+    <li><b class="num">~700</b><span>торговых точек, где продаётся продукция завода</span></li>
+    <li><b class="num">134</b><span>бюджетных учреждения получают молочные продукты</span></li>
+    <li><b class="num">2004</b><span>с&nbsp;этого года выпускаем марку «Молочный дождик»</span></li>
+  </ul>
+</section>
+
+<!-- лента-этикетка: пять утверждений с их главной страницы -->
+<div class="tape" aria-label="О продукции">
+  <div class="tape-run" aria-hidden="true"></div>
+  <ul class="tape-src">
+    <li>Дипломы программы «100&nbsp;лучших товаров России»</li>
+    <li>Шведское оборудование при&nbsp;упаковке и&nbsp;обработке</li>
+    <li>Оборудование и&nbsp;продукция тестируются в&nbsp;Ростесте</li>
+    <li>Без&nbsp;заменителя молочного жира</li>
+    <li>Маркировка «Честный знак» и&nbsp;«Меркурий»</li>
+  </ul>
+</div>
+
+<!-- СИГНАТУРНАЯ СЦЕНА: кольцо линеек вокруг упаковки -->
+<section class="prod" id="products" data-theme="night" data-view="ring">
+  <div class="prod-pin">
+    <div class="wrap prod-in">
+      <header class="prod-head">
+        <h2 class="h2" data-split>Вся продукция — вокруг одной упаковки</h2>
+        <div class="seg" role="group" aria-label="Вид каталога">
+          <i class="seg-thumb" aria-hidden="true"></i>
+          <button type="button" class="on" data-view="ring" aria-pressed="true" data-cur="Кольцо">Кольцо</button>
+          <button type="button" data-view="list" aria-pressed="false" data-cur="Список">Список</button>
+        </div>
+      </header>
+
+      <div class="ring" tabindex="0" role="group" aria-roledescription="карусель" aria-label="Линейки продукции. Стрелки влево и вправо переключают линейку" data-cur="Крутите">
+        <i class="ring-floor" aria-hidden="true"></i>
+        <i class="ring-orbit" aria-hidden="true"></i>
+        <img class="ring-pack" src="img/p-moloko.webp" alt="" width="705" height="900" loading="lazy">
+        <p class="ring-hint hand" aria-hidden="true">крутите или тяните</p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-nav">
+          <button type="button" class="rbtn" data-go="-1" aria-label="Предыдущая линейка" data-cur="Назад"><i class="arr arr--l" aria-hidden="true"></i></button>
+          <p class="panel-count num" aria-live="polite"><b>1</b> / 8</p>
+          <button type="button" class="rbtn" data-go="1" aria-label="Следующая линейка" data-cur="Дальше"><i class="arr" aria-hidden="true"></i></button>
+        </div>
+        <ol class="lines">
+      <li class="line" id="line-moloko" data-pic="img/p-moloko.webp" data-short="Молоко">
+        <h3 class="line-t">Молоко</h3>
+        <p class="line-m"><span class="num">10</span> позиций на&nbsp;сайте завода · ультрапастеризованное и пастеризованное, от 1,5 до 4 %</p>
+        <ul class="line-l"><li><b>Молоко восстановленное ультрапастеризованное 1,5 % 1 л</b><span>тетра пак · 4 месяца</span></li><li><b>Молоко восстановленное ультрапастеризованное 2,5 % 1 л</b><span>тетра пак · 4 месяца</span></li><li><b>Молоко восстановленное ультрапастеризованное 3,2 % 1 л</b><span>тетра пак · 4 месяца</span></li><li><b>Молоко восстановленное ультрапастеризованное 4 % 1 л</b><span>тетра пак · 4 месяца</span></li><li><b>Молоко восстановленное пастеризованное 2,5 % 1 л</b><span>полиэтиленовый пакет · 3 суток</span></li><li><b>Молоко восстановленное пастеризованное 3,2 % 1 л</b><span>полиэтиленовый пакет · 3 суток</span></li><li><b>Молоко восстановленное пастеризованное 2,5 % 1 л</b><span>тетра рекс · 5 суток</span></li><li><b>Молоко восстановленное пастеризованное 3,2 % 1 л</b><span>тетра рекс · 5 суток</span></li><li><b>Молоко для беременных и кормящих женщин 2,5 % 1 л</b><span>тетра пак · 4 месяца</span></li><li><b>Молоко для питания детей дошкольного и школьного возраста</b><span>тетра пак · 4 месяца</span></li></ul>
+        <a class="link line-a" href="https://ygmz.ru/products/moloko/" target="_blank" rel="noopener" data-cur="На сайт">Раздел «Молоко» на&nbsp;ygmz.ru</a>
+      </li>
+      <li class="line" id="line-kefir" data-pic="img/p-kefir.webp" data-short="Кисло&shy;молочные">
+        <h3 class="line-t">Кисломолочная продукция</h3>
+        <p class="line-m"><span class="num">9</span> позиций на&nbsp;сайте завода · кефир, бифидокефир, бифацил, ряженка</p>
+        <ul class="line-l"><li><b>Кефир 1 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Кефир 3,2 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Кефир 3,2 % 950 г</b><span>тетра рекс · 10 суток</span></li><li><b>Кефир 3,2 % 450 г</b><span>полиэтиленовый пакет · 7 суток</span></li><li><b>Бифидокефир 3,2 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Бифацил 2,5 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Бифацил 2,5 % 450 г</b><span>полиэтиленовый пакет · 7 суток</span></li><li><b>Ряженка 2,5 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Ряженка 2,5 % 450 г</b><span>полиэтиленовый пакет · 7 суток</span></li></ul>
+        <a class="link line-a" href="https://ygmz.ru/products/kislomolochnaya-produkcziya/" target="_blank" rel="noopener" data-cur="На сайт">Раздел «Кисломолочная продукция» на&nbsp;ygmz.ru</a>
+      </li>
+      <li class="line" id="line-yogurt" data-pic="img/p-yogurt.webp" data-short="Йогурты">
+        <h3 class="line-t">Йогурты</h3>
+        <p class="line-m"><span class="num">16</span> позиций на&nbsp;сайте завода · в стаканчике и питьевые</p>
+        <ul class="line-l"><li><b>Йогурт «Клубника» 4 % 130 г</b><span>пластиковый стаканчик · 10 суток</span></li><li><b>Йогурт «Персик» 4 % 130 г</b><span>пластиковый стаканчик · 10 суток</span></li><li><b>Йогурт «Клубника» 2,5 % 125 г</b><span>пластиковый стаканчик · 14 суток</span></li><li><b>Йогурт «Персик» 2,5 % 125 г</b><span>пластиковый стаканчик · 14 суток</span></li><li><b>Йогурт «Вишня» 2,5 % 125 г</b><span>пластиковый стаканчик · 14 суток</span></li><li><b>Йогурт «Яблоко» 2,5 % 125 г</b><span>пластиковый стаканчик · 14 суток</span></li><li><b>Йогурт «Персик-манго» 2,5 % 125 г</b><span>пластиковый стаканчик · 14 суток</span></li><li><b>Йогурт «Лесные ягоды» 2,5 % 125 г</b><span>пластиковый стаканчик · 14 суток</span></li><li><b>Йогурт питьевой «Банан» 2,5 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Йогурт питьевой «Голубика» 2,5 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Йогурт питьевой «Персик» 2,5 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Йогурт питьевой «Злаки» 2,5 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Йогурт питьевой «Вишня» 2,5 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Йогурт питьевой «Клубника» 2,5 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Йогурт питьевой «Лесные ягоды» 2,5 % 450 г</b><span>тетра рекс · 10 суток</span></li><li><b>Йогурт питьевой «Брусника» 2,5 % 450 г</b><span>тетра рекс · 10 суток</span></li></ul>
+        <a class="link line-a" href="https://ygmz.ru/products/jogurtyi/" target="_blank" rel="noopener" data-cur="На сайт">Раздел «Йогурты» на&nbsp;ygmz.ru</a>
+      </li>
+      <li class="line" id="line-smetana" data-pic="img/p-smetana.webp" data-short="Сметана">
+        <h3 class="line-t">Сметана</h3>
+        <p class="line-m"><span class="num">4</span> позиции на&nbsp;сайте завода</p>
+        <ul class="line-l"><li><b>Сметана 15 % 230 г</b><span>тетра-пак · 7 суток</span></li><li><b>Сметана 15 % 450 г</b><span>тетра-пак · 7 суток</span></li><li><b>Сметана 15 % 450 г</b><span>полиэтиленовый пакет · 7 суток</span></li><li><b>Сметана 20 % 230 г</b><span>пластиковый стаканчик · 10 суток</span></li></ul>
+        <a class="link line-a" href="https://ygmz.ru/products/smetana/" target="_blank" rel="noopener" data-cur="На сайт">Раздел «Сметана» на&nbsp;ygmz.ru</a>
+      </li>
+      <li class="line" id="line-tvorog" data-pic="img/p-tvorog.webp" data-short="Творог">
+        <h3 class="line-t">Творог</h3>
+        <p class="line-m"><span class="num">12</span> позиций на&nbsp;сайте завода · творог, творожные массы и пасты</p>
+        <ul class="line-l"><li><b>Творог обезжиренный 180 г</b><span>фольга, флоупак · 3 суток</span></li><li><b>Творог 9 % 180 г</b><span>фольга, флоупак · 3 суток</span></li><li><b>Творожная паста «Малина» 4 % 125 г</b><span>пластиковый стаканчик · 14 суток</span></li><li><b>Творожная паста «Черника» 4 % 125 г</b><span>пластиковый стаканчик · 14 суток</span></li><li><b>Творожная паста «Клубника-маракуйя» 4 % 125 г</b><span>пластиковый стаканчик · 14 суток</span></li><li><b>Творожная паста «Банан со вкусом мороженого» 4 % 125 г</b><span>пластиковый стаканчик · 14 суток</span></li><li><b>Творожная масса «Курага» 8 % 180 г</b><span>фольга, флоупак · 2 суток</span></li><li><b>Творожная масса «Изюм» 8 % 180 г</b><span>фольга, флоупак · 2 суток</span></li><li><b>Творожная масса «Малина» 8 % 180 г</b><span>фольга, флоупак · 2 суток</span></li><li><b>Творожная масса «Ваниль» 8 % 180 г</b><span>фольга, флоупак · 2 суток</span></li><li><b>Сыворотка «Окрошечная» 1 л</b><span>полиэтиленовый пакет · 7 суток</span></li><li><b>Творог альбуминный «Нежный» 12 % 150 г</b><span>пластиковый стаканчик · 3 суток</span></li></ul>
+        <a class="link line-a" href="https://ygmz.ru/products/tvorog/" target="_blank" rel="noopener" data-cur="На сайт">Раздел «Творог» на&nbsp;ygmz.ru</a>
+      </li>
+      <li class="line" id="line-syr" data-pic="img/p-syr.webp" data-short="Сыр">
+        <h3 class="line-t">Сыр</h3>
+        <p class="line-m"><span class="num">1</span> позиция на&nbsp;сайте завода</p>
+        <ul class="line-l"><li><b>Сыр плавленый 35 % 125 г</b><span>пластиковый стаканчик · 30 суток</span></li></ul>
+        <a class="link line-a" href="https://ygmz.ru/products/syir/" target="_blank" rel="noopener" data-cur="На сайт">Раздел «Сыр» на&nbsp;ygmz.ru</a>
+      </li>
+      <li class="line" id="line-maslo" data-pic="img/p-maslo.webp" data-short="Масло">
+        <h3 class="line-t">Масло</h3>
+        <p class="line-m"><span class="num">1</span> позиция на&nbsp;сайте завода</p>
+        <ul class="line-l"><li><b>Масло сливочное «Крестьянское» 72,5 % 180 г</b><span>кашированная фольга, брикет · 30 суток</span></li></ul>
+        <a class="link line-a" href="https://ygmz.ru/products/maslo/" target="_blank" rel="noopener" data-cur="На сайт">Раздел «Масло» на&nbsp;ygmz.ru</a>
+      </li>
+      <li class="line" id="line-voda" data-pic="img/p-voda.webp" data-short="Вода">
+        <h3 class="line-t">Питьевая вода</h3>
+        <p class="line-m"><span class="num">3</span> позиции на&nbsp;сайте завода · марка «якутянка»</p>
+        <ul class="line-l"><li><b>Вода питьевая «Якутянка» 0,5 л</b><span>бутылка</span></li><li><b>Вода питьевая «Якутянка» 1,5 л</b><span>бутылка</span></li><li><b>Вода питьевая «Якутянка» 5 л</b><span>бутылка</span></li></ul>
+        <a class="link line-a" href="https://ygmz.ru/products/pitevaya-voda/" target="_blank" rel="noopener" data-cur="На сайт">Раздел «Питьевая вода» на&nbsp;ygmz.ru</a>
+      </li>
+        </ol>
+        <button type="button" class="link panel-all" data-view="list" data-cur="Список">Показать всё списком</button>
+      </div>
+    </div>
+    <a class="prod-skip" href="#buy" data-cur="Дальше">Пропустить каталог <i class="arr arr--d" aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- ГДЕ КУПИТЬ / КАК ЗАКАЗАТЬ -->
+<section class="sec buy" id="buy">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 class="h2" data-split>Где купить и&nbsp;как сделать заказ</h2>
+      <p class="hand hand--tilt" data-reveal>по&nbsp;ценам от&nbsp;производителя</p>
+    </header>
+    <div class="buy-grid">
+      <article class="buy-card spot" data-reveal>
+        <h3 class="h3">Покупателю</h3>
+        <p>Продукция «Молочный дождик» продаётся примерно в&nbsp;<span class="num">700</span> торговых точках. По&nbsp;оптовым ценам её можно купить в&nbsp;магазинах-партнёрах завода:</p>
+        <ul class="shops">
+          <li><b>«ГээмЗэ»</b><span>Якутск, ул.&nbsp;Дзержинского, 42, корп.&nbsp;2</span></li>
+          <li><b>«Лавка Глаши»</b><span>Якутск, Сергеляхское шоссе, 12/1 — рядом с&nbsp;остановкой «Борисовка&nbsp;1»</span></li>
+        </ul>
+      </article>
+      <article class="buy-card buy-card--b2b spot" id="order" data-reveal>
+        <h3 class="h3">Магазину и&nbsp;оптовому покупателю</h3>
+        <ol class="steps">
+          <li><b>Позвоните в&nbsp;отдел сбыта</b><span><a class="link num" href="tel:+74112505717" data-cur="Позвонить">+7 (4112) 505‑717</a>, <a class="link num" href="tel:+79245649216" data-cur="Позвонить">+7 (924) 564‑92‑16</a></span></li>
+          <li><b>Или соберите заказ онлайн</b><span>В&nbsp;мобильном приложении «Ретейли» или&nbsp;в&nbsp;<a class="link" href="https://ygmz.ru/online/" target="_blank" rel="noopener" data-cur="На сайт">калькуляторе на&nbsp;сайте завода</a>. Заявки принимаются до&nbsp;<span class="num">17:00</span>.</span></li>
+          <li><b>Привезём сами</b><span>Собственный специализированный транспорт доставит продукцию на&nbsp;склад или в&nbsp;торговые точки. Бесплатная доставка — для&nbsp;юридических лиц, условия на&nbsp;<a class="link" href="https://ygmz.ru/zakaz.html" target="_blank" rel="noopener" data-cur="На сайт">странице заказа</a>.</span></li>
+        </ol>
+        <a class="btn" href="#contacts" data-magnetic data-cur="Заявка"><span class="roll" data-t="Оставить заявку">Оставить заявку</span><i class="arr" aria-hidden="true"></i></a>
+      </article>
+    </div>
+    <div class="route" aria-hidden="true">
+      <svg class="route-svg"><path class="route-base"/><path class="route-done"/></svg>
+      <span class="stop stop--end" style="--at:0"><i></i><b>Завод</b>Якутск, ул.&nbsp;Кальвица, 14/1</span>
+      <span class="stop" style="--at:.5"><i></i><b>В пути</b>собственный специализированный транспорт</span>
+      <span class="stop" style="--at:1"><i></i><b>Доставлено</b>склад или торговая точка</span>
+      <img class="route-truck" src="img/truck.webp" alt="" width="671" height="417" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ДЕТСКОЕ ПИТАНИЕ -->
+<section class="sec kids" id="kids">
+  <div class="wrap kids-in">
+    <div class="kids-copy">
+      <h2 class="h2" data-split>Молоко для&nbsp;детей и&nbsp;будущих мам</h2>
+      <p class="lead" data-reveal>В&nbsp;линейке «Молочный дождик» есть молоко для&nbsp;дошкольников и&nbsp;школьников и&nbsp;молоко для&nbsp;беременных и&nbsp;кормящих женщин — оба в&nbsp;литровой упаковке Тетра Пак.</p>
+      <p class="hand" data-reveal>для самых важных покупателей</p>
+      <a class="btn btn--ghost" href="https://ygmz.ru/products/moloko/" target="_blank" rel="noopener" data-reveal data-cur="На сайт"><span class="roll" data-t="Состав на сайте завода">Состав на&nbsp;сайте завода</span></a>
+    </div>
+    <article class="kcard spot" data-reveal>
+      <figure><img src="img/kid.webp" alt="Упаковка молока для питания детей дошкольного и школьного возраста" width="520" height="847" loading="lazy"></figure>
+      <h3 class="h3">Молоко для&nbsp;питания детей дошкольного и&nbsp;школьного возраста</h3>
+      <dl><div><dt>Упаковка</dt><dd>Тетра Пак, 1&nbsp;л</dd></div><div><dt>Энергетическая ценность</dt><dd class="num">55&nbsp;ккал / 100&nbsp;г</dd></div><div><dt>Срок хранения</dt><dd>4&nbsp;месяца при&nbsp;2–25&nbsp;°C</dd></div></dl>
+    </article>
+    <article class="kcard kcard--mom spot" data-reveal>
+      <figure><img src="img/mom.webp" alt="Упаковка молока для беременных и кормящих женщин 2,5 %" width="520" height="520" loading="lazy"></figure>
+      <h3 class="h3">Молоко для&nbsp;беременных и&nbsp;кормящих женщин 2,5&nbsp;%</h3>
+      <dl><div><dt>Упаковка</dt><dd>Тетра Пак, 1&nbsp;л</dd></div><div><dt>Энергетическая ценность</dt><dd class="num">53&nbsp;ккал / 100&nbsp;г</dd></div><div><dt>Срок хранения</dt><dd>4&nbsp;месяца при&nbsp;2–25&nbsp;°C</dd></div></dl>
+    </article>
+  </div>
+</section>
+
+<!-- РЕЦЕПТЫ -->
+<section class="sec rec" id="recipes">
+  <div class="wrap rec-in">
+    <figure class="rec-photo" data-img><img src="img/blini.webp" alt="Блины со сметаной и продукция «Молочный дождик» на столе" width="1000" height="1250"></figure>
+    <div class="rec-copy">
+      <h2 class="h2" data-split>Рецепты с&nbsp;молоком, сметаной и&nbsp;творогом</h2>
+      <p class="hand" data-reveal>готовим вместе с&nbsp;Сырком</p>
+      <ol class="menu">
+        <li data-reveal><a href="https://ygmz.ru/reczeptyi/" target="_blank" rel="noopener" data-cur="Рецепт"><span>Глазированные сырки</span><i></i><time datetime="2026-10-12">12&nbsp;окт 2026</time></a></li>
+        <li data-reveal><a href="https://ygmz.ru/reczeptyi/" target="_blank" rel="noopener" data-cur="Рецепт"><span>Заливной пирог</span><i></i><time datetime="2026-09-16">16&nbsp;сен 2026</time></a></li>
+        <li data-reveal><a href="https://ygmz.ru/reczeptyi/" target="_blank" rel="noopener" data-cur="Рецепт"><span>Воздушные японские панкейки</span><i></i><time datetime="2026-05-20">20&nbsp;мая 2026</time></a></li>
+        <li data-reveal><a href="https://ygmz.ru/reczeptyi/" target="_blank" rel="noopener" data-cur="Рецепт"><span>Сырно-чесночные булочки</span><i></i><time datetime="2026-04-20">20&nbsp;апр 2026</time></a></li>
+        <li data-reveal><a href="https://ygmz.ru/reczeptyi/" target="_blank" rel="noopener" data-cur="Рецепт"><span>Рогалики на&nbsp;сметане</span><i></i><time datetime="2026-03-11">11&nbsp;мар 2026</time></a></li>
+        <li data-reveal><a href="https://ygmz.ru/reczeptyi/" target="_blank" rel="noopener" data-cur="Рецепт"><span>Блины на&nbsp;сметане и&nbsp;молоке</span><i></i><time datetime="2026-02-20">20&nbsp;фев 2026</time></a></li>
+        <li data-reveal><a href="https://ygmz.ru/reczeptyi/" target="_blank" rel="noopener" data-cur="Рецепт"><span>Окрошка</span><i></i><time datetime="2024-07-22">22&nbsp;июл 2024</time></a></li>
+      </ol>
+      <a class="link" href="https://ygmz.ru/reczeptyi/" target="_blank" rel="noopener" data-reveal data-cur="На сайт">Все рецепты на&nbsp;сайте завода</a>
+    </div>
+  </div>
+</section>
+
+<!-- О ЗАВОДЕ: цифры и история -->
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div class="about-top">
+      <h2 class="h2" data-split>Почти столетняя история в&nbsp;суровых условиях Севера</h2>
+      <figure class="polar" data-reveal><img src="img/zavod.webp" alt="Грузовики у здания Якутского гормолзавода зимой" width="450" height="316" loading="lazy"><figcaption class="hand">завод сегодня</figcaption></figure>
+      <div class="about-txt">
+        <p data-reveal>Наша главная цель — разнообразный ассортимент качественных, полезных и&nbsp;вкусных молочных и&nbsp;кисломолочных продуктов для&nbsp;жителей Якутии. Завод контролирует все этапы производства: от&nbsp;качества сырья на&nbsp;собственной сырьевой базе до&nbsp;поставки в&nbsp;торговые сети.</p>
+        <p data-reveal>Вся продукция марки «Молочный дождик» производится с&nbsp;использованием асептической технологии обработки молока (UHT). А&nbsp;её фирменный образ — корова Глаша.</p>
+      </div>
+    </div>
+    <ul class="nums">
+      <li data-reveal><i class="hand more">более</i><b class="num" data-count>40</b><span>видов продукции под&nbsp;марками «Молочный дождик» и&nbsp;«Якутянка»</span></li>
+      <li data-reveal><i class="hand more">более</i><b class="num" data-count>200</b><span>высококвалифицированных специалистов</span></li>
+      <li data-reveal><i class="hand more">ровно</i><b class="num">20&nbsp;216</b><span>квадратных метров производственной площади</span></li>
+    </ul>
+  </div>
+  <div class="hist" aria-label="История завода">
+    <div class="wrap hist-head"><h3 class="h3">История завода</h3><p class="hand">листайте вбок</p>
+      <div class="hist-nav"><button type="button" class="rbtn rbtn--ink" data-h="-1" aria-label="Раньше" data-cur="Раньше"><i class="arr arr--l" aria-hidden="true"></i></button><button type="button" class="rbtn rbtn--ink" data-h="1" aria-label="Позже" data-cur="Позже"><i class="arr" aria-hidden="true"></i></button></div>
+    </div>
+    <div class="wrap"><div class="hist-bar" aria-hidden="true"><i></i></div></div>
+    <ol class="hist-row" tabindex="0" data-lenis-prevent-touch data-cur="Тяните">
+      <li><b class="num">1933</b><p>25&nbsp;июня по&nbsp;решению правления Якутского союза кооперативов «Холбос» городской молочный завод открылся в&nbsp;небольшом деревянном доме. Всё делали вручную.</p></li>
+      <li><b class="num">1935</b><p>Начали делать мороженое. Основная часть продукции шла в&nbsp;больницы, санатории и&nbsp;дома отдыха.</p></li>
+      <li><b class="num">1949</b><p>Построено деревянное здание на&nbsp;улице Петра Алексеева. Установили холодильную машину и&nbsp;паровые пастеризаторы.</p></li>
+      <li><b class="num">1965</b><p>В&nbsp;производстве начали использовать сухое молоко — завод стал работать круглый год.</p></li>
+      <li><b class="num">1968</b><p>Завод начал работать в&nbsp;новом каменном трёхэтажном здании, которое эксплуатируется до&nbsp;сих пор.</p></li>
+      <li><b class="num">1995</b><p>Началась реконструкция: старые автоматы заменили оборудованием «Тетра-Пак», наладили выпуск ультрапастеризованного молока.</p></li>
+      <li><b class="num">2004</b><p>Молочная и&nbsp;кисломолочная продукция завода выходит под&nbsp;торговой маркой «Молочный дождик».</p></li>
+      <li><b class="num">2019</b><p>С&nbsp;приходом нового руководителя Ильи Александровича Самсонова завод пережил масштабную реорганизацию.</p></li>
+      <li><b>Сегодня</b><p>Кефир и&nbsp;творог завода можно встретить даже в&nbsp;отдалённых уголках республики: Усть-Нере, Депутатском, Зырянке, Верхневилюйске.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="sec cont" id="contacts">
+  <div class="wrap cont-in">
+    <div class="cont-info">
+      <h2 class="h2" data-split>Позвоните или&nbsp;напишите</h2>
+      <p class="hand" data-reveal>ответим и&nbsp;привезём</p>
+      <dl class="cinfo">
+        <div data-reveal><dt>Горячая линия</dt><dd><a class="tel num" href="tel:+74112459715" data-cur="Позвонить">+7 (4112) 45‑97‑15</a></dd></div>
+        <div data-reveal><dt>Отдел сбыта и&nbsp;сотрудничества</dt><dd><a class="link num" href="tel:+74112505717" data-cur="Позвонить">+7 (4112) 505‑717</a><br><a class="link num" href="tel:+79245649216" data-cur="Позвонить">+7 (924) 564‑92‑16</a></dd></div>
+        <div data-reveal><dt>Приёмная</dt><dd><a class="link num" href="tel:+74112459524" data-cur="Позвонить">+7 (4112) 45‑95‑24</a><br><span class="muted">факс <span class="num">+7 (4112) 45‑92‑52</span></span></dd></div>
+        <div data-reveal><dt>Почта для&nbsp;заявок</dt><dd><a class="link" href="mailto:info@ygmz.ru" data-cur="Написать">info@ygmz.ru</a><br><a class="link" href="mailto:milkcity@sakha.ru" data-cur="Написать">milkcity@sakha.ru</a></dd></div>
+        <div data-reveal><dt>Адрес</dt><dd>677009, Республика Саха (Якутия), г.&nbsp;Якутск, ул.&nbsp;Кальвица, 14/1</dd></div>
+        <div data-reveal><dt>Мы в&nbsp;сети</dt><dd class="soc"><a class="link" href="https://vk.com/yak_gmz" target="_blank" rel="noopener" data-cur="Открыть">ВКонтакте</a><a class="link" href="https://t.me/yakgmz" target="_blank" rel="noopener" data-cur="Открыть">Telegram</a></dd></div>
+      </dl>
+    </div>
+    <form class="form spot" data-demo-form data-reveal novalidate>
+      <div class="seg seg--form" role="group" aria-label="Тема обращения">
+        <i class="seg-thumb" aria-hidden="true"></i>
+        <label><input type="radio" name="Тема" value="Заявка на поставку" checked><span>Заявка на&nbsp;поставку</span></label>
+        <label><input type="radio" name="Тема" value="Получить КП"><span>Получить КП</span></label>
+        <label><input type="radio" name="Тема" value="Отзыв о продукции"><span>Отзыв</span></label>
+      </div>
+      <label class="field"><span>Как к&nbsp;вам обращаться</span><input name="Имя" autocomplete="name" required></label>
+      <label class="field"><span>Телефон</span><input name="Телефон" type="tel" inputmode="tel" autocomplete="tel" required></label>
+      <label class="field"><span>E‑mail</span><input name="E-mail" type="email" autocomplete="email"></label>
+      <label class="field"><span>Сообщение</span><textarea name="Сообщение" rows="3"></textarea></label>
+      <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn" type="submit" data-cur="Отправить"><span class="roll" data-t="Отправить">Отправить</span><i class="arr" aria-hidden="true"></i></button>
+      <div class="done"><p><b>Готово.</b> В&nbsp;концепции форма ничего не&nbsp;отправляет — вот что получил&nbsp;бы завод:</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night">
+  <div class="wrap ftr-in">
+    <img src="img/logo-light.svg" alt="Якутский Гормолзавод" width="246" height="80" loading="lazy">
+    <p class="ftr-slogan" data-reveal role="img" aria-label="Молодость и здоровье на каждый день!"></p>
+    <nav aria-label="Разделы в подвале"><a class="link" href="#products">Продукция</a><a class="link" href="#buy">Где купить</a><a class="link" href="#kids">Детям</a><a class="link" href="#recipes">Рецепты</a><a class="link" href="#about">О заводе</a><a class="link" href="#contacts">Контакты</a></nav>
+    <p class="ftr-c">© ООО «Якутский Гормолзавод». Концепция редизайна. Всплеск молока и&nbsp;небо сгенерированы нейросетью; тексты, фото продукции и&nbsp;завода — с&nbsp;сайта <a class="link" href="https://ygmz.ru/" target="_blank" rel="noopener">ygmz.ru</a>.</p>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn" href="#buy">Где купить</a><a class="btn btn--ghost" href="tel:+74112459715">Позвонить</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
