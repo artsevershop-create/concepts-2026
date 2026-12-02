@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -160 320 320" role="img" aria-label="Эмблема Ямальской школы кадрового резерва">
+  <!-- Векторизовано по макету формы шестого потока (2026). Для печати нужен оригинал от правообладателя. -->
+  <defs>
+    <linearGradient id="ya" gradientUnits="userSpaceOnUse" x1="-30" y1="-34" x2="66" y2="-116"><stop offset="0" stop-color="#1B2268"/><stop offset=".55" stop-color="#1B2268" stop-opacity=".55"/><stop offset="1" stop-color="#1B2268" stop-opacity=".06"/></linearGradient>
+    <linearGradient id="yb" gradientUnits="userSpaceOnUse" x1="30" y1="34" x2="-66" y2="116"><stop offset="0" stop-color="#1B2268"/><stop offset=".55" stop-color="#1B2268" stop-opacity=".55"/><stop offset="1" stop-color="#1B2268" stop-opacity=".06"/></linearGradient>
+  </defs>
+  <circle r="160" fill="#fff"/>
+  <line x1="-30" y1="-34" x2="62" y2="-112" stroke="url(#ya)" stroke-width="60" stroke-linecap="round"/>
+  <line x1="30" y1="34" x2="-62" y2="112" stroke="url(#yb)" stroke-width="60" stroke-linecap="round"/>
+  <circle cx="-94" cy="22" r="31" fill="#1B2268"/>
+  <circle cx="94" cy="-22" r="31" fill="#1B2268"/>
+</svg>
