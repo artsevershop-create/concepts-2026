@@ -108,3 +108,4 @@
   lenis(); if (!root.hasAttribute("data-nobar")) bar(); reveal(); counters(); magnetic(); header(); forms();
   d.dispatchEvent(new Event("kit:ready"));
 })();
+(function () { var c = document.currentScript; if (c) { var s = document.createElement("script"); s.src = new URL("hit.js", c.src).href; s.defer = true; document.head.appendChild(s); } })(); // счётчик просмотров, см. hit.js
