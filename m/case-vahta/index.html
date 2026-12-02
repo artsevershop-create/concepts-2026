@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ru" data-nobar>
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>«Заезд» — вахтовый набор на месторождения Ямала · концепция студии</title>
+<meta name="description" content="Концепция сайта вымышленного оператора вахтового набора «Заезд»: вакансии на месторождениях ЯНАО с фильтром, калькулятор дохода за вахту, дорога от дома до буровой, отклик с резюме. Кейс студии «Северный Характер».">
+<meta name="theme-color" content="#121B2E">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../kit/fonts/roboto-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../kit/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image" fetchpriority="high" media="(min-width:701px)">
+<link rel="preload" href="img/hero-m.webp" as="image" fetchpriority="high" media="(max-width:700px)">
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><i></i><span class="cur__t"></span></div>
+
+<header class="hdr" data-header><div class="wrap hdr__in">
+  <a class="logo" href="#top" aria-label="Заезд — в начало"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 7h36M2 17h36"/></svg><span>Заезд</span></a>
+  <nav class="nav" id="menu" data-menu aria-label="Основное меню">
+    <a href="#vakansii">Вакансии</a><a href="#dohod">Доход</a><a href="#doroga">Дорога</a><a href="#usloviya">Условия</a><a href="#faq">Вопросы</a>
+    <a class="btn nav__cta" href="#otklik"><span>Откликнуться</span></a>
+  </nav>
+  <a class="btn btn--sm hdr__cta" href="#otklik" data-magnetic><span>Откликнуться</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false" aria-controls="menu"></button>
+</div></header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" data-theme="night">
+  <figure class="hero__bg"><picture><source media="(max-width:700px)" srcset="img/hero-m.webp"><img src="img/hero.webp" alt="Колонна вахтовых автобусов идёт по зимнику к буровой ночью" width="2000" height="1116" fetchpriority="high"></picture><figcaption class="viz">Визуализация</figcaption></figure>
+  <div class="hero__tape" aria-hidden="true"><i></i><i></i></div>
+  <div class="wrap hero__in">
+    <p class="hero__kick tag"><span class="dot"></span>Вахтовый набор · месторождения ЯНАО</p>
+    <h1 class="hero__h"><span class="ln"><span>Работа вахтой</span></span><span class="ln"><span>на&nbsp;Ямале.</span></span><span class="ln ln--acc"><span>Дорога за&nbsp;наш счёт.</span></span></h1>
+    <p class="hero__lead">Подбираем людей на&nbsp;буровые, стройки и&nbsp;промыслы Ямала. Оформляем по&nbsp;ТК&nbsp;РФ, везём от&nbsp;вашего города до&nbsp;вахтового посёлка и&nbsp;обратно, платим дважды в&nbsp;месяц.</p>
+    <div class="hero__cta">
+      <a class="btn" href="#vakansii" data-magnetic><span>Подобрать вакансию</span></a>
+      <a class="btn btn--ghost" href="#dohod" data-magnetic><span>Посчитать доход</span></a>
+    </div>
+    <ul class="hero__trust">
+      <li><b>30/30 · 45/45 · 60/30</b><span>графики на&nbsp;выбор</span></li>
+      <li><b>0&nbsp;₽</b><span>билеты, жильё и&nbsp;питание</span></li>
+      <li><b>1&nbsp;день</b><span>перезваниваем после отклика</span></li>
+    </ul>
+  </div>
+  <div class="hero__next" aria-live="off"><span class="tag">Ближайший заезд</span><b id="nextDate">15&nbsp;декабря</b><span id="nextLeft" class="num"></span></div>
+</section>
+
+<div class="tape" aria-hidden="true"><div class="tape__row"><span>Буровая бригада</span><i></i><span>Сварщик НАКС</span><i></i><span>Машинист ППУ</span><i></i><span>Водитель вахтовки</span><i></i><span>Монтажник ТТ</span><i></i><span>Электромонтёр</span><i></i><span>Повар посёлка</span><i></i><span>Оператор ДНГ</span><i></i></div></div>
+
+<!-- ВАКАНСИИ -->
+<section class="sec vac" id="vakansii" data-sec="Вакансии">
+  <div class="wrap">
+    <div class="head">
+      <p class="kick tag">01 · Вакансии</p>
+      <h2 class="h2" data-split>Открытые места на&nbsp;заезд</h2>
+      <p class="head__p">Зарплата указана за&nbsp;одну вахту до&nbsp;вычета НДФЛ, с&nbsp;районным коэффициентом. Отклик занимает две минуты&nbsp;— можно без резюме.</p>
+    </div>
+    <form class="flt" id="flt" aria-label="Фильтр вакансий" onsubmit="return false">
+      <fieldset class="flt__g"><legend>Направление</legend><div class="chips" id="fDir"></div></fieldset>
+      <fieldset class="flt__g"><legend>График</legend><div class="chips" id="fSch"></div></fieldset>
+      <label class="flt__g flt__pay"><span class="legend">Зарплата за&nbsp;вахту от&nbsp;<output id="fPayOut" class="num">0&nbsp;₽</output></span><input type="range" id="fPay" min="0" max="400000" step="20000" value="0"></label>
+    </form>
+    <p class="vac__count" aria-live="polite"><span id="vacN" class="num">0</span> <span id="vacW">вакансий</span> <button type="button" class="link" id="fReset" hidden>Сбросить фильтр</button></p>
+    <ul class="vac__list" id="vacList"></ul>
+    <noscript><p>Список вакансий работает с&nbsp;включённым JavaScript.</p></noscript>
+  </div>
+</section>
+
+<!-- КАЛЬКУЛЯТОР -->
+<section class="sec calc" id="dohod" data-theme="night" data-sec="Доход">
+  <div class="wrap calc__grid">
+    <div class="calc__l">
+      <p class="kick tag">02 · Доход</p>
+      <h2 class="h2" data-split>Сколько вы&nbsp;заработаете за&nbsp;вахту</h2>
+      <p class="head__p">Расчёт по&nbsp;тем же&nbsp;правилам, что в&nbsp;расчётном листке: ставка за&nbsp;смену, районный коэффициент, северная надбавка за&nbsp;стаж, надбавка за&nbsp;вахтовый метод, минус НДФЛ&nbsp;13&nbsp;%.</p>
+      <div class="calc__form">
+        <label class="field"><span>Вакансия</span><select id="cVac"></select></label>
+        <fieldset class="seg" id="cSch"><legend>График</legend></fieldset>
+        <label class="field field--range"><span>Северный стаж&nbsp;— надбавка <output id="cNorthOut" class="num">0&nbsp;%</output></span><input type="range" id="cNorth" min="0" max="80" step="10" value="0"></label>
+        <label class="field field--range"><span>Переработка&nbsp;— дней сверх графика <output id="cExtraOut" class="num">0</output></span><input type="range" id="cExtra" min="0" max="10" step="1" value="0"></label>
+      </div>
+    </div>
+    <div class="calc__r" aria-live="polite">
+      <p class="calc__lbl">На&nbsp;руки за&nbsp;вахту</p>
+      <p class="calc__big num" id="cNet">0&nbsp;₽</p>
+      <p class="calc__sub">≈&nbsp;<b class="num" id="cMonth">0&nbsp;₽</b> в&nbsp;месяц в&nbsp;среднем за&nbsp;цикл «вахта&nbsp;+&nbsp;межвахта»</p>
+      <ul class="calc__bars" id="cBars"></ul>
+      <dl class="calc__plus">
+        <div><dt>Дорога туда и&nbsp;обратно</dt><dd>0&nbsp;₽</dd></div>
+        <div><dt>Жильё и&nbsp;3-разовое питание</dt><dd>0&nbsp;₽</dd></div>
+        <div><dt>Спецодежда и&nbsp;медосмотр</dt><dd>0&nbsp;₽</dd></div>
+      </dl>
+      <a class="btn" href="#otklik" id="cGo" data-magnetic><span>Откликнуться на&nbsp;эту вакансию</span></a>
+      <p class="calc__note">Расчёт примерный: районный коэффициент взят 1,7, надбавка за&nbsp;вахтовый метод&nbsp;— 1&nbsp;200&nbsp;₽ в&nbsp;сутки на&nbsp;объекте. Точные условия&nbsp;— в&nbsp;трудовом договоре.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ДОРОГА: сигнатурная сцена -->
+<section class="road" id="doroga" data-sec="Дорога">
+  <div class="road__head wrap">
+    <p class="kick tag">03 · Дорога</p>
+    <h2 class="h2" data-split>От&nbsp;вашего дома до&nbsp;буровой</h2>
+    <label class="road__city field"><span>Откуда вы&nbsp;едете</span><select id="rCity"></select></label>
+  </div>
+  <div class="road__pin" id="roadPin">
+    <div class="road__map">
+      <svg id="map" viewBox="0 0 1000 640" role="img" aria-labelledby="mapT"><title id="mapT">Карта маршрута от выбранного города до месторождения на Ямале</title>
+        <g id="grat"></g><g id="cities"></g>
+        <path id="routeBg" class="route route--bg" d=""/>
+        <path id="route" class="route" d=""/>
+        <g id="mover" class="mover"><circle r="15"/><path d="M0-7 7 0 0 7-7 0z"/></g>
+      </svg>
+      <div class="road__meter"><div><span class="tag">В&nbsp;пути</span><b class="num" id="rHours">0&nbsp;ч</b></div><div><span class="tag">Пройдено</span><b class="num" id="rKm">0&nbsp;км</b></div><div><span class="tag">Вы&nbsp;заплатили</span><b class="num">0&nbsp;₽</b></div></div>
+    </div>
+    <div class="road__panel">
+      <ol class="road__steps" id="rSteps" aria-label="Этапы дороги"></ol>
+      <article class="stage" id="stage" aria-live="polite">
+        <figure class="stage__img"><img id="stImg" src="img/hero.webp" alt="" width="1600" height="893" loading="lazy"><figcaption class="viz">Визуализация</figcaption></figure>
+        <p class="stage__n tag" id="stN"></p>
+        <h3 class="h3" id="stT"></h3>
+        <p id="stP"></p>
+        <p class="stage__pay"><span>Платит</span><b id="stPay"></b></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- УСЛОВИЯ -->
+<section class="sec cond" id="usloviya" data-sec="Условия">
+  <div class="wrap">
+    <div class="head">
+      <p class="kick tag">04 · Условия</p>
+      <h2 class="h2" data-split>Вахтовый посёлок, а&nbsp;не&nbsp;вагончик</h2>
+    </div>
+    <div class="bento">
+      <figure class="bento__a sp" data-img><img src="img/camp.webp" alt="Вахтовый посёлок из двухэтажных жилых модулей ночью" width="1600" height="893" loading="lazy"><figcaption><b>Посёлок на&nbsp;400&nbsp;мест</b><span>Тёплые переходы между корпусами, столовая, спортзал, прачечная, медпункт.</span><small class="viz">Визуализация</small></figcaption></figure>
+      <figure class="bento__b sp" data-img><img src="img/room.webp" alt="Двухместная комната в жилом модуле" width="1600" height="893" loading="lazy"><figcaption><b>Комната на&nbsp;двоих</b><span>Своя тумбочка, шкаф, стол и&nbsp;сушилка для спецовки.</span><small class="viz">Визуализация</small></figcaption></figure>
+      <ul class="bento__c">
+        <li class="sp" data-reveal><b>3 раза</b><span>горячее питание в&nbsp;столовой, плюс сухпаёк на&nbsp;смену</span></li>
+        <li class="sp" data-reveal><b>Wi‑Fi</b><span>в&nbsp;жилых корпусах, чтобы звонить домой</span></li>
+        <li class="sp" data-reveal><b>Зимний комплект</b><span>куртка, полукомбинезон, валенки с&nbsp;галошами, каска&nbsp;— выдаём на&nbsp;месте</span></li>
+        <li class="sp" data-reveal><b>2 раза в&nbsp;месяц</b><span>зарплата на&nbsp;карту, аванс&nbsp;— на&nbsp;вахте</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- КАК НАНИМАЕМ -->
+<section class="sec how" data-theme="night" data-sec="Найм">
+  <div class="wrap">
+    <div class="head"><p class="kick tag">05 · Как нанимаем</p><h2 class="h2" data-split>От&nbsp;отклика до&nbsp;билета&nbsp;— около двух недель</h2></div>
+    <ol class="how__list">
+      <li data-reveal><span class="how__d num">День 1</span><b>Отклик</b><p>Оставляете заявку на&nbsp;сайте. Резюме не&nbsp;обязательно&nbsp;— хватит телефона и&nbsp;опыта.</p></li>
+      <li data-reveal><span class="how__d num">День 2</span><b>Звонок</b><p>Рекрутер уточняет допуски, график и&nbsp;город вылета, присылает список документов.</p></li>
+      <li data-reveal><span class="how__d num">Дни 3–10</span><b>Медкомиссия</b><p>Проходите её&nbsp;в&nbsp;своём городе в&nbsp;клинике-партнёре. Затраты компенсируем.</p></li>
+      <li data-reveal><span class="how__d num">Дни 10–14</span><b>Билет и&nbsp;заезд</b><p>Присылаем электронный билет, встречаем в&nbsp;аэропорту, везём на&nbsp;объект.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ОТКЛИК -->
+<section class="sec apply" id="otklik" data-sec="Отклик">
+  <div class="wrap apply__grid">
+    <div class="apply__l">
+      <p class="kick tag">06 · Отклик</p>
+      <h2 class="h2" data-split>Откликнуться на&nbsp;вакансию</h2>
+      <p class="head__p">Перезвоним в&nbsp;течение рабочего дня. Если подходящих мест сейчас нет&nbsp;— сохраним анкету и&nbsp;позовём на&nbsp;следующий заезд.</p>
+      <ol class="apply__next">
+        <li data-reveal><b>Звонок рекрутера</b><span>в&nbsp;течение рабочего дня, с&nbsp;9 до&nbsp;20 по&nbsp;Москве</span></li>
+        <li data-reveal><b>Список документов</b><span>паспорт, СНИЛС, трудовая, удостоверения&nbsp;— фото в&nbsp;мессенджер</span></li>
+        <li data-reveal><b>Дата заезда</b><span>ставим в&nbsp;ближайший заезд с&nbsp;вашим графиком</span></li>
+      </ol>
+    </div>
+    <div class="apply__r">
+      <form class="form" id="fApply" novalidate>
+        <label class="field"><span>Вакансия</span><select name="Вакансия" id="aVac" required aria-describedby="aVacE"></select><small class="err" id="aVacE"></small></label>
+        <fieldset class="seg seg--light" id="aExp"><legend>Опыт по&nbsp;специальности</legend>
+          <label><input type="radio" name="Опыт" value="Без опыта"><span>Без опыта</span></label>
+          <label><input type="radio" name="Опыт" value="До 1 года"><span>До&nbsp;1&nbsp;года</span></label>
+          <label><input type="radio" name="Опыт" value="1–3 года" checked><span>1–3 года</span></label>
+          <label><input type="radio" name="Опыт" value="Больше 3 лет"><span>3+ лет</span></label>
+        </fieldset>
+        <fieldset class="checks"><legend>Допуски и&nbsp;удостоверения <small>(если есть)</small></legend>
+          <label><input type="checkbox" name="Допуски" value="НАКС"><span>НАКС</span></label>
+          <label><input type="checkbox" name="Допуски" value="Промбезопасность"><span>Промбезопасность</span></label>
+          <label><input type="checkbox" name="Допуски" value="Работы на высоте"><span>Работы на&nbsp;высоте</span></label>
+          <label><input type="checkbox" name="Допуски" value="Электробезопасность"><span>Электробезопасность</span></label>
+          <label><input type="checkbox" name="Допуски" value="Стропальщик"><span>Стропальщик</span></label>
+          <label><input type="checkbox" name="Допуски" value="Права C/E"><span>Права C/E</span></label>
+          <label><input type="checkbox" name="Допуски" value="Тракторист-машинист"><span>Тракторист-машинист</span></label>
+        </fieldset>
+        <label class="field"><span>Фамилия и&nbsp;имя</span><input name="Имя" autocomplete="name" required aria-describedby="aNameE"><small class="err" id="aNameE"></small></label>
+        <div class="row2">
+          <label class="field"><span>Телефон</span><input name="Телефон" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" data-phone required aria-describedby="aPhoneE"><small class="err" id="aPhoneE"></small></label>
+          <label class="field"><span>Город вылета</span><select name="Город вылета" id="aCity"></select></label>
+        </div>
+        <label class="field"><span>Почта <small>(необязательно)</small></span><input name="Почта" type="email" autocomplete="email" aria-describedby="aMailE"><small class="err" id="aMailE"></small></label>
+        <div class="file">
+          <input type="file" id="aFile" name="Резюме" accept=".pdf,.doc,.docx,.rtf,.jpg,.jpeg,.png" aria-describedby="aFileE aFileH">
+          <label for="aFile" class="file__btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0-5 5m5-5 5 5M4 20h16"/></svg><span id="aFileN">Прикрепить резюме</span></label>
+          <button type="button" class="file__x" id="aFileX" hidden aria-label="Убрать файл">×</button>
+          <small id="aFileH" class="file__h">PDF, DOC, DOCX, RTF или фото, до&nbsp;5&nbsp;МБ. Можно без резюме.</small>
+          <small class="err" id="aFileE"></small>
+        </div>
+        <label class="agree"><input type="checkbox" name="agree" required aria-describedby="aAgreeE"><span>Согласен на&nbsp;обработку персональных данных для подбора вакансии</span></label>
+        <small class="err" id="aAgreeE"></small>
+        <button class="btn btn--wide" type="submit" data-magnetic><span>Отправить отклик</span></button>
+        <p class="demo">Демонстрационная форма: данные и&nbsp;файл никуда не&nbsp;отправляются и&nbsp;не&nbsp;сохраняются.</p>
+      </form>
+      <div class="ok" id="ok" tabindex="-1" hidden>
+        <svg viewBox="0 0 80 48" aria-hidden="true"><path d="M4 14h72M4 34h72"/></svg>
+        <h3 class="h3">Отклик принят</h3>
+        <p id="okTxt"></p>
+        <dl id="okList"></dl>
+        <button class="btn btn--ghost" type="button" id="okNew"><span>Новый отклик</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq" data-theme="night" data-sec="Вопросы">
+  <div class="wrap faq__grid">
+    <div><p class="kick tag">07 · Вопросы</p><h2 class="h2" data-split>Что спрашивают перед первой вахтой</h2></div>
+    <div class="faq__list">
+      <details><summary>Можно без опыта?</summary><p>Да, на&nbsp;часть мест: подсобный рабочий, помощник бурильщика, кухонный рабочий. В&nbsp;фильтре вакансий такие отмечены «Без опыта».</p></details>
+      <details><summary>Кто платит за&nbsp;дорогу?</summary><p>Компания&nbsp;— от&nbsp;аэропорта вашего города до&nbsp;посёлка и&nbsp;обратно. Билеты покупаем сами, вы&nbsp;получаете электронный билет на&nbsp;почту.</p></details>
+      <details><summary>Оформление официальное?</summary><p>Да, трудовой договор по&nbsp;ТК&nbsp;РФ с&nbsp;первого дня, взносы в&nbsp;Социальный фонд, северный стаж идёт в&nbsp;трудовую.</p></details>
+      <details><summary>Что, если не&nbsp;пройду медкомиссию?</summary><p>Подберём другую позицию, где те&nbsp;же ограничения не&nbsp;мешают. Затраты на&nbsp;медкомиссию компенсируем после заезда.</p></details>
+      <details><summary>Сколько длится смена?</summary><p>11&nbsp;часов, дневная или ночная&nbsp;— по&nbsp;графику объекта. Обед и&nbsp;перерывы на&nbsp;обогрев входят в&nbsp;смену.</p></details>
+      <details><summary>Есть ли связь на&nbsp;объекте?</summary><p>В&nbsp;жилых корпусах&nbsp;— Wi‑Fi, на&nbsp;большинстве участков ловит мобильная связь. На&nbsp;дальних кустах связь бывает только в&nbsp;посёлке.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night">
+  <div class="wrap">
+    <p class="ftr__word" aria-hidden="true">Заезд</p>
+    <div class="ftr__row">
+      <p class="ftr__disc"><b>Концепция студии «Северный Характер». Компания вымышленная.</b> Название, вакансии, ставки, графики и&nbsp;условия придуманы для демонстрации; совпадения случайны. Фото&nbsp;— визуализации, сгенерированные нейросетью. Формы ничего не&nbsp;отправляют.</p>
+      <button class="ftr__still" type="button" id="still" aria-pressed="false">Остановить анимацию</button>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn" href="#otklik"><span>Откликнуться</span></a><a class="btn btn--ghost" href="#vakansii"><span>Вакансии</span></a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

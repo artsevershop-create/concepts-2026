@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ru" data-nobar>
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>«Харбей» — туры по Полярному Уралу и Ямалу · концепция студии</title>
+<meta name="description" content="Концепция сайта вымышленного туроператора «Харбей»: сплавы и снегоходы на Полярном Урале, стойбище оленеводов, северное сияние. Маршрут по дням на карте рельефа и бронь тура. Кейс студии «Северный Характер».">
+<meta name="theme-color" content="#17130F">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../kit/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../kit/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<div class="progress" aria-hidden="true"><i></i><span class="progress__next lbl"></span></div>
+<div class="cur" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="17"/><path d="M22 2v9"/><circle class="cur__dot" cx="22" cy="22" r="2.5"/></svg></div>
+
+<header class="hdr" data-header><div class="wrap hdr__in">
+  <a class="hdr__logo" href="#top" aria-label="Харбей — в начало"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 30c6-1 8-9 14-12s9 2 13-3 4-8 5-9"/><path d="M7 35c5-1 9-6 14-8s9 0 14-4" opacity=".5"/><circle cx="31" cy="15" r="2.6"/></svg><span>Харбей</span></a>
+  <nav class="nav" data-menu id="menu" aria-label="Основное меню">
+    <a href="#marshrut">Маршрут по&nbsp;дням</a><a href="#tury">Туры</a><a href="#sezony">Сезоны</a><a href="#bezopasnost">Безопасность</a><a href="#faq">Вопросы</a>
+  </nav>
+  <a class="btn btn--sm hdr__cta" href="#bron" data-magnetic><span>Забронировать</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false" aria-controls="menu"></button>
+</div></header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" data-theme="night" data-sec="Начало">
+  <figure class="hero__bg"><img src="img/hero.webp" alt="" width="1600" height="900" fetchpriority="high"></figure>
+  <svg class="hero__topo" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="wrap hero__in">
+    <p class="hero__tag lbl"><span class="dot" aria-hidden="true"></span><span id="coord">66°52′ с.ш. · 65°38′ в.д.</span></p>
+    <h1 class="hero__h"><span class="sr">Туроператор «Харбей»: </span><span class="ln"><span>Полярный Урал</span></span> <span class="ln"><span>и&nbsp;Ямал&nbsp;— <em>по&nbsp;дням</em></span></span></h1>
+    <p class="hero__lead">Сплавы по&nbsp;горным рекам, снегоходы к&nbsp;озеру Большое Щучье, ночь в&nbsp;чуме у&nbsp;оленеводов и&nbsp;северное сияние. Маленькие группы, свой инструктор, старт в&nbsp;Лабытнанги.</p>
+    <div class="hero__cta">
+      <a class="btn" href="#tury" data-magnetic><span>Выбрать тур</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+      <a class="btn btn--ghost" href="#marshrut"><span>Пройти маршрут на&nbsp;карте</span></a>
+    </div>
+    <ul class="hero__facts">
+      <li><b class="num">4</b><span>маршрута: лето, зима и&nbsp;межсезонье</span></li>
+      <li><b class="num">до&nbsp;8</b><span>человек в&nbsp;группе</span></li>
+      <li><b class="num">1:4</b><span>инструктор на&nbsp;четырёх гостей</span></li>
+    </ul>
+  </div>
+  <p class="hero__note lbl">Визуализация</p>
+  <a class="hero__down lbl" href="#marshrut">Листайте&nbsp;— маршрут начнётся <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v13M5 11l5 5 5-5"/></svg></a>
+</section>
+
+<div class="run" aria-hidden="true"><div class="run__t">
+  <span>Рай-Из</span><i></i><span>Собь</span><i></i><span>Большое Щучье</span><i></i><span>Харбей</span><i></i><span>Хадата</span><i></i><span>Пайер</span><i></i><span>Лабытнанги</span><i></i><span>Байдарацкая губа</span><i></i>
+</div></div>
+
+<!-- СИГНАТУРНАЯ СЦЕНА: маршрут по дням -->
+<section class="route" id="marshrut" data-theme="night" data-sec="Маршрут по дням">
+  <div class="route__pin">
+    <div class="wrap route__in">
+      <div class="route__head">
+        <p class="kick lbl">01 · Маршрут по&nbsp;дням</p>
+        <h2 class="h2">Прокрутите тур от&nbsp;поезда до&nbsp;чума</h2>
+        <div class="seg" role="radiogroup" aria-label="Сезон маршрута">
+          <button role="radio" aria-checked="true" data-season="su">Лето · сплав</button>
+          <button role="radio" aria-checked="false" data-season="wi" tabindex="-1">Зима · снегоход</button>
+        </div>
+      </div>
+      <div class="route__map">
+        <div class="map" id="map">
+          <div class="map__cam" id="mapCam">
+            <canvas class="map__relief" id="relief" width="1000" height="700" aria-hidden="true"></canvas>
+            <svg class="map__svg" viewBox="0 0 1000 700" role="img" aria-labelledby="mapT">
+              <title id="mapT">Схема маршрута по Полярному Уралу и Ямалу: старт в Лабытнанги, горы Рай-Из, озеро Большое Щучье, тундра со стойбищем оленеводов</title>
+              <g class="map__water"></g>
+              <g class="map__places"></g>
+              <g class="map__route"></g>
+              <g class="map__stops"></g>
+              <g class="map__marker" id="marker"><circle r="16" class="mk-halo"/><circle r="7" class="mk-dot"/></g>
+            </svg>
+          </div>
+          <p class="map__note lbl">Схема, не&nbsp;для навигации · рельеф условный</p>
+          <div class="map__ruler lbl" aria-hidden="true"><i></i>20&nbsp;км</div>
+        </div>
+      </div>
+      <div class="route__card" aria-live="polite">
+        <p class="route__day lbl"><span id="rDay">День 1</span> <span class="route__of" id="rOf">из 8</span></p>
+        <h3 class="route__t" id="rTitle">—</h3>
+        <p class="route__txt" id="rTxt"></p>
+        <dl class="route__meta">
+          <div><dt class="lbl">Транспорт</dt><dd id="rWay">—</dd></div>
+          <div><dt class="lbl">За&nbsp;день</dt><dd class="num" id="rKm">—</dd></div>
+          <div><dt class="lbl">Пройдено</dt><dd class="num" id="rSum">0&nbsp;км</dd></div>
+        </dl>
+        <svg class="route__prof" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><path class="pf-area" d=""/><path class="pf-line" d=""/><line class="pf-now" x1="0" x2="0" y1="0" y2="70"/></svg>
+        <p class="route__pfl lbl"><span>Профиль высот</span><span id="rAlt">—</span></p>
+      </div>
+      <ol class="route__days" id="rDays" aria-label="Перейти к дню маршрута"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ТУРЫ -->
+<section class="sec sheet tours" id="tury" data-sec="Туры">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="kick lbl">02 · Туры 2027</p>
+      <h2 class="h2" data-split>Четыре маршрута, проверенных на&nbsp;себе</h2>
+      <p class="sec__lead" data-reveal>Цена указана за&nbsp;человека от&nbsp;Лабытнанги: транспорт по&nbsp;маршруту, снаряжение, питание, проживание и&nbsp;инструкторы. Дорогу до&nbsp;Лабытнанги поможем подобрать.</p>
+    </div>
+    <div class="tours__grid" id="tourGrid"></div>
+  </div>
+</section>
+
+<!-- СЕЗОНЫ -->
+<section class="sec sheet seasons" id="sezony" data-sec="Сезоны">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="kick lbl">03 · Когда ехать</p>
+      <h2 class="h2" data-split>Календарь Севера: свет, снег и&nbsp;вода</h2>
+      <p class="sec__lead" data-reveal>Наведите или нажмите на&nbsp;месяц: покажем, что в&nbsp;нём происходит и&nbsp;какой тур идёт.</p>
+    </div>
+    <div class="cal" data-reveal>
+      <div class="cal__rows" role="table" aria-label="Сезонность туров по месяцам">
+        <div class="cal__months" role="row" id="calM"></div>
+        <div class="cal__lane" role="row" data-k="light"><span class="cal__lbl lbl" role="rowheader">Световой день</span><div class="cal__bars" id="calLight"></div></div>
+        <div class="cal__lane" role="row" data-k="aur"><span class="cal__lbl lbl" role="rowheader">Шанс сияния</span><div class="cal__bars" id="calAur"></div></div>
+        <div class="cal__lane" role="row" data-k="tours"><span class="cal__lbl lbl" role="rowheader">Туры</span><div class="cal__tours" id="calTours"></div></div>
+      </div>
+      <div class="cal__info" id="calInfo" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- БЕЗОПАСНОСТЬ -->
+<section class="sec safe" id="bezopasnost" data-theme="night" data-sec="Безопасность">
+  <div class="wrap safe__grid">
+    <div>
+      <p class="kick lbl">04 · Безопасность и&nbsp;комфорт</p>
+      <h2 class="h2" data-split>В&nbsp;тундре нет случайностей</h2>
+      <p class="sec__lead" data-reveal>Каждый маршрут согласован с&nbsp;МЧС до&nbsp;выезда. Мы&nbsp;знаем, где ночуем, где связь и&nbsp;как выбраться, если погода закроет перевал.</p>
+      <div class="track" data-reveal>
+        <svg viewBox="0 0 360 220" aria-hidden="true">
+          <g class="track__topo"><path d="M10 170c60-20 90-70 150-74s110 40 190 6"/><path d="M10 196c70-18 110-52 170-50s100 30 170 4"/><path d="M10 140c50-26 80-86 140-96s120 30 200-10"/><path d="M40 110c30-30 60-70 110-76s100 10 170-24"/></g>
+          <path class="track__path" d="M30 190C80 170 110 120 160 118s90 30 130-8"/>
+          <g class="track__ping" transform="translate(290 110)"><circle r="8"/><circle r="8"/><circle r="5" class="track__dot"/></g>
+        </svg>
+        <dl class="track__meta"><div><dt class="lbl">Группа «Снег и&nbsp;сияние»</dt><dd>На&nbsp;маршруте, всё в&nbsp;порядке</dd></div><div><dt class="lbl">Последняя точка</dt><dd class="num" id="trTime">—</dd></div></dl>
+        <p class="track__note lbl">Пример экрана трекера для родных</p>
+      </div>
+    </div>
+    <ol class="safe__list">
+      <li data-reveal><b class="lbl">01</b><h3>Спутниковая связь</h3><p>У&nbsp;инструктора спутниковый трекер и&nbsp;телефон. Родные видят точку группы на&nbsp;карте раз в&nbsp;час.</p></li>
+      <li data-reveal><b class="lbl">02</b><h3>Запас на&nbsp;погоду</h3><p>В&nbsp;каждом туре заложен резервный день. Если метель&nbsp;— пережидаем на&nbsp;базе или в&nbsp;чуме, а&nbsp;не&nbsp;в&nbsp;дороге.</p></li>
+      <li data-reveal><b class="lbl">03</b><h3>Тёплое снаряжение</h3><p>Зимой выдаём комбинезон, малицу-накидку, унты и&nbsp;шлем. Летом&nbsp;— гидрокостюм, спасжилет и&nbsp;накомарник.</p></li>
+      <li data-reveal><b class="lbl">04</b><h3>Уважение к&nbsp;хозяевам тундры</h3><p>К&nbsp;оленеводам едем по&nbsp;договорённости с&nbsp;семьёй, с&nbsp;продуктами и&nbsp;топливом. Фотографируем людей только с&nbsp;разрешения.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- БРОНЬ -->
+<section class="sec book" id="bron" data-theme="night" data-sec="Бронь">
+  <div class="wrap book__grid">
+    <div class="book__side">
+      <p class="kick lbl">05 · Бронь тура</p>
+      <h2 class="h2" data-split>Займите место в&nbsp;группе</h2>
+      <p class="sec__lead" data-reveal>Выберите тур, заезд и&nbsp;число участников&nbsp;— сумма посчитается сразу. Менеджер перезвонит в&nbsp;течение рабочего дня, предоплата только после разговора.</p>
+      <div class="book__sum" data-reveal aria-live="polite">
+        <span class="lbl">Итого за&nbsp;группу</span>
+        <b class="num" id="bSum">—</b>
+        <span class="book__sumd" id="bSumD"></span>
+      </div>
+    </div>
+    <div class="formbox">
+      <form class="frm" id="fBook" novalidate>
+        <label class="field"><span>Тур</span><select name="tour" id="bTour" required aria-describedby="tourE"></select><small class="err" id="tourE"></small></label>
+        <fieldset class="dates" aria-describedby="datesE"><legend>Заезд</legend><div class="dates__list" id="bDates"></div></fieldset>
+        <small class="err" id="datesE"></small>
+        <div class="row2">
+          <div class="field"><span id="pplL">Участников</span>
+            <div class="step" role="group" aria-labelledby="pplL">
+              <button type="button" data-step="-1" aria-label="Меньше участников">−</button>
+              <input name="people" id="bPeople" inputmode="numeric" value="2" aria-labelledby="pplL" aria-describedby="peopleE">
+              <button type="button" data-step="1" aria-label="Больше участников">+</button>
+            </div>
+            <small class="err" id="peopleE"></small>
+          </div>
+          <label class="field"><span>Имя</span><input name="name" autocomplete="name" required aria-describedby="nameE"><small class="err" id="nameE"></small></label>
+        </div>
+        <div class="row2">
+          <label class="field"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required aria-describedby="phoneE"><small class="err" id="phoneE"></small></label>
+          <label class="field"><span>Почта</span><input name="email" type="email" autocomplete="email" required aria-describedby="emailE"><small class="err" id="emailE"></small></label>
+        </div>
+        <label class="field"><span>Комментарий (необязательно)</span><textarea name="note" placeholder="Опыт походов, питание, вопросы по&nbsp;дороге"></textarea></label>
+        <label class="agree"><input type="checkbox" name="agree" required aria-describedby="agreeE"><span>Согласен на&nbsp;обработку персональных данных для бронирования тура</span></label>
+        <small class="err" id="agreeE"></small>
+        <button class="btn btn--wide" type="submit" data-magnetic><span>Забронировать место</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+        <p class="demo lbl">Демонстрационная форма: данные никуда не&nbsp;отправляются и&nbsp;не&nbsp;сохраняются.</p>
+      </form>
+      <div class="ok" id="okBook" tabindex="-1" hidden>
+        <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M8 58c10-2 14-16 26-22s18 4 26-6 8-16 10-18"/><circle cx="70" cy="12" r="5"/></svg>
+        <h3 class="h3">Заявка принята</h3>
+        <p id="okTxt"></p>
+        <dl id="okList"></dl>
+        <button class="btn btn--ghost" type="button" id="okReset">Новая заявка</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sheet faq" id="faq" data-sec="Вопросы">
+  <div class="wrap faq__grid">
+    <div><p class="kick lbl">06 · Вопросы</p><h2 class="h2" data-split>Что спрашивают перед поездкой</h2></div>
+    <div class="faq__list">
+      <details><summary>Нужна ли физическая подготовка?</summary><p>Для «Стойбища» и&nbsp;«Охоты за&nbsp;сиянием»&nbsp;— нет. Летний и&nbsp;зимний маршруты по&nbsp;горам рассчитаны на&nbsp;тех, кто проходит 12–15&nbsp;км пешком за&nbsp;день. Сложность у&nbsp;каждого тура указана шкалой.</p></details>
+      <details><summary>Как добраться до&nbsp;Лабытнанги?</summary><p>Поездом из&nbsp;Москвы или самолётом до&nbsp;Салехарда и&nbsp;трансфером через Обь. Встречаем у&nbsp;поезда и&nbsp;в&nbsp;аэропорту, подскажем удобный рейс.</p></details>
+      <details><summary>Насколько холодно зимой?</summary><p>В&nbsp;феврале&nbsp;— марте днём обычно −15…−25&nbsp;°C, в&nbsp;горах ветрено. Снаряжение для снегохода выдаём, от&nbsp;вас&nbsp;— термобельё и&nbsp;флис. Список вещей пришлём после брони.</p></details>
+      <details><summary>Гарантировано ли северное сияние?</summary><p>Нет, это природа. Мы&nbsp;выбираем даты с&nbsp;долгой ночью, следим за&nbsp;прогнозом и&nbsp;выезжаем туда, где ясно. В&nbsp;календаре сезонов показан шанс по&nbsp;месяцам.</p></details>
+      <details><summary>Как вернуть деньги, если поездка сорвётся?</summary><p>В&nbsp;настоящем проекте здесь были&nbsp;бы условия договора туроператора. Для концепции мы&nbsp;их&nbsp;не&nbsp;придумываем.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night">
+  <div class="wrap">
+    <p class="ftr__word" aria-hidden="true">Харбей</p>
+    <div class="ftr__row">
+      <p class="ftr__disc"><b>Концепция студии «Северный Характер». Компания вымышленная.</b> Название, маршруты, цены и&nbsp;даты придуманы для демонстрации, совпадения случайны. Карта схематичная. Фото&nbsp;— визуализации, сгенерированные нейросетью. Форма ничего не&nbsp;отправляет.</p>
+      <button class="ftr__still lbl" type="button" id="still" aria-pressed="false">Остановить анимацию</button>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn" href="#bron"><span>Забронировать</span></a><a class="btn btn--ghost" href="#marshrut"><span>Маршрут</span></a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

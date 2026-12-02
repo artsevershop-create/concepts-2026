@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ru" data-nobar>
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>«Отметка» — учебный центр охраны труда в Новом Уренгое · концепция студии</title>
+<meta name="description" content="Концепция сайта вымышленного учебного центра «Отметка»: охрана труда, работы на высоте, стропальщики, машинисты, промбезопасность. Каталог курсов, расписание потоков, запись.">
+<meta name="theme-color" content="#0C2427">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../kit/fonts/tektur-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../kit/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+
+<!-- прогресс страницы как высотная рейка -->
+<div class="alt" aria-hidden="true"><div class="alt__rail"><i></i></div><span class="alt__mk">▼ <b>+0,0</b></span></div>
+<div class="cur" aria-hidden="true"><i></i><span></span></div>
+
+<header class="hdr" data-header><div class="wrap hdr__in">
+  <a class="hdr__logo" href="#top" aria-label="Учебный центр «Отметка» — в начало"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 7h24L16 27z"/><path d="M1 3h30"/></svg><span>Отметка</span></a>
+  <nav class="nav" id="menu" data-menu aria-label="Основное меню">
+    <a href="#kursy">Курсы</a><a href="#put">Путь ученика</a><a href="#raspisanie">Расписание</a><a href="#kompaniyam">Компаниям</a><a href="#faq">Вопросы</a>
+    <a class="nav__tel" href="tel:+73494000000">+7 (3494) 00-00-00</a>
+  </nav>
+  <a class="btn btn--sm hdr__cta" href="#zapis" data-magnetic><span>Записаться</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false" aria-controls="menu"></button>
+</div></header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" data-theme="night">
+  <figure class="hero__bg"><img src="img/hero.webp" alt="" width="1920" height="1080" fetchpriority="high"><figcaption class="viz">Визуализация</figcaption></figure>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__scale" aria-hidden="true">
+    <svg viewBox="0 0 60 600" preserveAspectRatio="none"><path class="hero__ticks" d=""/></svg>
+    <span class="hero__mk">▼ <b>+0,000</b></span>
+  </div>
+  <div class="wrap hero__in">
+    <p class="hero__tag"><span class="dot" aria-hidden="true"></span>Учебный центр · Новый Уренгой</p>
+    <h1 class="hero__h"><span class="ln">Допуск к работе</span> <span class="ln">с отметкой</span> <span class="ln">в&nbsp;реестре</span></h1>
+    <p class="hero__lead">Охрана труда, работы на&nbsp;высоте, стропальщики, машинисты, промбезопасность. Теория в&nbsp;классе или дистанционно, практика на&nbsp;своём полигоне, экзамен в&nbsp;комиссии&nbsp;— и&nbsp;удостоверение с&nbsp;записью в&nbsp;реестре обученных.</p>
+    <div class="hero__cta">
+      <a class="btn" href="#kursy" data-magnetic><span>Подобрать курс</span></a>
+      <a class="btn btn--ghost" href="#raspisanie" data-magnetic><span>Ближайшие потоки</span></a>
+    </div>
+    <ul class="hero__trust">
+      <li><b>12&nbsp;м</b>учебная высотная башня</li>
+      <li><b>каждую неделю</b>новые потоки</li>
+      <li><b>выезд</b>на&nbsp;месторождения и&nbsp;объекты</li>
+    </ul>
+  </div>
+  <a class="hero__next" href="#kursy" aria-label="Ближайший поток"><span class="hero__next-k">Ближайший поток</span><span class="hero__next-v" data-next>—</span></a>
+</section>
+
+<!-- бегущая строка -->
+<div class="tape" aria-hidden="true"><div class="tape__row"><span>Охрана труда ▼ Работы на высоте ▼ Стропальщик ▼ Машинист автокрана ▼ Промышленная безопасность ▼ Первая помощь ▼ Рабочий люльки ▼ Ответственный за ПС ▼ </span><span>Охрана труда ▼ Работы на высоте ▼ Стропальщик ▼ Машинист автокрана ▼ Промышленная безопасность ▼ Первая помощь ▼ Рабочий люльки ▼ Ответственный за ПС ▼ </span></div></div>
+
+<!-- КАТАЛОГ -->
+<section class="sec sheet cat" id="kursy">
+  <div class="wrap">
+    <div class="head">
+      <p class="kick">▼ +01 · Каталог</p>
+      <h2 data-split>Курсы под&nbsp;допуск, который требуют на&nbsp;объекте</h2>
+      <p class="head__lead" data-reveal>Выберите направление&nbsp;— рядом с&nbsp;каждым курсом ближайший поток, часы и&nbsp;документ, который вы получите.</p>
+    </div>
+    <div class="flt" role="group" aria-label="Фильтр курсов">
+      <div class="flt__chips" data-chips>
+        <button type="button" class="chip" aria-pressed="true" data-dir="all">Все</button>
+        <button type="button" class="chip" aria-pressed="false" data-dir="ot">Охрана труда</button>
+        <button type="button" class="chip" aria-pressed="false" data-dir="h">Высота</button>
+        <button type="button" class="chip" aria-pressed="false" data-dir="lift">Грузоподъём</button>
+        <button type="button" class="chip" aria-pressed="false" data-dir="mach">Машинисты</button>
+        <button type="button" class="chip" aria-pressed="false" data-dir="pb">Промбезопасность</button>
+      </div>
+      <div class="flt__row">
+        <label class="flt__sw"><input type="checkbox" data-remote> <span>Теория дистанционно</span></label>
+        <label class="flt__q"><span class="sr">Поиск по курсам</span><input type="search" placeholder="Поиск: стропальщик, Б.9, первая помощь…" data-q autocomplete="off"></label>
+      </div>
+    </div>
+    <p class="cat__count" aria-live="polite" data-count-out></p>
+    <ul class="cards" data-cards></ul>
+    <p class="cat__empty" hidden data-empty>Такого курса в&nbsp;каталоге нет. Напишите, что нужно,&nbsp;— соберём программу под&nbsp;вашу задачу: <a class="link" href="#zapis">оставить заявку</a>.</p>
+  </div>
+</section>
+
+<!-- СЦЕНА: путь ученика -->
+<section class="path" id="put" data-theme="night" aria-labelledby="put-h">
+  <div class="path__pin">
+    <div class="wrap path__in">
+      <div class="path__l">
+        <p class="kick kick--d">▼ +02 · Путь ученика</p>
+        <h2 id="put-h">От&nbsp;заявки до&nbsp;удостоверения</h2>
+        <div class="path__day"><span>День</span><b data-day>0</b><span class="path__of">из 5</span></div>
+        <ol class="path__steps" data-steps>
+          <li><button type="button" data-go="0"><i>01</i>Заявка</button><p>Оставляете заявку на&nbsp;сайте или по&nbsp;телефону. Перезваниваем в&nbsp;течение рабочего часа, уточняем стаж и&nbsp;прежние допуски.</p></li>
+          <li><button type="button" data-go="1"><i>02</i>Договор и&nbsp;поток</button><p>Физлицу&nbsp;— договор-оферта и&nbsp;оплата картой, компании&nbsp;— договор и&nbsp;счёт по&nbsp;ЭДО. Ставим в&nbsp;ближайший поток.</p></li>
+          <li><button type="button" data-go="2"><i>03</i>Теория</button><p>Класс на&nbsp;12&nbsp;мест или личный кабинет: лекции, разбор несчастных случаев, тренажёр билетов.</p></li>
+          <li><button type="button" data-go="3"><i>04</i>Практика</button><p>Высотная башня, анкерные линии, стропы и&nbsp;грузы, манекен для&nbsp;сердечно-лёгочной реанимации.</p></li>
+          <li><button type="button" data-go="4"><i>05</i>Экзамен</button><p>Комиссия центра: билеты и&nbsp;практическое задание. Не&nbsp;сдали&nbsp;— одна пересдача бесплатно.</p></li>
+          <li><button type="button" data-go="5"><i>06</i>Удостоверение</button><p>Выдаём удостоверение и&nbsp;протокол, вносим в&nbsp;реестр обученных. Копии&nbsp;— в&nbsp;день экзамена на&nbsp;почту.</p></li>
+        </ol>
+      </div>
+      <div class="path__r">
+        <div class="idc" data-idc aria-label="Удостоверение заполняется по шагам">
+          <div class="idc__top"><span class="idc__org"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 7h24L16 27z"/></svg>Учебный центр «Отметка»</span><span class="idc__no">Удостоверение № <b data-f="0">ОТ-26-0417</b></span></div>
+          <dl class="idc__rows">
+            <div data-f="0"><dt>Ф. И. О.</dt><dd><span>Северов Алексей Игоревич</span></dd></div>
+            <div data-f="1"><dt>Программа</dt><dd><span>Работы на&nbsp;высоте, 2&nbsp;группа</span></dd></div>
+            <div data-f="2"><dt>Теория</dt><dd><span>16&nbsp;ч</span><em class="idc__bar"><i></i></em></dd></div>
+            <div data-f="3"><dt>Практика</dt><dd><span>8&nbsp;ч · башня 12&nbsp;м — зачтено</span></dd></div>
+            <div data-f="4"><dt>Протокол</dt><dd><span>№&nbsp;0417, комиссия центра</span></dd></div>
+            <div data-f="5"><dt>Реестр</dt><dd><span>внесён · действует 3&nbsp;года</span></dd></div>
+          </dl>
+          <div class="idc__foot"><span class="idc__sig">Председатель комиссии <i></i></span>
+            <svg class="idc__stamp" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="sp" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="34"/><text><textPath href="#sp">УЧЕБНЫЙ ЦЕНТР «ОТМЕТКА» · НОВЫЙ УРЕНГОЙ ·</textPath></text><path d="M44 50h32L60 76z"/></svg>
+          </div>
+          <span class="idc__demo">Образец. Документ вымышленный</span>
+        </div>
+        <div class="path__line" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ПОЛИГОН -->
+<section class="sec sheet poly" id="poligon">
+  <div class="wrap poly__in">
+    <figure class="poly__ph" data-img><img src="img/poligon.webp" alt="Учебный цех: страховочные привязи и каски на стойке, ферма с анкерной линией" width="1600" height="900" loading="lazy"><figcaption class="viz">Визуализация</figcaption></figure>
+    <div class="poly__tx">
+      <p class="kick">▼ +03 · Полигон</p>
+      <h2 data-split>Руки запоминают лучше, чем&nbsp;слайды</h2>
+      <ul class="poly__list">
+        <li data-reveal><b>12&nbsp;м</b><span>башня с&nbsp;лестницами, площадками и&nbsp;анкерными линиями&nbsp;— для&nbsp;1–3&nbsp;групп по&nbsp;высоте</span></li>
+        <li data-reveal><b>5&nbsp;т</b><span>учебные грузы и&nbsp;стропы всех типов: зацепка, обвязка, сигналы крановщику</span></li>
+        <li data-reveal><b>+18&nbsp;°C</b><span>тёплый цех: практика идёт и&nbsp;в&nbsp;январе, и&nbsp;в&nbsp;метель</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- РАСПИСАНИЕ -->
+<section class="sec sheet sheet--2 sch" id="raspisanie">
+  <div class="wrap">
+    <div class="head head--row">
+      <div><p class="kick">▼ +04 · Расписание</p><h2 data-split>Потоки на&nbsp;ближайшие недели</h2></div>
+      <div class="sch__tabs" role="tablist" aria-label="Месяц" data-months></div>
+    </div>
+    <div class="sch__tbl" role="table" aria-label="Расписание потоков">
+      <div class="sch__hd" role="row"><span role="columnheader">Даты</span><span role="columnheader">Курс</span><span role="columnheader">Формат</span><span role="columnheader">Мест свободно</span><span role="columnheader"><span class="sr">Действие</span></span></div>
+      <div data-rows></div>
+    </div>
+    <p class="sch__note">Не&nbsp;нашли удобную дату? Для&nbsp;групп от&nbsp;6&nbsp;человек открываем отдельный поток или приезжаем к&nbsp;вам.</p>
+  </div>
+</section>
+
+<!-- КОМПАНИЯМ -->
+<section class="sec biz" id="kompaniyam" data-theme="night">
+  <figure class="biz__bg" aria-hidden="true"><img src="img/kran.webp" alt="" width="1600" height="900" loading="lazy"></figure>
+  <span class="viz viz--abs">Визуализация</span>
+  <div class="wrap biz__in">
+    <div class="biz__tx">
+      <p class="kick kick--d">▼ +05 · Компаниям</p>
+      <h2 data-split>Обучим бригаду между вахтами</h2>
+      <ul class="biz__list">
+        <li data-reveal><b>Выезд</b>Преподаватель и&nbsp;переносной тренажёр приезжают на&nbsp;месторождение или в&nbsp;вахтовый посёлок.</li>
+        <li data-reveal><b>Документы</b>Договор, счёт, акт и&nbsp;копии удостоверений&nbsp;— по&nbsp;ЭДО, без&nbsp;поездок в&nbsp;офис.</li>
+        <li data-reveal><b>Сроки</b>Ведём список ваших сотрудников и&nbsp;за&nbsp;60&nbsp;дней напоминаем, у&nbsp;кого заканчивается допуск.</li>
+      </ul>
+    </div>
+    <form class="calc" data-calc aria-labelledby="calc-h" onsubmit="return false">
+      <p class="calc__h" id="calc-h">Сколько стоит обучить бригаду</p>
+      <label class="field"><span>Курс</span><select data-calc-c></select></label>
+      <div class="field"><span id="calc-n-l">Человек в&nbsp;группе</span>
+        <div class="calc__n"><button type="button" data-calc-d="-1" aria-label="Меньше">−</button><input type="number" min="1" max="60" value="8" inputmode="numeric" aria-labelledby="calc-n-l" data-calc-n><button type="button" data-calc-d="1" aria-label="Больше">+</button></div>
+      </div>
+      <div class="calc__out" aria-live="polite"><span>Итого</span><b data-calc-sum>—</b><small data-calc-note></small></div>
+      <a class="btn" href="#zapis" data-calc-go data-magnetic><span>Оставить заявку на&nbsp;группу</span></a>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sheet faq" id="faq">
+  <div class="wrap faq__in">
+    <div><p class="kick">▼ +06 · Вопросы</p><h2 data-split>Что спрашивают перед&nbsp;записью</h2></div>
+    <div class="faq__list">
+      <details><summary>Можно учиться без отрыва от&nbsp;вахты?</summary><p>Теорию по&nbsp;охране труда и&nbsp;промбезопасности можно пройти дистанционно в&nbsp;личном кабинете. Практика и&nbsp;экзамен&nbsp;— очно, в&nbsp;один-два дня между заездами.</p></details>
+      <details><summary>Что, если я не&nbsp;сдам экзамен?</summary><p>Одна пересдача бесплатно в&nbsp;течение 10&nbsp;дней. Обычно хватает одной консультации с&nbsp;преподавателем.</p></details>
+      <details><summary>Какие документы нужны для&nbsp;записи?</summary><p>Паспорт и&nbsp;СНИЛС. Для&nbsp;машинистов&nbsp;— водительское удостоверение нужной категории и&nbsp;медицинская справка, для&nbsp;3&nbsp;группы по&nbsp;высоте&nbsp;— документ о&nbsp;2&nbsp;группе и&nbsp;стаж.</p></details>
+      <details><summary>Как проверить, что меня внесли в&nbsp;реестр?</summary><p>После экзамена присылаем номер записи; работодатель или вы сами можете проверить его на&nbsp;портале реестра обученных.</p></details>
+      <details><summary>Компания платит, а&nbsp;учится сотрудник&nbsp;— как оформить?</summary><p>Выберите в&nbsp;заявке «Компания», укажите ИНН&nbsp;— подготовим договор и&nbsp;счёт. Сотрудников можно дописать позже.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ФОРМА -->
+<section class="sec form" id="zapis" data-theme="night">
+  <figure class="form__bg" aria-hidden="true"><img src="img/klass.webp" alt="" width="1600" height="900" loading="lazy"></figure>
+  <span class="viz viz--abs">Визуализация</span>
+  <div class="wrap form__in">
+    <div class="form__tx">
+      <p class="kick kick--d">▼ +07 · Запись</p>
+      <h2 data-split>Запишитесь на&nbsp;курс</h2>
+      <p>Перезвоним в&nbsp;течение рабочего часа, подтвердим поток и&nbsp;пришлём договор. Оплата&nbsp;— после подтверждения.</p>
+      <p class="form__ph">Или позвоните: <a class="link" href="tel:+73494000000">+7 (3494) 00-00-00</a></p>
+    </div>
+    <form class="reg" data-reg novalidate aria-labelledby="reg-h">
+      <p class="sr" id="reg-h">Заявка на обучение</p>
+      <div class="reg__body">
+        <div class="reg__2">
+          <label class="field"><span>Курс</span><select name="Курс" data-reg-c required></select><small class="err" aria-live="polite"></small></label>
+          <label class="field"><span>Поток</span><select name="Поток" data-reg-s required></select><small class="err" aria-live="polite"></small></label>
+        </div>
+        <fieldset class="seg"><legend>Кто оплачивает обучение</legend><div class="seg__in">
+          <label><input type="radio" name="Плательщик" value="Физлицо" checked data-who> <span>Я сам</span></label>
+          <label><input type="radio" name="Плательщик" value="Компания" data-who> <span>Компания</span></label>
+        </div></fieldset>
+        <div class="reg__co" data-co hidden>
+          <label class="field"><span>Организация</span><input name="Организация" autocomplete="organization" placeholder="ООО «…»"><small class="err" aria-live="polite"></small></label>
+          <div class="reg__2">
+            <label class="field"><span>ИНН</span><input name="ИНН" inputmode="numeric" maxlength="12" placeholder="10 или 12 цифр"><small class="err" aria-live="polite"></small></label>
+            <label class="field"><span>Сколько человек</span><input name="Слушателей" type="number" min="1" max="200" value="1" inputmode="numeric"><small class="err" aria-live="polite"></small></label>
+          </div>
+        </div>
+        <label class="field"><span data-name-l>Фамилия, имя, отчество</span><input name="Имя" autocomplete="name" required><small class="err" aria-live="polite"></small></label>
+        <div class="reg__2">
+          <label class="field"><span>Телефон</span><input name="Телефон" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required data-tel><small class="err" aria-live="polite"></small></label>
+          <label class="field"><span>Эл. почта <i>(необязательно)</i></span><input name="Почта" type="email" autocomplete="email" placeholder="для договора"><small class="err" aria-live="polite"></small></label>
+        </div>
+        <label class="agree"><input type="checkbox" name="agree" required> <span>Согласен на&nbsp;обработку персональных данных для&nbsp;записи на&nbsp;обучение</span></label>
+        <small class="err err--agree" aria-live="polite"></small>
+        <button class="btn reg__go" type="submit" data-magnetic><span>Отправить заявку</span></button>
+        <p class="reg__demo">Демонстрационная форма: данные никуда не&nbsp;отправляются.</p>
+      </div>
+      <div class="done" tabindex="-1">
+        <svg class="done__mk" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10h36L24 40z"/><path d="M15 20l7 7 12-13"/></svg>
+        <p class="done__h">Заявка принята</p>
+        <p>Это демонстрация: в&nbsp;настоящем сайте заявку получил бы менеджер. Вот что он увидел бы:</p>
+        <dl data-sum></dl>
+        <button type="button" class="btn btn--ghost" data-again><span>Заполнить ещё раз</span></button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night"><div class="wrap ftr__in">
+  <div class="ftr__brand"><span class="hdr__logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 7h24L16 27z"/><path d="M1 3h30"/></svg><span>Отметка</span></span><p>Учебный центр охраны труда и&nbsp;промышленной безопасности. Новый Уренгой.</p></div>
+  <div class="ftr__col"><a class="link" href="#kursy">Курсы</a><a class="link" href="#raspisanie">Расписание</a><a class="link" href="#kompaniyam">Компаниям</a><a class="link" href="#zapis">Запись</a></div>
+  <div class="ftr__col"><a class="link" href="tel:+73494000000">+7 (3494) 00-00-00</a><span>Пн–Пт 9:00–18:00</span><button type="button" class="ftr__still" data-still>Остановить анимацию</button></div>
+  <p class="ftr__note">Концепция студии «Северный Характер». Компания вымышленная: название, курсы, цены, расписание и&nbsp;документы придуманы для&nbsp;демонстрации. Фото&nbsp;— визуализации. Формы ничего не&nbsp;отправляют.</p>
+</div></footer>
+
+<div class="mbar"><a class="btn" href="#zapis"><span>Записаться на&nbsp;курс</span></a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

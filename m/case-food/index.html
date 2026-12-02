@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru" data-nobar>
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>«Мерзлотник» — оленина, северная рыба и ягоды с Ямала · концепция студии «Северный Характер»</title>
+<meta name="description" content="Концепция интернет-магазина северных продуктов: каталог с фильтром и корзиной, путь продукта от тундры до стола, оформление заказа с доставкой. Компания вымышленная.">
+<meta name="theme-color" content="#13211C">
+<link rel="icon" href="img/mark.svg">
+<link rel="preload" href="../../kit/fonts/playfair-display-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../kit/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="«Мерзлотник», на главную">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><circle cx="20" cy="20" r="13.5" class="b-in"/><path d="M12 24l5-9 3 5 2-3 6 7z"/></svg>
+    <span>Мерзлотник</span>
+  </a>
+  <nav data-menu aria-label="Разделы">
+    <a href="#catalog">Каталог</a><a href="#path">Путь продукта</a><a href="#season">Сезон</a><a href="#delivery">Доставка</a><a href="#faq">Вопросы</a>
+    <a class="btn nav-cta" href="#order">Оформить заказ</a>
+  </nav>
+  <button type="button" class="cart-btn" data-cart-open aria-label="Корзина, товаров: 0" aria-controls="cart">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-1.5 11h-13z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg>
+    <b class="cart-n num" data-cart-count>0</b>
+  </button>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" data-theme="night">
+  <picture class="hero-ph">
+    <source media="(max-width:700px)" srcset="img/hero-m.webp">
+    <img src="img/hero.webp" alt="" width="1920" height="1080" fetchpriority="high">
+  </picture>
+  <div class="hero-frost" aria-hidden="true"></div>
+  <div class="hero-in wrap">
+    <p class="eyebrow"><span>Оленина</span><span>Северная рыба</span><span>Ягоды тундры</span></p>
+    <h1 class="h1"><span class="ln"><span>Север, который</span></span> <span class="ln"><span>можно <em>попробовать</em></span></span></h1>
+    <p class="lead">Муксун, нельма и&nbsp;щекур из&nbsp;рек Ямала, оленина ноябрьского убоя и&nbsp;ягоды тундры. Замораживаем в&nbsp;день улова и&nbsp;везём по&nbsp;России, не&nbsp;разрывая холодовую цепь.</p>
+    <div class="cta">
+      <a class="btn" href="#catalog" data-magnetic>Выбрать продукты<b class="arr" aria-hidden="true">→</b></a>
+      <a class="btn btn--ghost" href="#path">Как едет заказ</a>
+    </div>
+    <ul class="hero-facts">
+      <li><b class="num">−18&nbsp;°C</b><span>от&nbsp;цеха до&nbsp;двери</span></li>
+      <li><b class="num">2–5 дней</b><span>до&nbsp;крупных городов</span></li>
+      <li><b>Вт и Пт</b><span>отгрузки из&nbsp;Салехарда</span></li>
+    </ul>
+  </div>
+  <div class="seal hero-seal" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <defs><path id="sealPath" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs>
+      <circle cx="100" cy="100" r="96" class="s-o"/><circle cx="100" cy="100" r="62" class="s-i"/>
+      <text class="s-t"><textPath href="#sealPath">ПАРТИЯ № 0412 · ЯМАЛ · ЗАМОРОЖЕНО В ДЕНЬ УЛОВА ·</textPath></text>
+      <text x="100" y="98" text-anchor="middle" class="s-big">−18°</text>
+      <text x="100" y="122" text-anchor="middle" class="s-sm">ХОЛОДОВАЯ ЦЕПЬ</text>
+    </svg>
+  </div>
+  <p class="ph-cap">Визуализация</p>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-in"><span>Муксун</span><span>Нельма</span><span>Щекур</span><span>Оленина</span><span>Брусника</span><span>Морошка</span><span>Голубика</span><span>Строганина</span><span>Муксун</span><span>Нельма</span><span>Щекур</span><span>Оленина</span><span>Брусника</span><span>Морошка</span><span>Голубика</span><span>Строганина</span></div></div>
+
+<section class="sec sheet" id="catalog" aria-labelledby="cat-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kick">Каталог</p>
+      <h2 id="cat-h" class="h2" data-split>Что сейчас в&nbsp;морозильной камере</h2>
+      <p class="sec-lead" data-reveal>Ассортимент меняется с&nbsp;сезоном: чего нет на&nbsp;складе, того нет и&nbsp;в&nbsp;каталоге. Цена указана за&nbsp;упаковку.</p>
+    </div>
+    <div class="cats" role="group" aria-label="Фильтр каталога">
+      <button type="button" class="cat cat--all is-on" data-filter="all" aria-pressed="true"><span class="cat-t">Всё</span><span class="cat-n num" data-n="all"></span></button>
+      <button type="button" class="cat" data-filter="fish" aria-pressed="false"><span class="cat-ph" data-img><img src="img/fish.webp" alt="" loading="lazy" width="1024" height="768"></span><span class="cat-t">Рыба</span><span class="cat-n num" data-n="fish"></span></button>
+      <button type="button" class="cat" data-filter="deer" aria-pressed="false"><span class="cat-ph" data-img><img src="img/deer.webp" alt="" loading="lazy" width="1024" height="768"></span><span class="cat-t">Оленина</span><span class="cat-n num" data-n="deer"></span></button>
+      <button type="button" class="cat" data-filter="berry" aria-pressed="false"><span class="cat-ph" data-img><img src="img/berry.webp" alt="" loading="lazy" width="1024" height="768"></span><span class="cat-t">Ягоды</span><span class="cat-n num" data-n="berry"></span></button>
+    </div>
+    <p class="cat-cap">Фото разделов — визуализация</p>
+    <ul class="grid" data-grid aria-live="polite"></ul>
+  </div>
+</section>
+
+<section class="path" id="path" data-theme="night" aria-labelledby="path-h">
+  <div class="path-pin">
+    <div class="path-top wrap">
+      <div>
+        <p class="kick kick--l">Путь продукта</p>
+        <h2 id="path-h" class="h2">От тундры до&nbsp;стола</h2>
+      </div>
+      <dl class="gauges">
+        <div><dt>Температура продукта</dt><dd class="num"><span data-temp>+2</span>&nbsp;°C</dd></div>
+        <div><dt>В пути</dt><dd class="num"><span data-hours>0</span>&nbsp;ч</dd></div>
+      </dl>
+    </div>
+    <div class="track-wrap">
+      <div class="route" aria-hidden="true"><i></i><b class="route-dot"></b></div>
+      <ol class="track">
+        <li class="st" data-t="2" data-h="0">
+          <span class="st-n num">01</span>
+          <svg class="st-ic" viewBox="0 0 120 80" aria-hidden="true"><path d="M4 60c20-8 36-8 56 0s36 8 56 0"/><path d="M4 70c20-8 36-8 56 0s36 8 56 0"/><path d="M30 44c10-10 30-12 44-4l12-8-2 12 2 12-12-8c-14 8-34 6-44-4z"/><circle cx="40" cy="42" r="1.6"/></svg>
+          <h3>Река и&nbsp;тундра</h3>
+          <p>Рыбу ловят бригады на&nbsp;Оби и&nbsp;Тазе в&nbsp;сезон промысла, оленей забивают в&nbsp;ноябре, когда стада приходят с&nbsp;летних пастбищ.</p>
+        </li>
+        <li class="st" data-t="2" data-h="6">
+          <span class="st-n num">02</span>
+          <svg class="st-ic" viewBox="0 0 120 80" aria-hidden="true"><path d="M10 64h100"/><path d="M22 64V30h76v34"/><path d="M40 64V46h16v18"/><path d="M68 40h18v10H68z"/><path d="M22 30l38-18 38 18"/></svg>
+          <h3>Цех в&nbsp;Салехарде</h3>
+          <p>Разделка не&nbsp;позже чем через 6&nbsp;часов после улова. Ветеринарный контроль, маркировка партии, вакуумная упаковка.</p>
+        </li>
+        <li class="st st--cold" data-t="-35" data-h="10">
+          <span class="st-n num">03</span>
+          <svg class="st-ic" viewBox="0 0 120 80" aria-hidden="true"><path d="M60 8v64M32 24l56 32M88 24L32 56"/><path d="M52 12l8 6 8-6M52 68l8-6 8 6M28 34l9-1-3-8M92 46l-9 1 3 8M92 34l-9-1 3-8M28 46l9 1-3 8"/></svg>
+          <h3>Шоковая заморозка</h3>
+          <p>Четыре часа при&nbsp;−35&nbsp;°C: кристаллы льда остаются мелкими и&nbsp;не&nbsp;рвут волокна, поэтому после разморозки сок остаётся в&nbsp;мясе.</p>
+        </li>
+        <li class="st" data-t="-18" data-h="58">
+          <span class="st-n num">04</span>
+          <svg class="st-ic" viewBox="0 0 120 80" aria-hidden="true"><path d="M14 30h56v30H14z"/><path d="M70 40h20l14 12v8H70"/><circle cx="30" cy="62" r="7"/><circle cx="88" cy="62" r="7"/><path d="M26 40h28M26 48h18"/></svg>
+          <h3>Термобокс в&nbsp;дороге</h3>
+          <p>Пенобокс с&nbsp;хладоэлементами и&nbsp;датчиком: до&nbsp;Москвы самолётом, по&nbsp;Уралу и&nbsp;Сибири рефрижератором. Журнал температуры приходит вместе с&nbsp;заказом.</p>
+        </li>
+        <li class="st st--table" data-t="-18" data-h="72">
+          <span class="st-n num">05</span>
+          <figure class="st-ph" data-img><img src="img/table.webp" alt="Нарезанная строганина из муксуна на деревянной доске" loading="lazy" width="1024" height="768"></figure>
+          <h3>Ваш стол</h3>
+          <p>Строганина, уха из&nbsp;щекура, корейка на&nbsp;углях, морс из&nbsp;брусники. К&nbsp;каждому заказу кладём карточку с&nbsp;рецептами.</p>
+        </li>
+      </ol>
+    </div>
+    <p class="path-cap">Визуализация · время и&nbsp;температуры показаны для&nbsp;примера</p>
+  </div>
+</section>
+
+<section class="sec sheet sheet--warm" id="season" aria-labelledby="season-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kick">Календарь</p>
+      <h2 id="season-h" class="h2" data-split>Когда что свежее всего</h2>
+      <p class="sec-lead" data-reveal>Заморозка сохраняет вкус круглый год, но&nbsp;новые партии приходят по&nbsp;сезону. Отмечено, когда на&nbsp;склад поступает свежий улов, убой или&nbsp;сбор.</p>
+    </div>
+    <div class="cal" role="table" aria-label="Сезон поступления продуктов по месяцам">
+      <div class="cal-row cal-mo" role="row"><span role="columnheader"><span class="sr">Продукт</span></span><span role="columnheader">янв</span><span role="columnheader">фев</span><span role="columnheader">мар</span><span role="columnheader">апр</span><span role="columnheader">май</span><span role="columnheader">июн</span><span role="columnheader">июл</span><span role="columnheader">авг</span><span role="columnheader">сен</span><span role="columnheader">окт</span><span role="columnheader">ноя</span><span role="columnheader">дек</span></div>
+    </div>
+    <p class="cal-now">Сейчас <b class="num" data-month></b>: <span data-fresh></span></p>
+  </div>
+</section>
+
+<section class="sec sheet" id="delivery" aria-labelledby="del-h">
+  <div class="wrap del">
+    <div class="sec-head">
+      <p class="kick">Доставка</p>
+      <h2 id="del-h" class="h2" data-split>Сколько ехать до&nbsp;вас</h2>
+      <p class="sec-lead" data-reveal>Отгружаем по&nbsp;вторникам и&nbsp;пятницам. Срок считается от&nbsp;дня отгрузки. От&nbsp;<b class="num">7&nbsp;000&nbsp;₽</b> доставка бесплатна.</p>
+    </div>
+    <ul class="routes">
+      <li data-reveal><span class="r-city">Москва</span><span class="r-bar" style="--d:2"><i></i></span><span class="r-d num">2–3 дня</span><span class="r-p num">690&nbsp;₽</span></li>
+      <li data-reveal><span class="r-city">Санкт-Петербург</span><span class="r-bar" style="--d:3"><i></i></span><span class="r-d num">3–4 дня</span><span class="r-p num">790&nbsp;₽</span></li>
+      <li data-reveal><span class="r-city">Екатеринбург</span><span class="r-bar" style="--d:2"><i></i></span><span class="r-d num">2–3 дня</span><span class="r-p num">590&nbsp;₽</span></li>
+      <li data-reveal><span class="r-city">Тюмень</span><span class="r-bar" style="--d:1.5"><i></i></span><span class="r-d num">1–2 дня</span><span class="r-p num">490&nbsp;₽</span></li>
+      <li data-reveal><span class="r-city">Новосибирск</span><span class="r-bar" style="--d:4"><i></i></span><span class="r-d num">4–5 дней</span><span class="r-p num">890&nbsp;₽</span></li>
+      <li data-reveal><span class="r-city">Салехард, самовывоз</span><span class="r-bar" style="--d:.3"><i></i></span><span class="r-d num">в день заказа</span><span class="r-p num">0&nbsp;₽</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec sheet sheet--warm" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq">
+    <div class="sec-head">
+      <p class="kick">Вопросы</p>
+      <h2 id="faq-h" class="h2" data-split>Перед первым заказом</h2>
+    </div>
+    <div class="qa">
+      <details data-reveal><summary>Не разморозится ли рыба в&nbsp;дороге?</summary><p>В&nbsp;термобоксе хладоэлементы рассчитаны на&nbsp;срок доставки с&nbsp;запасом в&nbsp;сутки. Датчик пишет температуру всю дорогу; если она поднималась выше −12&nbsp;°C, заказ заменяем.</p></details>
+      <details data-reveal><summary>Можно ли есть муксун сырым, строганиной?</summary><p>Да, для&nbsp;строганины подходит рыба, которая прошла глубокую заморозку. Нарезайте прямо из&nbsp;морозилки, не&nbsp;размораживая, — рецепт лежит в&nbsp;коробке.</p></details>
+      <details data-reveal><summary>Как разморозить оленину?</summary><p>Медленно, сутки на&nbsp;нижней полке холодильника, не&nbsp;вскрывая вакуум. Оленина постная, поэтому готовьте её до&nbsp;розового цвета внутри.</p></details>
+      <details data-reveal><summary>Что если меня не&nbsp;будет дома?</summary><p>Курьер звонит за&nbsp;час. Если не&nbsp;получилось встретиться, заказ вернётся на&nbsp;склад партнёра с&nbsp;морозильной камерой и&nbsp;приедет на&nbsp;следующий день.</p></details>
+      <details data-reveal><summary>Можно ли заказать для&nbsp;ресторана или&nbsp;магазина?</summary><p>Да, для&nbsp;юрлиц есть отдельный прайс от&nbsp;50&nbsp;кг. Напишите в&nbsp;комментарии к&nbsp;заказу — пришлём условия.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec order" id="order" data-theme="night" aria-labelledby="order-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kick kick--l">Оформление</p>
+      <h2 id="order-h" class="h2" data-split>Оформить заказ</h2>
+    </div>
+    <form class="ord" data-order novalidate>
+      <div class="ord-main">
+        <fieldset class="step">
+          <legend><span class="num">1</span> Состав</legend>
+          <ul class="sum" data-sum></ul>
+          <p class="sum-empty" data-sum-empty>Корзина пока пустая. <a class="link" href="#catalog">Перейти в&nbsp;каталог</a></p>
+          <p class="err" data-err="cart" role="alert"></p>
+        </fieldset>
+        <fieldset class="step">
+          <legend><span class="num">2</span> Доставка</legend>
+          <div class="ways" role="radiogroup" aria-label="Способ получения">
+            <label class="way"><input type="radio" name="way" value="Курьер до двери" checked><span><b>Курьер до&nbsp;двери</b><small>по&nbsp;тарифу города</small></span></label>
+            <label class="way"><input type="radio" name="way" value="Пункт выдачи с морозильником"><span><b>Пункт выдачи</b><small>с&nbsp;морозильной камерой, на&nbsp;100&nbsp;₽ дешевле</small></span></label>
+            <label class="way"><input type="radio" name="way" value="Самовывоз, Салехард"><span><b>Самовывоз</b><small>склад в&nbsp;Салехарде, бесплатно</small></span></label>
+          </div>
+          <div class="row2" data-addr>
+            <label class="field"><span>Город</span>
+              <select name="city" data-city>
+                <option value="">Выберите город</option>
+                <option data-p="690">Москва</option><option data-p="790">Санкт-Петербург</option><option data-p="590">Екатеринбург</option><option data-p="490">Тюмень</option><option data-p="890">Новосибирск</option>
+              </select>
+              <em class="err" data-err="city"></em>
+            </label>
+            <label class="field"><span>Адрес</span><input name="address" autocomplete="street-address" placeholder="Улица, дом, квартира"><em class="err" data-err="address"></em></label>
+          </div>
+          <label class="field"><span>Отгрузка</span><select name="ship" data-ship></select></label>
+        </fieldset>
+        <fieldset class="step">
+          <legend><span class="num">3</span> Контакты</legend>
+          <div class="row2">
+            <label class="field"><span>Имя</span><input name="name" autocomplete="name" required><em class="err" data-err="name"></em></label>
+            <label class="field"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required><em class="err" data-err="phone"></em></label>
+          </div>
+          <label class="field"><span>E-mail для&nbsp;чека и&nbsp;журнала температуры <i>(необязательно)</i></span><input name="email" type="email" autocomplete="email"><em class="err" data-err="email"></em></label>
+          <label class="field"><span>Комментарий <i>(необязательно)</i></span><textarea name="comment" rows="3" placeholder="Например: позвонить за час, нарезать строганину"></textarea></label>
+          <label class="agree"><input type="checkbox" name="agree"><span>Согласен на&nbsp;обработку персональных данных для&nbsp;доставки заказа</span></label>
+          <p class="err" data-err="agree"></p>
+        </fieldset>
+      </div>
+      <aside class="ord-side">
+        <dl class="tot">
+          <div><dt>Товары</dt><dd class="num" data-t-goods>0&nbsp;₽</dd></div>
+          <div><dt>Доставка</dt><dd class="num" data-t-del>—</dd></div>
+          <div class="tot-all"><dt>Итого</dt><dd class="num" data-t-all>0&nbsp;₽</dd></div>
+        </dl>
+        <p class="free" data-free></p>
+        <button class="btn btn--wide" type="submit" data-magnetic>Подтвердить заказ</button>
+        <p class="demo-note">Демонстрационная форма: заказ никуда не&nbsp;отправляется, оплата не&nbsp;списывается.</p>
+      </aside>
+      <div class="done" data-fin tabindex="-1">
+        <div class="seal done-seal" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" class="s-o"/><circle cx="100" cy="100" r="62" class="s-i"/><text x="100" y="96" text-anchor="middle" class="s-big s-big--sm">ПРИНЯТ</text><text x="100" y="122" text-anchor="middle" class="s-sm" data-fin-no></text></svg></div>
+        <h3>Заказ принят</h3>
+        <p>Так выглядело бы подтверждение: менеджер позвонил&nbsp;бы в&nbsp;течение часа, чтобы сверить состав и&nbsp;время. Это демонстрация — ничего не&nbsp;отправлено.</p>
+        <dl class="done-list" data-fin-list></dl>
+        <button type="button" class="btn btn--ghost" data-again>Собрать новый заказ</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<aside class="drawer" id="cart" aria-label="Корзина" hidden>
+  <div class="drawer-bg" data-cart-close></div>
+  <div class="drawer-in" role="dialog" aria-modal="true" aria-labelledby="cart-h" tabindex="-1">
+    <div class="drawer-h"><h2 id="cart-h">Корзина</h2><button type="button" class="x" data-cart-close aria-label="Закрыть корзину">×</button></div>
+    <ul class="sum sum--drawer" data-sum></ul>
+    <p class="sum-empty" data-sum-empty>Пока пусто. Добавьте что-нибудь из&nbsp;каталога.</p>
+    <div class="drawer-f">
+      <p class="free" data-free></p>
+      <p class="drawer-t"><span>Товары</span><b class="num" data-t-goods>0&nbsp;₽</b></p>
+      <a class="btn btn--wide" href="#order" data-cart-close data-to-order>Оформить заказ</a>
+    </div>
+  </div>
+</aside>
+
+<footer class="ft" data-theme="night">
+  <div class="wrap">
+    <div class="ft-big" aria-hidden="true">Мерзлотник</div>
+    <div class="ft-row">
+      <p class="ft-note">Концепция студии «Северный Характер». Компания вымышленная.</p>
+      <p class="ft-small">Название, ассортимент, цены, сроки и&nbsp;условия доставки придуманы для&nbsp;демонстрации. Фотографии — визуализации, сгенерированы нейросетью. Логотипы и&nbsp;имена реальных компаний и&nbsp;людей не&nbsp;использованы.</p>
+      <button type="button" class="ft-still" data-still>Остановить анимацию</button>
+    </div>
+  </div>
+</footer>
+<div class="mbar"><button type="button" class="btn btn--ghost" data-cart-open>Корзина · <span class="num" data-cart-count>0</span></button><a class="btn" href="#order">Оформить</a></div>
+<div class="kit-tag">Концепция · компания вымышленная</div>
+<div class="cur" aria-hidden="true"><i class="cur-r"></i><span class="cur-t">в&nbsp;корзину</span></div>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
