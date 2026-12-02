@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="ru" data-nobar>
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>«Широта 66» — деловой форум Севера · концепция студии «Северный Характер»</title>
+<meta name="description" content="Концепция лендинга делового форума: программа по дням и залам, спикеры, тарифы, схема площадки и форма регистрации. Мероприятие вымышленное.">
+<link rel="icon" href="img/mark.svg">
+<link rel="preload" href="../../kit/fonts/alumni-sans-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../kit/fonts/finlandica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+<a class="skip" href="#main">К содержанию</a>
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="«Широта 66», на главную"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/><path d="M1 24.5H39"/><circle class="brand-dot" cx="20" cy="24.5" r="3"/></svg><span>Широта&nbsp;66</span></a>
+  <nav data-menu aria-label="Разделы">
+    <a href="#idea">Смысл</a><a href="#program">Программа</a><a href="#speakers">Спикеры</a><a href="#tickets">Участие</a><a href="#venue">Площадка</a><a href="#faq">Вопросы</a>
+    <a class="btn nav-cta" href="#reg">Регистрация</a>
+  </nav>
+  <a class="btn hdr-cta" href="#reg" data-magnetic>Регистрация</a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<section class="hero" id="top" data-theme="night">
+  <picture class="hero-ph">
+    <source media="(max-width:700px)" srcset="img/hero-m.webp">
+    <img src="img/hero.webp" alt="" width="1920" height="1072" fetchpriority="high">
+  </picture>
+  <div class="hero-aur" aria-hidden="true"></div>
+  <div class="hero-in wrap">
+    <p class="eyebrow mono"><span>Деловой форум Севера</span><span>Салехард</span><span class="num">17–18 марта 2027</span></p>
+    <h1 class="h1"><span class="h1-a">Широта</span> <span class="h1-b num">66</span><span class="sr"> — деловой форум энергетики, логистики и Арктики</span></h1>
+    <div class="hero-lat" aria-hidden="true"><i class="lat-line"></i><i class="lat-dot"></i><span class="lat-tag mono"><span data-deg>66°33′</span> с.&nbsp;ш. · Полярный круг</span></div>
+    <p class="lead">Два дня, три зала, одна широта. Энергетики, логисты и&nbsp;те, кто строит жизнь за&nbsp;Полярным кругом, обсуждают общие задачи в&nbsp;городе, который стоит прямо на&nbsp;нём.</p>
+    <div class="cta">
+      <a class="btn" href="#reg" data-magnetic>Зарегистрироваться<b class="arr" aria-hidden="true">→</b></a>
+      <a class="btn btn--ghost" href="#program">Программа</a>
+    </div>
+    <dl class="hero-facts">
+      <div><dt class="mono">До открытия</dt><dd class="num" data-countdown>17.03.2027</dd></div>
+      <div><dt class="mono">Залы</dt><dd>Энергия · Путь · Арктика</dd></div>
+      <div><dt class="mono">Формат</dt><dd>Пленарные, панели, кейсы</dd></div>
+    </dl>
+  </div>
+  <p class="ph-cap mono">Визуализация</p>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-in"><span>Энергия</span><span>Путь</span><span>Арктика</span><span>Кадры</span><span>Мерзлота</span><span>Навигация</span><span>Генерация</span><span>Вахта</span><span>Энергия</span><span>Путь</span><span>Арктика</span><span>Кадры</span><span>Мерзлота</span><span>Навигация</span><span>Генерация</span><span>Вахта</span></div></div>
+
+<section class="scene" id="idea" data-theme="night" aria-labelledby="idea-h">
+  <div class="scene-pin">
+    <div class="scene-map">
+      <svg viewBox="-310 -310 620 620" role="img" aria-label="Схема: вокруг Северного полюса проведён Полярный круг, на нём точка форума — Салехард; к ней сходятся энергосеть с юга, морской коридор по северу и полярные станции.">
+        <defs>
+          <radialGradient id="glow"><stop offset="0" stop-color="#F2A541" stop-opacity=".55"/><stop offset="1" stop-color="#F2A541" stop-opacity="0"/></radialGradient>
+        </defs>
+        <g class="m-grid"></g>
+        <circle class="m-circle" r="222.9" />
+        <text class="m-lbl" x="0" y="-231" text-anchor="middle">66°33′ · ПОЛЯРНЫЙ КРУГ</text>
+        <g class="m-en" data-ch="1">
+          <path class="m-route" id="enRoute" d=""/>
+          <path class="m-route" id="enBranch" d=""/>
+          <g class="m-towers"></g>
+        </g>
+        <g class="m-lo" data-ch="2">
+          <path class="m-route" id="loArc" d=""/>
+          <path class="m-route" id="loRiver" d=""/>
+          <path class="m-ship" d="M8 0 L-6 -5 L-3 0 L-6 5 Z"/>
+        </g>
+        <g class="m-ar" data-ch="3">
+          <g class="m-links"></g>
+          <g class="m-stations"></g>
+        </g>
+        <g class="m-node">
+          <circle class="m-halo" r="46" fill="url(#glow)"/>
+          <circle class="m-dot" r="6"/>
+          <text class="m-city" x="12" y="24">САЛЕХАРД</text>
+        </g>
+      </svg>
+    </div>
+    <div class="scene-txt">
+      <p class="mono kicker">Зачем этот форум</p>
+      <h2 id="idea-h" class="sr">Одна широта — три отрасли</h2>
+      <ol class="chs">
+        <li class="ch is-on" data-step="0"><b class="mono">00</b><h3>Одна широта</h3><p>Полярный круг — 66°33′ северной широты. На&nbsp;нём стоит Салехард, и&nbsp;на&nbsp;нём&nbsp;же сходятся три отрасли, которые держат Север.</p></li>
+        <li class="ch" data-step="1"><b class="mono">01 · Зал «Энергия»</b><h3>Энергия без запасного варианта</h3><p>Месторождения, посёлки и&nbsp;вахты живут вдали от&nbsp;единой сети. Генерация, сети и&nbsp;топливо — там, где отказ стоит дороже всего.</p></li>
+        <li class="ch" data-step="2"><b class="mono">02 · Зал «Путь»</b><h3>Путь, который открывается окнами</h3><p>Море, реки и&nbsp;зимники работают по&nbsp;неделям в&nbsp;году. Как успеть завезти всё за&nbsp;навигацию и&nbsp;не&nbsp;платить за&nbsp;аврал.</p></li>
+        <li class="ch" data-step="3"><b class="mono">03 · Зал «Арктика»</b><h3>Люди, ради которых всё</h3><p>Вахты, полевые станции, города на&nbsp;мерзлоте. Жильё, связь, здоровье и&nbsp;кадры для&nbsp;тех, кто здесь работает.</p></li>
+        <li class="ch" data-step="4"><b class="mono">04 · Итог</b><h3>Одна точка на&nbsp;два дня</h3><p>Задачи у&nbsp;трёх отраслей общие, поэтому и&nbsp;решать их&nbsp;удобнее в&nbsp;одном здании. <a class="link" href="#program">Смотреть программу</a></p></li>
+      </ol>
+      <div class="rail" role="group" aria-label="Шаги сцены">
+        <button type="button" data-go="0" aria-label="Шаг 0: одна широта" aria-current="true"></button><button type="button" data-go="1" aria-label="Шаг 1: энергия"></button><button type="button" data-go="2" aria-label="Шаг 2: путь"></button><button type="button" data-go="3" aria-label="Шаг 3: арктика"></button><button type="button" data-go="4" aria-label="Шаг 4: итог"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sheet prog" id="program" aria-labelledby="prog-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono kicker">Программа</p>
+      <h2 id="prog-h" data-split>Два дня, три зала и&nbsp;большая сцена</h2>
+      <p class="sec-lead" data-reveal>Выберите день и&nbsp;зал — программа перестроится. Метка зала ведёт на&nbsp;схему площадки.</p>
+    </div>
+    <div class="prog-ctl" data-reveal>
+      <div class="days" role="tablist" aria-label="День форума">
+        <button type="button" role="tab" id="d1" aria-selected="true" aria-controls="progList" data-day="1"><b class="num">17</b><span>марта, среда<br>День 1</span></button>
+        <button type="button" role="tab" id="d2" aria-selected="false" aria-controls="progList" data-day="2" tabindex="-1"><b class="num">18</b><span>марта, четверг<br>День 2</span></button>
+      </div>
+      <div class="halls" role="group" aria-label="Зал">
+        <i class="halls-pill" aria-hidden="true"></i>
+        <button type="button" aria-pressed="true" data-hall="all">Все залы</button>
+        <button type="button" aria-pressed="false" data-hall="main">Большой</button>
+        <button type="button" aria-pressed="false" data-hall="en">Энергия</button>
+        <button type="button" aria-pressed="false" data-hall="lo">Путь</button>
+        <button type="button" aria-pressed="false" data-hall="ar">Арктика</button>
+      </div>
+    </div>
+    <div class="prog-list" id="progList" role="tabpanel" aria-labelledby="d1" aria-live="polite"></div>
+    <p class="prog-sum mono" data-prog-sum></p>
+  </div>
+</section>
+
+<section class="sec spk" id="speakers" data-theme="night" aria-labelledby="spk-h">
+  <figure class="spk-ph" data-img>
+    <picture><source media="(max-width:700px)" srcset="img/speakers-m.webp"><img src="img/speakers.webp" alt="Силуэты четырёх спикеров на тёмной сцене против холодного контрового света" width="1600" height="893" decoding="async"></picture>
+    <figcaption class="ph-cap mono">Визуализация</figcaption>
+  </figure>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono kicker">Спикеры</p>
+      <h2 id="spk-h" data-split>Говорят те, кто отвечает за&nbsp;результат</h2>
+      <p class="sec-lead" data-reveal>В&nbsp;концепции спикеры показаны ролями, без имён. На&nbsp;живом сайте здесь будут фото, имена и&nbsp;сессии каждого.</p>
+    </div>
+    <ul class="spk-grid" data-spot>
+      <li data-reveal><span class="tag tag--main">Большой зал</span><svg class="sil" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="21" r="10"/><path d="M10 60c1-14 9-22 20-22s19 8 20 22z"/></svg><h3>Модератор пленарной сессии</h3><p>Деловой журналист, ведущий отраслевого канала о&nbsp;Севере</p></li>
+      <li data-reveal><span class="tag tag--main">Большой зал</span><svg class="sil" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="21" r="10"/><path d="M10 60c1-14 9-22 20-22s19 8 20 22z"/></svg><h3>Заместитель главы региона по&nbsp;экономике</h3><p>Отвечает за&nbsp;инвестиционные проекты и&nbsp;инфраструктуру</p></li>
+      <li data-reveal><span class="tag tag--en">Энергия</span><svg class="sil" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="21" r="10"/><path d="M10 60c1-14 9-22 20-22s19 8 20 22z"/></svg><h3>Генеральный директор энергокомпании</h3><p>Изолированные сети и&nbsp;генерация для&nbsp;посёлков</p></li>
+      <li data-reveal><span class="tag tag--en">Энергия</span><svg class="sil" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="21" r="10"/><path d="M10 60c1-14 9-22 20-22s19 8 20 22z"/></svg><h3>Основатель стартапа автономной энергетики</h3><p>Гибридные установки «солнце&nbsp;+ ветер&nbsp;+ дизель»</p></li>
+      <li data-reveal><span class="tag tag--lo">Путь</span><svg class="sil" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="21" r="10"/><path d="M10 60c1-14 9-22 20-22s19 8 20 22z"/></svg><h3>Директор по&nbsp;логистике добывающего холдинга</h3><p>Северный завоз, склады и&nbsp;окна навигации</p></li>
+      <li data-reveal><span class="tag tag--lo">Путь</span><svg class="sil" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="21" r="10"/><path d="M10 60c1-14 9-22 20-22s19 8 20 22z"/></svg><h3>Руководитель портового оператора</h3><p>Морские перевозки и&nbsp;расписание судов</p></li>
+      <li data-reveal><span class="tag tag--ar">Арктика</span><svg class="sil" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="21" r="10"/><path d="M10 60c1-14 9-22 20-22s19 8 20 22z"/></svg><h3>Главный инженер научной станции</h3><p>Мониторинг мерзлоты и&nbsp;фундаментов</p></li>
+      <li data-reveal><span class="tag tag--ar">Арктика</span><svg class="sil" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="21" r="10"/><path d="M10 60c1-14 9-22 20-22s19 8 20 22z"/></svg><h3>Директор по&nbsp;персоналу вахтовой компании</h3><p>Набор, быт и&nbsp;здоровье в&nbsp;длинной смене</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec sheet tix" id="tickets" aria-labelledby="tix-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono kicker">Участие</p>
+      <h2 id="tix-h" data-split>Три формата участия</h2>
+      <p class="sec-lead" data-reveal>Цены в&nbsp;концепции условные — показывают, как будет выглядеть блок. Кнопка сразу выбирает тариф в&nbsp;форме.</p>
+    </div>
+    <div class="tix-grid" data-spot>
+      <article class="tc" data-reveal>
+        <h3>Участник</h3>
+        <p class="tc-price"><b class="num">24&nbsp;000</b>&nbsp;₽</p>
+        <ul><li>Все залы обоих дней</li><li>Кофе-брейки и&nbsp;обеды</li><li>Презентации спикеров после форума</li></ul>
+        <button type="button" class="btn btn--ghost" data-pick="Участник">Выбрать «Участник»</button>
+      </article>
+      <article class="tc tc--hot" data-reveal>
+        <p class="tc-flag mono">Чаще выбирают</p>
+        <h3>Деловой</h3>
+        <p class="tc-price"><b class="num">48&nbsp;000</b>&nbsp;₽</p>
+        <ul><li>Всё из&nbsp;тарифа «Участник»</li><li>Зона деловых встреч с&nbsp;бронированием столов</li><li>Вечерний приём «Полярная ночь»</li><li>Записи всех сессий</li></ul>
+        <button type="button" class="btn" data-pick="Деловой" data-magnetic>Выбрать «Деловой»</button>
+      </article>
+      <article class="tc" data-reveal>
+        <h3>Партнёр</h3>
+        <p class="tc-price">от&nbsp;<b class="num">350&nbsp;000</b>&nbsp;₽</p>
+        <ul><li>Стенд в&nbsp;выставочной зоне</li><li>Выступление в&nbsp;одном из&nbsp;залов</li><li>Пять билетов «Деловой»</li></ul>
+        <button type="button" class="btn btn--ghost" data-pick="Партнёр">Выбрать «Партнёр»</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec venue" id="venue" data-theme="night" aria-labelledby="venue-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono kicker">Площадка</p>
+      <h2 id="venue-h" data-split>Павильон на&nbsp;берегу реки</h2>
+      <p class="sec-lead" data-reveal>Все залы под&nbsp;одной крышей: от&nbsp;гардероба до&nbsp;любой сессии — не&nbsp;больше двух минут пешком. Нажмите на&nbsp;зону, чтобы найти её на&nbsp;схеме.</p>
+    </div>
+    <div class="venue-grid">
+      <figure class="venue-ph" data-img>
+        <img src="img/venue.webp" alt="Павильон из стекла и тёмного дерева светится в сумерках на заснеженном берегу замёрзшей реки" width="1600" height="893" decoding="async">
+        <figcaption class="ph-cap mono">Визуализация</figcaption>
+      </figure>
+      <div class="plan">
+        <svg viewBox="0 0 640 420" role="img" aria-labelledby="planT">
+          <title id="planT">Схема павильона: фойе с регистрацией у входа, слева Большой зал, справа три зала, в центре выставка и зона встреч.</title>
+          <path class="pl-wall" d="M20 20H620V400H20Z"/>
+          <g class="pz" data-zone="main"><rect x="36" y="36" width="210" height="220" rx="6"/><text x="141" y="140">БОЛЬШОЙ ЗАЛ</text><text class="pz-s" x="141" y="160">пленарные</text></g>
+          <g class="pz" data-zone="en"><rect x="460" y="36" width="144" height="110" rx="6"/><text x="532" y="96">ЭНЕРГИЯ</text></g>
+          <g class="pz" data-zone="lo"><rect x="460" y="156" width="144" height="100" rx="6"/><text x="532" y="211">ПУТЬ</text></g>
+          <g class="pz" data-zone="ar"><rect x="460" y="266" width="144" height="118" rx="6"/><text x="532" y="330">АРКТИКА</text></g>
+          <g class="pz" data-zone="expo"><rect x="262" y="36" width="182" height="150" rx="6"/><text x="353" y="116">ВЫСТАВКА</text></g>
+          <g class="pz" data-zone="meet"><rect x="262" y="196" width="182" height="60" rx="6"/><text x="353" y="231">ДЕЛОВЫЕ ВСТРЕЧИ</text></g>
+          <g class="pz" data-zone="foyer"><rect x="36" y="272" width="408" height="112" rx="6"/><text x="240" y="324">ФОЙЕ · РЕГИСТРАЦИЯ · КОФЕ</text><text class="pz-s" x="240" y="344">гардероб и сушка обуви</text></g>
+          <path class="pl-door" d="M220 400h60"/><text class="pl-in" x="250" y="415">ВХОД</text>
+        </svg>
+        <div class="legend" role="group" aria-label="Зоны площадки">
+          <button type="button" data-zone="foyer">Фойе и&nbsp;регистрация</button>
+          <button type="button" data-zone="main">Большой зал</button>
+          <button type="button" data-zone="en">Зал «Энергия»</button>
+          <button type="button" data-zone="lo">Зал «Путь»</button>
+          <button type="button" data-zone="ar">Зал «Арктика»</button>
+          <button type="button" data-zone="expo">Выставка</button>
+          <button type="button" data-zone="meet">Деловые встречи</button>
+        </div>
+      </div>
+    </div>
+    <ul class="venue-facts">
+      <li data-reveal><b>Трансфер</b><span>Автобусы из&nbsp;аэропорта и&nbsp;от&nbsp;гостиниц к&nbsp;началу каждого дня</span></li>
+      <li data-reveal><b>Тепло у&nbsp;входа</b><span>Гардероб, сушка обуви и&nbsp;горячий чай сразу за&nbsp;дверью</span></li>
+      <li data-reveal><b>Связь</b><span>Wi-Fi во&nbsp;всех залах, зарядные станции в&nbsp;фойе</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec sheet faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div class="sec-head">
+      <p class="mono kicker">Вопросы</p>
+      <h2 id="faq-h" data-split>Коротко о&nbsp;важном</h2>
+    </div>
+    <div class="qa">
+      <details data-reveal><summary>Можно ли участвовать онлайн?</summary><div><p>Пленарные сессии Большого зала транслируются открыто. Записи всех сессий трёх залов входят в&nbsp;тариф «Деловой».</p></div></details>
+      <details data-reveal><summary>Как оплатить от&nbsp;компании и&nbsp;получить документы?</summary><div><p>После заявки менеджер пришлёт договор-оферту и&nbsp;счёт на&nbsp;юрлицо. Акт — после форума, в&nbsp;электронном документообороте или по&nbsp;почте.</p></div></details>
+      <details data-reveal><summary>Можно заменить участника?</summary><div><p>Да, до&nbsp;10&nbsp;марта 2027 — бесплатно. Напишите имя и&nbsp;должность нового участника, бейдж перевыпустим.</p></div></details>
+      <details data-reveal><summary>Что если я&nbsp;не&nbsp;смогу приехать?</summary><div><p>До&nbsp;1&nbsp;марта возвращаем оплату полностью. Позже можно передать участие коллеге.</p></div></details>
+      <details data-reveal><summary>Как стать спикером или партнёром?</summary><div><p>Выберите в&nbsp;форме тариф «Партнёр» — менеджер свяжется и&nbsp;расскажет о&nbsp;свободных слотах в&nbsp;программе и&nbsp;местах в&nbsp;выставке.</p></div></details>
+      <details data-reveal><summary>Какая погода в&nbsp;марте?</summary><div><p>Ещё зима. Берите тёплую обувь: на&nbsp;площадке есть гардероб и&nbsp;сушка, а&nbsp;автобусы подходят к&nbsp;самому входу.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec reg" id="reg" data-theme="night" aria-labelledby="reg-h">
+  <div class="reg-bg" aria-hidden="true"><img src="img/hall.webp" alt="" width="1600" height="893" loading="lazy"></div>
+  <div class="wrap reg-grid">
+    <div class="reg-side">
+      <p class="mono kicker">Регистрация</p>
+      <h2 id="reg-h" data-split>Займите место в&nbsp;зале</h2>
+      <p class="sec-lead" data-reveal>Заполните заявку за&nbsp;минуту. Менеджер подтвердит участие и&nbsp;пришлёт счёт.</p>
+      <ol class="reg-steps" data-reveal><li><b class="num">1</b>Заявка</li><li><b class="num">2</b>Звонок менеджера</li><li><b class="num">3</b>Счёт и&nbsp;бейдж</li></ol>
+      <p class="ph-cap mono reg-cap">Фон — визуализация</p>
+    </div>
+    <div class="reg-card">
+      <form class="rf" id="rf" novalidate>
+        <p class="rf-status" role="status" aria-live="polite"></p>
+        <div class="rf-row">
+          <label class="fld"><span>Имя и&nbsp;фамилия</span><input name="name" autocomplete="name" required aria-describedby="e-name"><em id="e-name" class="err"></em></label>
+          <label class="fld"><span>Компания</span><input name="company" autocomplete="organization" required aria-describedby="e-company"><em id="e-company" class="err"></em></label>
+        </div>
+        <label class="fld"><span>Должность</span><input name="position" autocomplete="organization-title" required aria-describedby="e-position"><em id="e-position" class="err"></em></label>
+        <div class="rf-row">
+          <label class="fld"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required aria-describedby="e-phone"><em id="e-phone" class="err"></em></label>
+          <label class="fld"><span>Почта</span><input name="email" type="email" inputmode="email" autocomplete="email" placeholder="name@company.ru" required aria-describedby="e-email"><em id="e-email" class="err"></em></label>
+        </div>
+        <fieldset class="fld tarifs" aria-describedby="e-tariff">
+          <legend>Тариф</legend>
+          <label class="tr"><input type="radio" name="tariff" value="Участник"><span><b>Участник</b><small class="num">24&nbsp;000&nbsp;₽</small></span></label>
+          <label class="tr"><input type="radio" name="tariff" value="Деловой"><span><b>Деловой</b><small class="num">48&nbsp;000&nbsp;₽</small></span></label>
+          <label class="tr"><input type="radio" name="tariff" value="Партнёр"><span><b>Партнёр</b><small class="num">от&nbsp;350&nbsp;000&nbsp;₽</small></span></label>
+          <em id="e-tariff" class="err"></em>
+        </fieldset>
+        <label class="agree"><input type="checkbox" name="agree" required aria-describedby="e-agree"><span>Согласен на&nbsp;обработку персональных данных для&nbsp;регистрации на&nbsp;форум: имя, компания, должность, телефон и&nbsp;почта; срок — до&nbsp;окончания форума.</span></label>
+        <em id="e-agree" class="err err--agree"></em>
+        <button class="btn rf-go" type="submit" data-magnetic>Отправить заявку<b class="arr" aria-hidden="true">→</b></button>
+        <p class="rf-demo mono">Демонстрационная форма: данные никуда не отправляются и не сохраняются.</p>
+      </form>
+      <div class="rf-done" tabindex="-1" hidden>
+        <svg class="ok" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29"/><path d="M19 33l9 9 17-19"/></svg>
+        <h3>Заявка принята</h3>
+        <p class="rf-no mono"></p>
+        <p>Менеджер свяжется с&nbsp;вами в&nbsp;течение рабочего дня и&nbsp;пришлёт счёт на&nbsp;почту.</p>
+        <dl class="rf-sum"></dl>
+        <p class="rf-demo mono">Это демонстрация: заявка никуда не отправлена.</p>
+        <button type="button" class="btn btn--ghost rf-again">Заполнить ещё одну</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft" data-theme="night">
+  <div class="wrap">
+    <div class="ft-big" aria-hidden="true">Широта&nbsp;66</div>
+    <div class="ft-row">
+      <p class="ft-note">Концепция студии «Северный Характер». Мероприятие вымышленное.</p>
+      <p class="ft-small">Названия, программа, роли спикеров и&nbsp;цены придуманы для&nbsp;демонстрации. Фотографии — визуализации, сгенерированы нейросетью. Логотипы и&nbsp;имена реальных компаний и&nbsp;людей не&nbsp;использованы.</p>
+      <button type="button" class="ft-still" data-still>Остановить анимацию</button>
+    </div>
+  </div>
+</footer>
+<div class="mbar"><a class="btn btn--ghost" href="#program">Программа</a><a class="btn" href="#reg">Регистрация</a></div>
+<div class="kit-tag">Концепция · мероприятие вымышленное</div>
+<div class="cur" aria-hidden="true"><i class="cur-h"></i><i class="cur-v"></i><span class="cur-r mono"></span></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

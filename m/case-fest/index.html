@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru" data-nobar>
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>«Незакат» — фестиваль музыки полярного дня · концепция студии</title>
+<meta name="description" content="Концепция лендинга вымышленного фестиваля «Незакат»: три дня музыки под незаходящим солнцем Ямала, 18–20 июня 2027. Программа, карта площадки, билеты, дорога, заявки участников. Кейс студии «Северный Характер».">
+<meta name="theme-color" content="#1E0F26">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../kit/fonts/sofia-sans-extra-condensed-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../kit/fonts/commissioner-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<div class="progress" aria-hidden="true"><i></i><span class="progress__next"></span></div>
+<div class="cur" aria-hidden="true"><i></i></div>
+
+<header class="hdr" data-header><div class="wrap hdr__in">
+  <a class="hdr__logo" href="#top" aria-label="Незакат — в начало"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="17" r="9"/><path d="M2 30h36"/></svg><span>Незакат</span></a>
+  <nav class="nav" data-menu aria-label="Основное меню">
+    <a href="#sutki">Сутки</a><a href="#programma">Программа</a><a href="#ploshchadka">Площадка</a><a href="#bilety">Билеты</a><a href="#doroga">Дорога и&nbsp;жильё</a><a href="#uchastnikam">Участникам</a><a href="#faq">Вопросы</a>
+  </nav>
+  <a class="btn btn--sm hdr__cta" href="#bron" data-magnetic><span>Купить билет</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false" aria-controls="menu"></button>
+</div></header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" data-sec="Начало">
+  <figure class="hero__bg"><img src="img/hero.webp" alt="" width="1920" height="1080" fetchpriority="high"></figure>
+  <div class="hero__sun" aria-hidden="true"><i></i></div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="wrap hero__in">
+    <p class="hero__tag mono"><span class="dot" aria-hidden="true"></span>18–20&nbsp;июня 2027 · Ямал, за&nbsp;Полярным кругом</p>
+    <p class="hero__word" aria-hidden="true"><span>Н</span><span>е</span><span>з</span><span>а</span><span>к</span><span>а</span><span>т</span></p>
+    <h1 class="hero__h"><span class="sr">Фестиваль «Незакат»: </span><span class="ln"><span>Три дня музыки,</span></span> <span class="ln"><span>когда солнце не&nbsp;садится</span></span></h1>
+    <p class="hero__lead">Фестиваль полярного дня на&nbsp;берегу реки в&nbsp;тундре: три сцены, лагерь у&nbsp;воды, ярмарка северных ремёсел. Концерты идут и&nbsp;в&nbsp;полночь&nbsp;— при солнце.</p>
+    <div class="hero__cta">
+      <a class="btn" href="#bilety" data-magnetic><span>Выбрать билет</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+      <a class="btn btn--ghost" href="#programma"><span>Смотреть программу</span></a>
+    </div>
+    <ul class="hero__facts">
+      <li><b class="num">3</b><span>сцены и&nbsp;72&nbsp;часа без темноты</span></li>
+      <li><b class="num" id="cd">—</b><span>дней до&nbsp;открытия</span></li>
+      <li><b class="num">+1°</b><span>солнце над горизонтом в&nbsp;полночь</span></li>
+    </ul>
+  </div>
+  <p class="hero__note mono">Визуализация</p>
+</section>
+
+<!-- бегущая строка -->
+<div class="run" aria-hidden="true"><div class="run__t">
+  <span>Пятая широта</span><i></i><span>Олений мох</span><i></i><span>Мерзлота</span><i></i><span>Шесть лун</span><i></i><span>Тундровый хор</span><i></i><span>Белый шум реки</span><i></i><span>Ледяной варган</span><i></i><span>Полуночники</span><i></i>
+</div></div>
+
+<!-- СИГНАТУРНАЯ СЦЕНА: сутки без заката -->
+<section class="day" id="sutki" data-theme="night" data-sec="Сутки без заката">
+  <div class="day__pin">
+    <div class="day__sky" aria-hidden="true"></div>
+    <div class="wrap day__in">
+      <div class="day__head">
+        <p class="kick mono">01 · Сутки без заката</p>
+        <h2 class="h2">Прокрутите сутки фестиваля</h2>
+        <p class="day__lead">Солнце обходит небо по&nbsp;кругу и&nbsp;в&nbsp;полночь только касается тундры. Поэтому программа не&nbsp;прерывается: смотрите, что играет на&nbsp;сценах в&nbsp;любой час.</p>
+      </div>
+      <div class="day__stage">
+        <svg class="day__chart" viewBox="0 0 960 360" role="img" aria-labelledby="dayT">
+          <title id="dayT">График высоты солнца за сутки: от 46° в полдень до +1° в полночь, линия горизонта не пересекается</title>
+          <defs><radialGradient id="sg"><stop offset="0" stop-color="#FFE7C2"/><stop offset=".45" stop-color="#FF8A3D"/><stop offset="1" stop-color="#FF6A2B" stop-opacity="0"/></radialGradient></defs>
+          <g class="day__grid">
+            <line x1="0" x2="960" y1="320" y2="320" class="day__hz"/>
+            <text x="8" y="312">горизонт 0°</text>
+            <line x1="0" x2="960" y1="80" y2="80"/><text x="8" y="72">45°</text>
+            <line x1="0" x2="960" y1="200" y2="200"/><text x="8" y="192">22°</text>
+          </g>
+          <path class="day__path" d=""/>
+          <path class="day__done" d=""/>
+          <g class="day__ticks"></g>
+          <g class="day__sun"><circle r="46" fill="url(#sg)"/><circle r="13" fill="#FFF1DA"/></g>
+        </svg>
+        <div class="day__clock"><b class="num" id="dClock">12:00</b><span class="mono" id="dElev">солнце +46° над горизонтом</span></div>
+        <label class="day__range"><span class="sr">Время суток</span><input type="range" min="0" max="1440" step="10" value="0" id="dRange" aria-valuetext="12:00, пятница"></label>
+      </div>
+      <ol class="day__now" aria-live="polite" id="dNow"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ПРОГРАММА -->
+<section class="sec sheet prog" id="programma" data-sec="Программа">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="kick mono">02 · Лайнап и программа</p>
+      <h2 class="h2" data-split>Три дня, три сцены, ни&nbsp;одной ночи</h2>
+      <p class="sec__lead" data-reveal>Выберите день и&nbsp;сцену. Время местное (МСК+2). Все артисты вымышлены, совпадения названий случайны.</p>
+    </div>
+    <div class="prog__ctl" data-reveal>
+      <div class="seg" role="tablist" aria-label="День фестиваля">
+        <button role="tab" aria-selected="true" data-day="0">Пт<span class="num">18.06</span></button>
+        <button role="tab" aria-selected="false" data-day="1" tabindex="-1">Сб<span class="num">19.06</span></button>
+        <button role="tab" aria-selected="false" data-day="2" tabindex="-1">Вс<span class="num">20.06</span></button>
+      </div>
+      <div class="chips" role="group" aria-label="Сцена">
+        <button aria-pressed="true" data-stage="all">Все сцены</button>
+        <button aria-pressed="false" data-stage="bereg">Берег</button>
+        <button aria-pressed="false" data-stage="yagel">Ягель</button>
+        <button aria-pressed="false" data-stage="vargan">Варган</button>
+      </div>
+    </div>
+    <div class="prog__list" id="progList" role="tabpanel" aria-live="polite"></div>
+    <figure class="prog__ph" data-img><img src="img/stage.webp" alt="Главная сцена «Берег» из лиственницы и холста, солнце за сценой в полночь" width="1500" height="1000" loading="lazy"><figcaption class="mono">Визуализация · сцена «Берег»</figcaption></figure>
+  </div>
+</section>
+
+<!-- ПЛОЩАДКА -->
+<section class="sec plan" id="ploshchadka" data-theme="night" data-sec="Площадка">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="kick mono">03 · Карта площадки</p>
+      <h2 class="h2" data-split>Всё по&nbsp;деревянным настилам</h2>
+      <p class="sec__lead" data-reveal>Тундру не&nbsp;вытаптываем: между зонами&nbsp;— настилы, от&nbsp;пирса до&nbsp;главной сцены 12&nbsp;минут пешком. Нажмите на&nbsp;зону, чтобы узнать подробности.</p>
+    </div>
+    <div class="plan__grid">
+      <div class="plan__map">
+        <svg viewBox="0 0 800 560" role="img" aria-labelledby="mapT" id="map">
+          <title id="mapT">Схема площадки: река с пирсом на юге, вход и инфоцентр у пирса, лагерь на западе, ярмарка в центре, сцены Берег, Ягель и Варган на севере, медпункт у входа</title>
+          <rect width="800" height="560" class="m-land"/>
+          <path class="m-lake" d="M612 64c40-8 92 10 96 44s-40 52-82 44-56-80-14-88z"/>
+          <path class="m-lake" d="M70 70c30-10 70 6 66 32s-50 34-74 18-20-42 8-50z"/>
+          <path class="m-river" d="M-10 470C120 430 220 520 380 492S640 420 810 470V570H-10z"/>
+          <path class="m-walk" d="M330 470 330 396 214 330M330 396 420 310 430 170M420 310 570 250 640 196M420 310 250 190"/>
+          <g class="z" data-z="pier"><rect x="300" y="470" width="60" height="38" rx="6"/><text x="330" y="494">Пирс</text></g>
+          <g class="z" data-z="gate"><rect x="280" y="380" width="100" height="40" rx="20"/><text x="330" y="408">Вход</text></g>
+          <g class="z" data-z="med"><circle cx="420" cy="414" r="22"/><text x="420" y="420">+</text></g>
+          <g class="z" data-z="camp"><path d="M90 280h170v110H90z"/><g class="m-tents"></g><text x="175" y="410">Лагерь</text></g>
+          <g class="z" data-z="market"><circle cx="420" cy="310" r="54"/><text x="420" y="316">Ярмарка</text></g>
+          <g class="z" data-z="bereg"><path d="M360 110h140v64H360z"/><text x="430" y="148">Берег</text></g>
+          <g class="z" data-z="yagel"><path d="M590 160h110v56H590z"/><text x="645" y="194">Ягель</text></g>
+          <g class="z" data-z="vargan"><circle cx="230" cy="180" r="42"/><text x="230" y="186">Варган</text></g>
+          <g class="m-n" transform="translate(740 520)"><path d="M0-22 7 0H-7z"/><text y="16">С</text></g>
+        </svg>
+        <p class="plan__note mono">Схема · масштаб условный</p>
+      </div>
+      <div class="plan__side">
+        <ul class="plan__legend" id="legend">
+          <li><button data-z="bereg" aria-pressed="false"><i class="c1"></i>Сцена «Берег»</button></li>
+          <li><button data-z="yagel" aria-pressed="false"><i class="c1"></i>Сцена «Ягель»</button></li>
+          <li><button data-z="vargan" aria-pressed="false"><i class="c1"></i>Сцена «Варган»</button></li>
+          <li><button data-z="market" aria-pressed="false"><i class="c2"></i>Ярмарка и&nbsp;еда</button></li>
+          <li><button data-z="camp" aria-pressed="false"><i class="c3"></i>Палаточный лагерь</button></li>
+          <li><button data-z="gate" aria-pressed="false"><i class="c4"></i>Вход и&nbsp;инфоцентр</button></li>
+          <li><button data-z="pier" aria-pressed="false"><i class="c4"></i>Пирс</button></li>
+          <li><button data-z="med" aria-pressed="false"><i class="c5"></i>Медпункт</button></li>
+        </ul>
+        <div class="plan__card" id="zoneCard" aria-live="polite"><h3>Выберите зону</h3><p>На&nbsp;карте или в&nbsp;списке&nbsp;— покажем, что там и&nbsp;сколько идти от&nbsp;пирса.</p></div>
+      </div>
+    </div>
+    <figure class="plan__ph" data-img><img src="img/aerial.webp" alt="Вид сверху на площадку фестиваля у реки в тундре" width="1600" height="894" loading="lazy"><figcaption class="mono">Визуализация · вид на&nbsp;площадку</figcaption></figure>
+  </div>
+</section>
+
+<!-- БИЛЕТЫ -->
+<section class="sec sheet tix" id="bilety" data-sec="Билеты">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="kick mono">04 · Билеты</p>
+      <h2 class="h2" data-split>Билеты на&nbsp;три дня света</h2>
+      <p class="sec__lead" data-reveal>Цены демонстрационные. Дети до&nbsp;7&nbsp;лет&nbsp;— бесплатно со&nbsp;взрослым, подростки до&nbsp;14&nbsp;лет&nbsp;— только со&nbsp;взрослым.</p>
+    </div>
+    <div class="tix__grid">
+      <article class="tcard" data-reveal>
+        <p class="tcard__k mono">Один день</p>
+        <p class="tcard__p"><b class="num">4&nbsp;900</b>&nbsp;₽</p>
+        <ul><li>Любой день на&nbsp;выбор</li><li>Все три сцены и&nbsp;ярмарка</li><li>Катер от&nbsp;причала и&nbsp;обратно</li></ul>
+        <a class="btn btn--ghost" href="#bron" data-pick="day">Выбрать</a>
+      </article>
+      <article class="tcard tcard--hot" data-reveal>
+        <p class="tcard__badge mono">Чаще всего</p>
+        <p class="tcard__k mono">Три дня</p>
+        <p class="tcard__p"><b class="num">9&nbsp;900</b>&nbsp;₽</p>
+        <ul><li>18–20&nbsp;июня, все сцены</li><li>Браслет на&nbsp;все дни</li><li>Катер без ограничений</li><li>Кемпинг со&nbsp;своей палаткой</li></ul>
+        <a class="btn" href="#bron" data-pick="three" data-magnetic>Выбрать</a>
+      </article>
+      <article class="tcard" data-reveal>
+        <p class="tcard__k mono">Три дня + шатёр</p>
+        <p class="tcard__p"><b class="num">16&nbsp;900</b>&nbsp;₽</p>
+        <ul><li>Всё из&nbsp;«Трёх дней»</li><li>Место в&nbsp;шатре на&nbsp;двоих с&nbsp;настилом</li><li>Душ и&nbsp;зарядка у&nbsp;лагеря</li></ul>
+        <a class="btn btn--ghost" href="#bron" data-pick="tent">Выбрать</a>
+      </article>
+    </div>
+
+    <!-- ФОРМА 1: бронь билета -->
+    <div class="formbox" id="bron">
+      <div class="formbox__aside">
+        <p class="kick mono">Бронь билета</p>
+        <h3 class="h3">Оформите за&nbsp;минуту</h3>
+        <p>Бронь держится 48&nbsp;часов. Ссылку на&nbsp;оплату пришлём на&nbsp;почту, билеты&nbsp;— туда же после оплаты.</p>
+        <div class="sum" aria-live="polite"><span class="mono">К&nbsp;оплате</span><b class="num" id="sum">9&nbsp;900&nbsp;₽</b><small id="sumNote">1 × «Три дня»</small></div>
+      </div>
+      <form class="frm" id="fTicket" novalidate>
+        <fieldset class="tarifs"><legend>Тариф</legend>
+          <label class="tr"><input type="radio" name="tariff" value="day" data-price="4900" data-name="Один день"><span><b>Один день</b><em class="num">4&nbsp;900&nbsp;₽</em></span></label>
+          <label class="tr"><input type="radio" name="tariff" value="three" data-price="9900" data-name="Три дня" checked><span><b>Три дня</b><em class="num">9&nbsp;900&nbsp;₽</em></span></label>
+          <label class="tr"><input type="radio" name="tariff" value="tent" data-price="16900" data-name="Три дня + шатёр"><span><b>Три дня + шатёр</b><em class="num">16&nbsp;900&nbsp;₽</em></span></label>
+        </fieldset>
+        <div class="row2">
+          <div class="field" id="dayWrap" hidden><span>День</span>
+            <select name="day"><option value="Пт 18 июня">Пятница, 18 июня</option><option value="Сб 19 июня">Суббота, 19 июня</option><option value="Вс 20 июня">Воскресенье, 20 июня</option></select>
+          </div>
+          <div class="field"><span id="qtyL">Количество билетов</span>
+            <div class="qty" role="group" aria-labelledby="qtyL"><button type="button" data-q="-1" aria-label="Меньше">−</button><input name="qty" inputmode="numeric" value="1" aria-labelledby="qtyL" aria-describedby="qtyE"><button type="button" data-q="1" aria-label="Больше">+</button></div>
+            <small class="err" id="qtyE"></small>
+          </div>
+        </div>
+        <label class="field"><span>Имя и&nbsp;фамилия</span><input name="name" autocomplete="name" required aria-describedby="nameE"><small class="err" id="nameE"></small></label>
+        <div class="row2">
+          <label class="field"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" data-phone required aria-describedby="phoneE"><small class="err" id="phoneE"></small></label>
+          <label class="field"><span>Почта для билетов</span><input name="email" type="email" autocomplete="email" required aria-describedby="emailE"><small class="err" id="emailE"></small></label>
+        </div>
+        <label class="agree"><input type="checkbox" name="agree" required aria-describedby="agreeE"><span>Согласен на&nbsp;обработку персональных данных для оформления билета</span></label>
+        <small class="err" id="agreeE"></small>
+        <button class="btn btn--wide" type="submit" data-magnetic><span>Забронировать</span></button>
+        <p class="demo mono">Демонстрационная форма: данные никуда не&nbsp;отправляются и&nbsp;не&nbsp;сохраняются.</p>
+      </form>
+      <div class="ok" id="okTicket" tabindex="-1" hidden>
+        <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="36" r="16"/><path d="M6 60h68"/></svg>
+        <h3 class="h3">Заявка принята</h3>
+        <p>Бронь <b class="num" id="okNum"></b> на&nbsp;48&nbsp;часов. В&nbsp;настоящем проекте сюда пришла бы ссылка на&nbsp;оплату.</p>
+        <dl id="okList"></dl>
+        <button class="btn btn--ghost" type="button" data-reset="fTicket">Оформить ещё</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ДОРОГА И ЖИЛЬЁ -->
+<section class="sec road" id="doroga" data-theme="night" data-sec="Дорога и жильё">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="kick mono">05 · Как добраться и&nbsp;где жить</p>
+      <h2 class="h2" data-split>Самолёт, автобус, катер&nbsp;— и&nbsp;вы на&nbsp;берегу</h2>
+    </div>
+    <div class="route" id="route">
+      <svg class="route__line" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path d="M10 20H990"/><circle class="route__dot" cx="10" cy="20" r="8"/></svg>
+      <ol class="route__list">
+      <li data-reveal><span class="mono">Шаг 1</span><h3>Самолёт до&nbsp;Салехарда</h3><p>Прямые рейсы из&nbsp;Москвы и&nbsp;Тюмени. Берите билеты на&nbsp;17–18&nbsp;июня.</p></li>
+      <li data-reveal><span class="mono">Шаг 2</span><h3>Фестивальный автобус</h3><p>От&nbsp;аэропорта к&nbsp;причалу каждый час, в&nbsp;пути около 2,5&nbsp;часа. Входит в&nbsp;билет.</p></li>
+      <li data-reveal><span class="mono">Шаг 3</span><h3>Катер через реку</h3><p>20&nbsp;минут по&nbsp;воде, рейсы каждые полчаса круглые сутки&nbsp;— светло всё время.</p></li>
+      <li data-reveal><span class="mono">Шаг 4</span><h3>Пирс и&nbsp;браслет</h3><p>На&nbsp;пирсе меняете QR-код на&nbsp;браслет и&nbsp;идёте по&nbsp;настилу к&nbsp;лагерю.</p></li>
+      </ol>
+    </div>
+    <div class="stay">
+      <article class="stay__c" data-reveal><figure data-img><img src="img/camp.webp" alt="Ряды белых шатров на настилах в тундре у реки" width="1200" height="896" loading="lazy"></figure><div><h3>Шатёр в&nbsp;лагере</h3><p>Шатры на&nbsp;двоих на&nbsp;настилах, с&nbsp;ковриками и&nbsp;светом. Душ и&nbsp;зарядка рядом. Тариф «Три дня + шатёр».</p></div><small class="mono">Визуализация</small></article>
+      <article class="stay__c" data-reveal><figure data-img><img src="img/boat.webp" alt="Катер переправляется через реку при низком полуночном солнце" width="1200" height="896" loading="lazy"></figure><div><h3>Гостиница в&nbsp;городе</h3><p>Для тех, кто приезжает на&nbsp;один день: автобус и&nbsp;катер ходят до&nbsp;утра, светло всю дорогу.</p></div><small class="mono">Визуализация</small></article>
+      <article class="stay__c" data-reveal><figure data-img><img src="img/market.webp" alt="Прилавки ярмарки северных ремёсел и еды в вечернем свете" width="1200" height="900" loading="lazy"></figure><div><h3>Своя палатка</h3><p>Поляна для своих палаток входит в&nbsp;«Три дня». Еда, вода и&nbsp;ярмарка&nbsp;— в&nbsp;7&nbsp;минутах. Палатку берите ветроустойчивую.</p></div><small class="mono">Визуализация</small></article>
+    </div>
+  </div>
+</section>
+
+<!-- УЧАСТНИКАМ: форма 2 -->
+<section class="sec sheet join" id="uchastnikam" data-sec="Участникам">
+  <div class="wrap join__grid">
+    <div class="join__intro">
+      <p class="kick mono">06 · Участникам</p>
+      <h2 class="h2" data-split>Сыграть, помочь или стать партнёром</h2>
+      <p class="sec__lead" data-reveal>Одна заявка&nbsp;— три роли. Выберите свою, форма спросит только нужное.</p>
+      <ul class="join__why" data-reveal>
+        <li><b>Артистам</b> — сет на&nbsp;одной из&nbsp;трёх сцен, дорога и&nbsp;проживание.</li>
+        <li><b>Волонтёрам</b> — бесплатный браслет, питание и&nbsp;место в&nbsp;лагере.</li>
+        <li><b>Партнёрам</b> — зона на&nbsp;ярмарке, фуд-корт или спецпроект.</li>
+      </ul>
+    </div>
+    <div class="formbox formbox--solo">
+      <form class="frm" id="fJoin" novalidate>
+        <fieldset class="roles"><legend>Кем хотите участвовать</legend>
+          <label class="rl"><input type="radio" name="role" value="artist" checked><span>Артист</span></label>
+          <label class="rl"><input type="radio" name="role" value="volunteer"><span>Волонтёр</span></label>
+          <label class="rl"><input type="radio" name="role" value="partner"><span>Партнёр</span></label>
+        </fieldset>
+        <div class="rolef" data-role="artist">
+          <label class="field"><span>Название проекта или коллектива</span><input name="band" data-req="artist" aria-describedby="bandE"><small class="err" id="bandE"></small></label>
+          <div class="row2">
+            <label class="field"><span>Жанр</span><select name="genre"><option>Инди и рок</option><option>Электроника и эмбиент</option><option>Этно и фолк народов Севера</option><option>Джаз и импровизация</option><option>Другое</option></select></label>
+            <label class="field"><span>Сколько человек на сцене</span><input name="crew" inputmode="numeric" data-req="artist" data-range="1-20" aria-describedby="crewE"><small class="err" id="crewE"></small></label>
+          </div>
+          <label class="field"><span>Ссылка на&nbsp;записи</span><input name="link" type="url" placeholder="https://" data-req="artist" data-url aria-describedby="linkE"><small class="err" id="linkE"></small></label>
+        </div>
+        <div class="rolef" data-role="volunteer" hidden>
+          <div class="row2">
+            <label class="field"><span>Возраст</span><input name="age" inputmode="numeric" data-req="volunteer" data-range="18-80" aria-describedby="ageE"><small class="err" id="ageE"></small></label>
+            <label class="field"><span>Размер футболки</span><select name="size"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select></label>
+          </div>
+          <fieldset class="checks" data-req="volunteer" aria-describedby="dirE"><legend>Направление (одно или несколько)</legend>
+            <label><input type="checkbox" name="dir" value="Сцены"> Сцены</label>
+            <label><input type="checkbox" name="dir" value="Лагерь"> Лагерь</label>
+            <label><input type="checkbox" name="dir" value="Эко-патруль"> Эко-патруль</label>
+            <label><input type="checkbox" name="dir" value="Инфоцентр"> Инфоцентр</label>
+          </fieldset>
+          <small class="err" id="dirE"></small>
+        </div>
+        <div class="rolef" data-role="partner" hidden>
+          <label class="field"><span>Компания</span><input name="company" autocomplete="organization" data-req="partner" aria-describedby="companyE"><small class="err" id="companyE"></small></label>
+          <div class="row2">
+            <label class="field"><span>Формат</span><select name="format"><option>Спонсор сцены</option><option>Фуд-корт</option><option>Ярмарка ремёсел</option><option>Медиа-партнёр</option></select></label>
+            <label class="field"><span>ИНН (необязательно)</span><input name="inn" inputmode="numeric" data-inn aria-describedby="innE"><small class="err" id="innE"></small></label>
+          </div>
+          <label class="field"><span>Что хотите сделать на&nbsp;фестивале</span><textarea name="idea" data-req="partner" aria-describedby="ideaE"></textarea><small class="err" id="ideaE"></small></label>
+        </div>
+        <label class="field"><span>Контактное лицо</span><input name="name" autocomplete="name" required aria-describedby="jnameE"><small class="err" id="jnameE"></small></label>
+        <div class="row2">
+          <label class="field"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" data-phone required aria-describedby="jphoneE"><small class="err" id="jphoneE"></small></label>
+          <label class="field"><span>Почта</span><input name="email" type="email" autocomplete="email" required aria-describedby="jemailE"><small class="err" id="jemailE"></small></label>
+        </div>
+        <label class="agree"><input type="checkbox" name="agree" required aria-describedby="jagreeE"><span>Согласен на&nbsp;обработку персональных данных для рассмотрения заявки</span></label>
+        <small class="err" id="jagreeE"></small>
+        <button class="btn btn--wide" type="submit" data-magnetic><span>Отправить заявку</span></button>
+        <p class="demo mono">Демонстрационная форма: данные никуда не&nbsp;отправляются и&nbsp;не&nbsp;сохраняются.</p>
+      </form>
+      <div class="ok" id="okJoin" tabindex="-1" hidden>
+        <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="36" r="16"/><path d="M6 60h68"/></svg>
+        <h3 class="h3">Заявка принята</h3>
+        <p id="okJoinTxt"></p>
+        <dl id="okJoinList"></dl>
+        <button class="btn btn--ghost" type="button" data-reset="fJoin">Новая заявка</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq" data-theme="night" data-sec="Вопросы">
+  <div class="wrap faq__grid">
+    <div><p class="kick mono">07 · Вопросы</p><h2 class="h2" data-split>Что спрашивают чаще всего</h2></div>
+    <div class="faq__list">
+      <details><summary>Правда ли, что ночью светло?</summary><p>Да. В&nbsp;эти дни солнце за&nbsp;Полярным кругом не&nbsp;заходит: в&nbsp;полночь оно висит низко над горизонтом, свет мягкий и&nbsp;тёплый. Маска для сна в&nbsp;лагере пригодится.</p></details>
+      <details><summary>Какая погода и&nbsp;что взять?</summary><p>Летом в&nbsp;тундре бывает и&nbsp;жарко, и&nbsp;холодно в&nbsp;один день. Слои одежды, непромокаемая куртка, резиновые сапоги или трекинговые ботинки, средство от&nbsp;комаров и&nbsp;сетка на&nbsp;лицо.</p></details>
+      <details><summary>Можно ли с&nbsp;детьми?</summary><p>Да. Дети до&nbsp;7&nbsp;лет проходят бесплатно со&nbsp;взрослым, до&nbsp;14&nbsp;лет&nbsp;— только в&nbsp;сопровождении. У&nbsp;ярмарки есть семейная зона.</p></details>
+      <details><summary>Как вернуть билет?</summary><p>В&nbsp;настоящем проекте здесь были бы условия возврата организатора. Для концепции мы их&nbsp;не&nbsp;придумываем.</p></details>
+      <details><summary>Есть ли связь и&nbsp;электричество?</summary><p>У&nbsp;инфоцентра и&nbsp;в&nbsp;лагере&nbsp;— станции зарядки. Мобильная связь на&nbsp;площадке слабая, поэтому расписание катера и&nbsp;программа работают в&nbsp;браузере без сети.</p></details>
+      <details><summary>Как фестиваль бережёт тундру?</summary><p>Настилы вместо троп, сортировка отходов, эко-патруль из&nbsp;волонтёров и&nbsp;никаких одноразовых стаканов&nbsp;— только свой или залоговый.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night">
+  <div class="wrap">
+    <p class="ftr__word" aria-hidden="true">Незакат</p>
+    <div class="ftr__row">
+      <p class="ftr__disc"><b>Концепция студии «Северный Характер». Фестиваль вымышленный.</b> Название, артисты, цены и&nbsp;логистика придуманы для демонстрации; совпадения случайны. Фото&nbsp;— визуализации, сгенерированные нейросетью. Формы ничего не&nbsp;отправляют.</p>
+      <button class="ftr__still mono" type="button" id="still" aria-pressed="false">Остановить анимацию</button>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn" href="#bron"><span>Купить билет</span></a><a class="btn btn--ghost" href="#programma"><span>Программа</span></a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
