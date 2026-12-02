@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>«Диагрупп» — медицинские центры в Улан-Удэ и Бурятии</title>
+<meta name="description" content="Концепция редизайна сайта медицинских центров «Диагрупп»: запись к врачу в три шага прямо на первом экране, путь Check Up, поиск услуг и врачей, график тринадцати адресов.">
+<link rel="icon" href="img/logo-h.svg">
+<link rel="preload" href="fonts/playfair-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/commissioner-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/consult.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cur" aria-hidden="true"><i class="cur-p"></i><i class="cur-r"><b></b></i></div>
+<div class="prog" aria-hidden="true"><i></i><span class="prog-n">Далее: <b></b></span></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="«Диагрупп» — на главную"><img src="img/logo-h.svg" alt="Диагрупп" width="205" height="99"></a>
+    <nav data-menu aria-label="Основное меню"><i class="runner" aria-hidden="true"></i>
+      <a href="#top">Запись</a><a href="#uslugi">Услуги и&nbsp;врачи</a><a href="#path">Check Up</a><a href="#filialy">Филиалы</a><a href="#karta">Карта</a><a href="#about">О&nbsp;нас</a><a href="#kontakty">Контакты</a>
+      <a class="menu-tel" href="tel:+73012300010"><small>Колл-центр</small>+7&nbsp;(3012)&nbsp;30-00-10</a>
+    </nav>
+    <a class="hdr-tel" href="tel:+73012300010" data-cur="Позвонить"><small>Колл-центр</small><span class="num">+7&nbsp;(3012)&nbsp;30-00-10</span></a>
+    <a class="btn btn--sm hdr-cta" href="#book"><span class="btn-t" data-t="Записаться">Записаться</span></a>
+    <button data-burger aria-label="Меню" aria-expanded="false"></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. Первый экран: кадр на весь экран, крупная фраза и запись на стеклянной панели -->
+<section class="hero" id="top" data-theme="night" data-next="Услуги и врачи">
+  <div class="hero-bg" aria-hidden="true"><div class="hero-ph"><img src="img/consult.webp" alt="" width="1280" height="853" fetchpriority="high"></div><i class="hero-sh"></i><i class="hero-light"></i></div>
+  <div class="wrap hero-in">
+    <div class="hero-t">
+      <p class="eyebrow h-in">Сеть медицинских центров · Улан-Удэ, Бурятия и&nbsp;Забайкальский край</p>
+      <h1 class="h1" id="h1">Медицинский центр <em>«Диагрупп»</em></h1>
+      <p class="lead h-in">Тринадцать отделений, своя лаборатория и&nbsp;Check Up. Запишитесь в&nbsp;три шага&nbsp;— прямо здесь.</p>
+    </div>
+
+    <form class="book glass" id="book" data-demo-form aria-label="Запись к врачу">
+      <div class="step" data-step="1">
+        <label class="step-h" for="b-dir"><b>1</b>Направление</label>
+        <div class="sel"><select id="b-dir" name="Направление"></select></div>
+      </div>
+      <div class="step" data-step="2">
+        <label class="step-h" for="b-br"><b>2</b>Филиал</label>
+        <div class="sel"><select id="b-br" name="Филиал"></select></div>
+        <p class="step-n" id="b-br-n" aria-live="polite"></p>
+      </div>
+      <div class="step" data-step="3">
+        <p class="step-h" id="b-t-h"><b>3</b>Удобное время</p>
+        <div class="days" role="radiogroup" aria-labelledby="b-t-h" id="b-days"><i class="days-ind" aria-hidden="true"></i></div>
+        <div class="parts" role="radiogroup" aria-label="Время дня" id="b-parts"></div>
+        <input type="hidden" name="Когда" id="b-when">
+      </div>
+      <div class="book-more" id="b-more" hidden>
+        <label class="field"><span>Как к&nbsp;вам обращаться</span><input name="Имя" autocomplete="name" required></label>
+        <label class="field"><span>Телефон для&nbsp;звонка оператора</span><input name="Телефон" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        <label class="agree"><input type="checkbox" name="agree" required><span>Согласен(на) на&nbsp;обработку персональных данных</span></label>
+      </div>
+      <div class="book-go">
+        <button class="btn btn--main" type="submit" id="b-go" data-magnetic><span class="btn-t" data-t="Записаться">Записаться</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></button>
+        <p class="book-alt">или <a class="link num" href="tel:+73012300010">+7&nbsp;(3012)&nbsp;30-00-10</a></p>
+      </div>
+      <div class="done"><p class="done-h">Заявка на&nbsp;запись собрана</p><p>Это концепция: форма ничего не&nbsp;отправляет. На&nbsp;рабочем сайте заявку получит колл-центр и&nbsp;перезвонит, чтобы подтвердить врача и&nbsp;точное время.</p><dl></dl></div>
+    </form>
+  </div>
+  <p class="hero-cap wrap h-in"><span>Консультация специалиста «Диагрупп»</span><a class="hero-down" href="#uslugi" aria-label="К услугам и врачам">Листайте <i aria-hidden="true"></i></a></p>
+</section>
+
+<!-- 2. Услуги и врачи -->
+<section class="sec svc" id="uslugi" data-next="Путь Check Up">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h2" data-lines>Услуги <em>и&nbsp;врачи</em></h2>
+      <p class="sub" data-reveal>Начните вводить специальность, услугу или фамилию&nbsp;— список сузится сразу.</p>
+    </div>
+    <div class="find" data-reveal>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <label class="sr" for="q">Найти услугу или врача</label>
+      <input id="q" type="search" placeholder="Например: УЗИ, офтальмолог, Фёдоров" autocomplete="off">
+      <span class="find-c" id="q-c" aria-live="polite"></span>
+    </div>
+    <div class="svc-g">
+      <div>
+        <p class="col-h">Направления</p>
+        <ul class="dirs" id="dirs"></ul>
+      </div>
+      <div class="docs-c">
+        <p class="col-h" id="docs-h">Врачи</p>
+        <ul class="docs" id="docs"></ul>
+        <a class="link more" href="https://diagrouprb.ru/specs" target="_blank" rel="noopener">Все специалисты на&nbsp;сайте ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Сигнатура: путь Check Up — четыре шага, крупные кадры сменяют друг друга на прокрутке -->
+<section class="path" id="path" data-theme="night" data-next="Программы Check Up" aria-labelledby="path-h">
+  <div class="path-pin">
+    <div class="path-ph" aria-hidden="true">
+      <div class="pp" data-k="0"><img src="img/hero.webp" alt="" width="863" height="1080" loading="lazy"></div>
+      <div class="pp" data-k="1"><img src="img/lab.webp" alt="" width="864" height="1080" loading="lazy"></div>
+      <div class="pp" data-k="2"><img src="img/xray.webp" alt="" width="1500" height="1000" loading="lazy"></div>
+      <div class="pp" data-k="3"><img src="img/endo.webp" alt="" width="1280" height="853" loading="lazy"></div>
+      <i class="path-sh"></i>
+    </div>
+    <div class="wrap path-in">
+      <p class="path-k"><span id="path-h">Путь Check Up</span> · <b class="num" id="path-i">1</b>&nbsp;/&nbsp;4</p>
+      <ol class="path-s">
+        <li class="ps" data-k="0"><h3>Программа</h3><p>Выберите одну из&nbsp;26 программ: от&nbsp;«Здорового сердца» до&nbsp;расширенного «Онкориска». Комплексная диагностика и&nbsp;профилактика.</p><figure class="ps-ph"><img src="img/hero.webp" alt="Врачи в кабинете ультразвуковой диагностики" width="863" height="1080" loading="lazy"></figure></li>
+        <li class="ps" data-k="1"><h3>Анализы</h3><p>В&nbsp;собственной лаборатории «Диагрупп».</p><figure class="ps-ph"><img src="img/lab.webp" alt="Лаборатория «Диагрупп»" width="864" height="1080" loading="lazy"></figure></li>
+        <li class="ps" data-k="2"><h3>Диагностика</h3><p>УЗИ, рентгенологические исследования, эндоскопия&nbsp;— в&nbsp;отделениях сети.</p><figure class="ps-ph"><img src="img/xray.webp" alt="Врач «Диагрупп» со снимками рентгенографии" width="1500" height="1000" loading="lazy"></figure></li>
+        <li class="ps" data-k="3"><h3>Консультация</h3><p>Консультации специалистов включены в&nbsp;программы Check Up.</p><figure class="ps-ph"><img src="img/endo.webp" alt="Команда отделения эндоскопии «Диагрупп»" width="1280" height="853" loading="lazy"></figure></li>
+      </ol>
+      <div class="path-rail" aria-hidden="true"><span data-k="0">Программа</span><span data-k="1">Анализы</span><span data-k="2">Диагностика</span><span data-k="3">Консультация</span><i class="path-bar"><b></b></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Программы Check Up -->
+<section class="sec chk" id="checkup" data-next="Филиалы по часам">
+  <div class="wrap">
+    <div class="head head--row">
+      <h2 class="h2" data-lines>Программы <em>Check Up</em></h2>
+      <p class="sub" data-reveal>Комплексные программы для&nbsp;своевременной диагностики и&nbsp;профилактики. Консультации специалистов включены.</p>
+    </div>
+    <ul class="prg">
+      <li data-reveal><a href="https://diagrouprb.ru/check-up/" target="_blank" rel="noopener" data-cur="Открыть"><span class="prg-n">Здоровое сердце. Базовый<small>Оценка работы сердечно-сосудистой системы</small></span><span class="prg-p num">3&nbsp;580&nbsp;₽</span></a></li>
+      <li data-reveal><a href="https://diagrouprb.ru/check-up/" target="_blank" rel="noopener" data-cur="Открыть"><span class="prg-n">Здоровье печени<small>Оценка функций печени</small></span><span class="prg-p num">6&nbsp;990&nbsp;₽</span></a></li>
+      <li data-reveal><a href="https://diagrouprb.ru/check-up/" target="_blank" rel="noopener" data-cur="Открыть"><span class="prg-n">Женское здоровье до&nbsp;40&nbsp;лет<small>Программа исследования систем здоровья</small></span><span class="prg-p num">8&nbsp;050&nbsp;₽</span></a></li>
+      <li data-reveal><a href="https://diagrouprb.ru/check-up/" target="_blank" rel="noopener" data-cur="Открыть"><span class="prg-n">Комплексное обследование для&nbsp;мужчин<small>Расширенное обследование здоровья мужчин</small></span><span class="prg-p num">69&nbsp;710&nbsp;₽</span></a></li>
+    </ul>
+    <p class="chk-n">Цены&nbsp;— с&nbsp;сайта «Диагрупп» на&nbsp;декабрь 2026&nbsp;года. <a class="link" href="https://diagrouprb.ru/check-up/" target="_blank" rel="noopener">Все 26 программ ↗</a></p>
+  </div>
+</section>
+
+<!-- 5. Кто принимает в этот час -->
+<section class="sec hours" id="filialy" data-theme="night" data-next="Адреса на схеме">
+  <div class="hours-pin">
+    <div class="wrap">
+      <div class="head head--row">
+        <h2 class="h2" data-lines>Тринадцать адресов. <em>Кто принимает в&nbsp;этот час</em></h2>
+        <p class="sub" data-reveal>Графики филиалов&nbsp;— с&nbsp;сайта «Диагрупп». <span id="now-l">Сейчас в&nbsp;Улан-Удэ <b class="num" id="now-t">—</b></span></p>
+      </div>
+      <div class="ctl">
+        <div class="wk" role="tablist" aria-label="День недели" id="wk"><i class="wk-ind" aria-hidden="true"></i></div>
+        <div class="hr">
+          <label for="hr-r" class="hr-l">Время <output class="num" id="hr-o" for="hr-r">12:00</output></label>
+          <input type="range" id="hr-r" min="7" max="21" step="0.5" value="12">
+        </div>
+        <p class="cnt" aria-live="polite"><b class="num" id="cnt-n">0</b> из&nbsp;13 открыты</p>
+      </div>
+      <div class="tl">
+        <div class="tl-ax" aria-hidden="true"><span>7</span><span>9</span><span>11</span><span>13</span><span>15</span><span>17</span><span>19</span><span>21</span></div>
+        <ul class="tl-l" id="tl"></ul>
+        <i class="tl-now" id="tl-now" aria-hidden="true"></i>
+      </div>
+      <p class="tl-n">Нажмите на&nbsp;филиал&nbsp;— он&nbsp;подставится в&nbsp;запись. Колл-центр для&nbsp;всех адресов: <a class="link num" href="tel:+73012300010">+7&nbsp;(3012)&nbsp;30-00-10</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5б. Адреса на схеме: регион и увеличение Улан-Удэ, синхронно со списком; настоящая карта — только по клику -->
+<section class="sec mp" id="karta" data-next="О сети" aria-labelledby="mp-h">
+  <div class="wrap">
+    <div class="head head--row">
+      <h2 class="h2" id="mp-h" data-lines>Адреса <em>на&nbsp;схеме</em></h2>
+      <p class="sub" data-reveal>Одиннадцать отделений в&nbsp;Улан-Удэ, по&nbsp;одному в&nbsp;Селенгинске и&nbsp;Петровске-Забайкальском. Выберите адрес&nbsp;— точка подсветится, а&nbsp;настоящая карта откроется по&nbsp;кнопке.</p>
+    </div>
+    <div class="mp-g">
+      <div class="mp-pan">
+        <div class="mp-tabs" role="tablist" aria-label="Масштаб схемы"><button type="button" role="tab" aria-selected="true" data-v="reg">Бурятия и&nbsp;край</button><button type="button" role="tab" aria-selected="false" data-v="city">Улан-Удэ</button></div>
+        <div class="mp-box">
+          <svg class="mp-svg" id="mp-svg" viewBox="0 0 1000 680" role="group" aria-label="Схема филиалов «Диагрупп»"></svg>
+          <div class="mp-live" id="mp-live" hidden><iframe id="mp-ifr" title="Карта филиала «Диагрупп»" loading="lazy"></iframe><button type="button" class="mp-back" id="mp-back">← Вернуться к&nbsp;схеме</button></div>
+        </div>
+        <p class="mp-note">Координаты&nbsp;— OpenStreetMap. Для трёх отделений (Забайкальская, 11а и&nbsp;Бабушкина, 23Б&nbsp;к2) геокодер нашёл только улицу: они в&nbsp;списке со&nbsp;ссылкой на&nbsp;Яндекс Карты, без точки на&nbsp;схеме.</p>
+      </div>
+      <ol class="mp-l" id="mp-l"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- 6. О сети: кадр на всю ширину, цифры поверх -->
+<section class="about" id="about" data-theme="night" data-next="Пациентам">
+  <div class="about-ph" aria-hidden="true"><img src="img/team.webp" alt="" width="1280" height="853" loading="lazy"><i></i></div>
+  <div class="wrap about-in">
+    <h2 class="h2 h2--xl" data-lines>В&nbsp;2005 году «Диагрупп» был <em>одним кабинетом</em></h2>
+    <div class="about-t">
+      <p data-reveal>Сегодня это группа компаний с&nbsp;тринадцатью отделениями в&nbsp;Бурятии и&nbsp;Забайкальском крае: собственная лаборатория, поликлиника медицинских осмотров, пластическая хирургия, клиника ведения беременности, детская клиника, лечение бесплодия (ЭКО) и&nbsp;УЗИ.</p>
+      <p data-reveal>С&nbsp;2013 года работает отделение экстракорпорального оплодотворения.</p>
+    </div>
+    <dl class="nums">
+      <div data-reveal><dt>год открытия</dt><dd class="num">2005</dd></div>
+      <div data-reveal><dt>сотрудников</dt><dd class="num" data-count="600">600</dd></div>
+      <div data-reveal><dt>клиентов</dt><dd class="num">500&nbsp;000+</dd></div>
+    </dl>
+    <p class="about-cap">Коллектив у&nbsp;Центра хирургии и&nbsp;ЭКО, ул.&nbsp;Забайкальская, 11а</p>
+  </div>
+</section>
+
+<!-- 7. Пациентам -->
+<section class="sec pat" id="patients" data-next="Контакты">
+  <div class="wrap pat-in">
+    <figure class="pat-ph" data-clip><img src="img/surgery.webp" alt="Хирургическая бригада «Диагрупп»" width="1280" height="853" loading="lazy"></figure>
+    <div>
+      <h2 class="h2" data-lines>Пациентам</h2>
+      <ul class="rows">
+        <li data-reveal><a href="https://diagrouprb.ru/dlya-paczientov/mobilnoe-prilozhenie" target="_blank" rel="noopener"><b>Мобильное приложение</b><span>За&nbsp;первичную запись через приложение&nbsp;— 500 бонусов. Бонусами можно оплатить услуги частично или полностью.</span></a></li>
+        <li data-reveal><a href="https://lk.diagrouprb.ru/lk" target="_blank" rel="noopener"><b>Личный кабинет</b><span>Запись с&nbsp;выбором даты, времени и&nbsp;доктора.</span></a></li>
+        <li data-reveal><a href="https://diagrouprb.ru/dlya-paczientov/podarochnyie-kartyi" target="_blank" rel="noopener"><b>Подарочные сертификаты</b><span>Номиналом от&nbsp;1&nbsp;000 до&nbsp;10&nbsp;000&nbsp;рублей.</span></a></li>
+        <li data-reveal><a href="https://diagrouprb.ru/dlya-paczientov/dobrovolnoe-mediczinskoe-straxovanie" target="_blank" rel="noopener"><b>Добровольное медицинское страхование</b><span>Обслуживание по&nbsp;полисам ДМС.</span></a></li>
+        <li data-reveal><a href="https://diagrouprb.ru/dlya-paczientov/sposobyi-oplatyi" target="_blank" rel="noopener"><b>Способы оплаты</b><span>Как оплатить приём и&nbsp;исследования.</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Контакты -->
+<section class="sec cnt-s" id="kontakty" data-theme="night">
+  <div class="wrap cnt-in">
+    <div>
+      <h2 class="h2 h2--xl" data-lines>Контакты</h2>
+      <dl class="cts">
+        <div><dt>Колл-центр</dt><dd><a class="big num" href="tel:+73012300010" data-cur="Позвонить">+7&nbsp;(3012)&nbsp;30-00-10</a></dd></div>
+        <div><dt>Мессенджеры, Max</dt><dd><a class="link num" href="tel:+79834200132">+7&nbsp;(983)&nbsp;420-01-32</a></dd></div>
+        <div><dt>Почта</dt><dd><a class="link" href="mailto:diamed2005@yandex.ru">diamed2005@yandex.ru</a></dd></div>
+        <div><dt>Адрес</dt><dd>Улан-Удэ, ул.&nbsp;Хахалова, 6<br>в&nbsp;рабочие дни с&nbsp;9:00 до&nbsp;18:00</dd></div>
+      </dl>
+    </div>
+    <form class="ask glass" data-demo-form data-reveal>
+      <h3 class="h3">Задать вопрос</h3>
+      <label class="field"><span>Как к&nbsp;вам обращаться</span><input name="Имя" required autocomplete="name"></label>
+      <label class="field"><span>Телефон или&nbsp;почта для&nbsp;ответа</span><input name="Контакт" required></label>
+      <label class="field"><span>Вопрос</span><textarea name="Вопрос" required></textarea></label>
+      <label class="agree"><input type="checkbox" name="agree" required><span>Согласен(на) на&nbsp;обработку персональных данных</span></label>
+      <button class="btn" type="submit" data-magnetic><span class="btn-t" data-t="Отправить">Отправить</span></button>
+      <div class="done"><p class="done-h">Вопрос собран</p><p>Это концепция: форма ничего не&nbsp;отправляет.</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <img class="ftr-logo" src="img/logo.svg" alt="Диагрупп" width="205" height="156" loading="lazy">
+    <div class="ftr-t">
+      <p class="warn">Имеются противопоказания, необходима консультация специалиста</p>
+      <p>© ООО «Диагрупп», 2026 · Лицензия ЛО41-00110-03/00588629 от&nbsp;07.05.2020</p>
+      <nav aria-label="Документы"><a class="link" href="https://diagrouprb.ru/dlya-paczientov/drugie-dokumentyi/o-mediczinskoj-organizaczii/" target="_blank" rel="noopener">О&nbsp;медицинской организации</a><a class="link" href="https://diagrouprb.ru/policy" target="_blank" rel="noopener">Политика обработки персональных данных</a><a class="link" href="https://diagrouprb.ru/about/vacancy/" target="_blank" rel="noopener">Вакансии</a><span>18+</span></nav>
+    </div>
+  </div>
+</footer>
+<div class="mbar"><a class="btn" href="#book">Записаться</a><a class="btn btn--ghost" href="tel:+73012300010">Позвонить</a></div>
+<i class="grain" aria-hidden="true"></i>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="data.js" defer></script>
+<script src="geo.js" defer></script>
+<script src="app.js" defer></script>
+<script src="map.js" defer></script>
+</body>
+</html>

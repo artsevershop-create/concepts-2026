@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('anim');if(sessionStorage.getItem('sm-seen'))r.classList.add('seen')}catch(e){}setTimeout(function(){r.classList.add('no-anim')},7000)})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>СантехМЕТ — металлопрокат в Улан‑Удэ: арматура, балка, швеллер, уголок, трубы</title>
+<meta name="description" content="Концепция редизайна сайта ООО «СантехМЕТ»: металлопрокат со склада в Улан‑Удэ, каталог с сечениями профилей, калькулятор массы и метража по данным каталога, порезка и доставка до 12 м и 20 т.">
+<link rel="icon" href="img/fav.png">
+<link rel="preload" href="fonts/sofia-sans-800.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image" media="(min-width:701px)" fetchpriority="high"><link rel="preload" href="img/hero-m.webp" as="image" media="(max-width:700px)" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div class="ct-in"><img src="img/logo-white.svg" alt="" width="217" height="47"><i class="ct-line"></i></div></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="nextup mono" aria-hidden="true"><span>Далее</span><b id="nextT">Разрез</b></div>
+<div class="cur" aria-hidden="true"><i class="cur-h"></i><i class="cur-v"></i><b class="cur-tag"></b></div>
+<div class="axis" aria-hidden="true"><i class="ax-h"></i><i class="ax-v"></i><b class="ax-x mono"></b><b class="ax-y mono"></b></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="СантехМЕТ, в начало"><img class="lg-w" src="img/logo-white.svg" alt="СантехМЕТ" width="217" height="47"><img class="lg-d" src="img/logo.svg" alt="" width="217" height="47"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#catalog">Каталог</a><a href="#services">Услуги</a><a href="#delivery">Доставка</a><a href="#bases">Базы</a><a href="#about">О&nbsp;компании</a><a href="#contacts">Контакты</a>
+    <a class="nav-tel mono" href="tel:+73012588850">+7 (3012) 58‑88‑50</a>
+  </nav>
+  <a class="hdr-tel mono" href="tel:+73012588850" data-cur="Позвонить">+7 (3012) 58‑88‑50</a>
+  <a class="btn btn--sm" href="#contacts" data-magnetic data-cur="Заявка"><span class="roll">Заявка</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO: кино на фото их склада -->
+<section class="hero" id="top" data-theme="night">
+  <figure class="hero-ph" aria-hidden="true">
+    <picture><source media="(max-width:700px)" srcset="img/hero-m.webp" width="900" height="960"><img src="img/hero.webp" alt="" width="1920" height="1280" fetchpriority="high"></picture>
+  </figure>
+  <i class="hero-sweep" aria-hidden="true"></i><i class="grain" aria-hidden="true"></i>
+  <div class="hero-in wrap">
+    <p class="kick mono"><i></i>ООО «СантехМЕТ» · Улан‑Удэ</p>
+    <h1 class="h1" id="heroH"><span class="l1">Металлопрокат</span> <span class="l2">со&nbsp;склада</span> <span class="l3">в&nbsp;Улан‑Удэ</span></h1>
+    <p class="lead">Арматура, балка, швеллер, уголок, трубы и&nbsp;лист на&nbsp;четырёх базах. Порежем в&nbsp;размер и&nbsp;привезём&nbsp;— до&nbsp;12&nbsp;метров и&nbsp;20&nbsp;тонн за&nbsp;рейс.</p>
+    <div class="acts">
+      <a class="btn" href="#catalog" data-magnetic data-cur="Каталог"><span class="roll">Подобрать профиль</span><i class="arr" aria-hidden="true"></i></a>
+      <a class="btn btn--glass" href="tel:+73012588850" data-magnetic data-cur="Позвонить"><span class="roll">+7 (3012) 58‑88‑50</span></a>
+    </div>
+  </div>
+  <dl class="stats wrap">
+    <div><dt class="mono"><span data-cnt="2003">2003</span></dt><dd>работаем с&nbsp;этого года</dd></div>
+    <div><dt class="mono"><span data-cnt="4">4</span>&nbsp;+&nbsp;<span data-cnt="2">2</span></dt><dd>базы и&nbsp;магазина в&nbsp;городе</dd></div>
+    <div><dt class="mono"><span data-cnt="12">12</span>&nbsp;м · <span data-cnt="20">20</span>&nbsp;т</dt><dd>предел доставки за&nbsp;рейс</dd></div>
+  </dl>
+  <a class="scroll-cue mono" href="#cut" aria-label="Прокрутить к разрезу балки"><i></i>Листайте</a>
+</section>
+
+<!-- СИГНАТУРНАЯ СЦЕНА: объёмная балка поворачивается и разрезается -->
+<section class="cut" id="cut" data-theme="night" aria-labelledby="cutH">
+  <div class="cut-in">
+    <canvas id="beam" aria-hidden="true"></canvas>
+    <div class="cut-cap wrap">
+      <h2 class="sr" id="cutH">Балка 10Б1 в разрезе</h2>
+      <ol class="caps">
+        <li class="on"><b class="mono">01</b><span class="cap-t">Балка 10Б1</span><span class="cap-s">12 метров стали&nbsp;— на&nbsp;складе в&nbsp;Улан‑Удэ</span></li>
+        <li><b class="mono">02</b><span class="cap-t">Режем в&nbsp;размер</span><span class="cap-s">Под вашу задачу и&nbsp;под&nbsp;длину кузова</span></li>
+        <li><b class="mono">03</b><span class="cap-t">100&nbsp;×&nbsp;55&nbsp;мм</span><span class="cap-s">8,21&nbsp;кг на&nbsp;метр&nbsp;— по&nbsp;нашему каталогу</span></li>
+      </ol>
+    </div>
+    <p class="cut-note mono">Балка 10Б1 · стенка 4,1 · полка 5,7 мм · L = 12 м · 98,55 кг</p>
+  </div>
+</section>
+
+<!-- КАТАЛОГ-ТАБЛИЦА С ЖИВЫМ СЕЧЕНИЕМ И КАЛЬКУЛЯТОРОМ -->
+<section class="cat-s" id="catalog" aria-labelledby="catH">
+ <div class="wrap">
+  <header class="sh sh--row">
+    <h2 class="h2" id="catH" data-split>Каталог как&nbsp;чертёж</h2>
+    <p>Выберите вид проката и&nbsp;размер&nbsp;— сечение перерисуется, а&nbsp;калькулятор посчитает массу, метраж и&nbsp;машину. Расчёт&nbsp;— по&nbsp;массе позиции из&nbsp;каталога santehmet.ru.</p>
+  </header>
+  <div class="cat">
+    <div class="kinds" role="tablist" aria-label="Вид проката" id="kinds"></div>
+    <figure class="sec" data-axis>
+      <svg class="dwg" id="secSvg" viewBox="0 0 400 400" role="img" aria-labelledby="secT"><title id="secT">Сечение</title></svg>
+      <figcaption class="mono" id="secCap"></figcaption>
+    </figure>
+    <div class="panel" role="tabpanel" id="panel" aria-labelledby="catH">
+      <div class="sizes">
+        <table>
+          <caption class="sr">Размеры выбранного вида проката</caption>
+          <thead><tr><th scope="col">Размер</th><th scope="col">Длина</th><th scope="col">кг/шт</th><th scope="col">кг/м</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <div class="calc" aria-label="Калькулятор массы и метража">
+        <div class="seg" role="radiogroup" aria-label="Что известно">
+          <button type="button" role="radio" aria-checked="true" data-mode="m">Метры</button><button type="button" role="radio" aria-checked="false" data-mode="pc">Штуки</button><button type="button" role="radio" aria-checked="false" data-mode="t">Тонны</button>
+        </div>
+        <div class="nf">
+          <label for="qty" class="nf-l" id="qtyL" title="Можно тянуть влево‑вправо">Нужно, м</label>
+          <div class="nf-in"><button type="button" class="nf-b" data-step="-1" aria-label="Меньше">−</button><input id="qty" inputmode="decimal" autocomplete="off" value="100"><button type="button" class="nf-b" data-step="1" aria-label="Больше">+</button></div>
+        </div>
+        <dl class="out" aria-live="polite">
+          <div class="o-big"><dt>Масса</dt><dd><span class="reel mono" id="oKg">0</span> <small id="oKgU">кг</small></dd></div>
+          <div><dt>Штук</dt><dd class="mono" id="oPc">0</dd></div>
+          <div><dt>Метров</dt><dd class="mono" id="oM">0</dd></div>
+          <div class="o-car"><dt>Машина</dt><dd id="oCar">—</dd></div>
+        </dl>
+        <button type="button" class="btn" id="toReq" data-cur="В заявку"><span class="roll">Добавить в&nbsp;заявку</span><i class="arr" aria-hidden="true"></i></button>
+        <p class="note">Ориентир по&nbsp;массе одной позиции в&nbsp;каталоге. Точный вес и&nbsp;стоимость назовёт менеджер.</p>
+      </div>
+    </div>
+  </div>
+  <p class="more">Ещё в&nbsp;каталоге: квадрат, лист, полоса, сетка кладочная, сантехника, инженерные системы, стройматериалы, инструменты, кованые элементы, сад и&nbsp;огород, электротовары. <a class="link" href="https://www.santehmet.ru/goods" target="_blank" rel="noopener">Весь каталог</a></p>
+ </div>
+</section>
+
+<!-- УСЛУГИ: крупный список, фото за курсором -->
+<section class="svc" id="services" data-theme="night" aria-labelledby="svcH">
+ <div class="wrap">
+  <header class="sh sh--row">
+    <h2 class="h2" id="svcH" data-split>Режем, разматываем, грузим</h2>
+    <p>Металл готовят к&nbsp;работе прямо на&nbsp;базе: по&nbsp;вашему размеру и&nbsp;под&nbsp;длину кузова.</p>
+  </header>
+  <ul class="svc-l">
+    <li data-reveal data-ph="img/yard.webp"><span class="mono">01</span>Резка металла</li>
+    <li data-reveal data-ph="img/yard.webp"><span class="mono">02</span>Порезка толстолистового проката</li>
+    <li data-reveal data-ph="img/hero.webp"><span class="mono">03</span>Порезка для&nbsp;транспортировки</li>
+    <li data-reveal data-ph="img/yard.webp"><span class="mono">04</span>Размотка арматуры</li>
+    <li data-reveal data-ph="img/shop.webp"><span class="mono">05</span>Гибка труб</li>
+    <li data-reveal data-ph="img/hero.webp"><span class="mono">06</span>Рубка металла</li>
+    <li data-reveal data-ph="img/base.webp"><span class="mono">07</span>Погрузка в&nbsp;крытый автомобиль</li>
+  </ul>
+ </div>
+ <div class="svc-float" aria-hidden="true"><img src="img/yard.webp" alt="" width="960" height="640" loading="lazy"></div>
+</section>
+
+<!-- ДОСТАВКА: линейка 0–12 м -->
+<section class="dlv" id="delivery" aria-labelledby="dlvH">
+  <div class="wrap">
+    <header class="sh sh--row">
+      <h2 class="h2" id="dlvH" data-split>Доставка: длина решает</h2>
+      <p>Открытым грузовым транспортом компании. Машину подбираем по&nbsp;длине проката и&nbsp;весу заказа.</p>
+    </header>
+    <div class="ruler" aria-hidden="true"><i class="r-fill"></i><span style="--x:0">0</span><span style="--x:.25">3&nbsp;м</span><span style="--x:.5">6&nbsp;м</span><span style="--x:1">12&nbsp;м</span></div>
+    <ol class="dl3">
+      <li data-reveal><span class="d-len"><b class="mono">3</b>м</span><span class="d-t">Бортовой автомобиль<em class="mono">1 и&nbsp;1,5 т</em></span></li>
+      <li data-reveal><span class="d-len"><b class="mono">6</b>м</span><span class="d-t">Бортовой автомобиль или с&nbsp;манипулятором<em class="mono">5 т</em></span></li>
+      <li data-reveal><span class="d-len"><b class="mono">12</b>м</span><span class="d-t">Камаз с&nbsp;прицепом<em class="mono">19,5 и&nbsp;20 т</em></span></li>
+    </ol>
+    <div class="dlv-row">
+      <a class="btn btn--ghost" href="https://www.santehmet.ru/calc.html" target="_blank" rel="noopener" data-cur="Открыть"><span class="roll">Рассчитать доставку на&nbsp;карте</span><i class="arr" aria-hidden="true"></i></a>
+      <div class="pay" data-reveal>
+        <h3 class="h3">Оплата</h3>
+        <dl>
+          <div><dt>Юрлицам</dt><dd>Счёт&nbsp;— по&nbsp;телефону, почте, в&nbsp;мессенджерах или через личный кабинет на&nbsp;сайте.</dd></div>
+          <div><dt>В&nbsp;офисе</dt><dd>Наличные, банковская карта, QR‑код по&nbsp;СБП.</dd></div>
+          <div><dt>При&nbsp;получении</dt><dd>Наличными или картой&nbsp;— при доставке транспортом компании, заказ без&nbsp;порезки.</dd></div>
+          <div><dt>По&nbsp;ссылке</dt><dd>СБП или картой без&nbsp;визита в&nbsp;офис&nbsp;— для&nbsp;заказа с&nbsp;порезкой или с&nbsp;доставкой.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- БАЗЫ: фото на всю ширину -->
+<section class="bases" id="bases" data-theme="night" aria-labelledby="basH">
+  <figure class="bases-ph" data-img><img src="img/base.webp" alt="База СантехМЕТ: здание и козловой кран над площадкой с прокатом" width="1440" height="960" loading="lazy"></figure>
+  <div class="wrap bases-in">
+    <header class="sh">
+      <h2 class="h2" id="basH" data-split>Четыре базы и&nbsp;два магазина</h2>
+      <p>Самовывоз&nbsp;— с&nbsp;ближайшей к&nbsp;вам площадки. Адреса и&nbsp;время работы&nbsp;— со&nbsp;страницы «График работы».</p>
+    </header>
+    <div class="geo">
+      <figure class="geo-map">
+        <div class="geo-box"><svg id="geoSvg" viewBox="0 0 600 440" role="group" aria-label="Схема Улан‑Удэ с точками СантехМЕТ"></svg><div class="geo-frame" hidden></div></div>
+        <figcaption class="mono"><span><i class="lg-dot"></i>точка на<span>Схема по&nbsp;координатам OSM и&nbsp;сайта компании</span>nbsp;схеме · <i class="lg-dot lg-dot--o"></i>адрес без точной координаты · координаты OSM и<span>Схема по&nbsp;координатам OSM и&nbsp;сайта компании</span>nbsp;сайта компании</span><button type="button" class="geo-back link mono" hidden>Вернуться к&nbsp;схеме</button></figcaption>
+      </figure>
+      <ul class="bl" id="bl">
+      <li data-id="b1"><button type="button" class="bl-h" aria-expanded="false" aria-controls="d-b1"><i class="bl-dot" aria-hidden="true"></i><b>База 1</b><span>ул. Трактовая, 1</span></button>
+        <div class="bl-d" id="d-b1"><p>Центральный офис и склад металлопроката</p><em class="mono">пн–пт 8:30–17:30 · сб–вс выходной</em><div class="bl-a"><button type="button" class="btn btn--ghost btn--xs bl-show" data-cur="Карта">Показать на&nbsp;карте</button><a class="link mono bl-route" href="https://yandex.ru/maps/?rtext=~51.826453,107.60907" target="_blank" rel="noopener" data-cur="Маршрут">Построить маршрут</a></div></div></li>
+      <li data-id="b2" class="no-pt"><button type="button" class="bl-h" aria-expanded="false" aria-controls="d-b2"><i class="bl-dot" aria-hidden="true"></i><b>База 2</b><span>пр‑т Автомобилистов, 16в/1</span></button>
+        <div class="bl-d" id="d-b2"><p>Склад металлопроката</p><em class="mono">пн–пт 8:30–17:30 · сб–вс 9:00–15:00</em><div class="bl-a"><a class="link mono bl-route" href="https://yandex.ru/maps/?text=%D0%A3%D0%BB%D0%B0%D0%BD-%D0%A3%D0%B4%D1%8D%2C%20%D0%BF%D1%80-%D1%82%20%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2%2C%2016%D0%B2%2F1" target="_blank" rel="noopener" data-cur="Открыть">Открыть в&nbsp;Яндекс Картах</a><span class="bl-nopt mono">точки на&nbsp;схеме нет: геокодер знает только улицу</span></div></div></li>
+      <li data-id="b5" class="no-pt"><button type="button" class="bl-h" aria-expanded="false" aria-controls="d-b5"><i class="bl-dot" aria-hidden="true"></i><b>База 5</b><span>ул. Ботаническая, 74а</span></button>
+        <div class="bl-d" id="d-b5"><p>Склад металлопроката</p><em class="mono">пн–пт 8:30–17:30 · зимой по субботам не работает</em><div class="bl-a"><a class="link mono bl-route" href="https://yandex.ru/maps/?text=%D0%A3%D0%BB%D0%B0%D0%BD-%D0%A3%D0%B4%D1%8D%2C%20%D1%83%D0%BB.%20%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%2C%2074%D0%B0" target="_blank" rel="noopener" data-cur="Открыть">Открыть в&nbsp;Яндекс Картах</a><span class="bl-nopt mono">точки на&nbsp;схеме нет: геокодер знает только улицу</span></div></div></li>
+      <li data-id="b6" class="no-pt"><button type="button" class="bl-h" aria-expanded="false" aria-controls="d-b6"><i class="bl-dot" aria-hidden="true"></i><b>База 6</b><span>ул. Забайкальская, 3Д</span></button>
+        <div class="bl-d" id="d-b6"><p>Склад металлопроката</p><em class="mono">пн–пт 9:00–18:00 · сб–вс 9:00–15:00</em><div class="bl-a"><a class="link mono bl-route" href="https://yandex.ru/maps/?text=%D0%A3%D0%BB%D0%B0%D0%BD-%D0%A3%D0%B4%D1%8D%2C%20%D1%83%D0%BB.%20%D0%97%D0%B0%D0%B1%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%2C%203%D0%94" target="_blank" rel="noopener" data-cur="Открыть">Открыть в&nbsp;Яндекс Картах</a><span class="bl-nopt mono">точки на&nbsp;схеме нет: геокодер знает только улицу</span></div></div></li>
+      <li data-id="s1"><button type="button" class="bl-h" aria-expanded="false" aria-controls="d-s1"><i class="bl-dot" aria-hidden="true"></i><b>Магазин</b><span>ул. Мокрова, 54/1</span></button>
+        <div class="bl-d" id="d-s1"><p>Магазин</p><em class="mono">пн–пт 9:00–18:00 · сб–вс 10:00–17:00</em><div class="bl-a"><button type="button" class="btn btn--ghost btn--xs bl-show" data-cur="Карта">Показать на&nbsp;карте</button><a class="link mono bl-route" href="https://yandex.ru/maps/?rtext=~51.8023782,107.6677089" target="_blank" rel="noopener" data-cur="Маршрут">Построить маршрут</a></div></div></li>
+      <li data-id="s2"><button type="button" class="bl-h" aria-expanded="false" aria-controls="d-s2"><i class="bl-dot" aria-hidden="true"></i><b>Магазин сантехники</b><span>пр‑т Автомобилистов, 21Е, ТЦ «Глобус»</span></button>
+        <div class="bl-d" id="d-s2"><p>Магазин сантехники</p><em class="mono">ежедневно 10:00–20:00</em><div class="bl-a"><button type="button" class="btn btn--ghost btn--xs bl-show" data-cur="Карта">Показать на&nbsp;карте</button><a class="link mono bl-route" href="https://yandex.ru/maps/?rtext=~51.8379389,107.6553676" target="_blank" rel="noopener" data-cur="Маршрут">Построить маршрут</a></div></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- О КОМПАНИИ -->
+<section class="about" id="about" aria-labelledby="abH">
+  <div class="wrap about-in">
+    <p class="ab-y mono" aria-hidden="true"><span data-cnt="2003">2003</span></p>
+    <div class="ab-t">
+      <h2 class="h2" id="abH" data-split>С&nbsp;2003 года снабжаем стройку и&nbsp;ремонт</h2>
+      <p data-reveal>Поставляем металлопрокат и&nbsp;сантехнику организациям и&nbsp;частным лицам, которые строят, ремонтируют и&nbsp;монтируют системы тепло‑ и&nbsp;водоснабжения в&nbsp;городе и&nbsp;районах Бурятии. С&nbsp;2012&nbsp;года участвуем в&nbsp;тендерах и&nbsp;аукционах по&nbsp;госконтрактам.</p>
+      <p class="ab-f" data-reveal><b class="mono">13‑е место</b>среди 646&nbsp;тысяч предприятий в&nbsp;национальном бизнес‑рейтинге по&nbsp;итогам 2010&nbsp;года</p>
+    </div>
+    <figure class="ab-ph" data-img><img src="img/hall.webp" alt="Торговый зал СантехМЕТ: стеллажи с сантехникой и комплектующими" width="960" height="640" loading="lazy"></figure>
+    <figure class="ab-ph ab-ph2" data-img><img src="img/office-b.webp" alt="Офисное здание СантехМЕТ на улице Трактовой" width="960" height="640" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ И ЗАЯВКА -->
+<section class="ct" id="contacts" data-theme="night" aria-labelledby="ctH">
+ <div class="wrap ct-in">
+  <div class="ct-t">
+    <h2 class="h2" id="ctH" data-split>Заявка на&nbsp;металл</h2>
+    <a class="ct-tel mono" href="tel:+73012588850" data-cur="Позвонить">+7 (3012) 58‑88‑50</a>
+    <a class="link ct-mail" href="mailto:info@santehmet.ru" data-cur="Написать">info@santehmet.ru</a>
+    <p>670045, г.&nbsp;Улан‑Удэ, ул.&nbsp;Трактовая, дом&nbsp;1, офис&nbsp;1‑8</p>
+    <p class="mono req-d">ООО «СантехМЕТ» · ИНН 0326013100 · ОГРН 1030302952998</p>
+  </div>
+  <form class="req" id="request" data-demo-form novalidate>
+    <label class="field"><span>Что нужно: позиции и&nbsp;количество</span><textarea id="reqT" name="Позиции" rows="4" placeholder="Например: уголок 50×5, 12 м — 20 шт."></textarea></label>
+    <div class="req-2">
+      <label class="field"><span>Имя или организация</span><input name="Имя" autocomplete="organization" required></label>
+      <label class="field"><span>Телефон или почта</span><input name="Контакт" autocomplete="tel" required></label>
+    </div>
+    <label class="field"><span>Получение</span><select name="Получение"><option>Самовывоз с базы</option><option>Доставка транспортом компании</option></select></label>
+    <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+    <button class="btn" type="submit" data-magnetic data-cur="Отправить"><span class="roll">Отправить заявку</span><i class="arr" aria-hidden="true"></i></button>
+    <div class="done"><p class="h3">Так заявку увидит отдел продаж</p><dl></dl><p class="note">Это макет: форма ничего не&nbsp;отправляет. Звоните по&nbsp;телефону слева.</p></div>
+  </form>
+ </div>
+ <footer class="ft wrap">
+  <img src="img/logo-white.svg" alt="СантехМЕТ" width="217" height="47" loading="lazy">
+  <p>ООО «СантехМЕТ», Улан‑Удэ</p>
+  <nav aria-label="Страницы действующего сайта"><a class="link" href="https://www.santehmet.ru/poleznoe.html" target="_blank" rel="noopener">Полезное</a><a class="link" href="https://www.santehmet.ru/news" target="_blank" rel="noopener">Новости</a><a class="link" href="https://www.santehmet.ru/policy.html" target="_blank" rel="noopener">Политика обработки данных</a></nav>
+ </footer>
+</section>
+</main>
+
+<div class="mbar"><a class="btn" href="#catalog">Каталог</a><a class="btn btn--ghost" href="tel:+73012588850">Позвонить</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="data.js" defer></script>
+<script src="beam.js" defer></script>
+<script src="app.js" defer></script>
+<script src="map.js" defer></script>
+</body>
+</html>
