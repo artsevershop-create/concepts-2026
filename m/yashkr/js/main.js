@@ -71,7 +71,7 @@
     tabs.forEach((t, k) => {
       t.setAttribute("aria-selected", k === i);
       t.tabIndex = k === i ? 0 : -1;
-      if (!pinned) t.style.setProperty("--f", k < i ? 1 : 0); // в закреплённой сцене заливку ведёт прокрутка
+      t.classList.toggle("lit", k < i); // отрезок к следующему этапу загорается, когда этот этап пройден
     });
     panels.forEach((p, k) => p.classList.toggle("on", k === i));
     cols.forEach((p) => { const c = +p.dataset.col; p.classList.toggle("on", c <= i); p.classList.toggle("cur", c === i); });
@@ -115,7 +115,6 @@
       const top = stick.getBoundingClientRect().top, bottom = Math.max(...panels.map((p) => p.getBoundingClientRect().bottom));
       if (bottom - top > innerHeight - 8) { pinned = false; root.classList.remove("pinned"); }
     }
-    tabs.forEach((t, k) => t.style.setProperty("--f", k < Math.max(current, 0) ? 1 : 0));
     geoPinned = big;
     root.classList.toggle("geopin", geoPinned);
     if (geoPinned) {
@@ -190,7 +189,6 @@
       const s = clamp((y - sceneTop) / (sceneH - vh)) * (tabs.length - 1), i = Math.floor(s);
       const pos = Math.min(tabs.length - 1, i + smooth(clamp((s - i - 0.3) / 0.4)));
       track.style.setProperty("--hx", (-pos * step).toFixed(1) + "px");
-      tabs.forEach((t, k) => t.style.setProperty("--f", clamp(pos - k).toFixed(3)));
       select(Math.round(pos));
     }
     if (y >= geoTop - vh && y <= geoTop + geoH) {
@@ -252,10 +250,10 @@
   const net = $("[data-net]");
   if (net) {
     const cv = $("canvas", net), ctx = cv.getContext("2d"), streams = JSON.parse(net.dataset.streams);
-    const SNOW = ["#FFFFFF", "#BFC7D4", "#9DCBF5"]; // белые, серые, голубые
+    const SNOW = ["#FFFFFF", "#9DCBF5", "#4FA3E8"]; // белый и голубые — как орнамент на флаге Ямала
     let seed = 7;
     const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647; // постоянное зерно — рисунок всегда один
-    const mk = (o) => ({ c: Math.floor(rnd() * 3), flake: rnd() < 0.6, d: rnd(), ph: rnd() * 6.28, w: 0.6 + rnd(), sx: rnd(), sy: rnd(), rot: rnd(), ...o });
+    const mk = (o) => ({ c: Math.floor(rnd() * 3), flake: rnd() < 0.85, flip: rnd() < 0.25, d: rnd(), ph: rnd() * 6.28, w: 0.6 + rnd(), sx: rnd(), sy: rnd(), rot: rnd(), ...o });
     const pts = [];
     streams.forEach((s, si) => { for (let k = 0; k < s.net; k++) pts.push(mk({ si, k })); });
     const RING = 132, ring = Array.from({ length: RING }, (_, i) => mk({ a: (i / RING) * 6.2832 - 1.5708 }));
@@ -295,8 +293,12 @@
         if (dd < R && m < 1) { const f = (1 - dd / R) ** 2 * 14 * (hover ? 1 : 0.4) * (1 - m); x += (dx / (dd || 1)) * f; y += (dy / (dd || 1)) * f; near.push([x, y, dd / R]); }
         if (r < 0.3) return;
         if (p.flake && r > 1.8) {
-          const a0 = p.rot * 1.047 + (reduce ? 0 : t * 0.00025 * p.w), L = r * 1.7, s = strokes[p.c];
-          for (let k = 0; k < 3; k++) { const a = a0 + k * 1.0472, ux = Math.cos(a) * L, uy = Math.sin(a) * L; s.moveTo(x - ux, y - uy); s.lineTo(x + ux, y + uy); }
+          // «оленьи рога» — геометрический знак орнамента с флага ЯНАО: ствол, два рога с отростками; перевёрнутый — как чум
+          const u = r * 1.4, v = p.flip ? -u : u, s = strokes[p.c];
+          s.moveTo(x, y + 0.9 * v); s.lineTo(x, y + 0.1 * v);
+          s.moveTo(x - 0.95 * u, y - 0.5 * v); s.lineTo(x - 0.6 * u, y - 0.5 * v); s.lineTo(x - 0.6 * u, y - 0.95 * v);
+          s.moveTo(x - 0.6 * u, y - 0.5 * v); s.lineTo(x, y + 0.1 * v); s.lineTo(x + 0.6 * u, y - 0.5 * v); s.lineTo(x + 0.6 * u, y - 0.95 * v);
+          s.moveTo(x + 0.6 * u, y - 0.5 * v); s.lineTo(x + 0.95 * u, y - 0.5 * v);
         } else { const f = fills[p.c]; f.moveTo(x + r, y); f.arc(x, y, r, 0, 6.2832); }
       };
       for (const p of pts) {
@@ -317,7 +319,7 @@
         const [x1, y1, k1] = near[i], [x2, y2, k2] = near[j], d = Math.hypot(x1 - x2, y1 - y2);
         if (d < L) { ctx.strokeStyle = `rgba(190,220,255,${((1 - d / L) * (1 - Math.max(k1, k2)) * (hover ? 0.7 : 0.35) * (1 - m)).toFixed(3)})`; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); }
       }
-      ctx.lineCap = "round"; ctx.lineWidth = Math.max(1, rad * 0.45);
+      ctx.lineCap = "square"; ctx.lineJoin = "miter"; ctx.lineWidth = Math.max(1, rad * 0.42);
       SNOW.forEach((c, k) => { ctx.strokeStyle = c; ctx.stroke(strokes[k]); ctx.fillStyle = c; ctx.fill(fills[k]); });
       // подписи колонок появляются вместе с колонками
       if (m > 0.6) {
