@@ -150,14 +150,15 @@ h1{font-size:clamp(38px,4.7vw,80px);line-height:.98;letter-spacing:-.035em}
 .flow--sect{position:absolute;right:var(--pad);top:-24px;width:min(30vw,380px);color:var(--cran)}
 .flow--sect polygon{opacity:.28;transition:opacity .6s var(--ease)}
 .flow--sect polygon.on{opacity:1}
+.flow--sect polygon.cur{fill:#FF4D6D}
 .streams>.wrap>:not(.flow){position:relative;z-index:1}
 .rail{display:flex;margin:clamp(36px,5vw,56px) 0 clamp(24px,3vw,40px);overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
 .rail::-webkit-scrollbar{display:none}
 .tab{flex:1 0 96px;position:relative;display:grid;gap:2px;justify-items:start;padding:30px 8px 8px 0;border:0;background:none;text-align:left;opacity:.6;transition:opacity .3s}
 .tab::before,.tab::after{content:"";position:absolute;top:7px;left:0;right:0}
 .tab::before{border-top:2px dashed rgba(255,255,255,.26)}
-.tab::after{border-top:2px solid #fff;transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
-.tab.done::after{transform:none}
+.tab::after{border-top:3px solid var(--cran);top:6.5px;transform:scaleX(var(--f,0));transform-origin:left;transition:transform .7s var(--ease)}
+.pinned .tab::after{transition:none}
 .tab:last-child::before,.tab:last-child::after{right:50%}
 .tab:hover,.tab[aria-selected=true]{opacity:1}
 .dot{position:absolute;z-index:1;top:0;left:0;width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px var(--ink),0 0 0 3.5px rgba(255,255,255,.7);transition:box-shadow .5s var(--ease),transform .5s var(--ease)}
@@ -201,7 +202,7 @@ h1{font-size:clamp(38px,4.7vw,80px);line-height:.98;letter-spacing:-.035em}
 .js.pinned .panel.on{opacity:1}
 .pinned .panels{display:flex;gap:clamp(40px,5vw,80px);transform:translate3d(var(--hx,0px),0,0);will-change:transform}
 .pinned .panel.on .main img,.pinned .panel.on .info>*{animation:none}
-.pinned .scene{height:calc(100svh + 5 * 75svh)}
+.pinned .scene{height:calc(100svh + 5 * 110svh)}
 .pinned .scene-stick{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:56px;overflow:hidden}
 .pinned .rail{margin:0 0 22px}
 .pinned .stage{max-width:min(100%,calc((100svh - 330px) * 16 / 9))}
@@ -327,7 +328,7 @@ details[open] p{animation:fade .5s var(--ease)}
 .geo-map .city text{fill:rgba(255,255,255,.5);font-size:22px}
 .route-bg{fill:none;stroke:rgba(255,255,255,.18);stroke-width:3;stroke-dasharray:2 10;stroke-linecap:round}
 .route{fill:none;stroke:var(--cran);stroke-width:5;stroke-linecap:round;stroke-dasharray:1 1;stroke-dashoffset:0;transition:stroke-dashoffset .9s var(--ease)}
-.pinned .route{transition:none}
+.geopin .route{transition:none}
 .stop circle{fill:var(--ink);stroke:rgba(255,255,255,.55);stroke-width:2.5;transition:fill .4s,stroke .4s}
 .stop .stop-n{fill:rgba(255,255,255,.7);font-size:19px;font-weight:700}
 .stop.on circle{fill:var(--cran);stroke:#fff}
@@ -337,11 +338,11 @@ details[open] p{animation:fade .5s var(--ease)}
 .stop .lead{stroke:rgba(255,255,255,.55);stroke-width:2}
 .stop circle.pin{stroke:none;fill:#fff}
 .stop.cur .ring{stroke:var(--cran);stroke-width:3;animation:ping 2.4s ease-out infinite}
-.pinned .geo-scene{height:calc(100svh + 4 * 70svh);padding:0}
-.pinned .geo-stick{position:sticky;top:0;height:100svh;display:flex;align-items:center;padding-top:56px;overflow:hidden}
-.pinned .geo-list li:not(.cur) .geo-body{grid-template-rows:0fr}
-.pinned .geo-list li:not(.cur) .geo-body>p{padding-top:0}
-.pinned .geo-list li{padding:10px 0}
+.geopin .geo-scene{height:calc(100svh + 4 * 100svh);padding:0}
+.geopin .geo-stick{position:sticky;top:0;height:100svh;display:flex;align-items:center;padding-top:56px;overflow:hidden}
+.geopin .geo-list li:not(.cur) .geo-body{grid-template-rows:0fr}
+.geopin .geo-list li:not(.cur) .geo-body>p{padding-top:0}
+.geopin .geo-list li{padding:10px 0}
 
 /* Появление при прокрутке: блоки снизу, заголовки — по словам из маски */
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--d,0) * 110ms)}
@@ -400,3 +401,65 @@ details[open] p{animation:fade .5s var(--ease)}
 }
 .btn{white-space:nowrap}
 @media (max-width:1280px){.brand-t{display:none}}
+
+[hidden]{display:none!important}
+
+/* Первый экран закрепляется, пока снежинки перестраиваются в колонки потоков (JS ставит .heropin и top) */
+.hero-pin{position:relative}
+.heropin .hero{position:sticky}
+
+/* Фоновые полупрозрачные линии: волны, по ним бегут световые штрихи */
+.bg-lines{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hero .bg-lines{z-index:-1}
+.night>:not(.bg-lines):not(.wm),.ftr>:not(.bg-lines){position:relative;z-index:1}
+.bl,.bl-run{fill:none;vector-effect:non-scaling-stroke}
+.bl{stroke:rgba(255,255,255,.07);stroke-width:1}
+.bl.bl--c{stroke:rgba(191,18,56,.24)}
+.bl-run{stroke:rgba(255,255,255,.55);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:.07 .93;stroke-dashoffset:1;animation:run var(--dur) linear var(--del) infinite}
+.bl-run.bl--c{stroke:rgba(255,77,109,.7)}
+@keyframes run{to{stroke-dashoffset:-1}}
+.js .bg-lines{animation:sway 38s ease-in-out infinite alternate}
+@keyframes sway{to{transform:translate3d(0,-4%,0) scaleY(1.08)}}
+
+/* Элементы ЯШКР: эмблема у надзаголовков, водяной знак, эмблема в бегущей строке, знак в подвале */
+.eyebrow::before{content:"";display:inline-block;width:1.6em;height:1.6em;margin-right:.6em;vertical-align:-.5em;background:url(../assets/logo/emblem.svg) center/contain no-repeat;transition:transform 1.2s var(--ease)}
+.eyebrow:hover::before{transform:rotate(180deg)}
+.wm{position:absolute;left:0;top:clamp(30px,5vw,80px);margin:0;padding-left:var(--side);font-weight:800;font-size:clamp(110px,21vw,340px);line-height:.8;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.07);white-space:nowrap;pointer-events:none;user-select:none;z-index:0;transform:translate3d(var(--wx,0px),0,0)}
+.tk-em img{width:26px;height:26px;animation:spin 30s linear infinite}
+.ftr-wm{display:flex;align-items:center;justify-content:center;gap:.12em;margin:clamp(40px,6vw,80px) 0 0;padding:0 var(--pad);font-weight:800;font-size:clamp(72px,18vw,290px);line-height:.85;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.2);user-select:none;transition:color .8s var(--ease)}
+.ftr-wm:hover{color:rgba(191,18,56,.85)}
+.ftr-wm img{width:.78em;height:.78em;animation:spin 80s linear infinite}
+
+/* Тест */
+.quiz{overflow:hidden}
+.qz-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
+.qz-bar{display:flex;gap:6px;margin-top:32px;max-width:420px}
+.qz-bar li{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.18);position:relative;overflow:hidden}
+.qz-bar li::after{content:"";position:absolute;inset:0;background:var(--cran);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.qz-bar li.ok::after{background:#7CF0C8;transform:none}
+.qz-bar li.no::after{transform:none}
+.qz-box{position:relative;padding:clamp(24px,3vw,44px);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);background:rgba(255,255,255,.04);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);min-height:420px;overflow:hidden}
+.qz-card{display:none}
+.qz-card.on{display:block;animation:fade .6s var(--ease)}
+.qz-n{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--on-dark)}
+.qz-card h3{font-size:clamp(22px,2.2vw,30px);line-height:1.2;font-weight:700;letter-spacing:-.02em;margin:10px 0 24px;text-wrap:balance}
+.qz-opts{display:grid;gap:10px}
+.qz-opt{text-align:left;padding:14px 20px;min-height:56px;border-radius:16px;border:1.5px solid rgba(255,255,255,.28);background:none;font-size:17px;transition:border-color .3s,background .3s,transform .4s var(--ease)}
+.qz-opt:hover:not(:disabled){border-color:#fff;transform:translateX(6px)}
+.qz-opt:disabled{cursor:default}
+.qz-opt.ok{background:rgba(124,240,200,.16);border-color:#7CF0C8}
+.qz-opt.no{background:rgba(191,18,56,.28);border-color:#FF4D6D;animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qz-why{margin-top:18px;padding-left:14px;border-left:3px solid var(--cran);color:var(--on-dark);animation:fade .5s var(--ease)}
+.qz-next{margin-top:24px}
+.qz-end{text-align:center;padding:28px 0;animation:fade .6s var(--ease)}
+.qz-score{font-size:clamp(64px,8vw,120px);font-weight:800;line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.qz-msg{margin:14px auto 28px;max-width:42ch;color:var(--on-dark)}
+.qz-snow{position:absolute;inset:0;pointer-events:none}
+.qz-snow i{position:absolute;top:-24px;left:var(--x);font-style:normal;font-size:var(--s);color:var(--c);animation:fall var(--t) linear var(--d) forwards}
+.qz-snow i::before{content:"❄"}
+@keyframes fall{to{transform:translate3d(var(--dx),560px,0) rotate(260deg);opacity:0}}
+@media (max-width:980px){.qz-grid{grid-template-columns:minmax(0,1fr)}.wm{font-size:34vw}}
+@media (prefers-reduced-motion:reduce){.bl-run{display:none}.qz-snow{display:none}}
+.measuring .geo-body{transition:none!important}
+@media (max-width:700px){.tab{flex:1 1 0;min-width:0;padding-right:4px}.tab-n{font-size:26px}.tab-y{font-size:11px;letter-spacing:-.01em}.rail{overflow-x:visible}}
