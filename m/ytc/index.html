@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('ytc-seen')&&document.documentElement.classList.add('seen')}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ямалтелеком — интернет, ТВ, телефония и видеонаблюдение в ЯНАО</title>
+<meta name="description" content="Концепция редизайна сайта АО «Ямалтелеком»: региональный оператор связи ЯНАО — домашний интернет, цифровое ТВ, телефония и видеонаблюдение в Салехарде, Лабытнанги и посёлках Крайнего Севера.">
+<link rel="preload" href="fonts/sg-b-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><img src="img/logo-light.png" width="400" height="108" alt=""><i class="curtain-ping"></i></div>
+<div class="progress" aria-hidden="true"><i></i><span class="progress-next"></span></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cur is-hide" aria-hidden="true">
+  <i class="cur-dot"></i>
+  <i class="cur-arcs"><svg viewBox="0 0 40 40" width="40" height="40"><path d="M26 14a8.5 8.5 0 0 1 0 12"/><path d="M30 10a14 14 0 0 1 0 20"/><path d="M34 6a19.5 19.5 0 0 1 0 28"/></svg></i>
+  <b class="cur-label"></b>
+</div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="АО «Ямалтелеком», в начало"><img class="brand-l" src="img/logo-light.png" width="800" height="216" alt=""><img class="brand-d" src="img/logo.png" width="800" height="216" alt=""></a>
+  <nav class="menu" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#where">Где подключим</a><a href="#services">Услуги</a><a href="#route">Как приходит связь</a><a href="#business">Бизнесу</a><a href="#app">Приложение</a><a href="#contacts">Контакты</a>
+    <div class="menu-foot"><a href="tel:+73492271502">+7 (34922) 7‑15‑02 · поддержка 24/7</a><a href="https://ytc.ru/payment">Оплатить услуги</a></div>
+  </nav>
+  <a class="hdr-tel num" href="tel:+73492271502" data-cur="Позвонить"><small>Поддержка 24/7</small>+7 (34922) 7‑15‑02</a>
+  <a class="btn btn--red hdr-cta" href="#request" data-cur="Заявка"><span class="roll" data-roll>Подключить</span></a>
+  <button class="burger" data-burger aria-expanded="false" aria-label="Меню"></button>
+</header>
+
+<main id="main">
+<!-- ПЕРВЫЙ ЭКРАН: живая сеть частиц в форме Ямала, заголовок по центру -->
+<section class="hero" id="top" data-theme="night">
+  <div class="net" aria-hidden="true"><img class="net-poster" src="img/hero-poster.webp" width="1600" height="1000" alt=""><canvas class="net-gl"></canvas></div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="hero-c">
+    <p class="hero-kicker"><i class="beacon" aria-hidden="true"></i>Региональный оператор связи ЯНАО · более 25&nbsp;лет</p>
+    <h1 class="h1"><span class="h1-base"><span class="ln"><span>Связь, которая</span></span><span class="ln"><span>работает</span></span><span class="ln"><span>в&nbsp;любой мороз</span></span></span><span class="h1-sig" aria-hidden="true"><span class="ln"><span>Связь, которая</span></span><span class="ln"><span>работает</span></span><span class="ln"><span>в&nbsp;любой мороз</span></span></span></h1>
+    <p class="hero-lead">Интернет, цифровое ТВ, телефония и&nbsp;видеонаблюдение — от&nbsp;Салехарда до&nbsp;посёлков за&nbsp;Полярным кругом.</p>
+    <form class="hbar" onsubmit="return false" aria-label="Быстрая проверка по населённому пункту">
+      <label for="place-h">Где вы живёте?</label>
+      <div class="ask-sel"><select id="place-h"></select></div>
+      <a class="btn btn--red" href="#where" data-cur="Проверить" data-magnetic><span class="roll" data-roll>Проверить</span><i class="arr" aria-hidden="true">↓</i></a>
+      <p class="hbar-out" aria-live="polite"></p>
+    </form>
+  </div>
+  <p class="hero-hint" aria-hidden="true">Ведите курсором по&nbsp;карте — это 28 посёлков, где мы&nbsp;подключаем</p>
+</section>
+
+<!-- ГДЕ ПОДКЛЮЧИМ: карта и ответ -->
+<section class="sec where" id="where" data-theme="night">
+  <div class="wrap where-in">
+    <div class="where-txt">
+      <h2 class="h2" data-split>Связь доходит туда, где&nbsp;другие не&nbsp;работают</h2>
+      <form class="ask" aria-label="Проверить подключение по населённому пункту" onsubmit="return false">
+        <label class="ask-q" for="place">Ваш населённый пункт</label>
+        <div class="ask-row">
+          <div class="ask-sel"><select id="place" name="place"></select></div>
+          <a class="btn btn--red" href="#request" data-cur="Заявка"><span class="roll" data-roll>Подключить</span><i class="arr" aria-hidden="true">→</i></a>
+        </div>
+        <div class="ask-out" aria-live="polite">
+          <p class="ask-tech"><i class="tech-ico" aria-hidden="true"></i><span data-o="tech"></span></p>
+          <p class="ask-speed" data-o="speed"></p>
+          <p class="ask-price" data-o="price"></p>
+          <a class="link ask-more" data-o="link" href="https://ytc.ru/internet">Все тарифы на&nbsp;ytc.ru</a>
+        </div>
+      </form>
+      <div class="hero-stats">
+        <p><b class="num">25+</b><span>лет на&nbsp;рынке связи ЯНАО</span></p>
+        <p><b class="num">28</b><span>населённых пунктов на&nbsp;карте подключения</span></p>
+        <p><b class="num">24/7</b><span>поддержка: +7&nbsp;(34922) 7‑15‑02</span></p>
+        <p><b class="num">10</b><span>действующих лицензий Роскомнадзора</span></p>
+      </div>
+    </div>
+    <figure class="map" aria-label="Карта: 28 населённых пунктов ЯНАО, где подключает Ямалтелеком">
+      <div class="map-box">
+        <svg class="map-svg" aria-hidden="true"></svg>
+        <div class="map-pins" role="group" aria-label="Населённые пункты на карте (стрелки — следующий пункт)"></div>
+      </div>
+      <figcaption class="map-cap"><span><i class="lg lg-fiber"></i>оптика</span><span><i class="lg lg-radio"></i>радиоканал</span><span><i class="lg lg-sat"></i>спутник</span><span class="map-src">Схема: OpenStreetMap, Natural Earth</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ДЕЙСТВИЯ АБОНЕНТА -->
+<section class="acts" aria-label="Действия абонента">
+  <div class="wrap acts-in">
+    <a class="act" href="https://ytc.ru/payment" data-cur="Оплатить"><b>Оплатить</b><span>по номеру договора, картой или&nbsp;СБП</span><i aria-hidden="true">→</i></a>
+    <a class="act" href="https://lk.ytc.ru" data-cur="Открыть"><b>Личный кабинет</b><span>баланс, автоплатёж, история платежей</span><i aria-hidden="true">→</i></a>
+    <a class="act" href="tel:+73492271502" data-cur="Позвонить"><b>Поддержка 24/7</b><span class="num">+7 (34922) 7‑15‑02</span><i aria-hidden="true">→</i></a>
+    <a class="act" href="#news" data-cur="Читать"><b>Работы на&nbsp;сети</b><span>сервисные сообщения и&nbsp;акции</span><i aria-hidden="true">→</i></a>
+  </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="sec svc" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" data-split>Четыре услуги, одна сеть</h2>
+      <p class="sec-lead" data-reveal>Подключаем за&nbsp;1–3 рабочих дня в&nbsp;крупных городах и&nbsp;за&nbsp;5–10&nbsp;— в&nbsp;удалённых посёлках.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="card svc-c svc-c--big" data-reveal>
+        <p class="svc-k">Для дома</p>
+        <h3>Домашний интернет</h3>
+        <p>Безлимитный трафик. В&nbsp;Салехарде, Лабытнанги и&nbsp;Аксарке — оптоволокно в&nbsp;каждый дом и&nbsp;скорость до&nbsp;400&nbsp;Мбит/с.</p>
+        <p class="svc-big"><b class="num">до 400</b><span>Мбит/с</span></p>
+        <a class="link" href="https://ytc.ru/internet">Тарифы по&nbsp;населённым пунктам</a>
+      </article>
+      <article class="card svc-c" data-reveal>
+        <p class="svc-k">Для дома</p>
+        <h3>Цифровое ТВ</h3>
+        <p>До&nbsp;225 каналов, включая HD. Архив до&nbsp;7&nbsp;дней, пауза и&nbsp;перемотка эфира, просмотр на&nbsp;5&nbsp;устройствах. На&nbsp;Smart TV&nbsp;— без приставки.</p>
+        <p class="svc-big"><b class="num">225</b><span>каналов</span></p>
+        <a class="link" href="https://ytc.ru/tv">Пакеты и&nbsp;комплекты</a>
+      </article>
+      <article class="card svc-c" data-reveal>
+        <p class="svc-k">Для бизнеса</p>
+        <h3>Телефония</h3>
+        <p>Городской номер, многоканальные линии для&nbsp;офиса, виртуальная АТС с&nbsp;переадресацией и&nbsp;записью разговоров, SIP-телефония.</p>
+        <a class="link" href="https://ytc.ru/telephony">Подробнее</a>
+      </article>
+      <article class="card svc-c" data-reveal>
+        <p class="svc-k">Дом и бизнес</p>
+        <h3>Видеонаблюдение</h3>
+        <p>Подбор, монтаж и&nbsp;обслуживание. Камеры в&nbsp;северном исполнении до&nbsp;−50&nbsp;°C, просмотр с&nbsp;телефона, облачный архив до&nbsp;30&nbsp;дней.</p>
+        <a class="link" href="https://ytc.ru/video">Подробнее</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- СИГНАТУРНАЯ СЦЕНА: разрез тундры -->
+<section class="route" id="route" data-theme="night" aria-labelledby="route-h">
+  <div class="route-pin">
+    <div class="route-top wrap">
+      <h2 class="h2" id="route-h">Как связь приходит к&nbsp;вам</h2>
+      <div class="route-tabs" role="tablist" aria-label="Этапы пути сигнала">
+        <button role="tab" aria-selected="true" data-ch="0">Узел</button>
+        <button role="tab" aria-selected="false" data-ch="1">Оптика</button>
+        <button role="tab" aria-selected="false" data-ch="2">Радиоканал</button>
+        <button role="tab" aria-selected="false" data-ch="3">Спутник</button>
+      </div>
+    </div>
+    <div class="route-view" tabindex="0" aria-label="Разрез: путь сигнала от Салехарда до самых удалённых посёлков. Листайте вбок или выбирайте этап.">
+      <svg class="route-svg" viewBox="0 0 4000 900" preserveAspectRatio="xMinYMid meet" aria-hidden="true"></svg>
+    </div>
+    <div class="route-caps wrap">
+      <article class="rc is-on" data-cap="0"><p class="rc-k">Салехард · собственный узел</p><h3>Магистрали, узлы и&nbsp;серверы — наши</h3><p>Без зависимости от&nbsp;транзитных провайдеров. Менеджеры, монтажники и&nbsp;техподдержка живут в&nbsp;регионе.</p></article>
+      <article class="rc" data-cap="1"><p class="rc-k">Салехард · Лабытнанги · Аксарка</p><h3>Оптоволокно в&nbsp;каждый дом</h3><p>До&nbsp;400&nbsp;Мбит/с и&nbsp;225 каналов IP‑ТВ. В&nbsp;апреле 2026&nbsp;года оптику дотянули до&nbsp;Аксарки.</p></article>
+      <article class="rc" data-cap="2"><p class="rc-k">Новый Порт · Сеяха · Мыс Каменный</p><h3>Беспроводной канал на&nbsp;побережье</h3><p>До&nbsp;10&nbsp;Мбит/с, безлимитный трафик — «связь там, где другие провайдеры не&nbsp;работают».</p></article>
+      <article class="rc" data-cap="3"><p class="rc-k">Гыда · Толька · Ратта · Щучье</p><h3>Спутник за&nbsp;Полярным кругом</h3><p>Спутниковый канал там, где нет оптики: тарифы с&nbsp;безлимитом и&nbsp;с&nbsp;оплатой за&nbsp;трафик, местные специалисты для&nbsp;подключения.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ПОЧЕМУ -->
+<section class="sec why" id="why">
+  <div class="wrap">
+    <h2 class="h2 why-h" data-split>Региональный оператор с&nbsp;северным характером</h2>
+    <div class="why-photos"><figure class="vz" data-reveal><div class="vz-i"><picture><source media="(max-width:700px)" srcset="img/viz-mast-m.webp"><img src="img/viz-mast.webp" width="1376" height="768" alt="Мачта связи с красными огнями в зимней тундре полярной ночью" loading="lazy"></picture></div><figcaption><b>Визуализация</b>Оборудование в&nbsp;северном исполнении: мороз, метель, полярная ночь</figcaption></figure><figure class="vz" data-reveal><div class="vz-i"><picture><source media="(max-width:700px)" srcset="img/viz-village-m.webp"><img src="img/viz-village.webp" width="1376" height="768" alt="Посёлок в тундре и спутниковая антенна полярной ночью" loading="lazy"></picture></div><figcaption><b>Визуализация</b>Спутниковый канал — там, где нет оптики</figcaption></figure></div>
+    <div class="why-grid">
+      <div class="why-c why-c--temp" data-reveal><b class="num">−55&nbsp;°C</b><p>Оборудование в&nbsp;северном исполнении. Мороз, метель, полярная ночь — связь стабильна.</p></div>
+      <div class="why-c" data-reveal><b class="num"><span data-count>12</span>&nbsp;мин</b><p>среднее время решения в&nbsp;поддержке. Отвечают люди, круглосуточно.</p></div>
+      <div class="why-c" data-reveal><b class="num">1–3 дня</b><p>до подключения в&nbsp;крупных городах, 5–10&nbsp;— в&nbsp;удалённых посёлках.</p></div>
+      <div class="why-c" data-reveal><b>СБП</b><p>карта, приложение в&nbsp;RuStore. Доверительный платёж при просрочке.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- БИЗНЕСУ -->
+<section class="sec biz" id="business" data-theme="night">
+  <figure class="biz-bg" aria-hidden="true"><picture><source media="(max-width:700px)" srcset="img/viz-city-m.webp"><img src="img/viz-city.webp" width="1376" height="768" alt="" loading="lazy"></picture><figcaption><b>Визуализация</b></figcaption></figure>
+  <div class="wrap biz-in">
+    <div>
+      <p class="kick">Для юридических лиц</p>
+      <h2 class="h2" data-split>Канал, за&nbsp;простой которого отвечаем</h2>
+      <p class="sec-lead" data-reveal>Связь и&nbsp;сервисы для&nbsp;офисов, ритейла и&nbsp;промышленных объектов ЯНАО. Условия рассчитываем индивидуально.</p>
+      <a class="btn btn--light" href="#request" data-cur="Заявка" data-magnetic><span class="roll" data-roll>Рассчитать условия</span><i class="arr" aria-hidden="true">→</i></a>
+    </div>
+    <ul class="biz-list">
+      <li data-reveal><b>Выделенный канал</b><span>гарантированный, под ваши задачи</span></li>
+      <li data-reveal><b>SLA</b><span>с&nbsp;компенсацией за&nbsp;простой</span></li>
+      <li data-reveal><b>Статические IP</b><span>адреса и&nbsp;подсети</span></li>
+      <li data-reveal><b>IP‑телефония и&nbsp;видеонаблюдение</b><span>видеонаблюдение — под ключ</span></li>
+      <li data-reveal><b>Персональный менеджер</b><span>и&nbsp;индивидуальный расчёт условий</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ПРИЛОЖЕНИЕ -->
+<section class="sec app" id="app">
+  <div class="wrap">
+    <h2 class="h2" data-split>Ямалтелеком всегда под&nbsp;рукой</h2>
+    <div class="app-grid">
+      <article class="card app-c" data-reveal><p class="svc-k">Android · RuStore</p><h3>Мобильное приложение</h3><p>Личный кабинет, оплата по&nbsp;СБП, тарифы и&nbsp;заявки.</p><a class="link" href="https://www.rustore.ru/catalog/app/ru.yamaltelecom.app">Скачать в&nbsp;RuStore</a></article>
+      <article class="card app-c" data-reveal><p class="svc-k">Мессенджер MAX</p><h3>Чат-бот</h3><p>Быстрые ответы, приём заявок и&nbsp;уведомления — без ожидания на&nbsp;линии.</p><a class="link" href="https://max.ru/id7817128956_1_bot">Открыть бота в&nbsp;MAX</a></article>
+      <article class="card app-c app-c--steps" data-reveal><p class="svc-k">iPhone · веб-приложение</p><h3>Кабинет на&nbsp;экране «Домой»</h3>
+        <ol><li><span>Откройте <a href="https://applk.ytc.ru">applk.ytc.ru</a> в&nbsp;Safari и&nbsp;войдите.</span></li><li><span>Нажмите «Поделиться».</span></li><li><span>«На экран „Домой“» → «Добавить».</span></li></ol></article>
+    </div>
+  </div>
+</section>
+
+<!-- НОВОСТИ -->
+<section class="sec news" id="news" data-theme="night">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="h2" data-split>Новости и&nbsp;акции</h2><a class="link" href="https://ytc.ru/news">Все новости</a></div>
+    <div class="news-row">
+      <a class="nw" href="https://ytc.ru/news/akciya-besplatnoe-podklyuchenie-2026" data-reveal><time datetime="2026-09-30">30 сентября 2026</time><b>Бесплатное подключение при&nbsp;оплате за&nbsp;3&nbsp;месяца</b><span>Для новых абонентов-физлиц, договоры с&nbsp;29.09 по&nbsp;31.12.2026.</span></a>
+      <a class="nw" href="https://ytc.ru/news/novye-tarify-novyj-port-seyaha-mys-kamennyj" data-reveal><time datetime="2026-09-30">30 сентября 2026</time><b>Новые тарифы для&nbsp;Нового Порта, Сеяхи и&nbsp;Мыса Каменного</b><span>Стартовый, Оптимальный и&nbsp;Максимальный — до&nbsp;10&nbsp;Мбит/с.</span></a>
+      <a class="nw" href="https://ytc.ru/news/aksarka-fiber" data-reveal><time datetime="2026-04-20">20 апреля 2026</time><b>Аксарка — теперь по&nbsp;оптике</b><span>Завершили прокладку кабеля: до&nbsp;200&nbsp;Мбит/с жителям села.</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- О КОМПАНИИ И КОНТАКТЫ -->
+<section class="sec contacts" id="contacts">
+  <div class="wrap ct-in">
+    <div class="ct-info">
+      <h2 class="h2" data-split>Связаться</h2>
+      <p class="ct-about" data-reveal>АО «Ямалтелеком» — региональный оператор связи Ямало-Ненецкого автономного округа, работающий более 25&nbsp;лет. Офисы в&nbsp;Салехарде и&nbsp;Лабытнанги.</p>
+      <dl class="ct-list">
+        <div><dt>Поддержка 24/7</dt><dd><a class="num" href="tel:+73492271502">+7 (34922) 7‑15‑02</a></dd></div>
+        <div><dt>Отдел продаж, Салехард</dt><dd><a class="num" href="tel:+73492220030">+7 (34922) 2‑00‑30</a></dd></div>
+        <div><dt>Лабытнанги</dt><dd><a class="num" href="tel:+73499231195">+7 (34992) 3‑11‑95</a></dd></div>
+        <div><dt>Приёмная</dt><dd><a class="num" href="tel:+73492271504">+7 (34922) 7‑15‑04</a></dd></div>
+        <div><dt>Почта</dt><dd><a href="mailto:help@ytc.ru">help@ytc.ru</a> · <a href="mailto:info@yamaltelecom.ru">info@yamaltelecom.ru</a></dd></div>
+        <div><dt>Адрес</dt><dd>629002, ЯНАО, г.&nbsp;Салехард, мкр Солнечный, д.&nbsp;10</dd></div>
+      </dl>
+      <div class="ct-map">
+        <button class="btn btn--ghost" type="button" data-ymap data-cur="Карта"><span class="roll" data-roll>Показать на&nbsp;карте</span></button>
+        <a class="link" href="https://yandex.ru/maps/?rtext=~66.54198,66.64427">Построить маршрут</a>
+        <div class="ymap" hidden></div>
+      </div>
+    </div>
+
+    <form class="req card" id="request" data-demo-form novalidate>
+      <h3>Оставьте заявку — подключим</h3>
+      <p class="req-sub">Менеджер перезвонит, уточнит адрес, подберёт тариф и&nbsp;запланирует монтаж. Это бесплатно и&nbsp;ни&nbsp;к&nbsp;чему не&nbsp;обязывает.</p>
+      <fieldset class="chips"><legend>Какая услуга интересует?</legend>
+        <label><input type="radio" name="Услуга" value="Интернет" checked><span>Интернет</span></label>
+        <label><input type="radio" name="Услуга" value="Телевидение"><span>Телевидение</span></label>
+        <label><input type="radio" name="Услуга" value="Телефония"><span>Телефония</span></label>
+        <label><input type="radio" name="Услуга" value="Видеонаблюдение"><span>Видеонаблюдение</span></label>
+        <label><input type="radio" name="Услуга" value="Несколько услуг"><span>Несколько услуг</span></label>
+        <label><input type="radio" name="Услуга" value="Для бизнеса"><span>Для бизнеса</span></label>
+      </fieldset>
+      <label class="field"><span>Населённый пункт</span><select name="Населённый пункт" id="req-place"></select></label>
+      <label class="field"><span>Имя</span><input name="Имя" autocomplete="name" required></label>
+      <label class="field"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7" required></label>
+      <label class="agree"><input type="checkbox" name="agree" required> <span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn btn--red req-btn" type="submit" data-cur="Отправить"><span class="roll" data-roll>Оставить заявку</span></button>
+      <p class="req-note">Перезваниваем в&nbsp;течение 30&nbsp;минут в&nbsp;рабочее время.</p>
+      <div class="done" role="status"><h3>Заявка собрана</h3><p>Так её увидел бы отдел продаж (в концепции ничего не&nbsp;отправляется):</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night">
+  <div class="wrap ftr-in">
+    <img src="img/logo-light.png" width="800" height="216" alt="Ямал Телеком" class="ftr-logo">
+    <div class="ftr-cols">
+      <p>АО «ЯМАЛТЕЛЕКОМ» · ИНН 8901010175 · ОГРН 1028900507415<br>629002, ЯНАО, г.&nbsp;Салехард, мкр Солнечный, д.&nbsp;10<br>10 действующих лицензий Роскомнадзора</p>
+      <p><a href="https://ytc.ru/rules">Правила оказания услуг</a><br><a href="https://ytc.ru/policy">Политика конфиденциальности</a><br><a href="https://ytc.ru/policy-cookie">Политика обработки cookie</a></p>
+    </div>
+  </div>
+</footer>
+<div class="mbar"><a class="btn btn--red" href="#request">Подключить</a><a class="btn btn--ghost" href="tel:+73492271502">Поддержка 24/7</a></div>
+
+<script src="geo.js" defer></script>
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+<script type="module" src="hero3d.js"></script>
+</body>
+</html>

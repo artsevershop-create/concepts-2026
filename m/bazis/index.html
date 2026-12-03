@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('bz-seen')&&document.documentElement.classList.add('seen')}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ГК «Базис» — квартиры от застройщика в Сургуте и Ленинградской области</title>
+<meta name="description" content="Концепция редизайна сайта ГК «Базис»: жилые комплексы в Сургуте и Новом Девяткино, подбор квартиры по бюджету, расчёт рассрочки, офисы продаж на карте.">
+<link rel="preload" href="fonts/prata-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/prime-evening.webp" as="image" imagesrcset="img/prime-evening-s.webp 900w, img/prime-evening.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div><img src="img/logo-white.svg" alt="" width="240" height="59"><i></i></div></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cur is-hide" aria-hidden="true"><i class="cur-dot"></i><i class="cur-win"><b></b></i></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="ГК «Базис», в начало"><img src="img/logo-white.svg" alt="БАЗИС" width="160" height="39"></a>
+  <nav class="menu" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#projects">Проекты</a><a href="#pick">Подбор по бюджету</a><a href="#pay">Рассрочка</a><a href="#about">О компании</a><a href="#map">Офисы</a><a href="#contacts">Контакты</a>
+    <a class="menu-tel num" href="tel:+78003331789">8 800 333‑17‑89</a>
+  </nav>
+  <a class="hdr-tel num" href="tel:+78003331789" data-cur="Позвонить">8 800 333‑17‑89</a>
+  <a class="btn btn--sage hdr-cta" href="#contacts" data-cur="Заявка"><span class="bt" data-t="Оставить заявку">Оставить заявку</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO: 3D-каскад, заголовок справа внизу -->
+<section class="hero" id="top" data-theme="night" data-next="Проекты">
+  <figure class="hero-media" data-cur="photo">
+    <div class="hm-in"><img src="img/prime-evening.webp" srcset="img/prime-evening-s.webp 900w, img/prime-evening.webp 1920w" sizes="100vw" alt="ЖК «Столица Прайм» в Сургуте вечером: башни с подсветкой фасада" width="1920" height="1173" fetchpriority="high"><video class="hm-vid" muted playsinline loop autoplay preload="metadata" poster="media/hero-poster.webp" aria-hidden="true"><source src="media/hero.mp4" type="video/mp4"></video></div>
+    <i class="hero-sweep" aria-hidden="true"></i>
+    <figcaption>«Столица Прайм» · визуализация, анимация — Unitool</figcaption>
+  </figure>
+  <div class="hero-3d" role="img" aria-label="Трёхмерная схема каскадного квартала: наведите на этаж или выберите его кнопками — этаж и его квартиры подсветятся"></div>
+  <div class="h3d-tip" aria-hidden="true"></div>
+  <div class="h3d-ui">
+    <div class="h3d-ctrl" role="group" aria-label="Выбор этажа на схеме">
+      <button type="button" data-f="left" aria-label="Соседний дом слева">←</button>
+      <button type="button" data-f="down" aria-label="Этаж ниже">↓</button>
+      <output class="h3d-out num" aria-live="polite">Этаж 12 из 19</output>
+      <button type="button" data-f="up" aria-label="Этаж выше">↑</button>
+      <button type="button" data-f="right" aria-label="Соседний дом справа">→</button>
+    </div>
+    <p class="h3d-note">Схема-иллюстрация: каскад ЖК «Столица»&nbsp;— дома от&nbsp;9 до&nbsp;19&nbsp;этажей</p>
+  </div>
+  <div class="hero-in">
+    <p class="kicker" data-h>Группа компаний «Базис» · федеральный девелопер</p>
+    <h1 class="h1" data-hsplit>Экосистемы жилья нового&nbsp;поколения</h1>
+    <p class="lead" data-h>Квартиры от&nbsp;застройщика в&nbsp;Сургуте и&nbsp;Ленинградской области: монолитные кварталы, дворы без&nbsp;машин, отделка и&nbsp;рассрочка без&nbsp;банка.</p>
+    <div class="cta" data-h>
+      <a class="btn btn--sage" href="#pick" data-magnetic data-cur="Подбор"><span class="bt" data-t="Подобрать квартиру">Подобрать квартиру</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn--ghost" href="tel:+78003331789" data-cur="Позвонить"><span class="bt" data-t="8 800 333‑17‑89">8 800 333‑17‑89</span></a>
+    </div>
+  </div>
+  <form class="ask" data-h aria-label="Быстрый подбор квартиры" id="ask">
+    <fieldset class="ask-f"><legend>Где</legend>
+      <div class="seg" role="radiogroup" aria-label="Город" data-seg="city">
+        <i class="seg-pill" aria-hidden="true"></i>
+        <button type="button" role="radio" aria-checked="true" data-v="all">Все</button>
+        <button type="button" role="radio" aria-checked="false" data-v="surgut" tabindex="-1">Сургут</button>
+        <button type="button" role="radio" aria-checked="false" data-v="len" tabindex="-1">Ленобласть</button>
+      </div>
+    </fieldset>
+    <fieldset class="ask-f"><legend>Комнат</legend>
+      <div class="seg" role="radiogroup" aria-label="Комнатность" data-seg="rooms">
+        <i class="seg-pill" aria-hidden="true"></i>
+        <button type="button" role="radio" aria-checked="true" data-v="all">Все</button>
+        <button type="button" role="radio" aria-checked="false" data-v="0" tabindex="-1">Ст</button>
+        <button type="button" role="radio" aria-checked="false" data-v="1" tabindex="-1">1</button>
+        <button type="button" role="radio" aria-checked="false" data-v="2" tabindex="-1">2</button>
+        <button type="button" role="radio" aria-checked="false" data-v="3" tabindex="-1">3</button>
+      </div>
+    </fieldset>
+    <label class="ask-f ask-b"><span>Бюджет до <output class="num" data-bud-out>5,5 млн ₽</output></span>
+      <input type="range" min="2" max="10" step="0.1" value="5.5" data-bud aria-label="Бюджет, млн рублей">
+    </label>
+    <button class="btn btn--sage ask-go" type="submit" data-magnetic data-cur="Подобрать"><span class="bt" data-t="Показать">Показать</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+  </form>
+</section>
+
+<!-- PROJECTS -->
+<section class="sec projects" id="projects" data-next="Подбор по бюджету">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-split>Пять кварталов в&nbsp;двух регионах</h2>
+      <div class="seg seg--light" role="radiogroup" aria-label="Показать проекты" data-seg="pcity">
+        <i class="seg-pill" aria-hidden="true"></i>
+        <button type="button" role="radio" aria-checked="true" data-v="all">Все</button>
+        <button type="button" role="radio" aria-checked="false" data-v="surgut" tabindex="-1">Сургут</button>
+        <button type="button" role="radio" aria-checked="false" data-v="len" tabindex="-1">Ленобласть</button>
+      </div>
+    </div>
+    <div class="plist">
+      <article class="pj pj--big" data-city="surgut">
+        <a class="pj-ph" href="#pick" data-cur="photo" data-mask><img src="img/stolitsa-real.webp" alt="Дома ЖК «Столица» в Сургуте: красные и светлые фасады с балконами" width="1600" height="804" loading="lazy"></a>
+        <div class="pj-tx">
+          <p class="pj-meta"><span class="tag tag--ok">Есть сданные</span> Сургут, мкр 30А</p>
+          <h3>ЖК «Столица»</h3>
+          <p>Четыре монолитных дома каскадного типа от&nbsp;9 до&nbsp;19&nbsp;этажей. Каток с&nbsp;трибунами во&nbsp;дворе, отдельные кладовые и&nbsp;колясочные, на&nbsp;первых этажах&nbsp;— магазины, аптеки и&nbsp;кофейни.</p>
+          <p class="pj-price">Студии от&nbsp;<b class="num">2,4 млн ₽</b></p>
+        </div>
+      </article>
+      <article class="pj" data-city="surgut">
+        <a class="pj-ph" href="#contacts" data-cur="photo" data-mask><img src="img/prime-towers.webp" alt="Башни ЖК «Столица Прайм» с вечерней подсветкой" width="900" height="1350" loading="lazy"></a>
+        <div class="pj-tx">
+          <p class="pj-meta"><span class="tag">Скоро в продаже</span> Сургут, мкр 30А</p>
+          <h3>«Столица Прайм»</h3>
+          <p>Бизнес-класс: личные террасы и&nbsp;угловые окна, приватный двор без&nbsp;машин, гранд-лобби с&nbsp;коворкингом и&nbsp;библиотекой.</p>
+        </div>
+      </article>
+      <article class="pj" data-city="len">
+        <a class="pj-ph" href="#pick" data-cur="photo" data-mask><img src="img/nega-sunset.webp" alt="Малоэтажные дома ЭкоКвартала «Нега» среди сосен на закате" width="1600" height="812" loading="lazy"></a>
+        <div class="pj-tx">
+          <p class="pj-meta"><span class="tag">Сдача 4 кв. 2026</span> Новое Девяткино</p>
+          <h3>ЭкоКвартал «Нега»</h3>
+          <p>Малоэтажный квартал в&nbsp;сосновом лесу, в&nbsp;15&nbsp;минутах от&nbsp;Девяткино. ЭкоДвор без&nbsp;машин, пруд и&nbsp;природный парк рядом.</p>
+          <p class="pj-price">Студии от&nbsp;<b class="num">4,2 млн ₽</b></p>
+        </div>
+      </article>
+      <article class="pj" data-city="len">
+        <a class="pj-ph" href="#contacts" data-cur="photo" data-mask><img src="img/negaprime.webp" alt="Пятиэтажный клубный дом «Нега Прайм» с террасами" width="1000" height="1415" loading="lazy"></a>
+        <div class="pj-tx">
+          <p class="pj-meta"><span class="tag">Клубный дом</span> Новое Девяткино</p>
+          <h3>«Нега Прайм»</h3>
+          <p>Отдельный пятиэтажный корпус в&nbsp;составе ЭкоКвартала: только 28&nbsp;квартир, без&nbsp;студий, личные террасы с&nbsp;видом на&nbsp;природу.</p>
+        </div>
+      </article>
+      <article class="pj pj--text" data-city="surgut">
+        <div class="pj-tx">
+          <p class="pj-meta"><span class="tag">Скоро в продаже</span> Сургут, мкр 35А</p>
+          <h3>ЖК «Мечта Парк»</h3>
+          <p>Квартиры комфорт-плюс с&nbsp;террасами и&nbsp;угловыми окнами, 10&nbsp;минут до&nbsp;парка «Кедровый лог». Микрорайон из&nbsp;10&nbsp;кварталов: детский сад, школа и&nbsp;парк с&nbsp;прудом.</p>
+          <a class="lnk" href="#contacts" data-cur="Заявка">Узнать о&nbsp;старте продаж →</a>
+        </div>
+        <svg class="lam" viewBox="0 0 100 80" aria-hidden="true"><path d="M8 76 L50 6 L92 76"/></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE: price skyline -->
+<section class="sky" id="pick" data-theme="night" data-next="Рассрочка">
+  <div class="sky-pin">
+    <div class="wrap sky-in">
+      <div class="sky-head">
+        <h2 data-split>Силуэт цен</h2>
+        <p class="sub">Каждая башня&nbsp;— стартовая цена квартиры в&nbsp;одном из&nbsp;ЖК, один этаж&nbsp;— 250&nbsp;тыс.&nbsp;₽. Двигайте линию бюджета: в&nbsp;зелёные башни вы&nbsp;уже помещаетесь.</p>
+      </div>
+      <div class="sky-ctrl">
+        <div class="seg" role="radiogroup" aria-label="Комнатность" data-seg="rooms2">
+          <i class="seg-pill" aria-hidden="true"></i>
+          <button type="button" role="radio" aria-checked="true" data-v="all">Все</button>
+          <button type="button" role="radio" aria-checked="false" data-v="0" tabindex="-1">Студия</button>
+          <button type="button" role="radio" aria-checked="false" data-v="1" tabindex="-1">1</button>
+          <button type="button" role="radio" aria-checked="false" data-v="2" tabindex="-1">2</button>
+          <button type="button" role="radio" aria-checked="false" data-v="3" tabindex="-1">3</button>
+        </div>
+        <label class="bud"><span>Бюджет <output class="num" data-bud-out>5,5 млн ₽</output></span>
+          <input type="range" min="2" max="10" step="0.1" value="5.5" data-bud aria-label="Бюджет, млн рублей"></label>
+      </div>
+      <div class="sky-stage" data-cur="Бюджет">
+        <svg class="sky-svg" viewBox="0 0 1200 560" role="img" aria-labelledby="skyT">
+          <title id="skyT">Стартовые цены квартир по ЖК и комнатности</title>
+          <g class="sky-grid"></g>
+          <g class="sky-towers"></g>
+          <path class="sky-outline" d=""/>
+          <circle class="sky-dot" r="6"/>
+          <g class="sky-bud"><line x1="40" x2="1160"/><rect class="sky-bud-tag" rx="4" height="30" width="156"/><text class="sky-bud-t" y="0"></text></g>
+          <line class="sky-ground" x1="40" x2="1160" y1="500" y2="500"/>
+        </svg>
+      </div>
+      <div class="sky-out" aria-live="polite">
+        <p class="sky-res"></p>
+        <a class="btn btn--sage" href="#contacts" data-magnetic data-cur="Заявка"><span class="bt" data-t="Подобрать с менеджером">Подобрать с менеджером</span></a>
+      </div>
+      <p class="sky-note">Цены «от» со&nbsp;страницы «О&nbsp;компании» bazisgroup.ru на&nbsp;02.12.2026. «Столица Прайм» и&nbsp;«Мечта Парк»&nbsp;— скоро в&nbsp;продаже, цен на&nbsp;сайте нет.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT -->
+<section class="sec pay" id="pay" data-next="Жизнь во дворе">
+  <div class="wrap pay-in">
+    <div class="pay-text">
+      <h2 data-split>Рассрочка от&nbsp;застройщика</h2>
+      <p class="sub" data-reveal>Первый взнос&nbsp;— половина стоимости, дальше&nbsp;— без&nbsp;банка. Через год&nbsp;— остаток или переход на&nbsp;ипотеку. Льготная ипотека&nbsp;— от&nbsp;6&nbsp;%.</p>
+      <div class="seg seg--light" role="radiogroup" aria-label="Срок рассрочки" data-seg="term">
+        <i class="seg-pill" aria-hidden="true"></i>
+        <button type="button" role="radio" aria-checked="true" data-v="12">12 месяцев</button>
+        <button type="button" role="radio" aria-checked="false" data-v="6" tabindex="-1">6 месяцев</button>
+      </div>
+      <label class="bud bud--light"><span>Стоимость квартиры <output class="num" data-price-out>5,5 млн ₽</output></span>
+        <input type="range" min="2.4" max="12" step="0.1" value="5.5" data-price aria-label="Стоимость квартиры, млн рублей"></label>
+    </div>
+    <div class="pay-card" data-reveal>
+      <dl class="pay-sum">
+        <div><dt>Первый взнос, 50&nbsp;%</dt><dd class="num" data-pv>2 750 000 ₽</dd></div>
+        <div data-only="12"><dt>Платежи 11&nbsp;месяцев</dt><dd class="num">по 100 000 ₽</dd></div>
+        <div><dt data-rest-l>Остаток на 12-й месяц</dt><dd class="num" data-rest>1 650 000 ₽</dd></div>
+      </dl>
+      <div class="pay-chart" aria-hidden="true"></div>
+      <p class="pay-note">Расчёт по&nbsp;условиям со&nbsp;страницы «Способы покупки». Точную сумму и&nbsp;график фиксирует отдел продаж.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LIFE -->
+<section class="sec life" id="life" data-theme="night" data-next="О компании">
+  <div class="wrap">
+    <h2 data-split>Двор&nbsp;— для жителей, не&nbsp;для машин</h2>
+    <div class="bento">
+      <figure class="b1" data-cur="photo"><div class="b-ph" data-mask><img src="img/prime-winter.webp" alt="Зимний двор ЖК «Столица Прайм»: гирлянды, ёлка, прогулка с собакой" width="1600" height="893" loading="lazy" data-par></div><figcaption><b>Приватный двор без&nbsp;машин и&nbsp;сквозного доступа</b>«Столица Прайм» · визуализация</figcaption></figure>
+      <figure class="b2" data-cur="photo"><div class="b-ph" data-mask><img src="img/stolitsa-rink.webp" alt="Хоккейная коробка с трибунами во дворе ЖК «Столица»" width="1000" height="572" loading="lazy" data-par></div><figcaption><b>Каток с&nbsp;трибунами</b>Зимой&nbsp;— хоккей, летом&nbsp;— игры с&nbsp;мячом. «Столица»</figcaption></figure>
+      <figure class="b3" data-cur="photo"><div class="b-ph" data-mask><img src="img/nega-river.webp" alt="Река и сосновый лес рядом с ЭкоКварталом «Нега» на закате" width="1400" height="1080" loading="lazy" data-par></div><figcaption><b>Сосны отгораживают дома от&nbsp;шума</b>Пруд и&nbsp;природный парк в&nbsp;нескольких минутах. «Нега»</figcaption></figure>
+      <figure class="b4" data-cur="photo"><div class="b-ph" data-mask><img src="img/prime-terrace.webp" alt="Личная терраса с мебелью в ЖК «Столица Прайм»" width="1400" height="934" loading="lazy" data-par></div><figcaption><b>Личные террасы</b>«Столица Прайм», «Нега Прайм» · визуализация</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec about" id="about" data-next="Офисы продаж">
+  <div class="wrap">
+    <div class="ab-top">
+      <h2 data-split>Федеральный девелопер с&nbsp;северным характером</h2>
+      <p class="sub" data-reveal>14&nbsp;лет «Базис» строит панельные, кирпичные и&nbsp;монолитные дома. Сейчас осваивает сложные ниши&nbsp;— возведение объектов на&nbsp;намывных грунтах: проект в&nbsp;районе Гидронамыв в&nbsp;Ханты-Мансийске.</p>
+    </div>
+    <ul class="nums">
+      <li data-reveal><b class="num" data-count>14</b><span>лет на&nbsp;рынке</span></li>
+      <li data-reveal><b class="num" data-count>6</b><span>городов присутствия</span></li>
+      <li data-reveal><b class="num" data-count>9</b><span>ЖК реализовано</span></li>
+      <li data-reveal><b class="num">3 место</b><span>по&nbsp;ХМАО в&nbsp;ЕРЗ.РФ по&nbsp;объёму строительства</span></li>
+      <li data-reveal><b class="num"><span data-count>210 000</span><small> м²</small></b><span>введено в&nbsp;эксплуатацию</span></li>
+      <li data-reveal><b class="num"><span data-count>255 000</span><small> м²</small></b><span>в&nbsp;стадии проектирования</span></li>
+    </ul>
+  </div>
+  <div class="done-line" aria-label="Реализованные проекты: ЖК «Березка», «Заря», «Любимый», River House, «Сердце Сибири», «Набережный»">
+    <div class="dl-track" aria-hidden="true"><span>Реализовано: ЖК «Березка» <i>Λ</i> «Заря» <i>Λ</i> «Любимый» <i>Λ</i> River House <i>Λ</i> «Сердце Сибири» <i>Λ</i> «Набережный» <i>Λ</i></span><span>Реализовано: ЖК «Березка» <i>Λ</i> «Заря» <i>Λ</i> «Любимый» <i>Λ</i> River House <i>Λ</i> «Сердце Сибири» <i>Λ</i> «Набережный» <i>Λ</i></span></div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="sec map" id="map" data-theme="night" data-next="Контакты">
+  <div class="wrap">
+    <div class="map-head">
+      <h2 data-split>Два офиса продаж&nbsp;— почти на&nbsp;одной широте</h2>
+      <p class="sub" data-reveal>Сургут и&nbsp;Новое Девяткино разделяют <span class="num" data-dist>≈ 2 300 км</span>, но&nbsp;оба лежат у&nbsp;60-й параллели. Ежедневно, с&nbsp;10:00 до&nbsp;22:00.</p>
+    </div>
+    <div class="map-grid">
+      <div class="map-box">
+        <svg class="map-svg" viewBox="0 0 1000 420" role="img" aria-label="Схема: офисы продаж в Новом Девяткино и Сургуте">
+          <g class="map-grat"></g>
+          <path class="map-arc" d=""/>
+          <g class="map-pts"></g>
+        </svg>
+        <div class="map-frame" hidden></div>
+      </div>
+      <ol class="map-list">
+        <li data-pt="surgut"><button type="button" class="ml-b" aria-pressed="true"><b>Сургут</b><span>ЖК «Столица»: ул.&nbsp;Ивана Захарова, д.&nbsp;14</span></button>
+          <div class="ml-act"><button type="button" class="lnk" data-show>Показать на&nbsp;карте</button><a class="lnk" href="https://yandex.ru/maps/?rtext=~61.2497972,73.4609396" target="_blank" rel="noopener">Построить маршрут ↗</a></div></li>
+        <li data-pt="nega"><button type="button" class="ml-b" aria-pressed="false"><b>Новое Девяткино</b><span>ЭкоКвартал «Нега»: Ленинградская обл., Всеволожский р-н, д.&nbsp;Новое Девяткино</span></button>
+          <div class="ml-act"><a class="lnk" href="https://yandex.ru/maps/?text=%D0%AD%D0%BA%D0%BE%D0%9A%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB%20%D0%9D%D0%B5%D0%B3%D0%B0%2C%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%94%D0%B5%D0%B2%D1%8F%D1%82%D0%BA%D0%B8%D0%BD%D0%BE" target="_blank" rel="noopener">Открыть в&nbsp;Яндекс Картах ↗</a></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="sec contacts" id="contacts" data-next="">
+  <div class="wrap c-grid">
+    <div class="c-info">
+      <img class="c-logo" src="img/logo.svg" alt="БАЗИС, группа компаний" width="240" height="59">
+      <h2 data-split>Подберём квартиру и&nbsp;способ покупки</h2>
+      <p class="sub" data-reveal>Перезвоним, расскажем о&nbsp;планировках, рассрочке и&nbsp;ипотеке.</p>
+      <dl class="c-list" data-reveal>
+        <div><dt>Телефон</dt><dd><a class="num big" href="tel:+78003331789" data-cur="Позвонить">8 800 333‑17‑89</a></dd></div>
+        <div><dt>Часы</dt><dd>Ежедневно, 10:00–22:00</dd></div>
+        <div><dt>Соцсети</dt><dd><a class="lnk" href="https://vk.com/bazis_gk" target="_blank" rel="noopener" data-cur="Открыть">ВКонтакте ↗</a> &nbsp; <a class="lnk" href="https://t.me/gkbazis" target="_blank" rel="noopener" data-cur="Открыть">Telegram ↗</a></dd></div>
+        <div><dt>Документы</dt><dd>Проектная документация&nbsp;— на&nbsp;наш.дом.рф</dd></div>
+      </dl>
+    </div>
+    <form class="form" data-demo-form data-reveal novalidate>
+      <label class="field"><span>Имя</span><input name="Имя" autocomplete="name" required></label>
+      <label class="field"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      <label class="field"><span>Проект</span><select name="Проект" data-proj><option>Пока не выбрал</option><option>ЖК «Столица»</option><option>«Столица Прайм»</option><option>ЭкоКвартал «Нега»</option><option>«Нега Прайм»</option><option>ЖК «Мечта Парк»</option></select></label>
+      <label class="field"><span>Способ покупки</span><select name="Способ покупки"><option>Обсудить с менеджером</option><option>Рассрочка 12 месяцев</option><option>Рассрочка 6 месяцев</option><option>Ипотека</option></select></label>
+      <label class="field wide"><span>Подбор</span><input name="Подбор" data-pick-in readonly placeholder="Заполнится из подбора по бюджету"></label>
+      <label class="agree wide"><input type="checkbox" name="agree" required><span>Соглашаюсь с&nbsp;обработкой персональных данных и&nbsp;политикой конфиденциальности</span></label>
+      <button class="btn btn--deep wide send" type="submit" data-magnetic data-cur="Отправить"><span class="bt" data-t="Отправить заявку">Отправить заявку</span></button>
+      <div class="done wide"><p><b>Заявка собрана.</b> Это демо: ничего не&nbsp;отправлено. Отдел продаж получил&nbsp;бы:</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night"><div class="wrap ftr-in">
+  <img src="img/logo-white.svg" alt="БАЗИС" width="140" height="34">
+  <p>Фото и&nbsp;визуализации&nbsp;— с&nbsp;сайта bazisgroup.ru. Информация не&nbsp;является публичной офертой.</p>
+  <a class="lnk" href="#top" data-cur="Наверх">Наверх ↑</a>
+</div></footer>
+<div class="next" aria-hidden="true"><i class="next-bar"></i><span class="next-t"><b class="num">0 %</b> · Далее: <em>Проекты</em></span></div>
+<div class="mbar"><a class="btn btn--ghost" href="tel:+78003331789">Позвонить</a><a class="btn btn--sage" href="#contacts">Заявка</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+<script type="module" src="hero3d.js"></script>
+</body>
+</html>

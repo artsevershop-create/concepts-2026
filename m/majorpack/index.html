@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('anim');if(sessionStorage.getItem('mjp-seen'))r.classList.add('seen')}catch(e){}setTimeout(function(){r.classList.add('ready')},2600);try{var c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl'),w=(navigator.deviceMemory&&navigator.deviceMemory<4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<4);if(g&&!w&&matchMedia('(min-width:901px)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('h3-on')}catch(e){}})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>majorpack — антикоррозионная защита НКТ · АО «Мейджерпак Рус», завод «Мейджерпак Югра» в Сургуте</title>
+<meta name="description" content="Концепция редизайна сайта majorpack: покрытия НКТ под увеличением, подбор покрытия по осложнениям, производство в Сургуте и Каменске-Уральском.">
+<link rel="icon" href="img/fav.png">
+<link rel="preload" href="fonts/overpass-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image" media="(min-width:761px)" fetchpriority="high"><link rel="preload" href="img/hero-m.webp" as="image" media="(max-width:760px)" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><img src="img/logo-white.svg" alt="" width="184" height="37"><i></i></div>
+<div class="progress" aria-hidden="true"><i></i><span class="nx mono">Далее: <b>Под увеличением</b></span></div>
+<div class="cur" aria-hidden="true"><svg viewBox="-20 -20 40 40" class="cur-ring"><circle r="13.5" class="c-o"/><circle r="8" class="c-i"/></svg><b class="cur-tag"></b></div>
+<div class="grain" aria-hidden="true"></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="majorpack, в начало"><img class="lg-w" src="img/logo-white.svg" alt="majorpack" width="184" height="37"><img class="lg-c" src="img/logo.svg" alt="" width="184" height="37"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#micro">Технология</a><a href="#pick">Продукты</a><a href="#plant">Производство</a><a href="#history">История</a><a href="#contacts">Контакты</a>
+    <a class="nav-tel num" href="tel:+74956443467">+7 495 644‑34‑67</a>
+  </nav>
+  <a class="hdr-tel num" href="tel:+74956443467" data-cur="Позвонить"><small>Москва, офис</small>+7 495 644‑34‑67</a>
+  <a class="btn btn--sm" href="#request" data-magnetic data-cur="Заявка"><span class="roll" data-t="Оставить заявку">Оставить заявку</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO: развёртка трубы со слоями покрытия складывается в 3D-трубу по прокрутке, заголовок напечатан на её поверхности -->
+<section class="hero hero3" id="top" data-theme="night" data-next="Под увеличением">
+ <div class="h3-pin">
+  <figure class="hero-ph" data-cur="majorpack">
+    <picture><source media="(max-width:760px)" srcset="img/hero-m.webp" width="900" height="1300"><img src="img/hero.webp" alt="Труба НКТ с трафаретной надписью majorpack на производстве, на заднем плане рабочий в каске" width="2000" height="1333" fetchpriority="high"></picture>
+    <video class="h3-vid" muted playsinline loop preload="none" poster="img/hero-poster.webp" aria-hidden="true" data-src="img/hero-loop.mp4"></video>
+    <i class="hero-sweep" aria-hidden="true"></i>
+  </figure>
+  <canvas class="h3-cv" aria-hidden="true" data-cur="Прокрутите"></canvas>
+  <img class="h3-fb" src="img/hero-3d.webp" alt="" width="1400" height="700" aria-hidden="true">
+  <p class="h3-note mono" aria-hidden="true">Фон — визуализация на основе фото majorpack</p>
+  <div class="hero-in wrap">
+    <p class="kick mono"><span>АО «Мейджерпак Рус»</span><span>Москва · Каменск‑Уральский · Сургут</span></p>
+    <h1 class="h-hero"><span class="ln">Время</span> <span class="ln">сохранять<i>.</i></span><span class="sr"> Антикоррозионная защита НКТ majorpack</span></h1>
+    <p class="hero-lead">Антикоррозионные решения для нефти и&nbsp;газа: покрытия НКТ majorpack и&nbsp;межниппельные вставки Streamer®. Защищают погружное оборудование в&nbsp;агрессивных средах и&nbsp;при&nbsp;АСПО.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#pick" data-magnetic data-cur="Подобрать"><span class="roll" data-t="Подобрать покрытие">Подобрать покрытие</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a>
+      <a class="btn btn--ghost" href="#micro" data-cur="Смотреть"><span class="roll" data-t="Как устроена защита">Как устроена защита</span></a>
+    </div>
+  </div>
+  <div class="h3-cap mono" aria-hidden="true"><span class="c1">Развёртка: сталь · Fe/Zn · полимер</span><span class="c2">Труба НКТ: полимер внутри, Fe/Zn — внутри и снаружи</span><i><b></b></i></div>
+  <dl class="hero-spec mono" aria-label="Слои покрытия MPAG96">
+    <div><dt>Полимер</dt><dd>115–350&nbsp;мкм</dd></div>
+    <div><dt>Интерметаллид Fe/Zn</dt><dd>40–125&nbsp;мкм</dd></div>
+    <div><dt>Сталь НКТ</dt><dd>тело трубы</dd></div>
+  </dl>
+  <a class="hero-down mono" href="#micro" aria-label="Прокрутить к технологии"><i></i>Прокрутите — лист свернётся в трубу</a>
+ </div>
+</section>
+
+<!-- Задачи -->
+<section class="sec probs" id="problems" data-next="Под увеличением">
+  <div class="wrap probs-in">
+    <div class="probs-h">
+      <h2 class="h2" data-split>Четыре осложнения, которые съедают ресурс скважины</h2>
+      <p class="lead" data-reveal>Коррозию погружного оборудования, в&nbsp;том числе НКТ, вызывает извлекаемый флюид. Скорость коррозии растёт с&nbsp;выработкой пласта, при&nbsp;интенсификации добычи и&nbsp;поддержании пластового давления.</p>
+    </div>
+    <ul class="probs-l">
+      <li class="pc" data-reveal><b class="mono">01</b><h3>Коррозия</h3><p>Электрохимическая, подплёночная, питтинговая, углекислотная, сероводородная, бактериальная (СРБ).</p></li>
+      <li class="pc" data-reveal><b class="mono">02</b><h3>АСПО</h3><p>Асфальто‑смоло‑парафиновые отложения в&nbsp;скважинах; сюда же — гидраты при повышенных температурах.</p></li>
+      <li class="pc" data-reveal><b class="mono">03</b><h3>Истирание</h3><p>Поток, кавитация, турбулентность и&nbsp;твёрдые частицы изнашивают внутреннюю поверхность.</p></li>
+      <li class="pc" data-reveal><b class="mono">04</b><h3>Промыв</h3><p>Зазор между ниппелями и&nbsp;турбулентность потока в&nbsp;муфте: под ударом торец ниппеля и&nbsp;резьба «труба‑муфта».</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- СИГНАТУРНАЯ СЦЕНА -->
+<section class="micro" id="micro" data-theme="night" data-next="Подбор покрытия" aria-labelledby="micro-h">
+  <div class="micro-pin">
+    <div class="micro-head wrap">
+      <p class="mono kick2">Дуплексная система majorpack под увеличением</p>
+      <h2 class="h2" id="micro-h">От&nbsp;трубы до&nbsp;микрона</h2>
+    </div>
+    <div class="micro-stage">
+      <svg class="mx" viewBox="0 0 1200 640" role="img" aria-labelledby="mx-t">
+        <title id="mx-t">Разрез стенки НКТ: сталь, интерметаллидный слой Fe/Zn и полимерный барьер; частицы среды отскакивают от полимера, а повреждение запечатывают продукты реакции цинка</title>
+        <defs>
+          <linearGradient id="gSteel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6c6763"/><stop offset="1" stop-color="#2a2725"/></linearGradient>
+          <linearGradient id="gZn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c6cc"/><stop offset="1" stop-color="#7f8f97"/></linearGradient>
+          <linearGradient id="gPol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f06a3f"/><stop offset="1" stop-color="#c8431f"/></linearGradient>
+          <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v14" stroke="#fff" stroke-opacity=".07" stroke-width="2"/></pattern>
+          <radialGradient id="gGlow"><stop offset="0" stop-color="#E2522B" stop-opacity=".55"/><stop offset="1" stop-color="#E2522B" stop-opacity="0"/></radialGradient>
+          <clipPath id="clipWall"><rect x="0" y="0" width="1200" height="640"/></clipPath>
+        </defs>
+        <!-- ×1: торец трубы -->
+        <g class="mx-ring">
+          <circle cx="600" cy="320" r="210" fill="none" stroke="#3a3633" stroke-width="40"/>
+          <circle cx="600" cy="320" r="186" fill="none" stroke="url(#gPol)" stroke-width="9"/>
+          <circle cx="600" cy="320" r="230" fill="none" stroke="#8f8984" stroke-width="2" stroke-opacity=".5"/>
+          <rect class="mx-lens" x="770" y="250" width="70" height="44" fill="none" stroke="#E2522B" stroke-width="2" stroke-dasharray="6 5"/>
+          <text x="850" y="246" class="mx-tx">участок стенки</text>
+        </g>
+        <!-- разрез стенки -->
+        <g class="mx-sec" clip-path="url(#clipWall)">
+          <g class="mx-steel"><rect x="0" y="430" width="1200" height="210" fill="url(#gSteel)"/><rect x="0" y="430" width="1200" height="210" fill="url(#hatch)"/></g>
+          <g class="mx-rust"></g>
+          <g class="mx-zn"><path class="mx-zn-b" d="M0 430V392c80-4 160 5 240-1s160 6 240 0 160-5 240 1 160 4 240-2 160 5 240 1v39z" fill="url(#gZn)"/></g>
+          <g class="mx-pol"><path class="mx-pol-b" d="M0 392V302h1200v90c-80 4-160-5-240 1s-160-4-240 2-160-5-240-1-160 6-240 0-160-4-240-2z" fill="url(#gPol)"/></g>
+          <g class="mx-notch"><path d="M772 302 800 412 828 302z" fill="#0F0E0D"/><path class="mx-seal" d="M776 302c6 30 14 70 24 96 10-26 18-66 24-96z" fill="#f2b33d"/><circle class="mx-glow" cx="800" cy="350" r="70" fill="url(#gGlow)"/></g>
+          <path class="mx-surf" d="M0 302h1200" stroke="#ffd9c9" stroke-width="2" stroke-opacity=".6" fill="none"/>
+          <!-- поток в трубе -->
+          <path id="flow" class="mx-flow" d="M-40 170C200 120 320 230 560 180S920 110 1240 170" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2" stroke-dasharray="3 9"/>
+          <g class="mx-parts"></g>
+          <g class="mx-aspo"><circle r="13" fill="#3b2a1f" stroke="#a9805f" stroke-width="2"/><text y="4" class="mx-pt" text-anchor="middle">АСПО</text></g>
+        </g>
+        <!-- размерные выноски -->
+        <g class="mx-dims">
+          <path class="mx-d mx-d1" d="M1090 430v210M1078 430h24M1078 636h24" />
+          <text class="mx-dt mx-dt1" x="1080" y="540" text-anchor="end">сталь НКТ</text>
+          <path class="mx-d mx-d2" d="M1130 392v38M1118 392h24M1118 430h24"/>
+          <text class="mx-dt mx-dt2" x="1118" y="416" text-anchor="end">Fe/Zn · 40–125 мкм</text>
+          <path class="mx-d mx-d3" d="M1170 302v90M1158 302h24M1158 392h24"/>
+          <text class="mx-dt mx-dt3" x="1158" y="352" text-anchor="end">полимер · 115–350 мкм</text>
+        </g>
+      </svg>
+      <ol class="mx-caps" aria-live="polite">
+        <li data-s="0"><b class="mono">Шаг 1 из 5</b><h3>Труба НКТ</h3><p>Покрытие наносится на&nbsp;внутреннюю и&nbsp;внешнюю поверхность трубы, включая резьбовое соединение. Приблизимся к&nbsp;стенке.</p></li>
+        <li data-s="1"><b class="mono">Шаг 2 из 5</b><h3>Голая сталь</h3><p>Без защиты флюид с&nbsp;CO₂, H₂S и&nbsp;кислородом разъедает металл: появляются очаги коррозии.</p></li>
+        <li data-s="2"><b class="mono">Шаг 3 из 5</b><h3>Протекторный слой</h3><p>Интерметаллид Fe/Zn, нанесённый термодиффузионным цинкованием: адгезия более 30&nbsp;МПа, микротвёрдость в&nbsp;2,5 раза выше N80. Работает как праймер для&nbsp;полимера.</p></li>
+        <li data-s="3"><b class="mono">Шаг 4 из 5</b><h3>Барьерный слой</h3><p>Многокомпонентный полимер держит химическую и&nbsp;кислотную коррозию, поток, кавитацию, твёрдые частицы и&nbsp;АСПО.</p></li>
+        <li data-s="4"><b class="mono">Шаг 5 из 5</b><h3>Если барьер повреждён</h3><p>Нерастворимые продукты реакции цинка запечатывают микро- и&nbsp;макроотверстия: интерметаллид защищает тело трубы.</p></li>
+      </ol>
+    </div>
+    <div class="mx-ctl wrap" role="group" aria-label="Шаги сцены">
+      <button type="button" class="mx-b" data-go="0" aria-pressed="true">Труба</button><button type="button" class="mx-b" data-go="1" aria-pressed="false">Сталь</button><button type="button" class="mx-b" data-go="2" aria-pressed="false">Fe/Zn</button><button type="button" class="mx-b" data-go="3" aria-pressed="false">Полимер</button><button type="button" class="mx-b" data-go="4" aria-pressed="false">Повреждение</button>
+      <span class="mx-src mono">По&nbsp;данным <a href="https://www.majorpack.ru/" class="link">majorpack.ru</a> и&nbsp;страницы <a href="https://www.majorpack.ru/technovazinc/" class="link">«Технологии»</a></span>
+    </div>
+  </div>
+</section>
+
+<!-- ПОДБОР ПОКРЫТИЯ (полезное) -->
+<section class="sec pick sheet" id="pick" data-next="Цифры" aria-labelledby="pick-h">
+  <div class="wrap">
+    <div class="pick-h">
+      <h2 class="h2" id="pick-h" data-split>Подберите защиту под&nbsp;свою скважину</h2>
+      <p class="lead" data-reveal>Отметьте осложнения — останутся покрытия, которые закрывают их все. Сочетание покрытия со&nbsp;вставкой Streamer® даёт многофакторную комплексную защиту.</p>
+    </div>
+    <div class="chips" role="group" aria-label="Осложнения в скважине" data-reveal>
+      <button type="button" class="chip" data-t="cor" aria-pressed="false">Коррозия <i class="num">5</i></button>
+      <button type="button" class="chip" data-t="aspo" aria-pressed="false">АСПО <i class="num">2</i></button>
+      <button type="button" class="chip" data-t="abr" aria-pressed="false">Истирание <i class="num">3</i></button>
+      <button type="button" class="chip" data-t="wash" aria-pressed="false">Промыв <i class="num">1</i></button>
+      <button type="button" class="chip chip--x" data-reset>Сбросить</button>
+      <p class="pick-n mono" aria-live="polite">Показаны все 6 продуктов</p>
+    </div>
+    <ul class="prods">
+      <li class="pr" data-tags="cor abr" data-name="MPAG96">
+        <figure data-cur="MPAG96"><img src="img/mpag96.webp" alt="Труба с покрытием MPAG96, срез" width="780" height="400" loading="lazy"></figure>
+        <div class="pr-b"><p class="pr-k mono">Дуплекс · FeZn + эпоксидно‑фенольный полимер</p><h3>MPAG96</h3>
+        <p>Многофакторная защита внутренней и&nbsp;внешней поверхности и&nbsp;резьбы в&nbsp;наиболее коррозионно‑агрессивных средах.</p>
+        <dl class="pr-s mono"><div><dt>Полимер</dt><dd>115–350 мкм</dd></div><div><dt>Сырая нефть</dt><dd>до 180 °C</dd></div></dl>
+        <p class="pr-t"><span>Коррозия</span><span>Истирание</span></p>
+        <a class="link pr-a" href="#request" data-order="MPAG96">Заявка на MPAG96</a></div></li>
+      <li class="pr" data-tags="cor" data-name="MPLAG96">
+        <figure data-cur="MPLAG96"><img src="img/mplag96.webp" alt="Труба с покрытием MPLAG96, срез" width="780" height="400" loading="lazy"></figure>
+        <div class="pr-b"><p class="pr-k mono">Полимерное покрытие</p><h3>MPLAG96</h3>
+        <p>Работает при значительном уровне коррозии, выдерживает кислотные обработки.</p>
+        <p class="pr-t"><span>Коррозия</span></p>
+        <a class="link pr-a" href="#request" data-order="MPLAG96">Заявка на MPLAG96</a></div></li>
+      <li class="pr" data-tags="cor aspo abr" data-name="MPAG17">
+        <figure data-cur="MPAG17"><img src="img/mpag17.webp" alt="Труба с покрытием MPAG17, срез" width="780" height="400" loading="lazy"></figure>
+        <div class="pr-b"><p class="pr-k mono">Дуплексная система</p><h3>MPAG17</h3>
+        <p>Защищает внутреннюю и&nbsp;внешнюю поверхность, в&nbsp;том числе резьбу, от&nbsp;АСПО и&nbsp;любых коррозионных проявлений.</p>
+        <p class="pr-t"><span>Коррозия</span><span>АСПО</span><span>Истирание</span></p>
+        <a class="link pr-a" href="#request" data-order="MPAG17">Заявка на MPAG17</a></div></li>
+      <li class="pr" data-tags="cor aspo" data-name="MPLAG17">
+        <figure data-cur="MPLAG17"><img src="img/mplag17.webp" alt="Труба с покрытием MPLAG17, срез" width="780" height="400" loading="lazy"></figure>
+        <div class="pr-b"><p class="pr-k mono">Эпоксидно‑фенольный полимер</p><h3>MPLAG17</h3>
+        <p>Высокое сопротивление отложению АСПО на&nbsp;коррозионном фонде со&nbsp;значительной углекислотной коррозией и&nbsp;гидратами.</p>
+        <dl class="pr-s mono"><div><dt>Шероховатость</dt><dd>не более 1 мкм</dd></div><div><dt>Сырая нефть</dt><dd>до 150 °C</dd></div></dl>
+        <p class="pr-t"><span>Коррозия</span><span>АСПО</span></p>
+        <a class="link pr-a" href="#request" data-order="MPLAG17">Заявка на MPLAG17</a></div></li>
+      <li class="pr" data-tags="cor abr" data-name="Лейнер">
+        <figure data-cur="Лейнер"><img src="img/liner.webp" alt="Труба с лейнером из нержавеющей стали, срез" width="780" height="400" loading="lazy"></figure>
+        <div class="pr-b"><p class="pr-k mono">ziPLY ST · Fe/Zn + нержавеющая сталь</p><h3>Лейнер</h3>
+        <p>Защитные свойства на&nbsp;уровне высоколегированных сплавов при&nbsp;заметном снижении стоимости НКТ. Защита от&nbsp;H₂S и&nbsp;CO₂.</p>
+        <dl class="pr-s mono"><div><dt>Стенка лейнера</dt><dd>0,8–1,5 мм</dd></div><div><dt>Рабочая t лейнера</dt><dd>220–230 °C</dd></div></dl>
+        <p class="pr-t"><span>Коррозия</span><span>Истирание</span></p>
+        <a class="link pr-a" href="#request" data-order="Лейнер">Заявка на лейнер</a></div></li>
+      <li class="pr" data-tags="wash" data-name="Streamer®">
+        <figure data-cur="Streamer"><img src="img/streamer.webp" alt="Межниппельная вставка majorpack Streamer" width="780" height="400" loading="lazy"></figure>
+        <div class="pr-b"><p class="pr-k mono">Межниппельная вставка · 100 % локализована в РФ</p><h3>Streamer®</h3>
+        <p>Убирает зазор между ниппелями НКТ, обеспечивает герметичность, предотвращает турбулентность и&nbsp;АСПО в&nbsp;муфте. Работает на&nbsp;новой, ремонтной и&nbsp;«чёрной» трубе.</p>
+        <p class="pr-t"><span>Промыв</span></p>
+        <a class="link pr-a" href="#request" data-order="Streamer">Заявка на Streamer®</a></div></li>
+    </ul>
+    <p class="pick-also" data-reveal>Ещё со&nbsp;склада: <b>патрубки</b> (диаметр 60–114&nbsp;мм, любая группа прочности) и&nbsp;<b>переводники</b> с&nbsp;защитным покрытием — без дополнительного документооборота и&nbsp;затрат на&nbsp;логистику.</p>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div class="marq-t"><span>MPAG96</span><i></i><span>MPLAG17</span><i></i><span>Лейнер</span><i></i><span>Streamer®</span><i></i><span>MPAG17</span><i></i><span>MPLAG96</span><i></i><span>MPAG96</span><i></i><span>MPLAG17</span><i></i><span>Лейнер</span><i></i><span>Streamer®</span><i></i><span>MPAG17</span><i></i><span>MPLAG96</span><i></i></div></div>
+
+<!-- ЦИФРЫ -->
+<section class="sec nums" id="numbers" data-theme="night" data-next="Производство">
+  <div class="wrap">
+    <h2 class="h2" data-split>Крупнейшее в&nbsp;мире производство покрытий НКТ</h2>
+    <ul class="nums-l">
+      <li data-reveal><b class="n num"><span data-count>3 500</span></b><span>труб с&nbsp;покрытием majorpack отгружается ежедневно</span></li>
+      <li data-reveal><b class="n num"><span data-count>280</span><small>&nbsp;т</small></b><span>суточный выпуск НКТ с&nbsp;покрытием</span></li>
+      <li data-reveal><b class="n num"><span data-count>39 800</span></b><span>скважин в&nbsp;эксплуатации с&nbsp;защитным покрытием majorpack</span></li>
+      <li data-reveal><b class="n num"><span data-count>100</span><small>&nbsp;%</small></b><span>контроль качества выпускаемой продукции</span></li>
+    </ul>
+    <figure class="nums-ph" data-img data-cur="Сургут"><img src="img/plant.webp" alt="Цех производства в Сургуте: стеллажи с трубами и мостовые краны" width="1800" height="1200" loading="lazy"><figcaption class="mono">Производство в&nbsp;Сургуте</figcaption></figure>
+  </div>
+</section>
+
+<!-- ПРОИЗВОДСТВО -->
+<section class="sec plant sheet" id="plant" data-next="История">
+  <div class="wrap plant-in">
+    <div class="plant-t">
+      <p class="mono kick3">Две площадки полного цикла</p>
+      <h2 class="h2" data-split>«Мейджерпак Югра»: Сургут, три линии полного цикла</h2>
+      <p class="lead" data-reveal>Крупнейшее предприятие в&nbsp;мире по&nbsp;выпуску защитных покрытий на&nbsp;насосно‑компрессорные трубы. Первую линию завода запустили в&nbsp;2017&nbsp;году, сейчас работают три.</p>
+      <ul class="plant-f" data-reveal>
+        <li><b>RUS</b><span>импортозамещающие сырьё, оборудование и&nbsp;технологии</span></li>
+        <li><b>Патенты</b><span>собственные запатентованные оборудование и&nbsp;технологии</span></li>
+        <li><b>Лаборатории</b><span>собственные лаборатории контроля качества</span></li>
+        <li><b>ISO</b><span>интегрированная система менеджмента: ISO&nbsp;9001:2015, 14001:2015, 45001:2018</span></li>
+      </ul>
+      <div class="plant-sites" data-reveal>
+        <div><h3>«Мейджерпак Югра»</h3><p>г. Сургут, ул.&nbsp;Домостроителей, 6, соор.&nbsp;1</p></div>
+        <div><h3>«Мейджерпак Урал»</h3><p>г. Каменск‑Уральский, ул.&nbsp;Лермонтова, 40</p></div>
+      </div>
+    </div>
+    <div class="plant-g">
+      <figure class="pg pg1" data-img data-cur="Ближе" data-lens><img src="img/yard.webp" alt="Площадка завода majorpack: штабели готовых труб перед цехом с вывеской" width="1600" height="1066" loading="lazy"></figure>
+      <figure class="pg pg2" data-img><img src="img/otk.webp" alt="Контролёр ОТК проверяет трубы" width="1400" height="931" loading="lazy"><figcaption class="mono">Контролёр ОТК</figcaption></figure>
+      <figure class="pg pg3" data-img><img src="img/stock.webp" alt="Готовая продукция: трубы на стеллажах" width="1400" height="931" loading="lazy"><figcaption class="mono">Готовая продукция</figcaption></figure>
+    </div>
+  </div>
+  <div class="wrap lab">
+    <figure class="lab-ph" data-lens data-cur="Ближе"><img src="img/lab3.webp" alt="Лабораторное оборудование для испытаний покрытий" width="1147" height="766" loading="lazy"><span class="lens" aria-hidden="true"></span></figure>
+    <div class="lab-t">
+      <h3 class="h3">НИОКР и&nbsp;лаборатория «Техновацинк»</h3>
+      <p>Научно‑исследовательская работа по&nbsp;разработке и&nbsp;нанесению покрытий, своё оборудование для&nbsp;автоматизированных линий антикоррозионной защиты НКТ и&nbsp;насосных штанг, инжиниринг строительства и&nbsp;модернизации линий.</p>
+      <p class="mono lab-n">Наведите на&nbsp;фото — посмотрите ближе</p>
+    </div>
+  </div>
+</section>
+
+<!-- ИСТОРИЯ -->
+<section class="sec hist" id="history" data-theme="night" data-next="География">
+  <div class="wrap hist-in">
+    <h2 class="h2" data-split>Из&nbsp;лаборатории — в&nbsp;скважины от&nbsp;Краснодара до&nbsp;Сахалина</h2>
+    <ol class="tl">
+      <i class="tl-line" aria-hidden="true"></i>
+      <li data-reveal><b class="tl-y num">1996–2000</b><p>При участии советского учёного Е.&nbsp;В.&nbsp;Проскуркина разрабатывается индустриальная технология термодиффузионного цинкования крупногабаритных изделий.</p></li>
+      <li data-reveal><b class="tl-y num">1996–2006</b><p>Промышленные прототипы оборудования для&nbsp;цинкования длинномерных изделий до&nbsp;12&nbsp;м и&nbsp;устойчивая лабораторная технология.</p></li>
+      <li data-reveal><b class="tl-y num">2007</b><p>Основана компания, с&nbsp;которой технологии вышли на&nbsp;коммерческий рынок.</p></li>
+      <li data-reveal><b class="tl-y num">2009</b><p>Начало промышленного внедрения систем антикоррозионной защиты.</p></li>
+      <li data-reveal><b class="tl-y num">2012</b><p>Запатентована технология термодиффузионного цинкования 100&nbsp;% тела труб НКТ и&nbsp;насосных штанг.</p></li>
+      <li data-reveal><b class="tl-y num">2017</b><p>Запущена первая линия завода «Мейджерпак Югра» в&nbsp;Сургуте.</p></li>
+      <li data-reveal class="now"><b class="tl-y">Сейчас</b><p>Группа компаний с&nbsp;производствами в&nbsp;Каменске‑Уральском и&nbsp;Сургуте, собственным конструкторским бюро, лабораторией и&nbsp;управляющим офисом в&nbsp;Москве. Производство локализовано в&nbsp;России на&nbsp;100&nbsp;%.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ГЕОГРАФИЯ И АДРЕСА -->
+<section class="sec geo sheet" id="geo" data-next="Контакты" aria-labelledby="geo-h">
+  <div class="wrap geo-in">
+    <div class="geo-t">
+      <h2 class="h2" id="geo-h" data-split>Три адреса и&nbsp;шесть регионов поставок</h2>
+      <p class="lead" data-reveal>География majorpack: Республика Коми, Поволжье, Казахстан, Западная Сибирь, Восточная Сибирь, Дальний Восток.</p>
+      <ul class="geo-l" role="list">
+        <li><button type="button" class="geo-i" data-p="msk" aria-pressed="false"><b>Москва · управляющий офис</b><span>АО «Мейджерпак Рус», Яковоапостольский пер., д.&nbsp;5‑7, стр.&nbsp;3</span></button></li>
+        <li><button type="button" class="geo-i" data-p="kam" aria-pressed="false"><b>Каменск‑Уральский · завод</b><span>«Мейджерпак Урал», ул.&nbsp;Лермонтова, 40</span></button></li>
+        <li><button type="button" class="geo-i" data-p="sur" aria-pressed="true"><b>Сургут · завод</b><span>«Мейджерпак Югра», ул.&nbsp;Домостроителей, 6, соор.&nbsp;1</span></button></li>
+      </ul>
+      <div class="geo-act">
+        <button type="button" class="btn btn--line" data-showmap data-cur="Карта"><span class="roll" data-t="Показать на карте">Показать на карте</span></button>
+        <a class="link geo-route" href="#" target="_blank" rel="noopener">Построить маршрут</a>
+      </div>
+    </div>
+    <div class="geo-m">
+      <svg class="map" viewBox="0 0 640 420" role="img" aria-label="Схема: Москва, Каменск-Уральский и Сургут на градусной сетке"></svg>
+      <div class="ymap" hidden></div>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ И ЗАЯВКА -->
+<section class="sec cont" id="contacts" data-theme="night" data-next="">
+  <div class="wrap cont-in">
+    <div class="cont-t">
+      <h2 class="h2" data-split>Готовы предоставить референс‑лист</h2>
+      <p class="lead" data-reveal>С&nbsp;реализованными проектами и&nbsp;отзывами потребителей — по&nbsp;вашему запросу.</p>
+      <dl class="cont-l" data-reveal>
+        <div><dt>АО «Мейджерпак Рус», Москва</dt><dd><a class="num link" href="tel:+74956443467" data-cur="Позвонить">+7 495 644‑34‑67</a><span class="num">факс +7 495 785‑66‑76</span><a class="link" href="mailto:office@majorpack.ru" data-cur="Написать">office@majorpack.ru</a><span>105064, г. Москва, Яковоапостольский пер., д.&nbsp;5‑7, стр.&nbsp;3</span></dd></div>
+        <div><dt>«Мейджерпак Югра», Сургут · отдел кадров</dt><dd><a class="num link" href="tel:+78002508608" data-cur="Позвонить">8 800 250‑86‑08</a></dd></div>
+        <div><dt>«Мейджерпак Урал», Каменск‑Уральский · отдел кадров</dt><dd><a class="num link" href="tel:+78002221602" data-cur="Позвонить">8 800 222‑16‑02</a></dd></div>
+      </dl>
+      <p class="cont-c" data-reveal>Карьера: вакансии в&nbsp;Москве, Каменске‑Уральском и&nbsp;Сургуте, ежегодный конкурс мастерства majorpack PROFI. <a class="link" href="https://www.majorpack.ru/career/">Открытые вакансии</a></p>
+    </div>
+    <form class="req" id="request" data-demo-form novalidate>
+      <h3 class="h3">Заявка или&nbsp;вопрос технологу</h3>
+      <label class="field"><span>Продукт</span><select id="reqP" name="Продукт"><option value="">Нужна консультация</option><option>MPAG96</option><option>MPLAG96</option><option>MPAG17</option><option>MPLAG17</option><option>Лейнер</option><option>Streamer</option><option>Патрубки</option><option>Переводники</option></select></label>
+      <label class="field"><span>Осложнения и&nbsp;условия скважины</span><textarea id="reqT" name="Условия" rows="3" placeholder="Например: CO₂, АСПО, обводнённость, температура"></textarea></label>
+      <div class="req-2">
+        <label class="field"><span>Имя и&nbsp;компания</span><input name="Имя и компания" autocomplete="organization" required></label>
+        <label class="field"><span>Телефон или почта</span><input name="Контакт" autocomplete="email" required></label>
+      </div>
+      <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn btn--full" type="submit" data-magnetic data-cur="Отправить"><span class="roll" data-t="Отправить заявку">Отправить заявку</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></button>
+      <div class="done"><p class="mono done-k">Демонстрация</p><p class="done-t">Так заявку увидит отдел продаж</p><dl></dl><p class="done-n">Это макет: форма ничего не&nbsp;отправляет.</p></div>
+    </form>
+  </div>
+  <footer class="ft wrap">
+    <img src="img/logo-white.svg" alt="majorpack" width="184" height="37" loading="lazy">
+    <p>АО «Мейджерпак Рус» — разработчик и&nbsp;производитель технологий антикоррозионной защиты НКТ под&nbsp;брендом majorpack.</p>
+    <p class="mono">Концепция редизайна. Тексты, цифры и&nbsp;фото — с&nbsp;<a class="link" href="https://www.majorpack.ru/">majorpack.ru</a></p>
+  </footer>
+</section>
+</main>
+
+<div class="mbar"><a class="btn" href="#pick">Подобрать</a><a class="btn btn--ghost" href="tel:+74956443467">Позвонить</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+<script type="module" src="hero3d.js"></script>
+</body>
+</html>

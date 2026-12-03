@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('ak-seen')&&document.documentElement.classList.add('seen');sessionStorage.setItem('ak-seen',1)}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Гостиница «Арктика», Салехард — 56 номеров в историческом центре</title>
+<meta name="description" content="Концепция редизайна сайта городской гостиницы «Арктика» в Салехарде: номера и цены, бронирование с расчётом, всё рядом в историческом центре, ресторан северной кухни, конференц-залы, сауна.">
+<link rel="icon" href="img/fav.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/yesevaone-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/bear.webp" as="image">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div class="curtain-in"><img src="img/fav.svg" alt="" width="56" height="56"><img src="img/logo-w.png" alt="" width="200" height="88"></div></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="key" aria-hidden="true"><i class="key-ring"></i><span class="key-tag"><b>№&nbsp;38</b></span></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="Гостиница «Арктика», Салехард — в начало"><img class="lg-w" src="img/logo-w.png" alt="Гостиница «Арктика», Салехард" width="160" height="70"><img class="lg-d" src="img/logo.png" alt="" width="160" height="70"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <a href="#rooms">Номера</a><a href="#near">Всё рядом</a><a href="#biz">Командировки и группы</a><a href="#resto">Ресторан</a><a href="#rest">Отдых</a><a href="#contacts">Контакты</a>
+    <a class="nav-tel num" href="tel:+73492240404">+7 (349) 224‑04‑04</a>
+    <i class="nav-run" aria-hidden="true"></i>
+  </nav>
+  <a class="btn btn--brass btn--sm hdr-cta" href="#book" data-cur="Даты"><span class="roll"><span data-t="Забронировать">Забронировать</span></span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- ПЕРВЫЙ ЭКРАН: бронирование в центре, фото 2.5D по карте глубины -->
+<section class="hero" id="top" data-theme="night">
+  <div class="hero-media" aria-hidden="true">
+    <img class="hero-still" src="img/bear.webp" alt="" width="1920" height="700">
+    <canvas class="hero-gl"></canvas>
+    <canvas class="hero-snow"></canvas>
+  </div>
+  <p class="hero-kicker"><span class="stars" aria-label="Три звезды">★★★</span> Городская гостиница · Салехард, ул.&nbsp;Республики,&nbsp;38</p>
+  <form class="bkc" id="quick" aria-labelledby="bkcT">
+    <div class="bkc-head">
+      <p class="bkc-t" id="bkcT">Забронировать номер</p>
+      <p class="bkc-s">56&nbsp;номеров · от&nbsp;7&nbsp;000&nbsp;₽ в&nbsp;сутки</p>
+    </div>
+    <div class="bkc-f">
+      <label class="q-f"><span>Заезд</span><input type="date" name="in" required></label>
+      <label class="q-f"><span>Выезд</span><input type="date" name="out" required></label>
+      <label class="q-f"><span>Гости</span><select name="g"><option value="1">1 взрослый</option><option value="2" selected>2 взрослых</option><option value="3">3 взрослых</option><option value="4">4 и больше</option></select></label>
+      <label class="q-f q-f--room"><span>Номер</span><select name="r"></select></label>
+    </div>
+    <div class="bkc-foot">
+      <p class="bkc-sum" aria-live="polite"><b class="num" id="qSum">от 7 000 ₽</b> <span id="qN">за 1 ночь</span></p>
+      <button class="btn btn--brass" type="submit" data-magnetic data-cur="Дальше"><span class="roll"><span data-t="Продолжить">Продолжить</span></span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+    <p class="bkc-alt">или по&nbsp;телефону отдела бронирования <a class="link num" href="tel:+79028206002">+7 (902) 820‑60‑02</a></p>
+  </form>
+  <h1 class="hero-h"><span class="ln ln-a"><span>Территория уюта</span></span><span class="ln ln-b"><span>в&nbsp;сердце <em>Салехарда</em></span></span></h1>
+</section>
+
+<!-- О ГОСТИНИЦЕ: 56 окон -->
+<section class="about sec" id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <p class="eyebrow">О&nbsp;гостинице</p>
+      <h2 data-split>Без суеты большого отеля, но&nbsp;всё&nbsp;рядом</h2>
+      <p data-reveal>Здесь нет шума от&nbsp;большой дороги и&nbsp;неуютного возвращения вечером через частный сектор. Рядом главная пешеходная улица, территория освещена и&nbsp;под видеонаблюдением, у&nbsp;входа гостей встречают знаменитые медведи.</p>
+      <p data-reveal>Документы для бухгалтерии оформляем быстро, с&nbsp;группами, туроператорами и&nbsp;агентами работаем гибко.</p>
+      <dl class="facts" data-reveal>
+        <div><dt><b data-count>56</b></dt><dd>номеров</dd></div>
+        <div><dt><b>3*</b></dt><dd>категория гостиницы</dd></div>
+        <div><dt><b data-count>50</b></dt><dd>гостей в&nbsp;ресторане</dd></div>
+        <div><dt><b>7,2&nbsp;км</b></dt><dd>до&nbsp;аэропорта</dd></div>
+      </dl>
+    </div>
+    <figure class="win56" data-reveal>
+      <figcaption><b>56 окон «Арктики»</b><span>Нажмите категорию — загорятся её номера</span></figcaption>
+      <div class="win56-grid" aria-hidden="true"></div>
+      <div class="win56-keys" role="group" aria-label="Категории номеров">
+        <button type="button" data-k="twin" aria-pressed="false"><i></i>28 · стандарт, две кровати</button>
+        <button type="button" data-k="dbl" aria-pressed="false"><i></i>22 · стандарт, двуспальная</button>
+        <button type="button" data-k="lux" aria-pressed="false"><i></i>4 · люкс</button>
+        <button type="button" data-k="jun" aria-pressed="false"><i></i>1 · джуниор сюит</button>
+        <button type="button" data-k="suite" aria-pressed="false"><i></i>1 · сюит</button>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- НОМЕРА -->
+<section class="rooms sec" id="rooms">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-split>Номера и&nbsp;цены</h2>
+      <p data-reveal>Цены «от» за&nbsp;сутки — с&nbsp;действующего сайта. Нажмите строку, чтобы посмотреть номер, или сразу перейдите к&nbsp;бронированию.</p>
+    </div>
+    <div class="rm">
+      <div class="rm-view" data-cur="Смотреть">
+        <div class="rm-frame">
+          <img class="rm-img is-on" src="img/r-dbl.webp" alt="Стандарт с двуспальной кроватью" width="580" height="320">
+        </div>
+        <div class="rm-cap"><b class="rm-cap-n">Стандарт с&nbsp;двуспальной кроватью</b><span class="rm-cap-d">Просторный однокомнатный номер площадью 20&nbsp;м².</span></div>
+      </div>
+      <ol class="rm-list" role="list"></ol>
+    </div>
+    <div class="amen" data-reveal>
+      <h3>Во&nbsp;всех номерах</h3>
+      <ul>
+        <li>Плотные шторы — полярный день не&nbsp;помешает сну</li>
+        <li>Москитные сетки, фумигаторы по&nbsp;запросу</li>
+        <li>Стол для работы с&nbsp;лампой и&nbsp;столик для чая</li>
+        <li>Быстрый Wi‑Fi, розетки у&nbsp;стола и&nbsp;кроватей</li>
+        <li>Ортопедические матрасы, белоснежное бельё</li>
+        <li>Сейф, мини-холодильник, чайник, фен</li>
+        <li>Горячая вода, даже если её&nbsp;отключили в&nbsp;городе</li>
+        <li>IP-телевидение, телефон с&nbsp;междугородней связью</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- СЦЕНА: ВСЁ РЯДОМ -->
+<section class="near" id="near" data-theme="night">
+  <div class="near-pin">
+    <div class="wrap near-in">
+      <div class="near-copy">
+        <p class="eyebrow">Исторический центр</p>
+        <h2>Всё рядом&nbsp;— <em>пешком</em></h2>
+        <p class="near-lead">Расстояния от&nbsp;гостиницы — с&nbsp;сайта «Арктики». Выберите место: покажем, где оно и&nbsp;сколько идти.</p>
+        <div class="near-keys" role="group" aria-label="Места рядом с гостиницей"></div>
+        <p class="near-info" aria-live="polite"><b>Ледовый дворец</b> — 415&nbsp;м</p>
+        <p class="near-note">Время пешком — наша оценка по&nbsp;расстоянию (≈&nbsp;80&nbsp;м в&nbsp;минуту). Пунктир — улица Республики. Положение точек — OpenStreetMap.</p>
+      </div>
+      <div class="near-map">
+        <svg viewBox="-640 -640 1280 1280" role="img" aria-label="Схема: гостиница в центре, кольца 400, 800 и 1200 метров, точки мест рядом">
+          <defs>
+            <radialGradient id="glow"><stop offset="0" stop-color="#E9C98E" stop-opacity=".3"/><stop offset="1" stop-color="#E9C98E" stop-opacity="0"/></radialGradient>
+          </defs>
+          <g class="nm-street"></g>
+          <g class="nm-rings"></g>
+          <g class="nm-lines"></g>
+          <g class="nm-pts"></g>
+          <g class="nm-air"></g>
+          <circle class="nm-glow" r="110" fill="url(#glow)"/>
+          <g class="nm-home"><circle r="22"/><path d="M-7 7 0-9 7 7M-4 2h8" /><text y="66">«Арктика»</text></g>
+        </svg>
+      </div>
+    </div>
+    <div class="near-foot wrap">
+      <span>Из&nbsp;аэропорта — городской автобус №&nbsp;1 или такси</span>
+      <a class="link" href="#contacts">Адрес и&nbsp;карта →</a>
+    </div>
+  </div>
+</section>
+
+<!-- КОМАНДИРОВКИ И ГРУППЫ -->
+<section class="biz sec" id="biz">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-split>Командировкам, группам и&nbsp;мероприятиям</h2>
+      <p data-reveal>Быстро заселяем большие группы, предлагаем разные типы питания, оформляем документы для бухгалтерии. Мероприятие готовит один персональный менеджер — без согласований с&nbsp;разными службами.</p>
+    </div>
+    <div class="biz-grid">
+      <figure class="biz-ph" data-img><img src="img/conf.webp" alt="Большой конференц-зал гостиницы «Арктика»" width="580" height="320" loading="lazy"></figure>
+      <div class="hall" data-reveal>
+        <h3>Большой конференц-зал</h3>
+        <p>Второй этаж. Классический зал в&nbsp;деловом стиле, напротив — малый зал.</p>
+        <dl class="hall-k"><div><dt>94,5&nbsp;м²</dt><dd>площадь</dd></div><div><dt>70</dt><dd>мест «театром»</dd></div></dl>
+        <p class="hall-eq">Проектор, экран, компьютер с&nbsp;интернетом, микрофон, видеокамера, флипчарт.</p>
+        <div class="hall-calc" role="group" aria-label="Стоимость аренды зала">
+          <div class="hc-row"><span>Сколько часов</span><div class="hc-btns"><button type="button" aria-label="Меньше часов">−</button><output class="num" id="hcH">3</output><button type="button" aria-label="Больше часов">+</button></div></div>
+          <p class="hc-sum"><b class="num" id="hcSum">13 500&nbsp;₽</b> <span id="hcRule">4 500&nbsp;₽/час при 2–3 часах</span></p>
+        </div>
+      </div>
+      <div class="pack" data-reveal>
+        <p class="pack-t">«Конференц-пакет» для групп от&nbsp;20&nbsp;человек</p>
+        <p class="pack-p"><b>2 500&nbsp;₽</b> с&nbsp;человека</p>
+        <ul><li>Аренда зала на&nbsp;8&nbsp;часов</li><li>Обед для участников</li><li>Кофе-брейк в&nbsp;перерыве</li></ul>
+        <p class="pack-m">Персональный менеджер для групп и&nbsp;корпоративных заявок — Наталья<br><a class="link num" href="tel:+79088647104">+7 (908) 864‑71‑04</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- РЕСТОРАН -->
+<section class="resto" id="resto" data-theme="night">
+  <div class="resto-bg" aria-hidden="true"><img src="img/resto.webp" alt="" width="580" height="320" loading="lazy"></div>
+  <div class="wrap resto-in sec">
+    <div class="resto-copy">
+      <p class="eyebrow">Ресторан «Арктика» · первый этаж</p>
+      <h2 data-split>Сугудай, уха и&nbsp;оленина — или просто вкусный ужин после работы</h2>
+      <p data-reveal>Северная кухня из&nbsp;оленины и&nbsp;северной рыбы, а&nbsp;также привычные русские и&nbsp;европейские блюда. Комплексное питание можно сразу добавить в&nbsp;бронирование.</p>
+      <div class="day" data-reveal>
+        <div class="day-bar" aria-hidden="true"><i class="day-now"></i></div>
+        <ul class="day-legend">
+          <li><b>Завтрак</b> 07:00–10:00 <span class="num">1 000&nbsp;₽</span></li>
+          <li><b>Обед</b> 12:30–15:00 <span class="num">1 200&nbsp;₽</span></li>
+          <li><b>Ужин</b> 18:00–23:00 <span class="num">1 400&nbsp;₽</span><small>кухня до&nbsp;22:00</small></li>
+        </ul>
+        <p class="day-st" aria-live="polite"></p>
+      </div>
+      <div class="resto-act" data-reveal>
+        <a class="btn btn--brass" href="tel:+73492244283" data-cur="Позвонить"><span class="roll"><span data-t="Столик: +7 (349) 224‑42‑83">Столик: +7 (349) 224‑42‑83</span></span></a>
+        <p>Банкет до&nbsp;50&nbsp;гостей, аренда зала 2 500&nbsp;₽/час, кейтеринг. Менеджер банкетов — Анна, <a class="link num" href="tel:+79124350858">+7 (912) 435‑08‑58</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ОТДЫХ И УСЛУГИ -->
+<section class="rest sec" id="rest">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-split>После долгого дня в&nbsp;холодном Салехарде</h2>
+      <p data-reveal>Всё в&nbsp;одном здании — не&nbsp;нужно выходить на&nbsp;мороз.</p>
+    </div>
+    <div class="sv">
+      <article class="sv-c sv-c--big" data-reveal>
+        <div class="sv-ph" data-cur="Смотреть"><img src="img/sauna4.webp" alt="Джакузи в зоне отдыха финской сауны" width="600" height="320" loading="lazy"><img class="sv-ph2" src="img/sauna2.webp" alt="" width="600" height="320" loading="lazy"></div>
+        <h3>Финская сауна с&nbsp;джакузи</h3>
+        <p>Зона отдыха, халаты и&nbsp;полотенца, блюда из&nbsp;ресторана. В&nbsp;подарок — «Ямальское чаепитие» с&nbsp;вареньем.</p>
+        <p class="sv-k"><b>3 000&nbsp;₽/час</b> · от&nbsp;2&nbsp;часов · до&nbsp;8&nbsp;гостей · до&nbsp;23:00</p>
+      </article>
+      <article class="sv-c" data-reveal><h3>Русский бильярд</h3><p>Стол для игры, напитки и&nbsp;закуски из&nbsp;ресторана.</p><p class="sv-k"><b>600&nbsp;₽/час</b> · 9:00–22:00</p></article>
+      <article class="sv-c" data-reveal><h3>Бизнес-центр</h3><p>Компьютер, сканер и&nbsp;копии — круглосуточно, для гостей бесплатно. Печать 15&nbsp;₽ за&nbsp;лист.</p><p class="sv-k"><b>24/7</b> · ключ у&nbsp;администратора</p></article>
+      <article class="sv-c" data-reveal><h3>Прачечная</h3><p>Постирают, высушат, погладят. Куртка или пуховик — 500&nbsp;₽, рубашка — 200&nbsp;₽.</p><p class="sv-k"><b>08:00–15:00</b> · гладильная комната</p></article>
+      <article class="sv-c" data-reveal><h3>Салон красоты</h3><p>Студия аппаратной косметологии «Секрет идеального тела» на&nbsp;первом этаже.</p><p class="sv-k"><b>09:00–21:00</b> · <a class="link num" href="tel:+79956545701">8‑995‑654‑57‑01</a></p></article>
+      <article class="sv-c" data-reveal><h3>С&nbsp;питомцем</h3><p>Кошки и&nbsp;небольшие собаки до&nbsp;50&nbsp;см в&nbsp;холке. Сообщите при бронировании и&nbsp;возьмите справку из&nbsp;ветклиники.</p><p class="sv-k"><b>1 000&nbsp;₽</b> за&nbsp;питомца</p></article>
+    </div>
+  </div>
+  <div class="souv">
+    <div class="wrap souv-head"><h3>Магазин сувениров</h3><p>Вещи ручной работы мастеров Ямала: кость, травяные чаи, сладости, игрушки, альбомы.</p></div>
+    <div class="souv-track" aria-label="Фото магазина сувениров">
+      <div class="souv-row">
+        <img src="img/sv1.webp" alt="Витрина с изделиями ручной работы" width="600" height="320" loading="lazy"><img src="img/sv2.webp" alt="Фигурки оленей из кости" width="600" height="320" loading="lazy"><img src="img/sv5.webp" alt="Мягкие игрушки — белые медведи" width="600" height="320" loading="lazy"><img src="img/sv8.webp" alt="Подарочные наборы с символикой Ямала" width="600" height="320" loading="lazy"><img src="img/sv3.webp" alt="Совы из меха" width="600" height="320" loading="lazy"><img src="img/sv7.webp" alt="Альбомы и открытки о Салехарде" width="600" height="320" loading="lazy"><img src="img/sv4.webp" alt="Деревянные фигурки" width="600" height="320" loading="lazy"><img src="img/sv6.webp" alt="Книги и сувениры об Арктике" width="600" height="320" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- БРОНИРОВАНИЕ -->
+<section class="book sec" id="book" data-theme="night">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 data-split>Забронировать номер</h2>
+      <p data-reveal>Выберите даты на&nbsp;календаре, номер и&nbsp;питание — увидите ориентировочную стоимость. Точную цену подтвердит отдел бронирования.</p>
+    </div>
+    <form class="bk" data-demo-form novalidate>
+      <div class="bk-cal" data-reveal>
+        <div class="cal-top">
+          <button type="button" class="cal-nav" data-d="-1" aria-label="Предыдущий месяц">‹</button>
+          <p class="cal-sel" aria-live="polite">Выберите дату заезда</p>
+          <button type="button" class="cal-nav" data-d="1" aria-label="Следующий месяц">›</button>
+        </div>
+        <div class="cal-months"></div>
+        <p class="cal-hint">Первое нажатие — заезд, второе — выезд. Стрелки на&nbsp;клавиатуре двигают по&nbsp;дням.</p>
+      </div>
+      <div class="bk-side" data-reveal>
+        <label class="field"><span>Номер</span><select id="bkRoom"></select></label>
+        <div class="bk-two">
+          <label class="field"><span>Взрослых</span><select name="Взрослых" id="bkG"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+          <label class="field"><span>Детей</span><select name="Детей"><option selected>0</option><option>1</option><option>2</option><option>3</option></select></label>
+        </div>
+        <fieldset class="bk-meal"><legend>Комплексное питание, на&nbsp;гостя в&nbsp;сутки</legend>
+          <label><input type="checkbox" name="Завтрак" value="да" data-p="1000"><span>Завтрак · 1 000&nbsp;₽</span></label>
+          <label><input type="checkbox" name="Обед" value="да" data-p="1200"><span>Обед · 1 200&nbsp;₽</span></label>
+          <label><input type="checkbox" name="Ужин" value="да" data-p="1400"><span>Ужин · 1 400&nbsp;₽</span></label>
+          <label><input type="checkbox" name="Питомец" value="да" data-pet="1000"><span>С&nbsp;питомцем · 1 000&nbsp;₽</span></label>
+        </fieldset>
+        <div class="bk-sum" aria-live="polite">
+          <p class="bk-sum-t">Ориентировочно</p>
+          <p class="bk-sum-v"><b class="num" id="bkSum">—</b></p>
+          <p class="bk-sum-d" id="bkSumD">Выберите даты</p>
+        </div>
+        <input type="hidden" name="Номер" id="bkRoomN"><input type="hidden" name="Заезд" id="bkIn"><input type="hidden" name="Выезд" id="bkOut"><input type="hidden" name="Ночей" id="bkN"><input type="hidden" name="Стоимость от" id="bkTot">
+        <label class="field"><span>Как к&nbsp;вам обращаться</span><input name="Имя" required autocomplete="name"></label>
+        <div class="bk-two">
+          <label class="field"><span>Телефон</span><input name="Телефон" type="tel" required autocomplete="tel" inputmode="tel"></label>
+          <label class="field"><span>Почта</span><input name="Почта" type="email" autocomplete="email"></label>
+        </div>
+        <label class="field"><span>Пожелания</span><textarea name="Пожелания" rows="2" placeholder="Нужны документы для бухгалтерии, поздний заезд…"></textarea></label>
+        <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+        <button class="btn btn--brass bk-go" type="submit" data-cur="Отправить"><span class="roll"><span data-t="Отправить заявку">Отправить заявку</span></span></button>
+        <p class="bk-err" role="alert"></p>
+        <div class="done"><h3>Это демонстрация формы</h3><p>На&nbsp;рабочем сайте такую заявку получит отдел бронирования «Арктики»:</p><dl></dl><button type="button" class="link bk-again">Изменить заявку</button></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="ct sec" id="contacts">
+  <div class="wrap ct-grid">
+    <div>
+      <h2 data-split>Ждём вас в&nbsp;«Арктике»</h2>
+      <address class="ct-a">
+        <p class="ct-addr">Салехард, улица Республики,&nbsp;38</p>
+        <p><a class="ct-tel num" href="tel:+73492240404">+7 (349) 224‑04‑04</a></p>
+        <p><a class="ct-tel num" href="tel:+79028206002">+7 (902) 820‑60‑02</a> <span>отдел бронирования</span></p>
+        <p><a class="link num" href="tel:+73492240777">+7 (349) 224‑07‑77</a></p>
+        <p><a class="link" href="mailto:arctica@salekhard.ru">arctica@salekhard.ru</a></p>
+      </address>
+      <p class="ct-how">Из&nbsp;аэропорта (7,2&nbsp;км) — городской автобус №&nbsp;1 или такси. Для автомобилей и&nbsp;туристических автобусов — бесплатная парковка.</p>
+      <p class="ct-soc"><a class="link" href="https://vk.com/arktika_89" rel="noopener" target="_blank">ВКонтакте</a> <a class="link" href="https://max.ru/id8901015134_gos" rel="noopener" target="_blank">Канал в&nbsp;MAX</a></p>
+      <p class="ct-reg">Запись в&nbsp;Едином реестре объектов классификации в&nbsp;сфере туристической индустрии: С892024018447</p>
+    </div>
+    <div class="ct-map">
+      <figure class="ct-ph" data-img><img src="img/aerial.webp" alt="Гостиница «Арктика» с высоты: здание в историческом центре Салехарда" width="1920" height="700" loading="lazy"></figure>
+      <div class="ct-mapbox" id="ymap"></div>
+      <div class="ct-mapact">
+        <button type="button" class="btn btn--ink" id="mapBtn" data-cur="Карта"><span class="roll"><span data-t="Показать на карте">Показать на карте</span></span></button>
+        <a class="btn btn--ghost" href="https://yandex.ru/maps/?rtext=~66.5261278,66.6040952" target="_blank" rel="noopener" data-cur="Маршрут"><span class="roll"><span data-t="Построить маршрут">Построить маршрут</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" data-theme="night">
+  <div class="wrap foot-in">
+    <img src="img/logo-w.png" width="160" height="70" alt="Гостиница «Арктика», Салехард" loading="lazy">
+    <p>Городская гостиница «Арктика»<br>Салехард, ул.&nbsp;Республики,&nbsp;38</p>
+    <nav aria-label="Внизу страницы"><a class="link" href="#rooms">Номера</a><a class="link" href="#near">Всё рядом</a><a class="link" href="#biz">Командировки</a><a class="link" href="#resto">Ресторан</a><a class="link" href="#book">Бронирование</a><a class="link" href="#contacts">Контакты</a></nav>
+  </div>
+</footer>
+<div class="mbar"><a class="btn btn--brass" href="#book">Забронировать</a><a class="btn btn--ghost" href="tel:+79028206002">Позвонить</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+<script src="depth.js" defer></script>
+</body>
+</html>
