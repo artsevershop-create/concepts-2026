@@ -328,14 +328,13 @@
     /* вход первого экрана: окно раскрывается, годы разъезжаются от солнца, кольцо надписи проявляется */
     var tl = gsap.timeline({ delay: withIntro ? 1.55 : .1, defaults: { ease: "power3.out" } });
     tl.fromTo(".sun-win", { scale: withIntro ? 1 : .6, opacity: withIntro ? 1 : 0 }, { scale: 1, opacity: 1, duration: 1.1, ease: "expo.out" }, 0)
-      .from(".yr-a", { xPercent: 60, opacity: 0, duration: 1.1, ease: "expo.out" }, .1)
-      .from(".yr-b", { xPercent: -60, opacity: 0, duration: 1.1, ease: "expo.out" }, .1)
-      .from(".ring", { opacity: 0, scale: .9, duration: 1.2 }, .2)
+      .from(".top-yr", { xPercent: -8, opacity: 0, duration: 1, ease: "expo.out" }, .1)
+      .from(".p-wedge", { xPercent: -100, duration: .9, ease: "expo.out" }, 0)
+      .from(".p-band", { xPercent: 30, opacity: 0, duration: .9, ease: "expo.out" }, .1)
       .from(".top-k", { y: 12, opacity: 0, duration: .6 }, .2)
       .from(".top-h", { y: 24, opacity: 0, duration: .8 }, .35)
       .from(".top-s", { y: 16, opacity: 0, duration: .7 }, .5)
-      .from(".top-a > *", { y: 16, opacity: 0, duration: .6, stagger: .08 }, .6)
-      .from(".chip", { y: 40, opacity: 0, duration: 1, stagger: .15 }, .5);
+      .from(".top-a > *", { y: 16, opacity: 0, duration: .6, stagger: .08 }, .6);
     /* склад: вход по появлению раздела */
     var tf = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
     tf.from(".lead > span", { y: 18, opacity: 0, duration: .7, stagger: .12 }, 0)
@@ -352,19 +351,14 @@
       var ry = gsap.quickTo(rack, "--py", { duration: 1.2, ease: "power3" }), rx = gsap.quickTo(rack, "--px", { duration: 1.2, ease: "power3" });
       $(".hero").addEventListener("pointermove", function (e) { ry((e.clientX / innerWidth - .5) * 10); rx((e.clientY / innerHeight - .5) * -6); });
       rack.style.transform = "rotateX(calc(var(--rx) + var(--px,0) * 1deg)) rotateY(calc(var(--ry) + var(--py,0) * 1deg))";
-      var chips = $$(".chip").map(function (c) { return { k: +c.dataset.depth, x: gsap.quickTo(c, "x", { duration: 1.4, ease: "power3" }), y: gsap.quickTo(c, "y", { duration: 1.4, ease: "power3" }) }; });
-      $(".top").addEventListener("pointermove", function (e) { var nx = e.clientX / innerWidth - .5, ny = e.clientY / innerHeight - .5; chips.forEach(function (c) { c.x(nx * c.k * 2); c.y(ny * c.k * 2); }); });
     }
     /* первый экран на прокрутке: окно‑солнце растёт на весь экран, годы разъезжаются — и мы «влетаем» на базу */
     if (window.ScrollTrigger && innerWidth > 900) {
       var cover = function () { var r = $("#sun").getBoundingClientRect(); return Math.hypot(innerWidth, innerHeight) / r.width * 1.05; };
       gsap.timeline({ scrollTrigger: { trigger: ".top", start: "top top", end: "+=85%", scrub: .5, pin: true, anticipatePin: 1, invalidateOnRefresh: true } })
         .to(".sun-win", { scale: cover, ease: "power2.in", duration: 1 }, 0)
-        .to(".ring", { opacity: 0, scale: 1.3, duration: .4 }, 0)
-        .to(".yr-a", { xPercent: -140, opacity: 0, duration: .6 }, 0)
-        .to(".yr-b", { xPercent: 140, opacity: 0, duration: .6 }, 0)
-        .to([".top-k", ".top-h", ".top-s", ".top-a", ".top-src"], { y: -40, opacity: 0, duration: .35, stagger: .03 }, 0)
-        .to(".chip-a", { x: -200, y: 120, opacity: 0, duration: .5 }, 0).to(".chip-b", { x: 200, y: -120, opacity: 0, duration: .5 }, 0);
+        .to(".p-band,.p-wedge", { opacity: 0, duration: .4 }, 0)
+        .to([".top-k", ".top-yr", ".top-h", ".top-s", ".top-a", ".top-src"], { y: -40, opacity: 0, duration: .35, stagger: .03 }, 0);
     }
     if (!window.ScrollTrigger) return;
     /* стеллаж «открывается» на прокрутке: поворот к фронту и ящики выезжают волной */
