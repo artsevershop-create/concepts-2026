@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('anim');}catch(e){}setTimeout(function(){r.classList.add('no-anim')},7000)})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Читаглавснаб — опт и розница в Чите: металл, стройматериалы, инструмент, запчасти</title>
+<meta name="description" content="Концепция редизайна сайта АО «Читаглавснаб»: строка поиска по всему ассортименту, склад‑каталог из 13 разделов, базы «Промоптторг» и «Металлоптторг», магазины «Домовой» на схеме Читы.">
+<link rel="icon" href="img/fav.png">
+<link rel="preload" href="fonts/russo-one-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/base-sky.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="scan" aria-hidden="true"><i class="sc-c"></i><i class="sc-l"></i><b class="sc-t"></b></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="Читаглавснаб, в начало"><img src="img/logo.png" alt="АО «Читаглавснаб»" width="640" height="319"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#find">Склад</a><a href="#catalog">Каталог</a><a href="#base">База</a><a href="#where">Где купить</a><a href="#b2b">Организациям</a><a href="#about">О&nbsp;компании</a><a href="#jobs">Вакансии</a><a href="#contacts">Контакты</a>
+    <a class="nav-tel" href="tel:+73022382757">+7 (3022) 38‑27‑57</a>
+  </nav>
+  <a class="hdr-tel" href="tel:+73022382757" data-cur="Позвонить">+7 (3022) 38‑27‑57</a>
+  <a class="btn btn--sm" href="#contacts" data-magnetic data-cur="Заявка"><span class="roll" data-t="Заявка">Заявка</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO: «19 ◯ 54» — солнце логотипа становится окном, в нём дрон поднимается над их базой -->
+<section class="top" id="top" aria-labelledby="topH">
+  <div class="top-in">
+    <p class="top-k"><span>АО «Читаглавснаб»</span><i aria-hidden="true"></i><span>Чита</span></p>
+    <div class="sun-row" aria-hidden="true">
+      <b class="yr-a">19</b>
+      <div class="sun" id="sun">
+        <div class="sun-win"><video id="skyV" muted playsinline loop preload="none" poster="img/base-sky.webp" width="760" height="760"><source src="img/base-sky.mp4" type="video/mp4"></video></div>
+        <svg class="ring" viewBox="0 0 600 600"><defs><path id="ringP" d="M300,300 m-272,0 a272,272 0 1,1 544,0 a272,272 0 1,1 -544,0"/></defs><text><textPath href="#ringP">ОПТ И РОЗНИЦА · ДВЕ БАЗЫ · ТРИ МАГАЗИНА «ДОМОВОЙ» · ЧИТА ·</textPath></text></svg>
+      </div>
+      <b class="yr-b">54</b>
+    </div>
+    <h1 class="top-h" id="topH"><span class="sr">АО «Читаглавснаб», с 1954 года. </span>Металл, стройматериалы, техника и&nbsp;товары для&nbsp;дома — оптом и&nbsp;в&nbsp;розницу</h1>
+    <p class="top-s">Одно из&nbsp;крупнейших оптово‑розничных предприятий Забайкалья: базы «Промоптторг» и&nbsp;«Металлоптторг», магазины «Домовой»</p>
+    <div class="top-a">
+      <a class="btn" href="#find" data-find data-magnetic data-cur="Найти"><span class="roll">Найти товар</span><i class="arr" aria-hidden="true"></i></a>
+      <a class="btn btn--ghost" href="#where" data-cur="Адреса"><span class="roll">Где купить</span></a>
+      <a class="btn btn--ghost" href="#contacts" data-cur="Заявка"><span class="roll">Заявка</span></a>
+    </div>
+  </div>
+  <figure class="chip chip-a" data-depth="14"><img src="img/domovoy.webp" alt="Магазин «Домовой»" width="860" height="550"><figcaption>Магазины «Домовой»</figcaption></figure>
+  <figure class="chip chip-b" data-depth="-10"><img src="img/yard.webp" alt="Площадка металлопроката под козловыми кранами" width="1600" height="900"><figcaption>Металл под кранами</figcaption></figure>
+  <p class="top-src">В круге — кадры видеоролика компании</p>
+</section>
+
+<!-- СКЛАД: строка поиска и стеллаж (бывший первый экран) -->
+<section class="hero" id="find" data-theme="night" aria-labelledby="findH">
+  <div class="hero-bg" aria-hidden="true">
+    <video id="heroV" muted playsinline loop preload="none" poster="img/hall-poster.webp" width="1280" height="720"><source src="img/hall.mp4" type="video/mp4"></video>
+    <i class="hero-scrim"></i><i class="hero-glow"></i><canvas class="dust" id="dust"></canvas><i class="grain"></i>
+  </div>
+  <p class="vis-note">Визуализация по&nbsp;кадру видеоролика компании</p>
+  <div class="hero-in wrap">
+    <h2 class="lead" id="findH"><span class="ld-a">Склад</span> <span class="ld-b">13 разделов на&nbsp;двух базах — найдите товар</span></h2>
+    <form class="q" id="q" role="search" autocomplete="off">
+      <label class="sr" for="qi">Что ищете? Товар или раздел каталога</label>
+      <div class="q-box">
+        <input id="qi" type="search" enterkeyhint="search" spellcheck="false" aria-controls="qres" aria-autocomplete="list" aria-expanded="false">
+        <span class="q-ph" aria-hidden="true"><b>Что ищете?</b><em id="qph">арматура</em></span>
+        <canvas class="q-dust" aria-hidden="true"></canvas>
+        <button class="q-go" type="submit" aria-label="Найти" data-cur="Найти"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13.5" cy="13.5" r="8.5"/><path d="M20 20l7 7"/></svg></button>
+        <i class="q-line" aria-hidden="true"></i>
+      </div>
+      <div class="q-res" id="qres" role="listbox" aria-label="Найдено в каталоге"></div>
+      <p class="q-hint" id="qhint" aria-live="polite"></p>
+    </form>
+    <div class="chips" aria-label="Часто ищут"><span>Часто ищут:</span>
+      <button type="button" data-q="арматура">арматура</button><button type="button" data-q="профнастил">профнастил</button><button type="button" data-q="мотопомпа">мотопомпа</button><button type="button" data-q="кабель">кабель</button><button type="button" data-q="спецодежда">спецодежда</button><button type="button" data-q="автошины">автошины</button>
+    </div>
+  </div>
+  <div class="rack-stage" id="stage">
+    <div class="rack-cam"><div class="rack" id="rack" role="group" aria-label="Стеллаж разделов каталога: выберите ящик"></div></div>
+    <p class="rack-cap"><b>13 разделов и&nbsp;2 прайса</b> — наведите или выберите ящик</p>
+  </div>
+</section>
+
+<!-- КАТАЛОГ: бирки разделов -->
+<section class="cat sec" id="catalog" aria-labelledby="catH">
+  <div class="wrap">
+    <header class="sec-h">
+      <h2 class="h2" id="catH" data-split>Каталог склада</h2>
+      <p data-reveal>Тринадцать разделов на&nbsp;двух базах: у&nbsp;каждого свой отдел и&nbsp;прямой телефон. Металл и&nbsp;трубы — на&nbsp;«Металлоптторге» в&nbsp;Кадале, остальное — на&nbsp;«Промоптторге» на&nbsp;Авиационной.</p>
+    </header>
+    <ul class="labels" id="labels"></ul>
+    <div class="prices" data-reveal>
+      <p>Цены — в&nbsp;прайсах, которые компания выкладывает на&nbsp;Google Диск:</p>
+      <a class="btn btn--ghost" href="https://drive.google.com/file/d/1VWe3J5AZ3NIR2EksbywG1kznpMTK2_GJ/view" target="_blank" rel="noopener" data-cur="Открыть"><span class="roll" data-t="Прайс «Читаглавснаб»">Прайс «Читаглавснаб»</span><i class="arr" aria-hidden="true"></i></a>
+      <a class="btn btn--ghost" href="https://drive.google.com/file/d/1oONUF6F7BNY1qJDBWM-0MmBZbFVIhqvn/view" target="_blank" rel="noopener" data-cur="Открыть"><span class="roll" data-t="Прайс «Металлоптторг»">Прайс «Металлоптторг»</span><i class="arr" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- БАЗА: кино из их видеоролика -->
+<section class="base" id="base" data-theme="night" aria-labelledby="baseH">
+  <figure class="base-hero" aria-hidden="true"><img src="img/cranes.webp" alt="" width="1600" height="900" loading="lazy"></figure>
+  <div class="wrap base-in">
+    <h2 class="h2" id="baseH" data-split>Своя база: краны, склады, ж/д&nbsp;тупик</h2>
+    <p data-reveal>Развитая система складских комплексов, собственное автохозяйство, подъездные железнодорожные и&nbsp;автомобильные пути и&nbsp;квалифицированный персонал&nbsp;— так компания описывает свой уровень обслуживания покупателей.</p>
+  </div>
+  <div class="reel wrap">
+    <figure data-img><img src="img/yard.webp" alt="Открытая площадка с металлопрокатом под козловыми кранами" width="1600" height="900" loading="lazy"><figcaption>Площадка металлопроката</figcaption></figure>
+    <figure data-img><img src="img/rail.webp" alt="Железнодорожный тупик вдоль складов базы, вид сверху" width="1600" height="900" loading="lazy"><figcaption>Подъездные ж/д&nbsp;пути</figcaption></figure>
+    <figure data-img><img src="img/boards.webp" alt="Крытый склад с пачками гипсокартона и плит" width="1400" height="788" loading="lazy"><figcaption>Крытые склады</figcaption></figure>
+    <figure data-img><img src="img/hall.webp" alt="Цех с мостовым краном и пачками металлопроката" width="1920" height="1080" loading="lazy"><figcaption>Цех с&nbsp;мостовым краном</figcaption></figure>
+    <figure data-img><img src="img/motoblock.webp" alt="Мотоблоки и мотокультиваторы в торговом зале" width="1200" height="675" loading="lazy"><figcaption>Мотоблоки и&nbsp;культиваторы</figcaption></figure>
+    <figure data-img><img src="img/tractor.webp" alt="Трактор на площадке сельхозтехники у базы" width="1200" height="675" loading="lazy"><figcaption>Сельхозтехника</figcaption></figure>
+  </div>
+  <p class="wrap base-src">Кадры — из&nbsp;видеоролика на&nbsp;главной странице glavsnab‑chita.ru</p>
+</section>
+
+<!-- ГДЕ КУПИТЬ: схема Читы -->
+<section class="where sec" id="where" aria-labelledby="whereH">
+  <div class="wrap">
+    <header class="sec-h">
+      <h2 class="h2" id="whereH" data-split>Две базы и&nbsp;три «Домовых»</h2>
+      <p data-reveal>Опт — на&nbsp;базах в&nbsp;будни, розница — в&nbsp;магазинах «Домовой» с&nbsp;понедельника по&nbsp;субботу. Выберите точку на&nbsp;схеме или адрес в&nbsp;списке.</p>
+    </header>
+    <div class="where-in">
+      <figure class="map" id="map">
+        <svg viewBox="0 0 800 520" role="img" aria-labelledby="mapT"><title id="mapT">Схема Читы: базы и магазины «Читаглавснаба»</title><g id="mapG"></g></svg>
+        <div class="map-live" id="mapLive" hidden></div>
+        <figcaption>Схема по&nbsp;координатам OpenStreetMap. Север — сверху, кольца — 2, 4 и&nbsp;6&nbsp;км от&nbsp;Авиационной,&nbsp;45.</figcaption>
+      </figure>
+      <ul class="pl" id="pl"></ul>
+    </div>
+    <p class="deliv" data-reveal><b>Доставка заказчику</b> по&nbsp;городу и&nbsp;краю своим автотранспортом — <a class="link" href="tel:+73022382755" data-cur="Позвонить">(3022) 38‑27‑55</a></p>
+  </div>
+</section>
+
+<!-- ОРГАНИЗАЦИЯМ -->
+<section class="b2b" id="b2b" data-theme="night" aria-labelledby="b2bH">
+  <div class="wrap b2b-in">
+    <h2 class="h2" id="b2bH" data-split>Организациям и&nbsp;оптовикам</h2>
+    <ol class="b2b-l">
+      <li data-reveal><b>Корпоративные и&nbsp;оптовые клиенты</b><span>основное направление работы, клиенты — крупные организации Читы и&nbsp;края</span></li>
+      <li data-reveal><b>Программы скидок</b><span>специальные условия для постоянных клиентов</span></li>
+      <li data-reveal><b>Гибкая оплата</b><span>возможна отсрочка платежа</span></li>
+      <li data-reveal><b>Доставка по&nbsp;городу и&nbsp;краю</b><span>собственным автотранспортом</span></li>
+    </ol>
+    <figure class="b2b-ph" data-img><img src="img/fleet.webp" alt="Грузовики автохозяйства компании на площадке базы" width="860" height="550" loading="lazy"></figure>
+  </div>
+  <div class="dealers" aria-labelledby="dlH">
+    <p class="wrap dl-h" id="dlH">Официальный дилер производителей</p>
+    <div class="dl-run" aria-hidden="true"><div class="dl-track" id="dlTrack"><span>BOSCH</span><i></i><span>Knauf</span><i></i><span>«Старатели»</span><i></i><span>ЛКЗ «Радуга»</span><i></i><span>«Диаманд Мирколор»</span><i></i><span>Трубная металлургическая компания</span><i></i><span>«Профсталь»</span><i></i></div></div>
+    <p class="sr">BOSCH, Knauf, ООО «Старатели», Лакокрасочный завод «Радуга», ФЛМ «Диаманд Мирколор», ЗАО «Трубная металлургическая компания», Иркутский завод «Профсталь» и другие.</p>
+  </div>
+</section>
+
+<!-- О КОМПАНИИ -->
+<section class="about sec" id="about" aria-labelledby="abH">
+  <div class="wrap about-in">
+    <p class="ab-y" aria-hidden="true"><span class="yr">1954</span></p>
+    <div class="ab-t">
+      <h2 class="h2" id="abH" data-split>С&nbsp;1954 года снабжаем Забайкалье</h2>
+      <p data-reveal>АО «Читаглавснаб» — одно из&nbsp;крупнейших оптово‑розничных предприятий Забайкальского края. В&nbsp;его составе две базы, «Промоптторг» и&nbsp;«Металлоптторг», и&nbsp;сеть розничных магазинов «Домовой».</p>
+      <p data-reveal>Долгие хозяйственные связи с&nbsp;изготовителями позволяют держать приемлемые цены при&nbsp;высоком качестве товара.</p>
+    </div>
+    <figure class="ab-ph" data-img><img src="img/office.webp" alt="Административное здание «Читаглавснаба» на улице Авиационной, 45" width="1600" height="900" loading="lazy"></figure>
+    <figure class="ab-ph ab-ph2" data-img><img src="img/domovoy.webp" alt="Магазин «Домовой» с красной вывеской" width="860" height="550" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- ВАКАНСИИ -->
+<section class="jobs" id="jobs" aria-labelledby="jbH">
+  <div class="wrap jobs-in">
+    <h2 class="h2" id="jbH" data-split>Вакансии</h2>
+    <ul class="jb-l">
+      <li data-reveal>Менеджер по&nbsp;продажам</li><li data-reveal>Менеджер по&nbsp;закупкам</li><li data-reveal>Кладовщик</li><li data-reveal>Грузчик</li>
+    </ul>
+    <p data-reveal>Нет подходящей вакансии? Отправьте анкету — компания сама предлагает проявить инициативу.</p>
+    <a class="btn" href="#contacts" data-job data-magnetic data-cur="Анкета"><span class="roll" data-t="Отправить анкету">Отправить анкету</span><i class="arr" aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ И ЗАЯВКА -->
+<section class="ct" id="contacts" data-theme="night" aria-labelledby="ctH">
+ <div class="wrap ct-in">
+  <div class="ct-t">
+    <h2 class="h2" id="ctH" data-split>Спросите наличие</h2>
+    <a class="ct-tel" href="tel:+73022382757" data-cur="Позвонить">+7 (3022) 38‑27‑57</a>
+    <p class="ct-more">Тел./факс <a class="link" href="tel:+73022382760">(3022) 38‑27‑60</a>, <a class="link" href="tel:+73022382762">38‑27‑62</a></p>
+    <a class="link ct-mail" href="mailto:chitaglavsnab@yandex.ru" data-cur="Написать">chitaglavsnab@yandex.ru</a>
+    <p>г.&nbsp;Чита, ул.&nbsp;Авиационная, 45</p>
+  </div>
+  <form class="req" id="request" data-demo-form novalidate>
+    <label class="field"><span>Что ищете: товар, количество</span><textarea id="reqT" name="Что ищете" rows="4" placeholder="Например: профнастил С8, 20 листов"></textarea></label>
+    <div class="req-2">
+      <label class="field"><span>Имя или организация</span><input name="Имя" autocomplete="organization" required></label>
+      <label class="field"><span>Телефон или почта</span><input name="Контакт" autocomplete="tel" required></label>
+    </div>
+    <label class="field"><span>Тема</span><select name="Тема" id="reqS"><option>Купить в розницу</option><option>Оптовая поставка организации</option><option>Доставка по городу и краю</option><option>Анкета на вакансию</option></select></label>
+    <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+    <button class="btn" type="submit" data-magnetic data-cur="Отправить"><span class="roll" data-t="Отправить">Отправить</span><i class="arr" aria-hidden="true"></i></button>
+    <div class="done"><p class="h3">Так заявку увидит отдел продаж</p><dl></dl><p class="note">Это макет: форма ничего не&nbsp;отправляет. Звоните по&nbsp;телефону слева.</p></div>
+  </form>
+ </div>
+ <footer class="ft wrap">
+  <span class="ft-tag"><img src="img/logo.png" alt="АО «Читаглавснаб»" width="640" height="319" loading="lazy"></span>
+  <p>© АО «Читаглавснаб», Чита</p>
+  <nav aria-label="Страницы действующего сайта"><a class="link" href="https://glavsnab-chita.ru/discounts" target="_blank" rel="noopener">Акции и&nbsp;скидки</a><a class="link" href="https://glavsnab-chita.ru/privacy" target="_blank" rel="noopener">Политика конфиденциальности</a></nav>
+ </footer>
+</section>
+</main>
+
+<dialog class="sheet" id="sheet" aria-labelledby="shH">
+  <div class="sh-in">
+    <button class="sh-x" type="button" aria-label="Закрыть" data-close></button>
+    <p class="sh-code" id="shC"></p>
+    <h3 class="h3" id="shH"></h3>
+    <ul class="sh-l" id="shL"></ul>
+    <div class="sh-f"><p id="shW"></p><a class="sh-tel" id="shT" href="#"></a></div>
+    <div class="sh-a"><a class="btn" id="shR" href="#contacts" data-cur="Заявка"><span class="roll" data-t="Спросить наличие">Спросить наличие</span><i class="arr" aria-hidden="true"></i></a><a class="link" id="shU" href="#" target="_blank" rel="noopener">Раздел на&nbsp;нынешнем сайте</a></div>
+  </div>
+</dialog>
+
+<div class="mbar"><a class="btn" href="#find" data-focusq>Найти товар</a><a class="btn btn--ghost" href="tel:+73022382757">Позвонить</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

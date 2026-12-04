@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('anim');if(!sessionStorage.getItem('kolmar-intro')&&!/nointro/.test(location.search))r.classList.add('intro')}catch(e){}})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>УК «Колмар» — угледобывающая компания Южной Якутии, Нерюнгри</title>
+<meta name="description" content="Концепция редизайна сайта угледобывающей компании «Колмар»: ГОК «Инаглинский» и ГОК «Денисовский», коксующиеся и энергетические угли, путь угля до терминала в Ванино, заявка на покупку угля, карьера, контакты.">
+<meta name="theme-color" content="#0B0B0E">
+<link rel="icon" href="img/fav.png">
+<link rel="preload" href="fonts/oranienbaum-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/seam.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><i class="cur-r"><svg viewBox="-20 -20 40 40"><path d="M0-15 13 7.5H-13z"/></svg></i><i class="cur-d"></i><b class="cur-tag"></b></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="«Колмар», в начало"><img class="lg-w" src="img/logo-white.png" alt="Колмар — угледобывающая компания" width="190" height="34"><img class="lg-d" src="img/logo.png" alt="" width="190" height="34"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#facts">Цифры</a><a href="#work">Деятельность</a><a href="#coal">Уголь</a><a href="#route">Путь&nbsp;угля</a><a href="#gok">Производство</a><a href="#people">Карьера</a><a href="#contacts">Контакты</a>
+    <span class="nav-m"><a href="tel:+74956623990">+7&nbsp;(495)&nbsp;662-39-90</a><a href="mailto:info@kolmar.ru">info@kolmar.ru</a></span>
+  </nav>
+  <a class="hdr-cta btn" href="#order" data-magnetic data-cur="Заявка"><span class="roll" data-t="Купить уголь">Купить уголь</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- ПЕРВЫЙ ЭКРАН + СИГНАТУРНАЯ СЦЕНА: чёрный кристалл распадается на грани с цифрами -->
+<section class="cx" id="top" data-theme="night" aria-label="Первый экран и ключевые цифры">
+  <div class="cx-stage">
+    <div class="cx-bg" aria-hidden="true">
+      <video class="cx-v" src="img/seam.mp4" poster="img/seam.webp" muted playsinline loop preload="metadata" disablepictureinpicture></video>
+    </div>
+    <img class="cx-still" src="img/crystal.webp" alt="" width="1200" height="1200" aria-hidden="true">
+    <canvas class="cx-gl" aria-hidden="true"></canvas>
+    <div class="cx-shade" aria-hidden="true"></div>
+    <svg class="cx-link" aria-hidden="true"><line x1="0" y1="0" x2="0" y2="0"/><circle r="5"/></svg>
+
+    <div class="hero">
+      <p class="kicker"><span>Угледобывающая компания</span><i></i><span>Южная Якутия</span><i></i><span>с&nbsp;2003&nbsp;года</span></p>
+      <h1 class="h1" aria-label="«Колмар» — грани будущего">
+        <span class="h1-a"><span>Грани</span></span>
+        <span class="h1-b"><span>будущего</span></span>
+      </h1>
+      <p class="lead">Добываем, обогащаем и&nbsp;отгружаем коксующиеся и&nbsp;энергетические угли Нерюнгринского района&nbsp;— металлургам и&nbsp;энергетикам России и&nbsp;стран&nbsp;АТР.</p>
+      <div class="hero-act">
+        <a class="btn btn-main" href="#order" data-magnetic data-cur="Заявка"><span class="roll" data-t="Заявка на покупку угля">Заявка на покупку угля</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="#facts" data-cur="Цифры"><span class="roll" data-t="Ключевые цифры">Ключевые цифры</span></a>
+      </div>
+      <p class="hint" aria-hidden="true"><i></i>Прокрутите&nbsp;— кристалл раскроется гранями</p>
+      <p class="viz-tag">Фон&nbsp;— визуализация угольного пласта</p>
+    </div>
+
+    <div class="facts" id="facts" aria-label="Ключевые цифры">
+      <h2 class="facts-h">Ключевые цифры <span>«Колмара»</span></h2>
+      <ol class="facts-list">
+        <li class="fact"><b class="fact-n">10,4 <small>млн&nbsp;т</small></b><span>угля добыто в&nbsp;2025&nbsp;году</span></li>
+        <li class="fact"><b class="fact-n">7000</b><span>человек&nbsp;— численность персонала в&nbsp;2025&nbsp;году</span></li>
+        <li class="fact"><b class="fact-n">50,7 <small>млрд&nbsp;₽</small></b><span>инвестиций в&nbsp;социально-экономическое развитие региона за&nbsp;2023–2025&nbsp;годы</span></li>
+        <li class="fact"><b class="fact-n">&gt;&nbsp;1 <small>млрд&nbsp;т</small></b><span>балансовые запасы; большая часть&nbsp;— дефицитные марки коксующихся углей</span></li>
+        <li class="fact"><b class="fact-n">Топ-5</b><span>производителей коксующегося угля в&nbsp;России</span></li>
+        <li class="fact"><b class="fact-n">24 <small>млн&nbsp;т</small></b><span>проектная мощность перевалки собственного терминала в&nbsp;бухте Мучке, Ванино</span></li>
+        <li class="fact"><b class="fact-n">1-я</b><span>в&nbsp;стране шахта с&nbsp;камерно-столбовой отработкой&nbsp;— «Денисовская»</span></li>
+      </ol>
+      <div class="facts-ctl" role="group" aria-label="Листать цифры">
+        <button class="fc-prev" type="button" aria-label="Предыдущая грань" data-cur="Назад"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <span class="fc-dots" aria-hidden="true"></span>
+        <span class="fc-num" aria-live="polite">1&nbsp;/&nbsp;7</span>
+        <button class="fc-next" type="button" aria-label="Следующая грань" data-cur="Дальше"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ДЕЯТЕЛЬНОСТЬ -->
+<section class="work sheet" id="work" aria-labelledby="work-h">
+  <div class="wrap work-in">
+    <div class="work-head">
+      <p class="eyebrow" data-reveal>О&nbsp;компании</p>
+      <h2 class="h2" id="work-h" data-split>Полный цикл: от&nbsp;пласта до&nbsp;причала</h2>
+      <p class="work-lead" data-reveal>Угледобывающая компания «Колмар» основана в&nbsp;2003&nbsp;году и&nbsp;ведёт основную деятельность в&nbsp;Республике Саха (Якутия). В&nbsp;составе&nbsp;— добычные и&nbsp;перерабатывающие предприятия, сбытовые и&nbsp;логистические структуры. ГОК «Денисовский» и&nbsp;ГОК «Инаглинский»&nbsp;— якорные резиденты ТОР «Южная Якутия».</p>
+    </div>
+    <figure class="work-ph tilt" data-img data-cur="Фото">
+      <img src="img/of-inagl.webp" alt="Обогатительная фабрика ГОК «Инаглинский»: корпуса и конвейерные галереи" width="1800" height="1200" loading="lazy">
+      <figcaption>ГОК «Инаглинский»</figcaption>
+    </figure>
+    <ul class="dirs">
+      <li class="dir spot" data-reveal><svg viewBox="0 0 26 22" aria-hidden="true"><path d="M13 1 25 21H1z"/></svg><h3>Добыча</h3><p>Подземным и&nbsp;открытым способами: шахты «Денисовская», «Восточная Денисовская», «Инаглинская», участки открытых горных работ.</p></li>
+      <li class="dir spot" data-reveal><svg viewBox="0 0 26 22" aria-hidden="true"><path d="M13 1 25 21H1z"/></svg><h3>Переработка</h3><p>Обогатительные фабрики «Денисовская», «Инаглинская-1» и&nbsp;«Инаглинская-2».</p></li>
+      <li class="dir spot" data-reveal><svg viewBox="0 0 26 22" aria-hidden="true"><path d="M13 1 25 21H1z"/></svg><h3>Отгрузка и&nbsp;перевалка</h3><p>Отгрузка потребителям и&nbsp;перевалка угля в&nbsp;собственном терминале.</p></li>
+      <li class="dir spot" data-reveal><svg viewBox="0 0 26 22" aria-hidden="true"><path d="M13 1 25 21H1z"/></svg><h3>Строительство</h3><p>Подземные горные выработки, промышленные, инфраструктурные и&nbsp;социальные объекты.</p></li>
+      <li class="dir spot" data-reveal><svg viewBox="0 0 26 22" aria-hidden="true"><path d="M13 1 25 21H1z"/></svg><h3>Ремонт техники</h3><p>Ремонтно-производственная база «Колмар»: карьерная техника и&nbsp;горно-шахтное оборудование, 100&nbsp;тёплых боксов.</p></li>
+      <li class="dir spot" data-reveal><svg viewBox="0 0 26 22" aria-hidden="true"><path d="M13 1 25 21H1z"/></svg><h3>Проектирование</h3><p>Проектная и&nbsp;рабочая документация, инженерные изыскания.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- УГОЛЬ: марки и рынки -->
+<section class="coal" id="coal" data-theme="night" aria-labelledby="coal-h">
+  <div class="wrap coal-in">
+    <div class="coal-head">
+      <p class="eyebrow" data-reveal>Продукция и&nbsp;сбыт</p>
+      <h2 class="h2" id="coal-h" data-split>Высокоценные и&nbsp;остродефицитные угли</h2>
+    </div>
+    <div class="seg" role="tablist" aria-label="Рынок">
+      <i class="seg-thumb" aria-hidden="true"></i><i class="seg-hover" aria-hidden="true"></i>
+      <button role="tab" id="t-exp" aria-controls="p-exp" aria-selected="true" type="button">Экспорт</button>
+      <button role="tab" id="t-dom" aria-controls="p-dom" aria-selected="false" tabindex="-1" type="button">Внутренний рынок</button>
+    </div>
+    <div class="mk-panels">
+      <div class="mk-panel" id="p-exp" role="tabpanel" aria-labelledby="t-exp">
+        <ul class="marks">
+          <li data-reveal class="mark"><b>К</b><span>коксующийся</span></li>
+          <li data-reveal class="mark"><b>КЖ</b><span>коксующийся</span></li>
+          <li data-reveal class="mark mark--e"><b>СС</b><span>энергетический</span></li>
+        </ul>
+        <p class="mk-text">Поставки в&nbsp;страны АТР через собственный терминал «ВаниноТрансУголь» в&nbsp;бухте Мучке. Задача&nbsp;— международная трейдинговая компания и&nbsp;«пакетные» предложения для конечных потребителей.</p>
+      </div>
+      <div class="mk-panel" id="p-dom" role="tabpanel" aria-labelledby="t-dom" hidden>
+        <ul class="marks">
+          <li data-reveal class="mark mark--e"><b>СС</b><span>энергетический</span></li>
+          <li data-reveal class="mark"><b>К</b><span>электростанции, Кузбасс</span></li>
+          <li data-reveal class="mark"><b>КЖ</b><span>фабрики Кузбасса</span></li>
+          <li data-reveal class="mark"><b>Ж</b><span>электростанции</span></li>
+        </ul>
+        <p class="mk-text">Угли марок СС, К, Ж&nbsp;— электростанциям ПАО «РусГидро», Южной Якутии, Хабаровского и&nbsp;Приморского края, объектам ЖКХ и&nbsp;промышленным предприятиям Якутии. Марки К и&nbsp;КЖ&nbsp;— на&nbsp;обогатительные фабрики Кузбасса для коксохимических и&nbsp;металлургических предприятий.</p>
+      </div>
+    </div>
+    <article class="lab">
+      <figure class="lab-ph" data-img><img src="img/lab.webp" alt="Сотрудница углехимической лаборатории за работой" width="900" height="334" loading="lazy"></figure>
+      <div class="lab-tx">
+        <h3>Углехимическая лаборатория</h3>
+        <p>Создана в&nbsp;2013&nbsp;году. Анализы&nbsp;— по&nbsp;межгосударственным стандартам; сходимость результатов регулярно сверяется с&nbsp;независимой лабораторией SGS.</p>
+        <ul class="lab-list">
+          <li>влажность</li><li>зольность</li><li>выход летучих веществ</li><li>общая сера</li><li>теплота сгорания</li><li>пластометрия (X,&nbsp;Y)</li><li>индекс вспучивания FSI</li><li>пластичность по&nbsp;Гизелеру</li><li>петрография</li>
+        </ul>
+      </div>
+    </article>
+    <a class="coal-cta link" href="#order" data-cur="Заявка">Оформить заявку на&nbsp;уголь&nbsp;→</a>
+  </div>
+</section>
+
+<!-- ПУТЬ УГЛЯ ДО ПОРТА -->
+<section class="route" id="route" data-theme="night" aria-labelledby="route-h">
+  <div class="route-in">
+    <div class="route-map">
+      <svg class="rmap" viewBox="-100 0 1100 805" role="img" aria-label="Схема: от Нерюнгри по АЯМ и БАМу до Ванино">
+        <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9AA6D6"/><stop offset="1" stop-color="#E1142B"/></linearGradient></defs>
+        <g class="rm-grid" aria-hidden="true"></g>
+        <path class="rm-base" d="M79.6,82.4 L80.9,214.3 L281.8,260.6 L402.8,449.8 L495,571 L727.5,617.2 L897.9,744.2"/>
+        <path class="rm-line" id="rmline" d="M79.6,82.4 L80.9,214.3 L281.8,260.6 L402.8,449.8 L495,571 L727.5,617.2 L897.9,744.2"/>
+        <g class="rm-wagon" aria-hidden="true"><rect x="-13" y="-7" width="26" height="14" rx="3"/></g>
+        <g class="rm-pts">
+          <g class="rm-pt" data-i="0" transform="translate(79.6 82.4)"><circle r="9"/><text x="18" y="-8">Нерюнгри</text><text class="sm" x="18" y="14">шахты, разрезы, ОФ</text></g>
+          <g class="rm-pt" data-i="1" transform="translate(80.9 214.3)"><circle r="6"/><text x="-18" y="8" text-anchor="end">Тында</text></g>
+          <g class="rm-pt" data-i="2" transform="translate(281.8 260.6)"><circle r="4"/><text x="14" y="-8" class="sm">БАМ</text></g>
+          <g class="rm-pt" data-i="3" transform="translate(495 571)"><circle r="4"/><text x="-16" y="36" class="sm" text-anchor="end">Новый Ургал</text></g>
+          <g class="rm-pt" data-i="4" transform="translate(727.5 617.2)"><circle r="6"/><text x="0" y="-20" text-anchor="middle">Комсомольск-на-Амуре</text></g>
+          <g class="rm-pt rm-port" data-i="5" transform="translate(897.9 744.2)"><circle r="10"/><text x="-22" y="46" text-anchor="end">Ванино, бухта Мучке</text></g>
+        </g>
+        <text class="rm-atr" x="990" y="470" text-anchor="end">→ страны АТР</text>
+        <g class="rm-reg" aria-hidden="true"><text x="420" y="110">Республика Саха (Якутия)</text><text x="60" y="520">Амурская область</text><text x="610" y="430">Хабаровский край</text><text x="990" y="790" transform="rotate(-90 990 790)">Татарский пролив</text></g>
+      </svg>
+      <p class="rm-note">Схема по&nbsp;координатам OpenStreetMap, без масштаба путей</p>
+    </div>
+    <div class="route-steps">
+      <p class="eyebrow" data-reveal>Логистика</p>
+      <h2 class="h2" id="route-h" data-split>Путь угля до&nbsp;порта</h2>
+      <ol class="steps">
+        <li class="step is-on" data-p="0"><button type="button" data-cur="Этап"><b>Пласт и&nbsp;фабрика</b><span>Шахты и&nbsp;разрезы Нерюнгринского района. Южноякутские угли отличает крайне низкое содержание метана.</span></button></li>
+        <li class="step" data-p=".25"><button type="button" data-cur="Этап"><b>Железная дорога</b><span>Линия ст.&nbsp;Чульбасс&nbsp;— ГОК «Инаглинский» построена в&nbsp;2015&nbsp;году; дальше&nbsp;— к&nbsp;портам через БАМ и&nbsp;Транссиб. Основной поток&nbsp;— по&nbsp;железной дороге, региональным ТЭЦ&nbsp;— автотранспортом.</span></button></li>
+        <li class="step" data-p=".62"><button type="button" data-cur="Этап"><b>На&nbsp;металлургию России</b><span>Марки К и&nbsp;КЖ&nbsp;— на&nbsp;обогатительные фабрики Кузбасса, энергетические угли&nbsp;— на&nbsp;электростанции Дальнего Востока.</span></button></li>
+        <li class="step" data-p="1"><button type="button" data-cur="Этап"><b>Терминал «ВаниноТрансУголь»</b><span>Собственный терминал в&nbsp;бухте Мучке: проектная мощность перевалки 24&nbsp;млн&nbsp;т, технологии подавления угольной пыли, более 600 новых рабочих мест.</span></button></li>
+      </ol>
+      <div class="route-ph">
+        <figure data-img><img src="img/train.webp" alt="Визуализация: угольный состав в зимней тайге" width="1376" height="768" loading="lazy"><figcaption>Визуализация</figcaption></figure>
+        <figure data-img><img src="img/port.webp" alt="Визуализация: угольный терминал на берегу бухты на рассвете" width="1376" height="768" loading="lazy"><figcaption>Визуализация</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ПРОИЗВОДСТВО -->
+<section class="gok sheet" id="gok" aria-labelledby="gok-h">
+  <div class="wrap">
+    <div class="gok-head">
+      <p class="eyebrow" data-reveal>Производство</p>
+      <h2 class="h2" id="gok-h" data-split>Два горно-обогатительных комплекса</h2>
+    </div>
+    <div class="goks">
+      <article class="gk">
+        <figure class="gk-ph" data-img><img src="img/gok-inagl.webp" alt="Промплощадка ГОК «Инаглинский»" width="1800" height="1200" loading="lazy"></figure>
+        <h3>ГОК «Инаглинский»</h3>
+        <p>Приоритетный проект развития Дальнего Востока. Чульмаканское и&nbsp;Верхне-Талуминское месторождения.</p>
+        <dl class="gk-dl">
+          <div><dt>Шахта «Инаглинская»</dt><dd>запущена в&nbsp;2020; проектная мощность 8&nbsp;млн&nbsp;т рядового угля в&nbsp;год</dd></div>
+          <div><dt>ОФ «Инаглинская-2»</dt><dd>проектная мощность переработки 12&nbsp;млн&nbsp;т в&nbsp;год</dd></div>
+          <div><dt>ОФ «Инаглинская-1»</dt><dd>построена в&nbsp;2016</dd></div>
+          <div><dt>Участок открытых горных работ</dt><dd>с&nbsp;2015 года</dd></div>
+        </dl>
+      </article>
+      <article class="gk">
+        <figure class="gk-ph" data-img><img src="img/of-den.webp" alt="Корпус обогатительной фабрики «Денисовская»" width="1600" height="1067" loading="lazy"></figure>
+        <h3>ГОК «Денисовский»</h3>
+        <p>Денисовское каменноугольное месторождение. «Колмар» первым в&nbsp;России получил разрешение и&nbsp;добывает уголь камерно-столбовым способом на&nbsp;глубине более 200&nbsp;метров.</p>
+        <dl class="gk-dl">
+          <div><dt>Шахта «Денисовская»</dt><dd>три комплекта оборудования КСО, свыше 2&nbsp;млн&nbsp;т в&nbsp;год</dd></div>
+          <div><dt>Шахта «Восточная Денисовская»</dt><dd>введена в&nbsp;2021; 4&nbsp;млн&nbsp;т в&nbsp;год, отработка «лавой»</dd></div>
+          <div><dt>ОФ «Денисовская»</dt><dd>введена в&nbsp;2018; 6&nbsp;млн&nbsp;т в&nbsp;год</dd></div>
+        </dl>
+      </article>
+    </div>
+
+    <div class="chart" aria-labelledby="ch-h">
+      <div class="chart-top">
+        <h3 id="ch-h">Объём добычи, млн&nbsp;т</h3>
+        <div class="ch-keys" role="group" aria-label="Показать комплекс">
+          <button type="button" class="ch-key is-on" data-k="i" aria-pressed="true"><i></i>«Инаглинский»</button>
+          <button type="button" class="ch-key is-on" data-k="d" aria-pressed="true"><i></i>«Денисовский»</button>
+        </div>
+      </div>
+      <div class="ch-bars"></div>
+      <p class="ch-src">По&nbsp;данным раздела «Инвесторам&nbsp;→ Ключевые показатели»</p>
+    </div>
+  </div>
+</section>
+
+<!-- ИСТОРИЯ: пласты лет -->
+<section class="hist" id="history" data-theme="night" aria-labelledby="hist-h">
+  <div class="wrap hist-top">
+    <h2 class="h2" id="hist-h" data-split>Пласты истории</h2>
+    <div class="hist-ctl"><button class="hc-prev" type="button" aria-label="Назад по годам" data-cur="Назад"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="hc-next" type="button" aria-label="Вперёд по годам" data-cur="Дальше"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+  <ol class="strata" tabindex="0" aria-label="Хронология, листается вбок">
+    <li><b>2003</b><p>Образовано ОАО «Нерюнгриуголь»&nbsp;— начало истории компании.</p></li>
+    <li><b>2007</b><p>Приобретена шахта «Денисовская».</p></li>
+    <li><b>2009</b><p>Введена первая очередь шахты «Денисовская».</p></li>
+    <li><b>2012</b><p>Лицензия на&nbsp;Западный участок Чульмаканского месторождения: балансовые запасы 613&nbsp;млн&nbsp;т.</p></li>
+    <li><b>2015</b><p>Образованы ГОК «Денисовский» и&nbsp;ГОК «Инаглинский»; построена железная дорога ст.&nbsp;Чульбасс&nbsp;— ГОК «Инаглинский».</p></li>
+    <li><b>2016</b><p>Введена обогатительная фабрика «Инаглинская-1».</p></li>
+    <li><b>2017</b><p>Оба ГОКа&nbsp;— первые резиденты ТОР «Южная Якутия».</p></li>
+    <li><b>2018</b><p>Фабрика «Денисовская» на&nbsp;6&nbsp;млн&nbsp;т; заработала ремонтно-производственная база.</p></li>
+    <li><b>2020</b><p>Запуск первых очередей шахты «Инаглинская» и&nbsp;фабрики «Инаглинская-2».</p></li>
+    <li><b>2021</b><p>Введена шахта «Восточная Денисовская» на&nbsp;4&nbsp;млн&nbsp;т в&nbsp;год.</p></li>
+    <li><b>2022</b><p>Начато строительство второй очереди фабрики «Инаглинская-2».</p></li>
+  </ol>
+</section>
+
+<!-- ЛЮДИ И КАРЬЕРА -->
+<section class="people sheet" id="people" aria-labelledby="ppl-h">
+  <div class="wrap people-in">
+    <div class="ppl-tx">
+      <p class="eyebrow" data-reveal>Карьера</p>
+      <h2 class="h2" id="ppl-h" data-split>Люди крепкой породы</h2>
+      <p data-reveal>С&nbsp;2019&nbsp;года «Колмар» удерживает звание «Лучший работодатель» премии «Звезда Дальнего Востока». Собственный учебный центр, программа «Наставничество»&nbsp;— около 450&nbsp;наставников, путь от&nbsp;горнорабочего до&nbsp;начальника участка&nbsp;— за&nbsp;три года.</p>
+      <ul class="ppl-pr" data-reveal>
+        <li>Проходчик шахты</li><li>Машинист горно-выемочных машин</li><li>Токарь</li><li>Геолог</li><li>Маркшейдер</li>
+      </ul>
+      <div class="ppl-act" data-reveal>
+        <a class="btn" href="tel:+79248797634" data-magnetic data-cur="Позвонить"><span class="roll" data-t="8&nbsp;(924)&nbsp;879-76-34">8&nbsp;(924)&nbsp;879-76-34</span></a>
+        <a class="link" href="mailto:rabota@kolmar.ru">rabota@kolmar.ru</a>
+      </div>
+      <p class="ppl-note" data-reveal>Отдел по&nbsp;подбору персонала, телефон круглосуточный.</p>
+    </div>
+    <div class="mosaic">
+      <figure class="m1 tilt" data-img data-cur="Фото"><img src="img/crew-mine.webp" alt="Смена горняков в шахте" width="1280" height="960" loading="lazy"></figure>
+      <figure class="m2 tilt" data-img data-cur="Фото"><img src="img/women.webp" alt="Сотрудницы «Колмара» в касках" width="1280" height="960" loading="lazy"></figure>
+      <figure class="m3 tilt" data-img data-cur="Фото"><img src="img/p-lamp.webp" alt="Горняк с фонарём на каске" width="448" height="299" loading="lazy"></figure>
+      <figure class="m4 tilt" data-img data-cur="Фото"><img src="img/belaz.webp" alt="Карьерный самосвал на участке открытых работ" width="1400" height="933" loading="lazy"></figure>
+      <figure class="m5 tilt" data-img data-cur="Фото"><img src="img/crew-snow.webp" alt="Бригада у административного здания зимой" width="1280" height="960" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ЗАЯВКА НА ПОКУПКУ УГЛЯ -->
+<section class="order" id="order" data-theme="night" aria-labelledby="ord-h">
+  <div class="wrap order-in">
+    <div class="ord-tx">
+      <p class="eyebrow" data-reveal>Покупателям</p>
+      <h2 class="h2" id="ord-h" data-split>Заявка на&nbsp;покупку угля</h2>
+      <p data-reveal>Выберите марку, рынок и&nbsp;объём&nbsp;— заявка уйдёт в&nbsp;коммерческую службу. Торговая политика по&nbsp;реализации угля опубликована в&nbsp;разделе «Сбыт».</p>
+      <ol class="ord-steps" data-reveal><li>Марка и&nbsp;объём</li><li>Рынок и&nbsp;период</li><li>Контакты</li></ol>
+    </div>
+    <form class="req" data-demo-form novalidate>
+      <fieldset class="chips">
+        <legend>Марка угля</legend>
+        <label><input type="checkbox" name="Марка" value="К"><span>К</span></label>
+        <label><input type="checkbox" name="Марка" value="КЖ"><span>КЖ</span></label>
+        <label><input type="checkbox" name="Марка" value="Ж"><span>Ж</span></label>
+        <label><input type="checkbox" name="Марка" value="СС"><span>СС</span></label>
+      </fieldset>
+      <fieldset class="chips chips--r">
+        <legend>Рынок</legend>
+        <label><input type="radio" name="Рынок" value="Внутренний" checked><span>Внутренний</span></label>
+        <label><input type="radio" name="Рынок" value="Экспорт"><span>Экспорт</span></label>
+      </fieldset>
+      <div class="req-row">
+        <label class="field"><span>Объём, тонн в&nbsp;месяц</span><input name="Объём" inputmode="numeric" autocomplete="off"></label>
+        <label class="field"><span>Период поставки</span><input name="Период" placeholder="например, I квартал 2027" autocomplete="off"></label>
+      </div>
+      <div class="req-row">
+        <label class="field"><span>Компания</span><input name="Компания" autocomplete="organization"></label>
+        <label class="field"><span>Контактное лицо</span><input name="Имя" autocomplete="name"></label>
+      </div>
+      <div class="req-row">
+        <label class="field"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel"></label>
+        <label class="field"><span>E-mail</span><input name="E-mail" type="email" autocomplete="email"></label>
+      </div>
+      <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn btn-main" type="submit" data-magnetic data-cur="Отправить"><span class="roll" data-t="Отправить заявку">Отправить заявку</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+      <div class="done" role="status"><b>Заявка собрана</b><p>Демо: в&nbsp;коммерческую службу ушло бы письмо с&nbsp;такими полями. Наружу ничего не&nbsp;отправлено.</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="ct sheet" id="contacts" aria-labelledby="ct-h">
+  <div class="wrap">
+    <h2 class="h2" id="ct-h" data-split>Контакты</h2>
+    <div class="offices">
+      <article class="off" data-reveal>
+        <p class="off-t">Управляющая компания, Москва</p>
+        <p class="off-a">123112, Москва, 1-й&nbsp;Красногвардейский проезд, д.&nbsp;21, стр.&nbsp;1, БЦ «ОКО», 39&nbsp;этаж</p>
+        <p class="off-c"><a class="link" href="tel:+74956623990">+7&nbsp;(495)&nbsp;662-39-90</a><span>факс +7&nbsp;(495)&nbsp;662-39-98</span><a class="link" href="mailto:info@kolmar.ru">info@kolmar.ru</a></p>
+        <div class="off-map" data-ll="37.5345516,55.7500448"><button class="mapbtn" type="button" data-cur="Карта">Показать на&nbsp;карте</button><a class="link" href="https://yandex.ru/maps/?rtext=~55.7500448,37.5345516" target="_blank" rel="noopener">Построить маршрут</a></div>
+      </article>
+      <article class="off" data-reveal>
+        <p class="off-t">Нерюнгри, Республика Саха (Якутия)</p>
+        <p class="off-a">678960, г.&nbsp;Нерюнгри, пр-т Геологов, д.&nbsp;55, корп.&nbsp;1</p>
+        <p class="off-c"><a class="link" href="tel:+74114797140">+7&nbsp;(41147)&nbsp;97-140</a><span>факс +7&nbsp;(41147)&nbsp;46-407</span><a class="link" href="mailto:office@kolmar.ru">office@kolmar.ru</a></p>
+        <div class="off-map" data-ll="124.7090373,56.6652439"><button class="mapbtn" type="button" data-cur="Карта">Показать на&nbsp;карте</button><a class="link" href="https://yandex.ru/maps/?rtext=~56.6652439,124.7090373" target="_blank" rel="noopener">Построить маршрут</a></div>
+      </article>
+      <article class="off off--dark" data-reveal>
+        <p class="off-t">Линия доверия</p>
+        <p class="off-a">Сообщения о&nbsp;злоупотреблениях и&nbsp;противоправных действиях.</p>
+        <p class="off-c"><a class="link" href="mailto:security@kolmar.ru">security@kolmar.ru</a><a class="link" href="tel:+79245602525">+7&nbsp;924&nbsp;560-25-25</a><span>звонок или WhatsApp</span></p>
+        <p class="off-t off-t2">Подбор персонала</p>
+        <p class="off-c"><a class="link" href="tel:+79248797634">8&nbsp;(924)&nbsp;879-76-34</a><span>круглосуточно</span><a class="link" href="mailto:rabota@kolmar.ru">rabota@kolmar.ru</a></p>
+      </article>
+    </div>
+    <ul class="soc" data-reveal>
+      <li><a href="https://t.me/kolmar_uk" target="_blank" rel="noopener">Telegram</a></li>
+      <li><a href="https://vk.com/uk_kolmar" target="_blank" rel="noopener">ВКонтакте</a></li>
+      <li><a href="https://rutube.ru/channel/30256895/" target="_blank" rel="noopener">Rutube</a></li>
+      <li><a href="https://ok.ru/group/57414913163499" target="_blank" rel="noopener">Одноклассники</a></li>
+      <li><a href="https://www.youtube.com/channel/UCNzSWgsBAr5nT2TPxAR4w5Q" target="_blank" rel="noopener">YouTube</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="ft" data-theme="night">
+  <div class="wrap ft-in">
+    <img src="img/logo-white.png" alt="Колмар — угледобывающая компания" width="220" height="40" loading="lazy">
+    <p>© Угледобывающая компания «Колмар», 2026. Концепция редизайна: тексты, цифры и&nbsp;фото&nbsp;— с&nbsp;сайта kolmar.ru; фон первого экрана и&nbsp;два кадра пути угля&nbsp;— визуализация.</p>
+    <a class="link" href="#top">Наверх ↑</a>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn" href="#order">Купить уголь</a><a class="btn btn--ghost" href="tel:+74956623990">Позвонить</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="app.js" defer></script>
+<script type="module" src="crystal.js"></script>
+</body>
+</html>

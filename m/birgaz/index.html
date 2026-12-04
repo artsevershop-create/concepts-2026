@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{sessionStorage.getItem('bg-seen')&&r.classList.add('seen');var a=JSON.parse(localStorage.getItem('bg-a11y')||'null');if(a&&a.on){r.classList.add('a11y');r.dataset.fs=a.fs||'1.2';r.dataset.scheme=a.scheme||'bw';r.dataset.ls=a.ls||'0';r.dataset.img=a.img||'on'}}catch(e){}
+/* преролл: только первый заход за сессию, без ?nointro, без reduced motion и не в версии для слабовидящих */
+try{if(!/[?&]nointro/.test(location.search)&&!r.classList.contains('a11y')&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('bg-intro'))r.classList.add('intro')}catch(e){}})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>АО «Биробиджаноблгаз» — газ в каждый дом Еврейской автономной области</title>
+<meta name="description" content="Концепция редизайна сайта АО «Биробиджаноблгаз»: аварийная служба 104, показания, договор на ТО газового оборудования и оплата — с первого экрана.">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="fonts/lora-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/roboto-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cur" aria-hidden="true"><i class="cur-knob"><i class="cur-notch"></i><svg class="cur-fl" viewBox="0 0 16 22"><path d="M8 1C10 6 14 8.5 14 14a6 6 0 0 1-12 0C2 10 5 8 6 4.5 6.8 6.5 7.6 4 8 1Z"/></svg></i><b class="cur-tag"></b></div>
+<a class="skip" href="#main">К содержанию</a>
+<div class="prog" aria-hidden="true"><i></i></div>
+
+<div class="ap" id="a11y" role="region" aria-labelledby="a11y-h" hidden>
+  <div class="wrap ap-in">
+    <p class="ap-h" id="a11y-h">Версия для слабовидящих</p>
+    <fieldset><legend>Размер текста</legend>
+      <label><input type="radio" name="fs" value="1"><span>А</span></label><label><input type="radio" name="fs" value="1.2"><span style="font-size:1.2em">А</span></label><label><input type="radio" name="fs" value="1.4"><span style="font-size:1.4em">А</span></label>
+    </fieldset>
+    <fieldset><legend>Цвета</legend>
+      <label><input type="radio" name="scheme" value="bw"><span class="sw-bw">Чёрным по&nbsp;белому</span></label><label><input type="radio" name="scheme" value="wb"><span class="sw-wb">Белым по&nbsp;чёрному</span></label><label><input type="radio" name="scheme" value="blue"><span class="sw-blue">Синим по&nbsp;голубому</span></label>
+    </fieldset>
+    <fieldset><legend>Интервал между буквами</legend>
+      <label><input type="radio" name="ls" value="0"><span>Обычный</span></label><label><input type="radio" name="ls" value="1"><span>Широкий</span></label>
+    </fieldset>
+    <fieldset><legend>Изображения</legend>
+      <label><input type="radio" name="img" value="on"><span>Показать</span></label><label><input type="radio" name="img" value="off"><span>Скрыть</span></label>
+    </fieldset>
+    <button type="button" class="ap-off" data-a11y-off>Обычная версия сайта</button>
+  </div>
+</div>
+
+<header class="hdr" data-header>
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="АО «Биробиджаноблгаз», на главную"><img src="img/logo-white.png" alt="" width="628" height="411"><span>Биробиджан<wbr>облгаз</span></a>
+    <nav class="nav" data-menu aria-label="Разделы">
+      <a href="#residents">Жителям</a><a href="#home-gas">Газ в&nbsp;доме</a><a href="#rules">Правила&nbsp;2026</a><a href="#where">Где заключить договор</a><a href="#about">О&nbsp;компании</a><a href="#contacts">Контакты</a>
+      <i class="nav-run" aria-hidden="true"></i>
+    </nav>
+    <div class="hdr-act">
+      <button class="eye" type="button" data-a11y-on aria-label="Версия для слабовидящих" data-cur="Крупнее"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.2"/></svg><span>Для слабовидящих</span></button>
+      <a class="hdr-104" href="tel:104" data-cur="Позвонить"><b>104</b><span>аварийная</span></a>
+      <button class="burger" type="button" data-burger aria-expanded="false" aria-label="Меню"></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============ ПЕРВЫЙ ЭКРАН: пламя в центре, заголовок под ним, действия ============ -->
+<section class="hero" id="top" data-theme="night">
+  <div class="hero-bg" aria-hidden="true">
+    <video class="hero-vid" poster="img/yard-poster.webp" muted playsinline loop preload="metadata"><source src="img/yard.webm" type="video/webm"><source src="img/yard.mp4" type="video/mp4"></video>
+    <img class="hero-poster" src="img/yard-poster.webp" alt="" width="1280" height="720" fetchpriority="high">
+  </div>
+  <div class="hero-in">
+    <div class="flame" aria-hidden="true">
+      <img class="flame-still" src="img/flame.webp" alt="" width="640" height="720">
+      <canvas class="flame-gl"></canvas>
+    </div>
+    <p class="hero-k"><span>АО «Биробиджаноблгаз»</span><span>Еврейская автономная область · с&nbsp;1963&nbsp;года</span></p>
+    <h1 class="hero-h"><span class="ln"><span>Газ в&nbsp;каждый</span></span> <span class="ln"><span><em>дом</em></span></span></h1>
+    <p class="hero-lead">Газораспределительная организация области: возим сжиженный газ в&nbsp;дворовые ёмкости и&nbsp;баллонах, обслуживаем газовое оборудование в&nbsp;квартирах и&nbsp;домах.</p>
+    <ul class="acts" aria-label="Быстрые действия">
+      <li><a class="act act--sos" href="tel:104" data-cur="Позвонить" data-ign="1"><span class="act-n">104</span><span class="act-t">Пахнет газом</span><span class="act-s">Единый телефон аварийной газовой службы</span></a></li>
+      <li><a class="act" href="#readings" data-cur="Открыть" data-ign=".6"><span class="act-i"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="18" rx="3"/><path d="M10 13h3M15 13h3M20 13h2M10 19h12"/></svg></span><span class="act-t">Передать показания</span><span class="act-s">Счётчик газа — без звонка</span></a></li>
+      <li><a class="act" href="#contract" data-cur="Открыть" data-ign=".6"><span class="act-i"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4h10l6 6v18H9z"/><path d="M19 4v6h6M13 17h8M13 22h6"/></svg></span><span class="act-t">Договор на&nbsp;ТО и&nbsp;подключение</span><span class="act-s">Новые правила с&nbsp;1&nbsp;марта 2026</span></a></li>
+      <li><a class="act" href="#pay" data-cur="Открыть" data-ign=".6"><span class="act-i"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="8" width="24" height="17" rx="3"/><path d="M4 13h24M9 20h5"/></svg></span><span class="act-t">Оплатить газ</span><span class="act-s">По лицевому счёту</span></a></li>
+    </ul>
+  </div>
+  <p class="viz">Визуализация · Unitool</p>
+</section>
+
+<!-- ============ ЖИТЕЛЯМ: вкладки действий ============ -->
+<section class="sec residents" id="residents">
+  <div class="wrap">
+    <div class="res-head">
+      <h2 data-split>Всё, что нужно абоненту, — <em>на&nbsp;одной странице</em></h2>
+      <p data-reveal>Четыре дела, ради которых заходят на&nbsp;сайт газовой службы. Аварийный телефон всегда виден в&nbsp;шапке.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Действия абонента">
+      <button role="tab" id="t-sos" aria-controls="p-sos" aria-selected="true">Пахнет газом</button>
+      <button role="tab" id="t-read" aria-controls="p-read" aria-selected="false" tabindex="-1">Показания</button>
+      <button role="tab" id="t-con" aria-controls="p-con" aria-selected="false" tabindex="-1">Договор на&nbsp;ТО</button>
+      <button role="tab" id="t-pay" aria-controls="p-pay" aria-selected="false" tabindex="-1">Оплата</button>
+      <i class="tabs-run" aria-hidden="true"></i>
+    </div>
+
+    <div class="panel panel--sos" id="p-sos" role="tabpanel" aria-labelledby="t-sos">
+      <div class="sos-call">
+        <p class="sos-k">Единый телефон аварийной газовой службы</p>
+        <a class="sos-n" href="tel:104" data-cur="Позвонить">104</a>
+        <p>При запахе газа в&nbsp;квартире или подъезде звоните немедленно.</p>
+      </div>
+      <ol class="sos-steps">
+        <li><b>Звоните 104</b><span>Сразу, как почувствовали запах газа в&nbsp;квартире или подъезде.</span></li>
+        <li><b>Закройте краны</b><span>На&nbsp;газовых плитах.</span></li>
+        <li><b>Пустите мастеров</b><span>Обеспечьте доступ работникам «Биробиджаноблгаза» в&nbsp;подъезд.</span></li>
+        <li><b>Уезжаете надолго?</b><span>Перекройте кран на&nbsp;внутриквартирном газопроводе и&nbsp;оставьте телефон соседям.</span></li>
+      </ol>
+    </div>
+
+    <div class="panel" id="p-read" role="tabpanel" aria-labelledby="t-read" hidden>
+      <div class="pan-txt" id="readings">
+        <h3>Передать показания счётчика</h3>
+        <p>Новая функция сайта: номер лицевого счёта и&nbsp;цифры счётчика — и&nbsp;показания уходят в&nbsp;абонентский отдел. Сейчас показания и&nbsp;вопросы по&nbsp;начислениям — по&nbsp;телефону абонентского отдела.</p>
+        <p class="pan-ph"><a class="link" href="tel:+74262223745">+7 (42622) 2-37-45</a> · абонентский отдел, 8:00–17:00, обед 12:00–13:00</p>
+        <p class="note">Счётчик газа проверяют каждые 8–12 лет в&nbsp;зависимости от&nbsp;модели. Замена — за&nbsp;счёт собственника, самостоятельная установка запрещена.</p>
+      </div>
+      <form class="pform" data-demo-form>
+        <label class="field"><span>Лицевой счёт</span><input name="Лицевой счёт" inputmode="numeric" autocomplete="off" placeholder="например, 0012345"></label>
+        <div class="dial" aria-label="Показания счётчика, кубометры">
+          <span class="dial-l">Показания, м³</span>
+          <div class="dial-row"><input name="Показания" inputmode="numeric" maxlength="6" pattern="[0-9]*" placeholder="000000" aria-label="Показания, кубометры"><span class="dial-r" aria-hidden="true">,0</span></div>
+        </div>
+        <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+        <button class="btn" type="submit" data-magnetic data-cur="Передать"><span class="btn-t" data-t="Передать показания">Передать показания</span></button>
+        <div class="done" role="status"><p class="done-h">Показания приняты (демо)</p><p>Так письмо увидел бы абонентский отдел. В&nbsp;концепции ничего не&nbsp;отправляется.</p><dl></dl></div>
+      </form>
+    </div>
+
+    <div class="panel" id="p-con" role="tabpanel" aria-labelledby="t-con" hidden>
+      <div class="pan-txt" id="contract">
+        <h3>Договор на&nbsp;техническое обслуживание газового оборудования</h3>
+        <p>С&nbsp;1&nbsp;марта 2026 года действуют новые требования к&nbsp;эксплуатации газового оборудования. Без договора на&nbsp;ТО ВДГО/ВКГО поставку газа могут приостановить, а&nbsp;за&nbsp;его отсутствие предусмотрен штраф.</p>
+        <ul class="ticks">
+          <li>Договор заключают только с&nbsp;газораспределительной организацией — АО&nbsp;«Биробиджаноблгаз».</li>
+          <li>С&nbsp;собой: документ, удостоверяющий личность, документы на&nbsp;жильё и&nbsp;на&nbsp;газовое оборудование.</li>
+          <li>Не&nbsp;можете приехать — сотрудники приедут к&nbsp;вам: согласуйте дату по&nbsp;телефону.</li>
+        </ul>
+        <p class="pan-ph"><a class="link" href="tel:+74262220330">8 (42622) 2-03-30</a>, <a class="link" href="tel:+74262223799">2-37-99</a>, <a class="link" href="tel:+74262223745">2-37-45</a> · Биробиджан, ул.&nbsp;Школьная, 23, каб. 1 и&nbsp;3</p>
+        <a class="btn btn--ghost" href="#where" data-cur="К карте"><span class="btn-t" data-t="Восемь пунктов на карте">Восемь пунктов на&nbsp;карте</span></a>
+      </div>
+      <form class="pform" data-demo-form>
+        <p class="pform-h">Запись на&nbsp;заключение договора</p>
+        <label class="field"><span>Населённый пункт</span><select name="Пункт"><option>Биробиджан</option><option>Облучье</option><option>Ленинское</option><option>Амурзет</option><option>Смидович</option><option>Волочаевка-2</option><option>Николаевка</option><option>Приамурский</option></select></label>
+        <label class="field"><span>Как удобнее</span><select name="Формат"><option>Приду в пункт приёма</option><option>Пусть мастер приедет ко мне</option></select></label>
+        <label class="field"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel" placeholder="+7"></label>
+        <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+        <button class="btn" type="submit" data-magnetic data-cur="Записаться"><span class="btn-t" data-t="Записаться">Записаться</span></button>
+        <div class="done" role="status"><p class="done-h">Заявка собрана (демо)</p><p>Так её увидел бы абонентский отдел. В&nbsp;концепции ничего не&nbsp;отправляется.</p><dl></dl></div>
+      </form>
+    </div>
+
+    <div class="panel" id="p-pay" role="tabpanel" aria-labelledby="t-pay" hidden>
+      <div class="pan-txt" id="pay">
+        <h3>Оплатить газ по&nbsp;лицевому счёту</h3>
+        <p>Новая функция сайта: оплата картой или по&nbsp;СБП без визита в&nbsp;офис, с&nbsp;квитанцией на&nbsp;почту. В&nbsp;концепции платёж не&nbsp;проводится.</p>
+        <p class="pan-ph">Вопросы по&nbsp;начислениям — абонентский отдел <a class="link" href="tel:+74262223745">+7 (42622) 2-37-45</a></p>
+      </div>
+      <form class="pform" data-demo-form>
+        <label class="field"><span>Лицевой счёт</span><input name="Лицевой счёт" inputmode="numeric" autocomplete="off" placeholder="например, 0012345"></label>
+        <label class="field"><span>Сумма, ₽</span><input name="Сумма" inputmode="decimal" placeholder="0"></label>
+        <label class="field"><span>Почта для квитанции</span><input name="Почта" type="email" autocomplete="email" placeholder="name@mail.ru"></label>
+        <button class="btn" type="submit" data-magnetic data-cur="Оплатить"><span class="btn-t" data-t="Перейти к оплате">Перейти к&nbsp;оплате</span></button>
+        <div class="done" role="status"><p class="done-h">Платёж не проводится (демо)</p><p>На&nbsp;новом сайте здесь откроется платёжная страница банка.</p><dl></dl></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ СИГНАТУРНАЯ СЦЕНА: от ёмкости до конфорки ============ -->
+<section class="scene" id="home-gas" data-theme="night">
+  <div class="scene-pin">
+    <canvas class="snow" aria-hidden="true"></canvas>
+    <div class="scene-head wrap">
+      <h2 data-split>От&nbsp;ёмкости во&nbsp;дворе <em>до&nbsp;конфорки</em></h2>
+      <p class="scene-hint">Прокрутите или выберите шаг · окна кухонь нажимаются</p>
+    </div>
+    <div class="stage">
+      <svg class="house" viewBox="0 0 1200 700" role="img" aria-labelledby="house-t">
+        <title id="house-t">Схема: подземная групповая резервуарная установка во&nbsp;дворе, жёлтый фасадный газопровод и&nbsp;кухни пятиэтажки</title>
+        <defs>
+          <linearGradient id="g-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262c36"/><stop offset="1" stop-color="#1b2029"/></linearGradient>
+          <radialGradient id="g-glow"><stop offset="0" stop-color="#8EC5FF" stop-opacity=".9"/><stop offset="1" stop-color="#8EC5FF" stop-opacity="0"/></radialGradient>
+          <symbol id="fl" viewBox="0 0 16 22"><path d="M8 1C10 6 14 8.5 14 14a6 6 0 0 1-12 0C2 10 5 8 6 4.5 6.8 6.5 7.6 4 8 1Z"/></symbol>
+        </defs>
+        <rect class="h-wall" x="250" y="150" width="900" height="440" fill="url(#g-wall)"/>
+        <path class="h-roof" d="M240 150h920"/>
+        <g class="h-wins"></g>
+        <rect class="h-ground" x="0" y="590" width="1200" height="110"/>
+        <path class="h-snowline" d="M0 590h1200"/>
+        <!-- ГРУ: подземные ёмкости и ограждение -->
+        <g class="gru">
+          <rect class="gru-tank" x="40" y="626" width="150" height="40" rx="20"/>
+          <rect class="gru-tank" x="40" y="626" width="150" height="40" rx="20" transform="translate(0 0)" opacity="0"/>
+          <path class="gru-fence" d="M30 590v-46M58 590v-46M86 590v-46M114 590v-46M142 590v-46M170 590v-46M198 590v-46M24 556h180"/>
+          <rect class="gru-hatch" x="96" y="582" width="38" height="10" rx="3"/>
+          <text class="lbl" x="115" y="690" text-anchor="middle">ГРУ · подземные ёмкости</text>
+        </g>
+        <!-- газопровод: подземный участок, фасад, стояки -->
+        <path class="pipe-bg" d="M115 626V610H215V496H1130"/>
+        <path class="pipe pipe-a" d="M115 626V610H215V496H1130"/>
+        <path class="pipe-bg" d="M460 496V168M748 496V168M1036 496V168"/>
+        <path class="pipe pipe-r" d="M460 496V168"/><path class="pipe pipe-r" d="M748 496V168"/><path class="pipe pipe-r" d="M1036 496V168"/>
+        <path id="gas-path" class="gas-path" d="M115 626V610H215V496H748V168"/>
+        <circle class="gas-dot" r="16" fill="url(#g-glow)" cx="115" cy="626"/><circle class="gas-core" r="4" cx="115" cy="626"/>
+        <text class="lbl lbl-pipe" x="18" y="482">фасадный газопровод →</text>
+      </svg>
+      <div class="steps" aria-live="polite">
+        <article class="step is-on" data-step="0">
+          <p class="step-n">Шаг 1 из&nbsp;4 · Ёмкость</p>
+          <h3>Сжиженный газ хранится во&nbsp;дворе — под землёй</h3>
+          <p>Групповые резервуарные установки (ГРУ) питают многоквартирные дома, газ к&nbsp;ним подвозят автоцистернами. Своими силами компания перевела 11&nbsp;ГРУ с&nbsp;казематного на&nbsp;засыпной вариант.</p>
+          <figure class="step-ph"><img src="img/truck.webp" alt="Автоцистерна «Пропан — огнеопасно» на территории газового хозяйства" width="800" height="600" loading="lazy"><figcaption>Фото: EAOMedia, 2013</figcaption></figure>
+        </article>
+        <article class="step" data-step="1">
+          <p class="step-n">Шаг 2 из&nbsp;4 · Газопровод</p>
+          <h3>По&nbsp;фасадам — к&nbsp;каждому подъезду</h3>
+          <p>Компания обслуживает свыше <b class="num">30&nbsp;км</b> подземного и&nbsp;<b class="num">55&nbsp;км</b> фасадного газопровода — по&nbsp;фасадам и&nbsp;стоякам газ приходит в&nbsp;кухни.</p>
+        </article>
+        <article class="step" data-step="2">
+          <p class="step-n">Шаг 3 из&nbsp;4 · Кухня</p>
+          <h3>Плита, колонка, счётчик</h3>
+          <p>Внутриквартирное газовое оборудование обслуживают по&nbsp;договору на&nbsp;ТО и&nbsp;по&nbsp;графику: графики висят на&nbsp;досках объявлений, жильцов предупреждают за&nbsp;10–14 рабочих дней.</p>
+        </article>
+        <article class="step" data-step="3">
+          <p class="step-n">Шаг 4 из&nbsp;4 · Область</p>
+          <h3>Более <span class="num">24&nbsp;тыс.</span> домовладений</h3>
+          <p>Столько хозяйств области компания обеспечивает сжиженным газом по&nbsp;регулируемым ценам — в&nbsp;дворовые ёмкости и&nbsp;в&nbsp;баллонах (данные 2021&nbsp;года).</p>
+        </article>
+        <div class="step-nav" role="group" aria-label="Шаги схемы">
+          <button type="button" aria-pressed="true" data-go="0">Ёмкость</button><button type="button" aria-pressed="false" data-go="1">Газопровод</button><button type="button" aria-pressed="false" data-go="2">Кухня</button><button type="button" aria-pressed="false" data-go="3">Область</button>
+        </div>
+      </div>
+      <div class="win-tip" role="dialog" aria-modal="false" aria-labelledby="wt-h" hidden>
+        <p class="wt-h" id="wt-h">Что в&nbsp;этой кухне обслуживает ГРО</p>
+        <ul><li>Газовая плита и&nbsp;колонка — ТО по&nbsp;договору</li><li>Счётчик — проверка каждые 8–12 лет</li><li>Ремонт — только силами ГРО</li></ul>
+        <button type="button" class="wt-x" aria-label="Закрыть подсказку">Понятно</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ПРАВИЛА 2026: проверьте себя ============ -->
+<section class="sec rules" id="rules">
+  <div class="wrap rules-in">
+    <div class="rules-head">
+      <p class="eyebrow" data-reveal>Постановление Правительства РФ №&nbsp;410 в&nbsp;редакции №&nbsp;1901</p>
+      <h2 data-split>Новые правила газоснабжения с&nbsp;1&nbsp;марта 2026&nbsp;года — <em>проверьте себя</em></h2>
+      <p data-reveal>Нарушения влекут штрафы до&nbsp;500&nbsp;тыс. рублей и&nbsp;отключение газа. Выберите ситуацию — увидите штраф, последствия и&nbsp;как их&nbsp;избежать.</p>
+    </div>
+    <div class="check" role="radiogroup" aria-label="Ситуации">
+      <button class="chk" role="radio" aria-checked="true" data-fine="5–10 тыс. ₽ для граждан, 200–500 тыс. ₽ для организаций" data-out="Отключение газа" data-fix="Заключите договор с АО «Биробиджаноблгаз»" data-lvl="1">Нет договора на&nbsp;ТО ВДГО/ВКГО</button>
+      <button class="chk" role="radio" aria-checked="false" data-fine="До 15 тыс. ₽" data-out="Отключение на 3–6 месяцев" data-fix="Допустите специалистов по графику" data-lvl=".8">Не&nbsp;пустил мастеров на&nbsp;плановое ТО дважды и&nbsp;более</button>
+      <button class="chk" role="radio" aria-checked="false" data-fine="30–50 тыс. ₽" data-out="Демонтаж и отключение" data-fix="Работы — только у газораспределительной организации" data-lvl=".9">Ремонтировал газовое оборудование сам</button>
+      <button class="chk" role="radio" aria-checked="false" data-fine="До 25 тыс. ₽" data-out="Автоотключение" data-fix="Проверяйте плиты и колонки каждые 12 лет" data-lvl=".7">Пользуюсь неисправной плитой или колонкой</button>
+    </div>
+    <div class="verdict" aria-live="polite">
+      <div class="v-row"><span>Штраф</span><b class="v-fine">5–10 тыс. ₽ для граждан, 200–500 тыс. ₽ для организаций</b></div>
+      <div class="v-row"><span>Последствия</span><b class="v-out">Отключение газа</b></div>
+      <div class="v-row v-row--fix"><span>Как избежать</span><b class="v-fix">Заключите договор с&nbsp;АО «Биробиджаноблгаз»</b></div>
+      <div class="v-meter" aria-hidden="true"><i></i></div>
+    </div>
+    <ul class="to-facts">
+      <li data-reveal><b>10–14</b><span>рабочих дней — уведомление жильцов о&nbsp;плановом ТО (доски объявлений, СМС)</span></li>
+      <li data-reveal><b>30</b><span>дней — уведомление управляющей компании или ТСЖ</span></li>
+      <li data-reveal><b>3</b><span>дня — заявка на&nbsp;разовый перенос ТО (не&nbsp;более чем на&nbsp;30&nbsp;дней)</span></li>
+    </ul>
+    <p class="src">Источник: «Изменения в&nbsp;правилах газоснабжения», 19.03.2026, eaobirgaz.ru</p>
+  </div>
+</section>
+
+<!-- ============ ГДЕ ЗАКЛЮЧИТЬ ДОГОВОР: карта ЕАО ============ -->
+<section class="sec where" id="where" data-theme="night">
+  <div class="wrap">
+    <div class="where-head">
+      <h2 data-split>Восемь пунктов по&nbsp;области — <em>выберите свой</em></h2>
+      <p data-reveal>Договор на&nbsp;ТО заключают в&nbsp;рабочие часы: 8:00–17:00, перерыв 12:00–13:00. Нажмите на&nbsp;точку или строку.</p>
+    </div>
+    <div class="map-grid">
+      <div class="map-box">
+        <svg class="map" viewBox="0 0 1000 635" role="img" aria-labelledby="map-t">
+          <title id="map-t">Схема Еврейской автономной области с&nbsp;пунктами заключения договоров</title>
+          <path class="map-eao" d="M9.1,302.5L26.2,314.1L30.3,344.9L61.1,343.2L55.4,365.5L78.2,408.2L38.7,476.8L44.3,492.8L88,535.8L103.3,566.5L107.1,605.3L135.1,613.6L171.2,595.8L213.8,593.9L234.6,599.3L235.7,614L244.9,622.6L270.4,605.4L323.6,620.6L335.8,603.7L389.6,605.5L402,589.3L454.7,603.4L465.8,595.5L466,571L483.4,550.7L479.1,526.4L512.2,530.4L525.8,508.5L554.1,496.1L567.2,470.2L668.7,468.1L678.1,462.8L684.3,442.6L708.4,447.2L717.9,423.2L772.3,408.1L781.1,393.8L800.7,398.2L815,381L861,380.1L883.8,367.1L924.9,372.9L942,387.5L960.7,376.7L979.5,337.6L991.7,333.2L982.1,300.1L964.6,297.1L935.3,318.9L919,300.5L895.9,309.3L900.8,298.8L882.1,292.2L874.2,268.5L864.8,269.8L863.3,260.5L837.5,262.3L829.2,270.9L832.1,287L826.5,281.4L798.8,298.3L765.4,296.6L767.2,293.1L765.1,288.3L757.2,297.3L711.9,255.9L708.1,269.6L707.1,260.3L683.4,266L655.7,232.9L615.7,226.5L603,189.1L614.2,181.4L615.5,165.6L566,104.8L539.8,100.7L533.7,91.2L512.3,97.6L504,64.9L478.9,82.3L458,73.2L441.3,88.1L418.7,77.8L414.6,65.1L423.7,53.1L418.6,38.6L395,31.7L388,13.9L365.2,12L348.4,22.4L354.7,48.5L332.6,50.9L339.2,63.8L328.4,73.9L334.8,81.4L331.8,91L308.7,85.3L290.5,63.5L260.4,72.3L227.3,93.4L221.4,106.4L214.9,95L191.6,88.7L180.4,98.1L174.4,91.3L138.3,98.8L118.1,164.4L124.3,184.3L84.2,178.1L37.7,203.9L33,215.4L44.2,225.2L9.1,302.5Z"/>
+          <g class="map-lines"></g>
+          <g class="map-pts"></g>
+          <text class="map-river" x="300" y="628">р. Амур</text>
+        </svg>
+        <p class="map-leg"><span><i class="lg-dot"></i>адрес найден точно</span><span><i class="lg-ring"></i>посёлок; точный адрес — в&nbsp;списке</span></p>
+      </div>
+      <ol class="plist">
+        <li data-k="birobidzhan" data-lat="48.781466" data-lon="132.910937"><button type="button" class="pl-b"><b>Биробиджан</b><span>ул.&nbsp;Школьная, 23, каб. 1, 3</span></button><div class="pl-x"><p><a class="link" href="tel:+74262220330">8 (42622) 2-03-30</a>; 2-37-99; 2-37-45</p><p class="pl-act"><button type="button" class="pl-map">Показать на&nbsp;карте</button><a class="link" target="_blank" rel="noopener" href="https://yandex.ru/maps/?rtext=~48.781466,132.910937">Построить маршрут</a></p><div class="pl-frame"></div></div></li>
+        <li data-k="obluchye"><button type="button" class="pl-b"><b>Облучье</b><span>ул.&nbsp;Интернациональная, 24а</span></button><div class="pl-x"><p><a class="link" href="tel:+74266642726">8 (42666) 4-27-26</a></p><p class="pl-act"><a class="link" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%9E%D0%B1%D0%BB%D1%83%D1%87%D1%8C%D0%B5%2C%20%D1%83%D0%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%2C%2024%D0%B0">Открыть в&nbsp;Яндекс Картах</a></p></div></li>
+        <li data-k="leninskoe"><button type="button" class="pl-b"><b>Ленинское</b><span>ул.&nbsp;Октябрьская, 15</span></button><div class="pl-x"><p><a class="link" href="tel:+74266321859">8 (42663) 2-18-59</a></p><p class="pl-act"><a class="link" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B5%2C%20%D0%95%D0%90%D0%9E%2C%20%D1%83%D0%BB.%20%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%2C%2015">Открыть в&nbsp;Яндекс Картах</a></p></div></li>
+        <li data-k="amurzet"><button type="button" class="pl-b"><b>Амурзет</b><span>ул.&nbsp;Крупской, 26а</span></button><div class="pl-x"><p><a class="link" href="tel:+74265522338">8 (42655) 2-23-38</a></p><p class="pl-act"><a class="link" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%90%D0%BC%D1%83%D1%80%D0%B7%D0%B5%D1%82%2C%20%D1%83%D0%BB.%20%D0%9A%D1%80%D1%83%D0%BF%D1%81%D0%BA%D0%BE%D0%B9%2C%2026%D0%B0">Открыть в&nbsp;Яндекс Картах</a></p></div></li>
+        <li data-k="smidovich" data-lat="48.59731" data-lon="133.810922"><button type="button" class="pl-b"><b>Смидович</b><span>пер.&nbsp;Партизанский, 2Б</span></button><div class="pl-x"><p><a class="link" href="tel:+74263222624">8 (42632) 2-26-24</a></p><p class="pl-act"><button type="button" class="pl-map">Показать на&nbsp;карте</button><a class="link" target="_blank" rel="noopener" href="https://yandex.ru/maps/?rtext=~48.59731,133.810922">Построить маршрут</a></p><div class="pl-frame"></div></div></li>
+        <li data-k="volochaevka" data-lat="48.566432" data-lon="134.585012"><button type="button" class="pl-b"><b>Волочаевка-2</b><span>ул.&nbsp;Шевченко, 4, газовый участок</span></button><div class="pl-x"><p><a class="link" href="tel:+79991751349">8 (999) 175-13-49</a></p><p class="pl-act"><button type="button" class="pl-map">Показать на&nbsp;карте</button><a class="link" target="_blank" rel="noopener" href="https://yandex.ru/maps/?rtext=~48.566432,134.585012">Построить маршрут</a></p><div class="pl-frame"></div></div></li>
+        <li data-k="nikolaevka" data-lat="48.552895" data-lon="134.776401"><button type="button" class="pl-b"><b>Николаевка</b><span>ул.&nbsp;Волочаевская, 1, каб. 2</span></button><div class="pl-x"><p><a class="link" href="tel:+74263221405">8 (42632) 2-14-05</a></p><p class="pl-act"><button type="button" class="pl-map">Показать на&nbsp;карте</button><a class="link" target="_blank" rel="noopener" href="https://yandex.ru/maps/?rtext=~48.552895,134.776401">Построить маршрут</a></p><div class="pl-frame"></div></div></li>
+        <li data-k="priamursky" data-lat="48.528192" data-lon="134.901957"><button type="button" class="pl-b"><b>Приамурский</b><span>ул.&nbsp;Островского, 16</span></button><div class="pl-x"><p><a class="link" href="tel:+74263221405">8 (42632) 2-14-05</a></p><p class="pl-act"><button type="button" class="pl-map">Показать на&nbsp;карте</button><a class="link" target="_blank" rel="noopener" href="https://yandex.ru/maps/?rtext=~48.528192,134.901957">Построить маршрут</a></p><div class="pl-frame"></div></div></li>
+      </ol>
+    </div>
+    <p class="src src--dark">Адреса и&nbsp;телефоны — со&nbsp;страницы «Информация для населения»; координаты — OpenStreetMap.</p>
+  </div>
+</section>
+
+<!-- ============ О КОМПАНИИ: история ============ -->
+<section class="sec about" id="about">
+  <div class="wrap about-in">
+    <figure class="about-ph" data-img><img src="img/office.webp" alt="Здание АО «Биробиджаноблгаз» на улице Школьной в Биробиджане" width="1400" height="788" loading="lazy"></figure>
+    <div class="about-txt">
+      <h2 data-split>Газовое хозяйство области <em>с&nbsp;1963&nbsp;года</em></h2>
+      <p data-reveal>Компания ведёт родословную от&nbsp;Биробиджанского участка газового хозяйства, который обслуживал ЕАО и&nbsp;Верхнебуреинский район Хабаровского края. По&nbsp;итогам 2005 и&nbsp;2006&nbsp;годов предприятие признано лучшим газовым хозяйством России.</p>
+      <dl class="nums">
+        <div data-reveal><dt>филиалов</dt><dd data-count>6</dd></div>
+        <div data-reveal><dt>структурных подразделений</dt><dd data-count>12</dd></div>
+        <div data-reveal><dt>сотрудников</dt><dd><span class="pre">более</span> <span data-count>180</span></dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="years" role="region" tabindex="0" aria-label="История компании по годам">
+    <div class="years-track">
+      <div class="yr"><b>1963</b><span>8 апреля — организован Биробиджанский участок газового хозяйства</span></div>
+      <div class="yr"><b>1965</b><span>Эксплуатационная контора «Биробиджангоргаз»</span></div>
+      <div class="yr"><b>1970</b><span>Трест «Биробиджангоргаз»</span></div>
+      <div class="yr"><b>1980</b><span>Трест «Биробиджаноблгаз»</span></div>
+      <div class="yr"><b>1994</b><span>Акционерное общество открытого типа</span></div>
+      <div class="yr"><b>1998</b><span>Выход из&nbsp;состава ОАО «Хабаровсккрайгаз», самостоятельная работа</span></div>
+      <div class="yr"><b>2005–2006</b><span>Лучшее газовое хозяйство России, дипломы первой степени</span></div>
+      <div class="yr"><b>2007</b><span>Первое место в&nbsp;областном смотре-конкурсе по&nbsp;охране труда</span></div>
+      <div class="yr"><b>2013</b><span>ОАО «Газпром» приобрело 25&nbsp;% акций компании</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ГНС и вакансии ============ -->
+<section class="sec gns" id="gns" data-theme="night">
+  <div class="wrap gns-in">
+    <figure class="gns-ph" data-img><img src="img/gru-yard.webp" alt="" width="1400" height="782" loading="lazy"><figcaption>Визуализация · Unitool</figcaption></figure>
+    <div class="gns-txt">
+      <h2 data-split>Газонаполнительная станция — <em>для&nbsp;организаций</em></h2>
+      <p data-reveal>ГНС компании заправляет сжиженным углеводородным газом (пропан-бутан) по&nbsp;конкурентным ценам. Возможны договоры с&nbsp;юридическими лицами.</p>
+      <a class="btn" href="#contacts" data-magnetic data-cur="Написать"><span class="btn-t" data-t="Запросить условия">Запросить условия</span></a>
+      <details class="memo" data-reveal>
+        <summary>Памятка: как самому перевозить баллон с&nbsp;газом</summary>
+        <p>Одиночный баллон в&nbsp;машине перевозят с&nbsp;заглушкой и&nbsp;предохранительным колпаком, закрепив от&nbsp;ударов, перемещений и&nbsp;нагрева: деревянные бруски с&nbsp;гнёздами, резиновые кольца, верёвочные крепления. Арматура баллона — на&nbsp;правую сторону по&nbsp;ходу движения.</p>
+        <p>Хранить баллоны в&nbsp;квартирах запрещено: только вне здания, в&nbsp;запираемом негорючем шкафу с&nbsp;жалюзи, не&nbsp;ближе 5&nbsp;метров от&nbsp;входа.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec jobs" id="jobs">
+  <div class="wrap">
+    <div class="jobs-head">
+      <h2 data-split>Работа <em>в&nbsp;газовом хозяйстве</em></h2>
+      <p data-reveal>Свободные места по&nbsp;филиалам и&nbsp;службам. Отдел кадров: <a class="link" href="tel:+74262240726">+7 (42622) 4-07-26</a></p>
+    </div>
+    <div class="chips" role="group" aria-label="Фильтр вакансий">
+      <button type="button" aria-pressed="true" data-f="all">Все</button><button type="button" aria-pressed="false" data-f="fil">Филиалы</button><button type="button" aria-pressed="false" data-f="ads">Аварийная служба</button><button type="button" aria-pressed="false" data-f="gns">ГНС</button><button type="button" aria-pressed="false" data-f="srv">Службы и&nbsp;группы</button>
+    </div>
+    <ul class="jl">
+      <li data-g="fil"><b>Слесарь по&nbsp;эксплуатации и&nbsp;ремонту газового оборудования, 4&nbsp;разряд</b><span>Смидовичский филиал · п.&nbsp;Николаевка и&nbsp;п.&nbsp;Смидович</span></li>
+      <li data-g="fil"><b>Мастер</b><span>Октябрьский филиал, с.&nbsp;Амурзет · Ленинский филиал</span></li>
+      <li data-g="ads"><b>Начальник · Мастер · Водитель</b><span>Аварийно-диспетчерская служба</span></li>
+      <li data-g="srv"><b>Слесарь по&nbsp;ремонту автомобилей, 5&nbsp;разряд · Водитель автомобиля, 4 и&nbsp;5&nbsp;разряд</b><span>Транспортная служба</span></li>
+      <li data-g="srv"><b>Слесарь по&nbsp;эксплуатации и&nbsp;ремонту подземных газопроводов, 3 и&nbsp;5&nbsp;разряд</b><span>Ремонтно-эксплуатационная служба</span></li>
+      <li data-g="srv"><b>Электрогазосварщик, 5&nbsp;разряд · Токарь, 6&nbsp;разряд</b><span>Ремонтно-эксплуатационная служба</span></li>
+      <li data-g="gns"><b>Наполнитель баллонов · Испытатель баллонов, 3&nbsp;разряд · Контролёр-кассир, 5&nbsp;разряд</b><span>Газонаполнительная станция</span></li>
+      <li data-g="srv"><b>Экономист · Руководитель планово-экономической группы</b><span>Планово-экономическая группа</span></li>
+      <li data-g="srv"><b>Ведущий юрисконсульт</b><span>Юридическая группа</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ КОНТАКТЫ ============ -->
+<section class="sec contacts" id="contacts" data-theme="night">
+  <div class="wrap ct-in">
+    <div class="ct-l">
+      <h2 data-split>Контакты</h2>
+      <a class="ct-104" href="tel:104" data-cur="Позвонить"><b>104</b><span>Аварийная газовая служба</span></a>
+      <dl class="ct-dl">
+        <div><dt>Приёмная</dt><dd><a class="link" href="tel:+74262223795">+7 (42622) 2-37-95</a></dd></div>
+        <div><dt>Абонентский отдел</dt><dd><a class="link" href="tel:+74262223745">+7 (42622) 2-37-45</a></dd></div>
+        <div><dt>Отдел кадров</dt><dd><a class="link" href="tel:+74262240726">+7 (42622) 4-07-26</a></dd></div>
+        <div><dt>Почта</dt><dd><a class="link" href="mailto:info@eaobirgaz.ru">info@eaobirgaz.ru</a></dd></div>
+        <div><dt>Адрес</dt><dd>679002, Биробиджан, ул.&nbsp;Школьная,&nbsp;23<br>автобус №&nbsp;3, остановка «Биробиджаноблгаз»</dd></div>
+        <div><dt>Часы работы</dt><dd>8:00–17:00, обед 12:00–13:00</dd></div>
+      </dl>
+    </div>
+    <form class="ct-form" data-demo-form>
+      <p class="pform-h">Написать в&nbsp;компанию</p>
+      <label class="field"><span>Тема</span><select name="Тема"><option>Договор на ТО</option><option>Начисления и оплата</option><option>Заправка на ГНС для организации</option><option>Вакансии</option><option>Другое</option></select></label>
+      <label class="field"><span>Имя</span><input name="Имя" autocomplete="name"></label>
+      <label class="field"><span>Телефон или почта</span><input name="Контакт" autocomplete="tel"></label>
+      <label class="field"><span>Сообщение</span><textarea name="Сообщение"></textarea></label>
+      <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn" type="submit" data-magnetic data-cur="Отправить"><span class="btn-t" data-t="Отправить">Отправить</span></button>
+      <p class="ct-note">Аварийные заявки — только по&nbsp;телефону 104.</p>
+      <div class="done" role="status"><p class="done-h">Сообщение собрано (демо)</p><p>Так его увидела бы приёмная. В&nbsp;концепции ничего не&nbsp;отправляется.</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div class="ftr-b"><img src="img/logo.png" alt="Эмблема АО «Биробиджаноблгаз»" width="628" height="411" loading="lazy"><p>Акционерное общество «Биробиджаноблгаз»<br>Газ в&nbsp;каждый дом</p></div>
+    <nav aria-label="Разделы действующего сайта"><a class="link" href="https://eaobirgaz.ru/documents" target="_blank" rel="noopener">Акционерам: раскрытие информации</a><a class="link" href="https://eaobirgaz.ru/photoalbums" target="_blank" rel="noopener">Охрана труда</a><a class="link" href="https://eaobirgaz.ru/posts" target="_blank" rel="noopener">Новости</a></nav>
+    <p class="ftr-c">© 2020–2026 АО «Биробиджаноблгаз» · с&nbsp;1963&nbsp;года ·Фото здания — eaobirgaz.ru; автоцистерна — EAOMedia; визуализации — Unitool</p>
+  </div>
+</footer>
+<div class="mbar"><a class="btn btn--sos" href="tel:104">104 · Пахнет газом</a><a class="btn btn--ghost" href="#residents">Показания</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="flame.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
