@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('anim');if(sessionStorage.getItem('tn-seen'))r.classList.add('seen')}catch(e){}setTimeout(function(){r.classList.add('no-anim')},7000)})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>АО НК «Туймаада‑нефть» — сеть АЗС в Якутии, бонусы и топливные карты</title>
+<meta name="description" content="Концепция редизайна сайта АО НК «Туймаада‑нефть»: 22 АЗС в Якутске и районах республики на схеме с ценами, бонусная программа и «Премиальные часы», топливные карты и личный кабинет, оптовые поставки и завоз нефтепродуктов в Арктику.">
+<link rel="icon" href="img/fav.png">
+<link rel="preload" href="fonts/unbounded-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image" media="(min-width:901px)" fetchpriority="high"><link rel="preload" href="img/hero-m.webp" as="image" media="(max-width:900px)" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><img src="img/logo-white.svg" alt="" width="239" height="48"><i></i></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cur" aria-hidden="true"><i class="cur-ring"><svg viewBox="0 0 24 24"><path d="M12 4.5c2.6 3.4 4.4 6 4.4 8.3a4.4 4.4 0 0 1-8.8 0c0-2.3 1.8-4.9 4.4-8.3Z"/></svg></i><i class="cur-dot"></i><b class="cur-tag"></b></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="Туймаада‑нефть, в начало"><img class="lg-w" src="img/logo-white.svg" alt="Туймаада‑нефть" width="239" height="48"><img class="lg-d" src="img/logo.svg" alt="" width="239" height="48"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#map">АЗС и&nbsp;цены</a><a href="#bonus">Бонусы</a><a href="#card">Топливные карты</a><a href="#route">Путь топлива</a><a href="#services">Услуги</a><a href="#about">О&nbsp;компании</a><a href="#contacts">Контакты</a>
+    <a class="nav-tel num" href="tel:+79247656055">+7 (924) 765‑60‑55 · 24/7</a>
+  </nav>
+  <a class="hdr-tel num" href="tel:+79247656055" data-cur="Позвонить"><small>Поддержка клиентов 24/7</small>+7 (924) 765‑60‑55</a>
+  <a class="btn btn--sm btn--lk" href="https://tuneft.pkc.su" target="_blank" rel="noopener" data-magnetic data-cur="Войти"><span class="roll" data-t="Личный кабинет">Личный кабинет</span><i class="ext" aria-hidden="true"></i></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- HERO: 3D-топливная карта в центре, заголовок под ней, видео-петля трассы в ледяном тумане -->
+<section class="hero" id="top" data-theme="night">
+  <div class="hero-bg">
+    <video class="hero-v" muted loop playsinline preload="none" poster="img/hero.webp" aria-hidden="true"><source src="img/hero.mp4" type="video/mp4"></video>
+    <picture class="hero-p"><source media="(max-width:900px)" srcset="img/hero-m.webp" width="820" height="787"><img src="img/hero.webp" alt="" width="1920" height="1072" fetchpriority="high"></picture>
+  </div>
+  <canvas class="dust" aria-hidden="true"></canvas>
+  <p class="viz">Визуализация</p>
+
+  <div class="hero-in">
+    <p class="kick"><span class="kick-dot" aria-hidden="true"></span>АО&nbsp;НК&nbsp;«Туймаада‑нефть» · Якутск<span class="kick-x">&nbsp;· сеть АЗС и&nbsp;нефтепродукты</span></p>
+    <div class="stage" data-cur="Повернуть">
+      <canvas class="card3d" aria-hidden="true"></canvas>
+      <div class="card2d" aria-hidden="true"><div class="c2-in"><canvas class="c2-f"></canvas><canvas class="c2-b"></canvas></div></div>
+      <div class="seg" role="group" aria-label="Какая карта">
+        <i class="seg-run" aria-hidden="true"></i>
+        <button type="button" class="on" aria-pressed="true" data-face="0">Для себя · бонусная</button>
+        <button type="button" aria-pressed="false" data-face="1">Для бизнеса · топливная</button>
+      </div>
+      <p class="seg-note" aria-live="polite"><span data-note="0">1&nbsp;бонус = 1&nbsp;₽ · копите и&nbsp;платите бонусами</span><span data-note="1" hidden>−1&nbsp;% на&nbsp;все виды бензина · без комиссии</span></p>
+    </div>
+    <h1 class="h1"><span class="ln"><span>Надёжный партнёр</span></span> <span class="ln"><span>на&nbsp;<em>дороге</em></span></span></h1>
+    <nav class="quick" aria-label="Быстрые действия">
+      <a class="q q--main" href="#map" data-magnetic data-cur="Найти"><b>Найти АЗС и&nbsp;цены</b><small>22 АЗС в&nbsp;Якутске и&nbsp;районах</small></a>
+      <a class="q" href="#bonus" data-cur="Бонусы"><b>Бонусы и&nbsp;«Премиальные часы»</b><small>1&nbsp;бонус = 1&nbsp;₽</small></a>
+      <a class="q" href="#card" data-cur="Открыть"><b>Топливная карта для&nbsp;бизнеса</b><small>−1&nbsp;% на&nbsp;бензин</small></a>
+      <a class="q" href="https://tuneft.pkc.su" target="_blank" rel="noopener" data-cur="Войти"><b>Личный кабинет ↗</b><small>управление картами</small></a>
+    </nav>
+  </div>
+  <div class="ticker" aria-label="Цены в Якутске по данным сайта на 04.12.2026">
+    <div class="tk-t" aria-hidden="true"><span>Якутск, цены с&nbsp;сайта на&nbsp;04.12.2026</span><span>АИ‑92 <b>99&nbsp;₽</b></span><span>АИ‑95 <b>105&nbsp;₽</b></span><span>АИ‑98 <b>110–114&nbsp;₽</b></span><span>ДТ <b>125&nbsp;₽</b></span><span>СУГ <b>36&nbsp;₽</b></span><span>Круглосуточно</span><span>Якутск, цены с&nbsp;сайта на&nbsp;04.12.2026</span><span>АИ‑92 <b>99&nbsp;₽</b></span><span>АИ‑95 <b>105&nbsp;₽</b></span><span>АИ‑98 <b>110–114&nbsp;₽</b></span><span>ДТ <b>125&nbsp;₽</b></span><span>СУГ <b>36&nbsp;₽</b></span><span>Круглосуточно</span></div>
+    <p class="sr">Цены в Якутске на 04.12.2026 по данным сайта: АИ‑92 — 99 ₽, АИ‑95 — 105 ₽, АИ‑98 — 110–114 ₽, ДТ — 125 ₽, СУГ — 36 ₽ за литр.</p>
+  </div>
+</section>
+
+<!-- АЗС: схема-карта республики и Якутска + синхронный список с ценами -->
+<section class="sec map" id="map" data-theme="frost">
+  <div class="wrap">
+    <div class="map-h">
+      <h2 data-split>22&nbsp;АЗС — от&nbsp;Якутска до&nbsp;Усть‑Неры</h2>
+      <p class="sub" data-reveal>Адреса, цены и&nbsp;сервисы каждой станции — с&nbsp;карты на&nbsp;tuneft.ru (04.12.2026). Выберите топливо, нажмите точку или строку&nbsp;— откроются цены, сервисы и&nbsp;маршрут.</p>
+    </div>
+    <div class="map-ctl" data-reveal>
+      <div class="chips" role="group" aria-label="Топливо">
+        <button type="button" class="chip on" aria-pressed="true" data-fuel="">Все</button><button type="button" class="chip" aria-pressed="false" data-fuel="АИ-92">АИ‑92</button><button type="button" class="chip" aria-pressed="false" data-fuel="АИ-95">АИ‑95</button><button type="button" class="chip" aria-pressed="false" data-fuel="АИ-98">АИ‑98</button><button type="button" class="chip" aria-pressed="false" data-fuel="ДТ">ДТ</button><button type="button" class="chip" aria-pressed="false" data-fuel="СУГ">СУГ</button>
+      </div>
+      <div class="zoom" role="group" aria-label="Масштаб схемы">
+        <button type="button" class="on" aria-pressed="true" data-view="rep">Республика</button><button type="button" aria-pressed="false" data-view="ykt">Якутск</button>
+      </div>
+    </div>
+    <div class="map-grid">
+      <figure class="scheme" data-reveal data-cur="Выбрать">
+        <svg class="sch" viewBox="0 0 1000 720" role="img" aria-label="Схема: АЗС и базы «Туймаада‑нефть» на карте Якутии"></svg>
+        <figcaption class="sch-cap"><span><i class="lg-azs"></i>АЗС</span><span><i class="lg-base"></i>база / станция</span><span class="sch-src">Контур — OpenStreetMap, точки — с&nbsp;сайта компании</span></figcaption>
+      </figure>
+      <div class="st-wrap" data-reveal>
+        <p class="st-count" aria-live="polite"></p>
+        <ul class="st-list" aria-label="Список АЗС"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- БОНУСЫ: статусы, циферблат «Премиальные часы», приложение -->
+<section class="sec bonus" id="bonus" data-theme="night">
+  <div class="wrap">
+    <div class="bn-top">
+      <p class="eq" aria-label="Один бонус равен одному рублю"><span class="eq-n">1</span><span class="eq-t">бонус</span><span class="eq-s">=</span><span class="eq-n">1</span><span class="eq-t">рубль</span></p>
+      <div class="bn-txt">
+        <h2 data-split>Копите на&nbsp;каждой заправке, платите бонусами</h2>
+        <ol class="steps3">
+          <li data-reveal><b>Приобретите бонусную карту</b><span>«Туймаада‑нефть»</span></li>
+          <li data-reveal><b>Копите бонусы</b><span>при каждой покупке топлива</span></li>
+          <li data-reveal><b>Оплачивайте ими покупку</b><span>на&nbsp;АЗС сети</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="tiers" aria-label="Статусы бонусной программы">
+      <article class="tier t-s" data-reveal data-tilt><p class="tier-k">Статус</p><h3>Серебряный</h3><p>Условия статуса&nbsp;— в&nbsp;правилах программы</p></article>
+      <article class="tier t-g" data-reveal data-tilt><p class="tier-k">Статус</p><h3>Золотой</h3><p>Условия статуса&nbsp;— в&nbsp;правилах программы</p></article>
+      <article class="tier t-p" data-reveal data-tilt><p class="tier-k">Самый высокий статус</p><h3>Платиновый</h3><p>от&nbsp;<b class="num">199</b> литров топлива в&nbsp;месяц</p></article>
+    </div>
+
+    <div class="ph-block">
+      <div class="dial-wrap" data-reveal>
+        <svg class="dial" viewBox="-20 -20 440 440" role="slider" tabindex="0" aria-label="Час заправки" aria-valuemin="0" aria-valuemax="23" aria-valuenow="22" aria-valuetext="22:00" data-cur="Час">
+          <circle class="d-track" cx="200" cy="200" r="150"/>
+          <path class="d-arc" d=""/>
+          <g class="d-ticks"></g>
+          <g class="d-hand"><line x1="200" y1="118" x2="200" y2="66"/><circle cx="200" cy="50" r="17"/></g>
+          <circle class="d-hub" cx="200" cy="200" r="8"/>
+        </svg>
+        <div class="d-read"><b class="num d-time">22:00</b><span class="d-state">премиальные часы</span></div>
+      </div>
+      <div class="ph-txt">
+        <h3 class="h3" data-split>«Премиальные часы»</h3>
+        <p data-reveal>Заправляйтесь с&nbsp;бонусной картой в&nbsp;будни <b>с&nbsp;22:00 до&nbsp;07:00</b>, в&nbsp;субботу и&nbsp;воскресенье&nbsp;— <b>круглые сутки</b>: за&nbsp;каждую такую заправку начисляются премиальные бонусы. Акция постоянная, действует с&nbsp;01.09.2019 на&nbsp;всех АЗС в&nbsp;Якутске и&nbsp;на&nbsp;АЗС ряда районов.</p>
+        <div class="days" role="group" aria-label="День недели" data-reveal>
+          <button type="button" data-d="1">Пн</button><button type="button" data-d="2">Вт</button><button type="button" data-d="3">Ср</button><button type="button" data-d="4">Чт</button><button type="button" data-d="5">Пт</button><button type="button" data-d="6">Сб</button><button type="button" data-d="0">Вс</button>
+        </div>
+        <p class="ph-out" aria-live="polite" data-reveal></p>
+        <p class="ph-hint" data-reveal>Поверните стрелку, нажмите на&nbsp;циферблат или&nbsp;используйте ← →. По&nbsp;умолчанию&nbsp;— текущее время в&nbsp;Якутске.</p>
+      </div>
+    </div>
+
+    <div class="app">
+      <figure class="app-ph" data-img><img src="img/st-1-2.webp" alt="АЗС «Туймаада‑нефть» в Якутске днём" width="791" height="474" loading="lazy"></figure>
+      <div class="app-txt">
+        <h3 class="h3" data-split>Приложение «ТН&nbsp;АЗС»</h3>
+        <ul class="ticks">
+          <li data-reveal>Кэшбэк за&nbsp;покупку бензина</li>
+          <li data-reveal>Скидки и&nbsp;акции для&nbsp;постоянных клиентов</li>
+          <li data-reveal>Поиск ближайшей АЗС на&nbsp;карте</li>
+          <li data-reveal>Электронные чеки и&nbsp;история заправок</li>
+          <li data-reveal>Уведомления о&nbsp;выгодных предложениях</li>
+        </ul>
+        <div class="stores" data-reveal>
+          <a class="store" href="https://apps.apple.com/ru/app/%D1%82%D0%BD-%D0%B0%D0%B7%D1%81/id1511362622" target="_blank" rel="noopener" data-cur="Скачать">App Store</a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=su.pkc.tnazs" target="_blank" rel="noopener" data-cur="Скачать">Google Play</a>
+          <a class="store" href="https://www.rustore.ru/catalog/app/su.pkc.tnazs" target="_blank" rel="noopener" data-cur="Скачать">RuStore</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ТОПЛИВНЫЕ КАРТЫ И ЛИЧНЫЙ КАБИНЕТ: понятный путь в три шага + заявка -->
+<section class="sec fc" id="card" data-theme="frost">
+  <div class="wrap">
+    <div class="fc-h">
+      <h2 data-split>Топливная карта для&nbsp;компании — путь в&nbsp;три шага</h2>
+      <ul class="fc-plus" aria-label="Преимущества">
+        <li data-reveal><b class="num">−1&nbsp;%</b><span>на&nbsp;все виды бензина</span></li>
+        <li data-reveal><b class="num">0&nbsp;₽</b><span>комиссия за&nbsp;обслуживание карты</span></li>
+        <li data-reveal><b>Отчёт</b><span>время, объём, стоимость и&nbsp;место каждой заправки</span></li>
+      </ul>
+    </div>
+    <ol class="path">
+      <li class="ps" data-reveal>
+        <span class="pt-n num">1</span>
+        <h3>Оформите карту в&nbsp;офисе</h3>
+        <p>Якутск, ул.&nbsp;Курашова,&nbsp;46.</p>
+        <details class="docs"><summary data-cur="Открыть">Какие документы взять</summary>
+          <p><b>Физическим лицам:</b> паспорт, ИНН и&nbsp;СНИЛС.</p>
+          <p><b>Юридическим лицам:</b> ИНН, КПП, ОГРН, ОКПО и&nbsp;банковские реквизиты.</p>
+        </details>
+      </li>
+      <li class="ps" data-reveal>
+        <span class="pt-n num">2</span>
+        <h3>Управляйте в&nbsp;личном кабинете</h3>
+        <p>Управление картами и&nbsp;подробные отчёты по&nbsp;каждой заправке.</p>
+        <a class="btn btn--dark" href="https://tuneft.pkc.su" target="_blank" rel="noopener" data-magnetic data-cur="Войти"><span class="roll" data-t="Войти в кабинет">Войти в&nbsp;кабинет</span><i class="ext" aria-hidden="true"></i></a>
+      </li>
+      <li class="ps" data-reveal>
+        <span class="pt-n num">3</span>
+        <h3>Добавьте виртуальную карту</h3>
+        <p>Приложение «ТН&nbsp;БИЗНЕС» для&nbsp;корпоративных клиентов (iOS и&nbsp;Android): бесплатная виртуальная карта, передача карты новому водителю онлайн через&nbsp;СМС с&nbsp;новым паролем, заправка не&nbsp;отходя от&nbsp;колонки. Есть тестовая версия для&nbsp;знакомства.</p>
+      </li>
+    </ol>
+    <div class="fc-req">
+      <div class="fc-req-t">
+        <h3 class="h3" data-split>Заявка на&nbsp;топливную карту</h3>
+        <p data-reveal>Специалисты расскажут о&nbsp;правилах пользования и&nbsp;подберут индивидуальную систему обслуживания.</p>
+        <p class="fc-tel" data-reveal><a class="num" href="tel:+74112318066" data-cur="Позвонить">+7 (4112) 31‑80‑66</a> <a class="num" href="tel:+74112433454" data-cur="Позвонить">+7 (4112) 43‑34‑54</a></p>
+      </div>
+      <form class="req req--light" data-demo-form novalidate data-reveal>
+        <fieldset class="fuel-pick"><legend>Вид топлива</legend><label><input type="radio" name="Топливо" value="Бензин" checked><span>Бензин</span></label><label><input type="radio" name="Топливо" value="Дизель"><span>Дизель</span></label></fieldset>
+        <div class="req-2">
+          <label class="field"><span>Организация или&nbsp;ФИО</span><input name="Организация" autocomplete="organization" required></label>
+          <label class="field"><span>Телефон или&nbsp;почта</span><input name="Контакт" autocomplete="tel" required></label>
+        </div>
+        <label class="agree"><input type="checkbox" name="agree" required><span>Ознакомлен с&nbsp;условиями оферты и&nbsp;согласен на&nbsp;обработку персональных данных</span></label>
+        <button class="btn" type="submit" data-cur="Отправить"><span class="roll" data-t="Отправить заявку">Отправить заявку</span><i class="arr" aria-hidden="true"></i></button>
+        <div class="done"><p class="req-t">Так заявку увидит отдел продаж</p><dl></dl><p class="done-n">Это макет: форма ничего не&nbsp;отправляет. Телефоны отдела продаж&nbsp;— слева.</p></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- СИГНАТУРНАЯ СЦЕНА: путь топлива — pin + scrub, линия рисуется, точка идёт по пути -->
+<section class="route" id="route" data-theme="night" aria-label="Путь топлива">
+  <div class="rt-pin">
+    <div class="rt-media" aria-hidden="true">
+      <figure class="rm rm-0"><img src="img/arctic.webp" alt="" width="1920" height="1072" loading="lazy"><figcaption>Визуализация</figcaption></figure>
+      <figure class="rm rm-1"><img src="img/tanker.webp" alt="" width="844" height="292" loading="lazy"></figure>
+      <figure class="rm rm-2"><img src="img/tanks.webp" alt="" width="844" height="292" loading="lazy"></figure>
+      <figure class="rm rm-3"><img src="img/st-5-2.webp" alt="" width="512" height="366" loading="lazy"></figure>
+      <figure class="rm rm-4"><img src="img/night.webp" alt="" width="844" height="292" loading="lazy"></figure>
+    </div>
+    <div class="rt-veil" aria-hidden="true"></div>
+    <div class="rt-head wrap">
+      <h2 class="rt-h">Путь топлива</h2>
+      <p class="rt-sub">Круглый год и&nbsp;в&nbsp;непростых природных условиях&nbsp;— до&nbsp;отдалённых и&nbsp;труднодоступных сёл.</p>
+    </div>
+    <svg class="rt-line" viewBox="0 0 1200 120" aria-hidden="true">
+      <path class="rl-bg" d="M40 80 C 260 10, 420 110, 620 60 S 980 20, 1160 70"/>
+      <path class="rl-fg" d="M40 80 C 260 10, 420 110, 620 60 S 980 20, 1160 70"/>
+      <circle class="rl-dot" r="9" cx="40" cy="80"/>
+    </svg>
+    <ol class="rt-steps wrap">
+      <li class="rs" data-i="0"><button type="button" class="rs-b"><span class="num">01</span>Северный морской путь</button><div class="rs-t"><h3>Единственные, кто&nbsp;везёт топливо в&nbsp;Якутию по&nbsp;Северному морскому пути</h3><p>Завоз нефтепродуктов для&nbsp;жизнеобеспечения арктических районов республики.</p></div></li>
+      <li class="rs" data-i="1"><button type="button" class="rs-b"><span class="num">02</span>Резервуарные парки</button><div class="rs-t"><h3>Собственные резервуарные парки</h3><p>Хранение с&nbsp;сохранением качества, бесперебойные поставки и&nbsp;страховые запасы.</p></div></li>
+      <li class="rs" data-i="2"><button type="button" class="rs-b"><span class="num">03</span>Передвижные АЗС</button><div class="rs-t"><h3>Мобильные АЗС там, где&nbsp;нет стационарных</h3><p>Топливо для&nbsp;предприятий и&nbsp;населённых пунктов в&nbsp;отдалённых районах.</p></div></li>
+      <li class="rs" data-i="3"><button type="button" class="rs-b"><span class="num">04</span>Сеть АЗС</button><div class="rs-t"><h3>22&nbsp;АЗС: 11 в&nbsp;Якутске и&nbsp;11 в&nbsp;восьми населённых пунктах районов</h3><p>По&nbsp;данным сайта все станции работают круглосуточно.</p></div></li>
+    </ol>
+    <div class="rt-nav wrap"><button type="button" class="rt-prev" aria-label="Предыдущий этап" data-cur="Назад">←</button><button type="button" class="rt-next" aria-label="Следующий этап" data-cur="Дальше">→</button></div>
+  </div>
+</section>
+
+<!-- УСЛУГИ: четыре направления с их сайта, карточки со spotlight -->
+<section class="sec svc" id="services" data-theme="frost">
+  <div class="wrap">
+    <h2 data-split>Полный комплекс услуг по&nbsp;обеспечению нефтепродуктами</h2>
+    <div class="svc-grid">
+      <article class="sv sv--wide" data-reveal data-spot>
+        <figure class="sv-ph" data-img><img src="img/tanks.webp" alt="Резервуары для хранения нефтепродуктов" width="844" height="292" loading="lazy"></figure>
+        <h3>Хранение нефтепродуктов</h3><p>Собственные резервуарные парки и&nbsp;современная инфраструктура: сохранение качества, бесперебойные поставки, страховые запасы.</p>
+      </article>
+      <article class="sv" data-reveal data-spot>
+        <span class="sv-i" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M10 40V12a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v28M6 40h28M14 16h12v8H14zM30 20h4a3 3 0 0 1 3 3v9a2.5 2.5 0 0 0 5 0V18l-5-5"/></svg></span>
+        <h3>Оптовая реализация нефтепродуктов</h3><p>Отдел продаж: <a class="num link" href="tel:+74112318066">+7 (4112) 31‑80‑66</a>, <a class="link" href="mailto:op@tuneft.ru">op@tuneft.ru</a>.</p>
+      </article>
+      <article class="sv" data-reveal data-spot>
+        <span class="sv-i" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="5" y="12" width="38" height="24" rx="4"/><path d="M5 19h38M11 29h10"/></svg></span>
+        <h3>Топливная карта</h3><p>Безналичный расчёт на&nbsp;всех АЗС сети, скидка 1&nbsp;% на&nbsp;все виды бензина.</p><a class="link" href="#card">Оставить заявку →</a>
+      </article>
+      <article class="sv sv--arc" data-reveal data-spot>
+        <figure class="sv-ph" data-img><img src="img/tanker.webp" alt="Танкер с нефтепродуктами на реке" width="844" height="292" loading="lazy"></figure>
+        <h3>Завоз нефтепродуктов в&nbsp;арктические районы</h3><p>Для&nbsp;отдалённых районов&nbsp;— сервис передвижных АЗС: топливо предприятиям и&nbsp;сёлам без стационарных заправок.</p>
+      </article>
+    </div>
+    <div class="shop">
+      <figure class="shop-ph" data-img><img src="img/st-7-2.webp" alt="Магазин на АЗС «Туймаада‑нефть»" width="900" height="515" loading="lazy"></figure>
+      <figure class="shop-ph shop-ph--2" data-img><img src="img/st-2-2.webp" alt="Кофе‑точка на АЗС" width="510" height="642" loading="lazy"></figure>
+      <div class="shop-t">
+        <h3 class="h3" data-split>На&nbsp;АЗС&nbsp;— не&nbsp;только топливо</h3>
+        <p data-reveal>Кафе, магазин, автомойка, подкачка шин&nbsp;— у&nbsp;каждой станции свой набор, он&nbsp;виден в&nbsp;списке АЗС выше. Продуктовый маркет «Туймарт»&nbsp;— на&nbsp;собственном сайте.</p>
+        <a class="btn btn--ghost" href="https://tuymart.tuneft.ru" target="_blank" rel="noopener" data-cur="Открыть" data-reveal><span class="roll" data-t="Туймарт ↗">Туймарт ↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- О КОМПАНИИ: миссия, лицензии, экополитика -->
+<section class="sec about" id="about" data-theme="night">
+  <div class="wrap">
+    <p class="ab-kick" data-reveal>Одно из&nbsp;основных предприятий на&nbsp;рынке нефтепродуктов Республики Саха (Якутия)</p>
+    <blockquote class="mission"><p data-split>Бесперебойное обеспечение потребителей Республики качественным и&nbsp;доступным топливом</p><cite data-reveal>Миссия компании</cite></blockquote>
+    <div class="ab-grid">
+      <div class="ab-num" data-reveal><b class="num" data-count>22</b><span>АЗС на&nbsp;карте сайта</span></div>
+      <div class="ab-num" data-reveal><b class="num" data-count>9</b><span>населённых пунктов с&nbsp;АЗС сети</span></div>
+      <div class="ab-num" data-reveal><b class="num" data-count>5</b><span>лицензий: месторождение и&nbsp;4&nbsp;участка недр</span></div>
+      <div class="ab-lic" data-reveal>
+        <h3>Разведка и&nbsp;разработка</h3>
+        <p>Лицензии на&nbsp;перспективное <b>Западно‑Анабарское</b> месторождение нефти и&nbsp;газа в&nbsp;Арктике и&nbsp;участки на&nbsp;юго‑западе республики: <b>Мухтинский, Бирюкский, Кэдэргинский и&nbsp;Хоптолохский</b>.</p>
+      </div>
+    </div>
+    <div class="eco">
+      <h3 class="h3" data-split>Экологическая политика</h3>
+      <p class="eco-lead" data-reveal>Никакие соображения бизнес‑характера не&nbsp;могут стоять выше ценности безопасности окружающей среды.</p>
+      <ul class="eco-l">
+        <li data-reveal>Снижение воздействия</li><li data-reveal>Профилактика последствий</li><li data-reveal>Международные стандарты</li><li data-reveal>Рациональное использование ресурсов</li><li data-reveal>Экоконтроль</li><li data-reveal>Мониторинг среды</li><li data-reveal>Системный подход</li><li data-reveal>Экопросвещение персонала</li>
+      </ul>
+    </div>
+    <div class="ab-links" data-reveal>
+      <a class="link" href="https://tuneft.ru/vacancies" target="_blank" rel="noopener">Вакансии ↗</a><a class="link" href="https://tuneft.ru/news" target="_blank" rel="noopener">Новости ↗</a><a class="link" href="https://tuneft.ru/documents" target="_blank" rel="noopener">Документы ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="sec contacts" id="contacts" data-theme="frost">
+  <div class="wrap ct-grid">
+    <div class="ct-l">
+      <h2 data-split>Контакты</h2>
+      <dl class="ct-dl">
+        <div class="ct-hot" data-reveal><dt>Служба поддержки клиентов 24/7</dt><dd><a class="num big" href="tel:+79247656055" data-cur="Позвонить">+7 (924) 765‑60‑55</a></dd></div>
+        <div data-reveal><dt>Приёмная</dt><dd><a class="num" href="tel:+74112324332">+7 (4112) 32‑43‑32</a> · <a class="link" href="mailto:info@tuneft.ru">info@tuneft.ru</a></dd></div>
+        <div data-reveal><dt>Отдел продаж</dt><dd><a class="num" href="tel:+74112318066">+7 (4112) 31‑80‑66</a>, <a class="num" href="tel:+74112433454">43‑34‑54</a> · <a class="link" href="mailto:op@tuneft.ru">op@tuneft.ru</a></dd></div>
+        <div data-reveal><dt>Отдел ресурсов и&nbsp;поставки</dt><dd><a class="link" href="mailto:orip@tuneft.ru">orip@tuneft.ru</a></dd></div>
+        <div data-reveal><dt>Бухгалтерия</dt><dd><a class="num" href="tel:+74112318066">+7 (4112) 31‑80‑66</a>, доб.&nbsp;201</dd></div>
+        <div data-reveal><dt>Адрес</dt><dd>677005, Республика Саха (Якутия), г.&nbsp;Якутск, ул.&nbsp;Курашова, д.&nbsp;46 · <a class="link" href="https://yandex.ru/maps/?text=%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9A%D1%83%D1%80%D0%B0%D1%88%D0%BE%D0%B2%D0%B0%2C%2046" target="_blank" rel="noopener">На&nbsp;карте ↗</a></dd></div>
+        <div data-reveal><dt>Реквизиты</dt><dd>АО&nbsp;«Нефтяная компания «Туймаада‑нефть» · ИНН&nbsp;1435149745 · ОГРН&nbsp;1041402041724</dd></div>
+      </dl>
+    </div>
+    <form class="req" id="request" data-demo-form novalidate data-reveal>
+      <p class="req-t">Вопрос в&nbsp;компанию</p>
+      <label class="field"><span>Тема</span><select name="Тема"><option>Работа АЗС и&nbsp;качество топлива</option><option>Бонусная карта</option><option>Оптовые поставки</option><option>Общий вопрос</option></select></label>
+      <label class="field"><span>Сообщение</span><textarea name="Сообщение" rows="4"></textarea></label>
+      <div class="req-2">
+        <label class="field"><span>Имя</span><input name="Имя" autocomplete="name" required></label>
+        <label class="field"><span>Телефон или&nbsp;почта</span><input name="Контакт" autocomplete="email" required></label>
+      </div>
+      <label class="agree"><input type="checkbox" name="agree" required><span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn" type="submit" data-cur="Отправить"><span class="roll" data-t="Отправить">Отправить</span><i class="arr" aria-hidden="true"></i></button>
+      <div class="done"><p class="req-t">Так вопрос увидит компания</p><dl></dl><p class="done-n">Это макет: форма ничего не&nbsp;отправляет. Действующие контакты&nbsp;— слева.</p></div>
+    </form>
+  </div>
+  <footer class="ft wrap">
+    <img src="img/logo.svg" alt="Туймаада‑нефть" width="239" height="48" loading="lazy">
+    <p>© АО&nbsp;НК «Туймаада‑нефть». Якутск</p>
+    <nav aria-label="Разделы действующего сайта"><a class="link" href="https://tuneft.ru/about-us" target="_blank" rel="noopener">О&nbsp;компании</a><a class="link" href="https://tuneft.ru/services" target="_blank" rel="noopener">Услуги</a><a class="link" href="https://tuneft.ru/contacts" target="_blank" rel="noopener">Контакты</a></nav>
+  </footer>
+</section>
+</main>
+
+<div class="next-lb" aria-hidden="true"><span>Далее:</span> <b>АЗС и цены</b></div>
+<div class="mbar"><a class="btn" href="#map">Найти АЗС</a><a class="btn btn--ghost" href="tel:+79247656055">Позвонить 24/7</a></div>
+
+<script src="data.js" defer></script>
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="face.js" defer></script>
+<script src="map.js" defer></script>
+<script src="app.js" defer></script>
+<script type="module" src="card3d.js"></script>
+</body>
+</html>

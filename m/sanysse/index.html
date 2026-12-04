@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('sse-seen')&&document.documentElement.classList.add('seen')}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Шанхай Спецтехника — официальный дилер SANY в Сибири и на Дальнем Востоке</title>
+<meta name="description" content="Концепция редизайна сайта ООО «Шанхай Спецтехника» (Чита): техника SANY в наличии на складах от Забайкальска до Магадана, сервис 24/7, оригинальные запчасти, лизинг.">
+<link rel="preload" href="fonts/oswald-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/m-sy1250h.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div><img src="img/logo-white.svg" alt="" width="220" height="71"><i></i></div></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cur is-hide" aria-hidden="true"><i class="cur-dot"></i><i class="cur-ring"><svg viewBox="0 0 40 40"><path d="M7 13h26l-4 17c-.6 2.4-2.6 4-5 4h-8c-2.4 0-4.4-1.6-5-4z"/><path d="M12 34v3M18 34v3M24 34v3"/></svg><b></b></i></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="Шанхай Спецтехника, в начало"><img class="lg-w" src="img/logo-white.svg" alt="Шанхай СпецТехника" width="142" height="46"><img class="lg-c" src="img/logo.svg" alt="" width="142" height="46"></a>
+  <span class="hdr-dealer">Официальный дилер <img src="img/sany.svg" alt="SANY" width="62" height="17"></span>
+  <nav class="menu" data-menu aria-label="Разделы">
+    <i class="runner" aria-hidden="true"></i>
+    <a href="#pick">Подбор</a><a href="#stock">В наличии</a><a href="#tour">Владение</a><a href="#service">Сервис и запчасти</a><a href="#pay">Лизинг</a><a href="#map">Офисы</a>
+    <a class="menu-tel num" href="tel:88005509188">8 800 550‑91‑88</a>
+  </nav>
+  <a class="hdr-tel num" href="tel:88005509188" data-cur="Позвонить">8 800 550‑91‑88</a>
+  <a class="btn btn--red hdr-cta" href="#contacts" data-cur="Заявка"><span class="bt" data-t="Заявка">Заявка</span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- ===== Первый экран: машина на 70 % и метки-характеристики ===== -->
+<section class="hero" id="top" data-theme="night" aria-labelledby="h1">
+  <div class="hero-bg" aria-hidden="true">
+    <video class="hero-vid" muted playsinline loop preload="none" poster="img/g-quarry-poster.jpg" data-src="img/g-quarry.mp4"></video>
+    <picture><source media="(max-width:760px)" srcset="img/g-quarry-s.webp"><img class="hero-still" src="img/g-quarry.webp" alt="" width="2200" height="1228"></picture>
+    <i class="hero-shade"></i>
+  </div>
+  <p class="viz-note">Фон — визуализация</p>
+
+  <div class="stage" data-stage>
+    <div class="machine" data-machine="sy1250h">
+      <div class="m-img">
+        <img src="img/m-sy1250h.webp" alt="Гусеничный экскаватор SANY SY1250H из каталога дилера" width="911" height="798" data-m-img>
+        <i class="m-floor" aria-hidden="true"></i>
+        <ol class="spots" data-spots aria-label="Характеристики машины"></ol>
+      </div>
+    </div>
+    <div class="spot-card" data-card role="dialog" aria-live="polite" hidden>
+      <p class="sc-k" data-card-k></p>
+      <p class="sc-v num" data-card-v></p>
+      <p class="sc-d" data-card-d></p>
+      <div class="sc-nav">
+        <button type="button" class="sc-btn" data-tour="-1" aria-label="Предыдущая метка">‹</button>
+        <span class="sc-dots" data-dots aria-hidden="true"></span>
+        <button type="button" class="sc-btn" data-tour="1" aria-label="Следующая метка">›</button>
+        <button type="button" class="sc-skip lnk" data-tour="0">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="m-switch" role="tablist" aria-label="Машина на сцене">
+    <button role="tab" aria-selected="true" data-pick-machine="sy1250h"><b>SY1250H</b><span>экскаватор</span></button>
+    <button role="tab" aria-selected="false" data-pick-machine="srt55d"><b>SRT55D</b><span>карьерный самосвал</span></button>
+    <button role="tab" aria-selected="false" data-pick-machine="stg230c"><b>STG230C AWD</b><span>автогрейдер</span></button>
+  </div>
+  <p class="m-hint"><span class="ping" aria-hidden="true"></span><span class="m-hint-t">Нажмите на метку — характеристика из каталога и что дилер делает с этим узлом</span></p>
+
+  <div class="hero-copy">
+    <p class="eyebrow">Официальный дилер SANY в Сибири и на Дальнем Востоке · 9 лет</p>
+    <h1 id="h1" class="h-hero"><span class="ln">Техника SANY</span> <span class="ln ln-a">с наличием,</span> <span class="ln ln-a">сервисом</span> <span class="ln">и запчастями</span> <span class="ln">рядом</span></h1>
+    <p class="lead">Продаём, доставляем и обслуживаем: склады техники от Забайкальска до Магадана, выездные бригады и 20 тысяч запчастей на собственных складах.</p>
+    <div class="hero-cta">
+      <a class="btn btn--red" href="#pick" data-magnetic data-cur="Подобрать"><span class="bt" data-t="Подобрать технику">Подобрать технику</span><i class="arr" aria-hidden="true">→</i></a>
+      <a class="btn btn--ghost" href="tel:88005509188" data-cur="Позвонить"><span class="bt num" data-t="8 800 550‑91‑88">8 800 550‑91‑88</span></a>
+    </div>
+    <p class="hero-free">Бесплатно по всей России</p>
+  </div>
+</section>
+
+<!-- ===== Быстрые действия ===== -->
+<section class="quick" id="do" data-theme="sheet" aria-label="Быстрые действия">
+  <div class="wrap quick-in">
+    <a class="qa" href="#pick" data-reveal><span class="qa-n num">01</span><b>Подобрать технику по задаче</b><span>Тип работ, масштаб, грунт — и модели из каталога</span><i aria-hidden="true">→</i></a>
+    <a class="qa" href="#stock" data-reveal><span class="qa-n num">02</span><b>Техника в наличии</b><span>Восемь складов: забрать быстро или с доставкой</span><i aria-hidden="true">→</i></a>
+    <a class="qa" href="#service" data-reveal><span class="qa-n num">03</span><b>Сервис и выезд бригады</b><span>Круглосуточно, на месте работы машины</span><i aria-hidden="true">→</i></a>
+    <a class="qa" href="#parts" data-reveal><span class="qa-n num">04</span><b>Запчасти</b><span>Оригинальные, со своих складов и напрямую из Китая</span><i aria-hidden="true">→</i></a>
+    <a class="qa" href="#pay" data-reveal><span class="qa-n num">05</span><b>Лизинг и оплата</b><span>100 % предоплата или программы партнёров</span><i aria-hidden="true">→</i></a>
+  </div>
+</section>
+
+<!-- ===== Подбор по задаче (полезная анимация) ===== -->
+<section class="pick" id="pick" data-theme="sheet" aria-labelledby="pick-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="pick-h" class="h2" data-split>Подбор техники по задаче</h2>
+      <p class="sec-lead" data-reveal>Три вопроса — и короткий список моделей из каталога «Шанхай Спецтехника» с характеристиками. Это предварительный подбор: точную модель и комплектацию подтвердит менеджер.</p>
+    </div>
+    <div class="pick-grid">
+      <form class="pick-q" data-pick aria-label="Параметры подбора" onsubmit="return false">
+        <fieldset>
+          <legend><span class="num">1</span> Что нужно делать?</legend>
+          <div class="chips">
+            <label><input type="radio" name="job" value="dig" checked><span>Копать: котлованы, траншеи</span></label>
+            <label><input type="radio" name="job" value="load"><span>Грузить и перемещать</span></label>
+            <label><input type="radio" name="job" value="haul"><span>Возить горную массу</span></label>
+            <label><input type="radio" name="job" value="road"><span>Строить дорогу</span></label>
+            <label><input type="radio" name="job" value="mill"><span>Ремонтировать покрытие</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="num">2</span> Масштаб работ</legend>
+          <div class="chips">
+            <label><input type="radio" name="size" value="s"><span>Небольшой объект, стеснённо</span></label>
+            <label><input type="radio" name="size" value="m" checked><span>Стройка, дорога</span></label>
+            <label><input type="radio" name="size" value="l"><span>Карьер, разрез, рудник</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="num">3</span> Грунт и условия</legend>
+          <div class="chips">
+            <label><input type="radio" name="soil" value="soft" checked><span>Обычный грунт, песок</span></label>
+            <label><input type="radio" name="soil" value="hard"><span>Скальный, мёрзлый</span></label>
+            <label><input type="radio" name="soil" value="asph"><span>Асфальт, щебень</span></label>
+          </div>
+        </fieldset>
+      </form>
+      <div class="pick-out" aria-live="polite">
+        <div class="pick-meter" aria-hidden="true"><svg viewBox="0 0 320 170"><path class="pm-bg" d="M20 160a140 140 0 0 1 280 0"/><path class="pm-v" data-meter d="M20 160a140 140 0 0 1 280 0"/></svg><p><b class="num" data-meter-t>—</b><span data-meter-u>т эксплуатационная масса</span></p></div>
+        <p class="pick-cat" data-pick-cat></p>
+        <ul class="pick-list" data-pick-list></ul>
+        <p class="pick-note" data-pick-note></p>
+        <a class="btn btn--red pick-go" href="#contacts" data-pick-go data-magnetic data-cur="В заявку"><span class="bt" data-t="Узнать наличие и цену">Узнать наличие и цену</span><i class="arr" aria-hidden="true">→</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== В наличии ===== -->
+<section class="stock" id="stock" data-theme="night" aria-labelledby="stock-h">
+  <div class="wrap">
+    <div class="stock-head">
+      <h2 id="stock-h" class="h2" data-split>Техника в&nbsp;наличии — можно забрать сразу</h2>
+      <ul class="stock-pts">
+        <li data-reveal>Хранится на открытых площадках с круглосуточной охраной, специалисты регулярно проводят осмотры и обслуживание.</li>
+        <li data-reveal>Диагностику и обкатку можно провести своими силами или с нашими специалистами — прямо на образцах.</li>
+        <li data-reveal>Заберёте своим представителем или доставим тралом либо по железной дороге; документы и разрешения поможем оформить.</li>
+      </ul>
+    </div>
+    <div class="depots" role="list" aria-label="Склады техники">
+      <span role="listitem">Забайкальск</span><span role="listitem">Благовещенск</span><span role="listitem">Чита</span><span role="listitem">Хабаровск</span><span role="listitem">Нерюнгри</span><span role="listitem">Улан-Удэ</span><span role="listitem">Магадан</span><span role="listitem">Якутск</span>
+    </div>
+    <div class="lots">
+      <figure class="lot lot--wide" data-img><img src="img/p-magadan.webp" alt="Ряд экскаваторов SANY на площадке в Магадане" width="800" height="370" loading="lazy"><figcaption>Магадан · экскаваторы на площадке</figcaption></figure>
+      <figure class="lot" data-img><img src="img/p-neryungri.webp" alt="Экскаваторы SANY на площадке в Нерюнгри" width="800" height="600" loading="lazy"><figcaption>Нерюнгри</figcaption></figure>
+      <figure class="lot" data-img><img src="img/p-ulanude.webp" alt="Экскаватор SANY в Улан-Удэ зимой" width="800" height="600" loading="lazy"><figcaption>Улан-Удэ</figcaption></figure>
+      <figure class="lot lot--wide" data-img><img src="img/p-yakutsk.webp" alt="Экскаватор SANY на площадке в Якутске" width="800" height="450" loading="lazy"><figcaption>Якутск</figcaption></figure>
+      <figure class="lot lot--tall" data-img><img src="img/p-ship-exc.webp" alt="Экскаватор SANY на трале перед отгрузкой клиенту" width="800" height="600" loading="lazy"><figcaption>Отгрузка клиенту тралом</figcaption></figure>
+    </div>
+    <p class="src-note">Фото — официальный Telegram-канал «Шанхай Спецтехника», октябрь–ноябрь 2026.</p>
+  </div>
+</section>
+
+<!-- ===== Сигнатурная сцена: одна машина — весь путь владения ===== -->
+<section class="tour" id="tour" data-theme="night" aria-labelledby="tour-h">
+  <div class="tour-pin" data-tour-pin>
+    <div class="tour-cam" aria-hidden="true">
+      <div class="tour-shot" data-shot><img src="img/m-sy1250h.webp" alt="" width="911" height="798"></div>
+      <svg class="tour-lines" viewBox="0 0 1000 1000" preserveAspectRatio="none"><path data-leader d="M0 0"/></svg>
+      <i class="tour-aim" data-aim></i>
+    </div>
+    <div class="tour-copy">
+      <h2 id="tour-h" class="h2 tour-h">Одна машина — весь путь владения</h2>
+      <ol class="tour-steps" data-steps>
+        <li class="is-on" data-x=".55" data-y=".55" data-z="1">
+          <span class="ts-n num">01 · Покупка</span>
+          <b>Модель под объект и регион</b>
+          <p>Прямое партнёрство с заводом SANY: приоритетный доступ к ассортименту и быстрая подготовка комплектаций и опций под требования объекта.</p>
+        </li>
+        <li data-x=".62" data-y=".88" data-z="1.75">
+          <span class="ts-n num">02 · Доставка</span>
+          <b>Тралом или по железной дороге</b>
+          <p>Любой экземпляр из наличия доставим в любой регион или передадим вашему представителю на площадке — с проверкой на месте.</p>
+        </li>
+        <li data-x=".74" data-y=".6" data-z="1.85">
+          <span class="ts-n num">03 · Сервис</span>
+          <b>Инженеры аттестованы SANY</b>
+          <p>Мобильные бригады выезжают на объект, на крупных участках работаем стационарно. Сервис круглосуточно, без выходных.</p>
+        </li>
+        <li data-x=".16" data-y=".8" data-z="1.8">
+          <span class="ts-n num">04 · Запчасти</span>
+          <b>От коронок ковша до ходовой</b>
+          <p>Более 20 тысяч запчастей на собственных складах; консигнационные склады размещаем прямо у заказчика.</p>
+        </li>
+        <li data-x=".55" data-y=".55" data-z="1">
+          <span class="ts-n num">05 · Финансы</span>
+          <b>Предоплата или лизинг</b>
+          <p>Пять лизинговых партнёров — от Альфа-Лизинга до Газпромбанк Автолизинга.</p>
+        </li>
+      </ol>
+      <div class="tour-rail" aria-hidden="true"><i data-rail></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Сервис и запчасти ===== -->
+<section class="service" id="service" data-theme="sheet" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="nums">
+      <div class="n" data-reveal><b class="num"><span data-count="9">9</span></b><span>лет продаж и обслуживания</span></div>
+      <div class="n" data-reveal><b class="num"><span data-count="9">9</span></b><span>офисов на территории продаж</span></div>
+      <div class="n" data-reveal><b class="num"><span data-count="1">1</span>&nbsp;тыс.</b><span>договоров на обслуживание техники</span></div>
+      <div class="n" data-reveal><b class="num"><span data-count="20">20</span>&nbsp;тыс.</b><span>запчастей на собственных складах</span></div>
+    </div>
+    <div class="svc">
+      <div class="svc-text">
+        <h2 id="svc-h" class="h2" data-split>Сервис начинается до&nbsp;того, как машина выйдет из&nbsp;строя</h2>
+        <p class="sec-lead" data-reveal>Время простоя напрямую влияет на затраты заказчика, поэтому сервис построен вокруг эксплуатационной готовности техники в климате Сибири и Дальнего Востока.</p>
+        <ul class="svc-list">
+          <li data-reveal><b>Мобильные бригады</b><span>Сервисные автомобили, диагностика и ремонт на месте работы машины</span></li>
+          <li data-reveal><b>Стационарный метод</b><span>Наши специалисты постоянно на территории крупного объекта</span></li>
+          <li data-reveal><b>Консигнационные склады</b><span>Запас оригинальных запчастей у заказчика — ремонт без ожидания</span></li>
+          <li data-reveal><b>Агрегатный цех</b><span>Плановый и капитальный ремонт узлов по заводским регламентам</span></li>
+          <li data-reveal><b>Круглосуточно, 24/7</b><span>Без перерывов и выходных, с информационно-технической поддержкой</span></li>
+        </ul>
+      </div>
+      <div class="svc-media">
+        <figure class="sm sm-a" data-img><img src="img/p-mirny.webp" alt="Сервисный автомобиль «Шанхай Спецтехника» у экскаватора SY1250H в Мирном" width="800" height="800" loading="lazy"><figcaption>Мирный: плановая замена ходовой SY1250H, ноябрь 2026</figcaption></figure>
+        <figure class="sm sm-b" data-img><img src="img/p-sy870-2.webp" alt="Экскаватор SANY SY870H на плановом обслуживании" width="800" height="600" loading="lazy"><figcaption>SY870H: ТО на 500 моточасах</figcaption></figure>
+        <figure class="sm sm-c" data-img><img src="img/p-night.webp" alt="Сервисный автомобиль компании у карьерных самосвалов" width="800" height="600" loading="lazy"><figcaption>Сервисный выезд к самосвалам</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="parts" id="parts">
+      <div class="parts-copy">
+        <h3 class="h3" data-split>Запчасти: собственные склады и прямые поставки из Китая</h3>
+        <p data-reveal>Оригинальные запасные части и расходные материалы. Если нужной детали нет на складе филиала, её привезут с центрального склада в кратчайшие сроки.</p>
+        <a class="lnk" href="#contacts" data-parts-go data-cur="Запрос">Запросить запчасть →</a>
+      </div>
+      <div class="parts-strip" data-drag tabindex="0" aria-label="Фото запчастей, листается перетаскиванием и стрелками">
+        <figure><img src="img/p-teeth.webp" alt="Коронки ковша SANY в упаковке" width="800" height="600" loading="lazy"><figcaption>Коронки ковша</figcaption></figure>
+        <figure><img src="img/p-parts2.webp" alt="Катки ходовой части на поддонах" width="600" height="800" loading="lazy"><figcaption>Ходовая часть</figcaption></figure>
+        <figure><img src="img/p-reductor.webp" alt="Редуктор моста карьерного самосвала" width="600" height="560" loading="lazy"><figcaption>Редуктор моста SKT90S</figcaption></figure>
+        <figure><img src="img/p-stock1.webp" alt="Ящики с запчастями SANY на складе" width="607" height="800" loading="lazy"><figcaption>Пополнение складов</figcaption></figure>
+        <figure><img src="img/p-partsman.webp" alt="Сотрудник склада запчастей с накладной" width="1200" height="675" loading="lazy"><figcaption>Склад запчастей</figcaption></figure>
+        <figure><img src="img/p-parts1.webp" alt="Детали в заводской упаковке" width="800" height="600" loading="lazy"><figcaption>Заводская упаковка</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Лизинг ===== -->
+<section class="pay" id="pay" data-theme="red" aria-labelledby="pay-h">
+  <div class="wrap pay-in">
+    <h2 id="pay-h" class="h2" data-split>Купить сразу или в&nbsp;лизинг</h2>
+    <p class="sec-lead" data-reveal>Технику можно приобрести по 100&nbsp;% предоплате или по лизинговой программе партнёров — с минимальным пакетом документов.</p>
+  </div>
+  <div class="marquee" aria-label="Лизинговые партнёры">
+    <div class="mq-track"><span>Альфамобиль · Альфа-Лизинг</span><span>Универсальная лизинговая компания</span><span>ТаймЛизинг</span><span>Каркадэ</span><span>Газпромбанк Автолизинг</span><span aria-hidden="true">Альфамобиль · Альфа-Лизинг</span><span aria-hidden="true">Универсальная лизинговая компания</span><span aria-hidden="true">ТаймЛизинг</span><span aria-hidden="true">Каркадэ</span><span aria-hidden="true">Газпромбанк Автолизинг</span></div>
+  </div>
+</section>
+
+<!-- ===== О компании ===== -->
+<section class="about" id="about" data-theme="night" aria-labelledby="about-h">
+  <div class="wrap about-in">
+    <figure class="about-ph" data-img><img src="img/p-convoy.webp" alt="Колонна карьерных самосвалов SANY" width="1600" height="1067" loading="lazy"></figure>
+    <div class="about-copy">
+      <h2 id="about-h" class="h2" data-split>Девять лет в&nbsp;самых сложных регионах страны</h2>
+      <p data-reveal>ООО «Шанхай Спецтехника» — официальный дилер SANY в Сибири и на Дальнем Востоке. За это время команда изучила, как работает спецтехника в экстремальном климате, при сложной логистике и жёстких требованиях к бесперебойной работе.</p>
+      <p data-reveal>Работаем только с продукцией SANY. Сервисные специалисты регулярно обучаются и сертифицируются на заводе SANY.</p>
+      <ul class="about-news">
+        <li data-reveal><span class="num">23.11.2026</span>Представители компании — на выставке BAUMA China 2026 в Шанхае</li>
+        <li data-reveal><span class="num">18.11.2026</span>Сервисная экосистема против простоев: как поддерживается КТГ техники SANY</li>
+        <li data-reveal><span class="num">03.11.2026</span>Глубина копания экскаватора: как подобрать технику под параметры объекта</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Офисы: схема-карта ===== -->
+<section class="map" id="map" data-theme="sheet" aria-labelledby="map-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="map-h" class="h2" data-split>Офисы — от&nbsp;Улан-Удэ до&nbsp;Магадана и&nbsp;в&nbsp;Москве</h2>
+      <p class="sec-lead" data-reveal>Филиалы — это офисы, склады и сервисные центры. Нажмите на город, чтобы увидеть адрес и телефоны отделов.</p>
+    </div>
+    <div class="map-grid">
+      <div class="map-box">
+        <svg class="map-svg" data-map viewBox="0 0 1000 560" role="img" aria-label="Схема офисов «Шанхай Спецтехника» в Сибири и на Дальнем Востоке"></svg>
+        <div class="map-inset"><span>Москва</span><small>Красногорск, Путилково</small></div>
+      </div>
+      <div class="offices" data-offices></div>
+    </div>
+    <div class="ymap" data-ymap hidden></div>
+  </div>
+</section>
+
+<!-- ===== Контакты и заявка ===== -->
+<section class="contacts" id="contacts" data-theme="night" aria-labelledby="ct-h">
+  <div class="wrap ct-in">
+    <div class="ct-copy">
+      <h2 id="ct-h" class="h2" data-split>Заявка на&nbsp;технику, сервис или запчасти</h2>
+      <dl class="ct-dl">
+        <dt>Бесплатно по всей России</dt><dd><a class="num" href="tel:88005509188">8 800 550‑91‑88</a></dd>
+        <dt>Главный офис, Чита</dt><dd>Объездное шоссе, 26<br><a href="mailto:info.75@sany-sse.ru">info.75@sany-sse.ru</a></dd>
+        <dt>Продажа техники</dt><dd><a class="num" href="tel:+79294816666">+7 929 481‑66‑66</a></dd>
+        <dt>Служба сервиса</dt><dd><a class="num" href="tel:+79243819166">+7 924 381‑91‑66</a></dd>
+        <dt>Запасные части</dt><dd><a class="num" href="tel:+79242728257">+7 924 272‑82‑57</a></dd>
+        <dt>Режим</dt><dd>Будни 09:00–18:00</dd>
+      </dl>
+      <p class="ct-soc"><a class="lnk" href="https://t.me/sanysse" rel="noopener" target="_blank">Telegram</a><a class="lnk" href="https://vk.com/sanysse" rel="noopener" target="_blank">ВКонтакте</a><a class="lnk" href="https://rutube.ru/u/sanysse/" rel="noopener" target="_blank">Rutube</a></p>
+    </div>
+    <form class="form" data-demo-form novalidate>
+      <label class="field"><span>Имя</span><input name="Имя" autocomplete="name" required></label>
+      <label class="field"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      <label class="field"><span>Что нужно</span><select name="Что нужно" data-need><option>Покупка техники</option><option>Сервис и ремонт</option><option>Запасные части</option><option>Лизинг</option></select></label>
+      <label class="field"><span>Город</span><select name="Город"><option>Чита</option><option>Хабаровск</option><option>Благовещенск</option><option>Улан-Удэ</option><option>Якутск</option><option>Нерюнгри</option><option>Магадан</option><option>Москва</option></select></label>
+      <label class="field wide"><span>Модель или задача</span><input name="Модель или задача" data-pick-in placeholder="Заполнится из подбора или меток на машине"></label>
+      <label class="agree wide"><input type="checkbox" name="agree" required><span>Соглашаюсь с&nbsp;обработкой персональных данных и&nbsp;политикой конфиденциальности</span></label>
+      <button class="btn btn--red wide send" type="submit" data-magnetic data-cur="Отправить"><span class="bt" data-t="Отправить заявку">Отправить заявку</span></button>
+      <div class="done wide"><p><b>Заявка собрана.</b> Это демо: ничего не&nbsp;отправлено. Отдел получил&nbsp;бы:</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night"><div class="wrap ftr-in">
+  <img src="img/logo-white.svg" alt="Шанхай СпецТехника" width="142" height="46">
+  <p>ООО «Шанхай Спецтехника», 672038, Забайкальский край, г. Чита, ш. Объездное, д. 26, стр. 1 · ИНН 7536167149 · ОГРН 1177536004942.<br>SANY — товарный знак производителя. Фото — с сайта sany-sse.ru и из Telegram-канала компании; фон первого экрана — визуализация. Информация не является публичной офертой.</p>
+  <a class="lnk" href="#top" data-cur="Наверх">Наверх ↑</a>
+</div></footer>
+<div class="next" aria-hidden="true"><i class="next-bar"></i><span class="next-t"><b class="num">0 %</b> · Далее: <em>Подбор</em></span></div>
+<div class="mbar"><a class="btn btn--ghost" href="tel:88005509188">Позвонить</a><a class="btn btn--red" href="#contacts">Заявка</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

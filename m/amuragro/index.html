@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');try{sessionStorage.getItem('aa-seen')&&document.documentElement.classList.add('seen');sessionStorage.setItem('aa-seen',1)}catch(e){}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Амурагроцентр — переработка амурской сои без ГМО: масло, шрот, изолят белка</title>
+<meta name="description" content="Концепция редизайна сайта группы компаний «Амурагроцентр» и МЭЗ «Амурский», Благовещенск: каталог продукции из сои, закуп сои у фермеров, история с 1893 года, адреса и отделы продаж.">
+<link rel="icon" href="img/fav.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bona-700-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><div class="curtain-in"><img src="img/logo-w.png" alt="" width="300" height="60"><i class="curtain-bean"></i></div></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="bean-cur" aria-hidden="true"><i class="bc-ring"><b class="bc-tag"></b></i><i class="bc-dot"></i></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="Группа компаний «Амурагроцентр» — в начало"><img class="lg-w" src="img/logo-w.png" alt="Амурагроцентр, группа компаний" width="300" height="60"><img class="lg-c" src="img/logo.png" alt="" width="300" height="60"></a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <a href="#catalog">Продукция</a><a href="#path">Переработка</a><a href="#farmers">Закуп сои</a><a href="#group">Группа</a><a href="#history">История</a><a href="#contacts">Контакты</a>
+    <a class="nav-tel num" href="tel:+74162201000">8&nbsp;(4162)&nbsp;20‑10‑00</a>
+    <i class="nav-run" aria-hidden="true"></i>
+  </nav>
+  <a class="btn btn--gold btn--sm hdr-cta" href="#order" data-cur="Заявка"><span class="roll"><span data-t="Подать заявку">Подать заявку</span></span></a>
+  <button data-burger aria-label="Меню" aria-expanded="false"></button>
+</header>
+
+<main id="main">
+<!-- ПЕРВЫЙ ЭКРАН: бобы на canvas наполняют силуэт продукта, заголовок снизу во всю ширину -->
+<section class="hero" id="top" data-theme="night">
+  <div class="hero-media" aria-hidden="true">
+    <video class="hero-vid" src="img/hero.mp4" poster="img/hero.webp" playsinline muted loop preload="none"></video>
+    <img class="hero-still" src="img/hero.webp" alt="" width="1376" height="768">
+    <span class="hero-shade"></span>
+  </div>
+  <canvas class="beans" aria-hidden="true"></canvas>
+  <p class="hero-note">Фон — визуализация</p>
+
+  <div class="hero-side">
+    <p class="hero-kicker">Переработка сои без&nbsp;ГМО<br>Благовещенск · Белогорск</p>
+    <div class="shape-tabs" role="tablist" aria-label="Что получается из сои">
+      <button role="tab" aria-selected="true" data-shape="0" id="st0"><span class="st-k">Масло</span><span class="st-d">соевое рафинированное дезодорированное и&nbsp;гидратированное</span></button>
+      <button role="tab" aria-selected="false" data-shape="1" id="st1" tabindex="-1"><span class="st-k">Шрот</span><span class="st-d">соевый кормовой и&nbsp;пищевой</span></button>
+      <button role="tab" aria-selected="false" data-shape="2" id="st2" tabindex="-1"><span class="st-k">Изолят</span><span class="st-d">соевого белка — впервые в&nbsp;России с&nbsp;2019&nbsp;года</span></button>
+    </div>
+    <p class="hero-hint">Проведите курсором по&nbsp;зёрнам</p>
+  </div>
+
+  <div class="hero-foot">
+    <h1 class="hero-h"><span class="hl"><span>Из&nbsp;амурской сои&nbsp;—</span></span> <span class="hl"><span><em>масло, шрот и&nbsp;белок</em></span></span></h1>
+    <div class="hero-row">
+      <p class="hero-lead">Группа компаний «Амурагроцентр» и&nbsp;МЭЗ «Амурский» — первое в&nbsp;России предприятие глубокой переработки сои. Соя из&nbsp;семян без&nbsp;ГМО с&nbsp;полей Амурской области.</p>
+      <div class="hero-cta">
+        <a class="btn btn--gold" href="#catalog" data-magnetic data-cur="Каталог"><span class="roll"><span data-t="Каталог продукции">Каталог продукции</span></span><i class="arr" aria-hidden="true">→</i></a>
+        <a class="btn btn--ghost" href="#farmers" data-cur="Фермерам"><span class="roll"><span data-t="Продать сою">Продать сою</span></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЦИФРЫ: лист -->
+<section class="nums sec" id="numbers">
+  <div class="wrap nums-in">
+    <div class="nums-copy">
+      <h2 class="h2 h2--m" data-split>Одно из&nbsp;крупнейших предприятий Дальнего Востока по&nbsp;переработке зерновых и&nbsp;бобовых</h2>
+      <p class="lead" data-reveal>Комплекс в&nbsp;Благовещенске занимает три квартала — около 150&nbsp;000&nbsp;м². Элеватор, мельзавод, комбикормовый и&nbsp;маслозавод, лаборатория, склады, своя железнодорожная ветка и&nbsp;причал для судов.</p>
+    </div>
+    <ul class="nums-grid">
+      <li class="n-big" data-reveal><b class="num"><span data-count="300000">300&nbsp;000</span></b><span class="u">тонн сои</span><span class="d">перерабатывается ежегодно</span></li>
+      <li data-reveal><b class="num"><span data-count="250000">250&nbsp;000</span></b><span class="u">тонн</span><span class="d">общая мощность единовременного хранения</span></li>
+      <li data-reveal><b class="num"><small>более</small> <span data-count="60000">60&nbsp;000</span></b><span class="u">тонн</span><span class="d">зерновых культур</span></li>
+      <li data-reveal><b class="num"><small>более</small> <span data-count="2000">2000</span></b><span class="u">сотрудников</span><span class="d">в&nbsp;группе компаний</span></li>
+    </ul>
+    <figure class="nums-ph" data-img>
+      <img src="img/aerial.webp" alt="Элеваторы и корпуса предприятия в Благовещенске, вид с высоты" width="1600" height="900" loading="lazy" data-par>
+      <figcaption>Элеваторы в&nbsp;Благовещенске · кадр из&nbsp;видео компании</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- КАТАЛОГ -->
+<section class="cat sec" id="catalog">
+  <div class="wrap">
+    <div class="cat-head">
+      <h2 class="h2" data-split>Продукция</h2>
+      <p class="lead" data-reveal>Продукты из&nbsp;сои, выращенной из&nbsp;семян без&nbsp;ГМО. Отсутствие генетически модифицированных организмов подтверждено IP‑сертификатом. У&nbsp;каждого направления — свой отдел продаж и&nbsp;прямой телефон.</p>
+    </div>
+    <div class="cat-grid">
+      <article class="card c-belok" id="catalog-belok" data-reveal>
+        <header><h3>Белковые продукты</h3><span class="cnt">5&nbsp;товаров</span></header>
+        <ul class="tags"><li>Шрот соевый кормовой</li><li>Шрот соевый пищевой</li><li>Изолят соевого белка</li><li>Клетчатка соевая пищевая</li><li>Мука соевая</li></ul>
+        <footer><a class="tel num" href="tel:+74162201040">8&nbsp;(4162)&nbsp;20‑10‑40</a><a class="tel num" href="tel:+74162201030">20‑10‑30</a><a class="mail" href="mailto:belok@amuragro.ru">belok@amuragro.ru</a></footer>
+      </article>
+      <article class="card c-oil" id="catalog-oil" data-reveal>
+        <header><h3>Масло соевое</h3><span class="cnt">4&nbsp;товара</span></header>
+        <ul class="tags"><li>Рафинированное дезодорированное</li><li>Гидратированное</li></ul>
+        <p class="card-note">Отдел реализации масложировой продукции и&nbsp;доставка «Масло ДВ» — ул.&nbsp;Первомайская,&nbsp;31.</p>
+        <footer><a class="tel num" href="tel:+74162201022">8&nbsp;(4162)&nbsp;20‑10‑22</a><a class="tel num" href="tel:+74162201200">доставка 20‑12‑00</a><a class="mail" href="mailto:maslo28@amuragro.ru">maslo28@amuragro.ru</a></footer>
+      </article>
+      <article class="card c-korm" data-reveal>
+        <header><h3>Комбикорма и&nbsp;премиксы</h3><span class="cnt">31&nbsp;товар</span></header>
+        <ul class="tags"><li>Для свиней и&nbsp;поросят</li><li>Для коров и&nbsp;телят</li><li>Для кур</li><li>Для цыплят</li><li>Для индеек</li><li>Для перепела</li><li>Для кроликов</li><li>Для коз и&nbsp;овец</li><li>Для лошадей</li><li>Смеси кормовые</li><li>Премиксы</li></ul>
+        <footer><a class="tel num" href="tel:+74162201025">8&nbsp;(4162)&nbsp;20‑10‑25</a><a class="mail" href="mailto:torg@amuragro.ru">torg@amuragro.ru</a></footer>
+      </article>
+      <article class="card c-lec" data-reveal>
+        <header><h3>Лецитин соевый</h3><span class="cnt">1&nbsp;товар</span></header>
+        <p class="card-note">Продукт глубокой переработки сои на&nbsp;МЭЗ «Амурский».</p>
+        <footer><a class="tel num" href="tel:+74162201000">8&nbsp;(4162)&nbsp;20‑10‑00</a><a class="mail" href="mailto:aac@amuragro.ru">aac@amuragro.ru</a></footer>
+      </article>
+      <article class="card c-soy" data-reveal>
+        <header><h3>Соя и&nbsp;зерновые</h3><span class="cnt">5&nbsp;товаров</span></header>
+        <ul class="tags"><li>Соевые бобы</li><li>Пшеница</li><li>Кукуруза</li><li>Ячмень</li><li>Овёс</li></ul>
+        <details class="spec">
+          <summary>Характеристики соевых бобов</summary>
+          <dl><dt>Влажность</dt><dd>12,0&nbsp;%</dd><dt>Сырой протеин на&nbsp;АСВ</dt><dd>44,0&nbsp;%</dd><dt>Сорная примесь</dt><dd>2,0&nbsp;%</dd><dt>Зерновая примесь</dt><dd>15&nbsp;%</dd><dt>Битые</dt><dd>6&nbsp;%</dd><dt>Сырая зола</dt><dd>3,5&nbsp;%</dd></dl>
+        </details>
+        <footer><a class="tel num" href="tel:+74162201030">8&nbsp;(4162)&nbsp;20‑10‑30</a><a class="mail" href="mailto:orsh@amuragro.ru">orsh@amuragro.ru</a></footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- СИГНАТУРНАЯ СЦЕНА: путь боба через завод (pin + scrub) -->
+<section class="path" id="path" data-theme="night">
+  <div class="path-pin">
+    <div class="path-head wrap">
+      <h2 class="h2">Путь боба</h2>
+      <p class="path-sub">От&nbsp;амурского поля до&nbsp;бутылки масла и&nbsp;соевого изолята. Оборудование МЭЗ «Амурский» для экстракции, рафинации, дезодорации и&nbsp;фасовки масла не&nbsp;имеет аналогов на&nbsp;Дальнем Востоке.</p>
+    </div>
+    <div class="path-stage">
+      <svg class="path-svg" viewBox="0 0 1200 460" role="img" aria-labelledby="path-t">
+        <title id="path-t">Схема переработки сои: поле, элеваторы, экстракция, далее масло — рафинация, дезодорация, фасовка; шрот — изолят, клетчатка, мука</title>
+        <defs>
+          <linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#E3C27A"/><stop offset="1" stop-color="#F2DCA0"/></linearGradient>
+          <radialGradient id="bg1"><stop offset="0" stop-color="#F6E3B0"/><stop offset=".7" stop-color="#D9B266"/><stop offset="1" stop-color="#9C7A3A"/></radialGradient>
+        </defs>
+        <path class="p-ghost" d="M40 170 H430 C520 170 520 170 600 170 H1160"/>
+        <path class="p-ghost" d="M600 170 C640 170 650 330 720 330 H1160"/>
+        <path class="p-main" id="pmain" d="M40 170 H430 C520 170 520 170 600 170 H1160"/>
+        <path class="p-branch" id="pbranch" d="M600 170 C640 170 650 330 720 330 H1160"/>
+        <g class="st" data-st="0"><circle cx="60" cy="170" r="9"/><text x="50" y="138" text-anchor="start">Поля</text><text class="s2" x="50" y="212" text-anchor="start">~180&nbsp;000 га</text><text class="s2" x="50" y="234" text-anchor="start">Амурагрокомплекса</text></g>
+        <g class="st" data-st="1"><circle cx="320" cy="170" r="9"/><text x="320" y="138" text-anchor="middle">Элеваторы</text><text class="s2" x="320" y="212" text-anchor="middle">до 250&nbsp;000 т</text><text class="s2" x="320" y="234" text-anchor="middle">хранения</text></g>
+        <g class="st" data-st="2"><circle cx="600" cy="170" r="11"/><text x="600" y="138" text-anchor="middle">Экстракция</text><text class="s2" x="600" y="108" text-anchor="middle">МЭЗ «Амурский», Белогорск</text></g>
+        <g class="st" data-st="3"><circle cx="850" cy="170" r="9"/><text x="850" y="110" text-anchor="middle">Рафинация</text><text x="850" y="138" text-anchor="middle">и&nbsp;дезодорация</text></g>
+        <g class="st" data-st="4"><circle cx="1120" cy="170" r="11"/><text x="1150" y="138" text-anchor="end">Фасовка масла</text><text class="s2" x="1150" y="212" text-anchor="end">рафинированное</text><text class="s2" x="1150" y="234" text-anchor="end">и&nbsp;гидратированное</text></g>
+        <g class="st" data-st="5"><circle cx="800" cy="330" r="9"/><text x="800" y="378" text-anchor="middle">Шрот</text><text class="s2" x="800" y="402" text-anchor="middle">кормовой и&nbsp;пищевой</text></g>
+        <g class="st" data-st="6"><circle cx="1120" cy="330" r="11"/><text x="1150" y="378" text-anchor="end">Изолят, клетчатка, мука</text><text class="s2" x="1150" y="402" text-anchor="end">глубокая переработка</text></g>
+        <g class="runners" aria-hidden="true">
+          <ellipse class="run" rx="9" ry="7" fill="url(#bg1)"/><ellipse class="run" rx="9" ry="7" fill="url(#bg1)"/><ellipse class="run" rx="9" ry="7" fill="url(#bg1)"/>
+          <ellipse class="run rb" rx="9" ry="7" fill="url(#bg1)"/><ellipse class="run rb" rx="9" ry="7" fill="url(#bg1)"/>
+        </g>
+      </svg>
+      <ol class="path-list">
+        <li data-st="0"><b>Поля</b> Амурагрокомплекса — около 180&nbsp;000&nbsp;га в&nbsp;9&nbsp;районах Амурской области</li>
+        <li data-st="1"><b>Элеваторы</b> в&nbsp;основных районах заготовки — хранение до&nbsp;250&nbsp;000&nbsp;т</li>
+        <li data-st="2"><b>Экстракция</b> на&nbsp;МЭЗ «Амурский» в&nbsp;Белогорске</li>
+        <li data-st="3"><b>Рафинация и&nbsp;дезодорация</b> масла</li>
+        <li data-st="4"><b>Фасовка</b> соевого масла</li>
+        <li data-st="5"><b>Шрот</b> кормовой и&nbsp;пищевой</li>
+        <li data-st="6"><b>Изолят, клетчатка, мука</b> — глубокая переработка</li>
+      </ol>
+    </div>
+    <div class="path-ctl wrap">
+      <button class="pc-btn" type="button" data-step="-1" aria-label="Предыдущий этап">←</button>
+      <p class="pc-now" aria-live="polite"><span class="pc-i num">1/7</span> <span class="pc-t">Поля</span></p>
+      <button class="pc-btn" type="button" data-step="1" aria-label="Следующий этап">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ЗАКУП СОИ: для фермеров -->
+<section class="farm" id="farmers" data-theme="night">
+  <div class="farm-bg" aria-hidden="true"><img src="img/field.webp" alt="" width="1376" height="768" loading="lazy" data-par></div>
+  <p class="farm-note">Фото — визуализация</p>
+  <div class="wrap farm-in">
+    <div class="farm-copy">
+      <p class="eyebrow">Сельхозпроизводителям</p>
+      <h2 class="h2" data-split>Покупаем сою для&nbsp;переработки</h2>
+      <p class="lead" data-reveal>Предъявляем высокие требования к&nbsp;качеству сырья и&nbsp;ценим надёжность поставщиков. Приглашаем к&nbsp;взаимовыгодному партнёрству.</p>
+      <ol class="farm-terms">
+        <li data-reveal><b>Цена</b> закупочная, с&nbsp;учётом рыночных индикаторов</li>
+        <li data-reveal><b>Объём и&nbsp;график</b> поставок — индивидуально</li>
+        <li data-reveal><b>Документы</b> сопровождают каждую партию</li>
+      </ol>
+      <div class="farm-call" data-reveal>
+        <a class="btn btn--gold" href="tel:+74162201046" data-magnetic data-cur="Позвонить"><span class="roll"><span data-t="8 (4162) 20‑10‑46">8&nbsp;(4162)&nbsp;20‑10‑46</span></span></a>
+        <p>Сельснаб · ул.&nbsp;Амурская,&nbsp;17<br>пн–пт 8:00–17:00, обед 12:00–13:00</p>
+      </div>
+    </div>
+    <form class="farm-form" data-demo-form novalidate aria-labelledby="ff-t">
+      <p class="ff-t" id="ff-t">Предложить партию</p>
+      <div class="seg" role="radiogroup" aria-label="Культура">
+        <label><input type="radio" name="Культура" value="Соя" checked><span>Соя</span></label>
+        <label><input type="radio" name="Культура" value="Кукуруза"><span>Кукуруза</span></label>
+        <label><input type="radio" name="Культура" value="Пшеница"><span>Пшеница</span></label>
+      </div>
+      <label class="field"><span>Объём, тонн</span><input name="Объём, т" inputmode="numeric" autocomplete="off" placeholder="например, 500"></label>
+      <label class="field"><span>Район Амурской области</span><input name="Район" autocomplete="address-level2"></label>
+      <label class="field"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel" required></label>
+      <label class="agree"><input type="checkbox" name="agree" required> Согласен на&nbsp;обработку персональных данных</label>
+      <button class="btn btn--gold btn--full" type="submit" data-cur="Отправить"><span class="roll"><span data-t="Отправить предложение">Отправить предложение</span></span></button>
+      <div class="done" role="status"><p><b>Предложение принято</b> (демо — ничего не&nbsp;отправлено).</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+
+<!-- ГРУППА -->
+<section class="grp sec" id="group">
+  <div class="wrap">
+    <h2 class="h2 grp-h" data-split>Три компании — один путь от&nbsp;поля до&nbsp;продукта</h2>
+    <div class="grp-grid">
+      <article class="co co-a" data-reveal>
+        <p class="co-k">ООО «Амурагроцентр»</p>
+        <h3>Хранение, комбикорма, масло</h3>
+        <p>Благовещенск, ул.&nbsp;Амурская,&nbsp;17. С&nbsp;26&nbsp;ноября 2001&nbsp;года — под руководством генерального директора А.&nbsp;В.&nbsp;Сарапкина. Сеть элеваторов в&nbsp;ключевых районах заготовки.</p>
+      </article>
+      <article class="co co-m" data-reveal>
+        <figure class="co-ph"><img src="img/plant.webp" alt="Административный корпус и элеваторы, кадр из видео компании" width="1600" height="900" loading="lazy"></figure>
+        <p class="co-k">МЭЗ «Амурский»</p>
+        <h3>Первое в&nbsp;России глубокая переработка сои</h3>
+        <p>Завод в&nbsp;Белогорске построен в&nbsp;2017&nbsp;году, резидент ТОР «Белогорск», годовая мощность — 280&nbsp;тыс.&nbsp;тонн. С&nbsp;2019&nbsp;года — соевый изолят и&nbsp;пищевая клетчатка.</p>
+      </article>
+      <article class="co co-k3" data-reveal>
+        <p class="co-k">ГК «Амурагрокомплекс»</p>
+        <h3>Поля и&nbsp;урожай</h3>
+        <ul class="co-n">
+          <li><b class="num">~180&nbsp;000</b> га земель</li>
+          <li><b class="num">&gt;1&nbsp;000&nbsp;000</b> т общий валовый сбор</li>
+          <li><b class="num">&gt;787</b> единиц техники</li>
+          <li><b class="num">9</b> районов области</li>
+        </ul>
+      </article>
+    </div>
+    <div class="awards">
+      <figure class="aw-ph" data-img><img src="img/lab.webp" alt="Сотрудник у фильтр-пресса на производстве" width="1200" height="800" loading="lazy"></figure>
+      <ul class="aw-list">
+        <li data-reveal><span class="aw-y num">2026</span><p>«Экспортёр года. Сделано в&nbsp;России», окружной этап: МЭЗ «Амурский» — 3‑е место среди крупных предприятий агропрома Дальнего Востока</p></li>
+        <li data-reveal><span class="aw-y num">2026</span><p>МЭЗ «Амурский» — премия «Золотой Меркурий»</p></li>
+        <li data-reveal><span class="aw-y num">ISO</span><p>Система безопасности пищевых продуктов сертифицирована по&nbsp;ГОСТ&nbsp;Р&nbsp;ИСО&nbsp;22000‑2019</p></li>
+        <li data-reveal><span class="aw-y num">IP</span><p>Отсутствие ГМО подтверждено IP‑сертификатом</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ИСТОРИЯ -->
+<section class="hist" id="history" data-theme="night">
+  <div class="wrap hist-in">
+    <div class="hist-side">
+      <h2 class="h2" data-split>133&nbsp;года у&nbsp;Амура</h2>
+      <p class="hist-big num" aria-hidden="true">1893</p>
+      <p class="lead">От&nbsp;паровой мельницы Василия Алексеева до&nbsp;группы компаний XXI&nbsp;века.</p>
+    </div>
+    <ol class="hist-list">
+      <li data-y="1893"><b class="num">1893</b><p>Первая паровая мукомольная мельница Василия Алексеева в&nbsp;Благовещенске — деревянное трёхэтажное здание.</p></li>
+      <li data-y="1900"><b class="num">1900</b><p>Золотая медаль торговому дому Алексеевых на&nbsp;Парижской выставке; в&nbsp;1901&nbsp;— Почётный диплом в&nbsp;Глазго.</p></li>
+      <li data-y="1903"><b class="num">1903</b><p>Кирпичные здания мельниц. Мука уходит в&nbsp;Хабаровск, Приморскую и&nbsp;Якутскую области.</p></li>
+      <li data-y="1935"><b class="num">1935</b><p>Начало амурского соевого масла: в&nbsp;Благовещенске заработала маслобойня. В&nbsp;войну — масло для государственного резерва.</p></li>
+      <li data-y="1949"><b class="num">1949</b><p>Предприятие переименовано в&nbsp;«Благовещенский мелькомбинат».</p></li>
+      <li data-y="1976"><b class="num">1976</b><p>Один из&nbsp;крупнейших на&nbsp;Дальнем Востоке комбикормовых заводов — 400&nbsp;тонн комбикорма в&nbsp;сутки.</p></li>
+      <li data-y="2001"><b class="num">2001</b><p>26&nbsp;ноября — новая команда и&nbsp;ООО «Амурагроцентр».</p></li>
+      <li data-y="2004"><b class="num">2004</b><p>Один из&nbsp;крупнейших переработчиков зерновых и&nbsp;бобовых на&nbsp;Дальнем Востоке.</p></li>
+      <li data-y="2017"><b class="num">2017</b><p>Новый завод по&nbsp;переработке сои и&nbsp;производству масла — МЭЗ «Амурский».</p></li>
+      <li data-y="2019"><b class="num">2019</b><p>Впервые в&nbsp;России — производство соевого изолята; соевая клетчатка, комбикорма ТМ «КОРМАВИТ».</p></li>
+      <li data-y="2020"><b class="num">2020</b><p>Группа компаний: выставки, международные сертификаты, выход на&nbsp;международные рынки.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ: карта адресов + отделы + заявка -->
+<section class="ct sec" id="contacts">
+  <div class="wrap">
+    <h2 class="h2" data-split>Адреса и&nbsp;отделы</h2>
+    <div class="ct-map">
+      <div class="map-box">
+        <svg class="map" viewBox="0 0 600 420" role="img" aria-label="Схема: Благовещенск и Белогорск в Амурской области">
+          <g class="m-grid" aria-hidden="true"></g>
+          <path class="m-link" d="" aria-hidden="true"/>
+          <g class="m-pts"></g>
+        </svg>
+        <p class="map-src">Точки по&nbsp;координатам OpenStreetMap. Москва — представительство, вне схемы.</p>
+      </div>
+      <ul class="addr" role="list"></ul>
+    </div>
+    <div class="map-real" hidden><iframe title="Яндекс Карта" loading="lazy"></iframe></div>
+
+    <div class="deps">
+      <div class="dep" data-reveal><h3>Приёмная «Амурагроцентр»</h3><a class="num" href="tel:+74162201000">8&nbsp;(4162)&nbsp;20‑10‑00</a><a href="mailto:aac@amuragro.ru">aac@amuragro.ru</a></div>
+      <div class="dep" data-reveal><h3>Приёмная МЭЗ «Амурский»</h3><a class="num" href="tel:+74164192200">8&nbsp;(41641)&nbsp;9‑22‑00</a><a href="mailto:amursky@amuragro.ru">amursky@amuragro.ru</a></div>
+      <div class="dep" data-reveal><h3>Закуп сои</h3><a class="num" href="tel:+74162201046">8&nbsp;(4162)&nbsp;20‑10‑46</a></div>
+      <div class="dep" data-reveal><h3>Амурагрокомплекс, отдел сбыта</h3><a class="num" href="tel:+74162201408">8&nbsp;(4162)&nbsp;20‑14‑08</a><a href="mailto:sbit@amuragrokompleks.ru">sbit@amuragrokompleks.ru</a></div>
+      <div class="dep" data-reveal><h3>Запчасти и&nbsp;спецтехника</h3><a class="num" href="tel:+74162991071">8&nbsp;(4162)&nbsp;99‑10‑71</a></div>
+      <div class="dep" data-reveal><h3>Представительство в&nbsp;Москве</h3><a class="num" href="tel:+74957777568">8&nbsp;(495)&nbsp;777‑75‑68</a><a href="mailto:amuragrocentr@mail.ru">amuragrocentr@mail.ru</a></div>
+    </div>
+
+    <div class="order" id="order">
+      <div class="order-copy">
+        <h2 class="h2" data-split>Заявка в&nbsp;отдел продаж</h2>
+        <p class="lead" data-reveal>Выберите направление — заявка уйдёт в&nbsp;нужный отдел. Режим работы: пн–пт 8:00–17:00 по&nbsp;Благовещенску (Москва +6).</p>
+      </div>
+      <form class="ord" data-demo-form novalidate>
+        <label class="field"><span>Направление</span>
+          <select name="Направление"><option>Белковые продукты</option><option>Масло соевое</option><option>Комбикорма и премиксы</option><option>Лецитин соевый</option><option>Соя и зерновые</option><option>Экспорт</option></select></label>
+        <label class="field"><span>Компания и&nbsp;имя</span><input name="Имя" autocomplete="name" required></label>
+        <label class="field"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel" required></label>
+        <label class="field"><span>Почта</span><input name="Почта" type="email" autocomplete="email"></label>
+        <label class="field field--w"><span>Что нужно: продукт, объём, доставка</span><textarea name="Сообщение" rows="3"></textarea></label>
+        <label class="agree"><input type="checkbox" name="agree" required> Согласен на&nbsp;обработку персональных данных</label>
+        <button class="btn btn--dark btn--full" type="submit" data-cur="Отправить"><span class="roll"><span data-t="Отправить заявку">Отправить заявку</span></span></button>
+        <div class="done" role="status"><p><b>Заявка принята</b> (демо — ничего не&nbsp;отправлено).</p><dl></dl></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" data-theme="night">
+  <div class="wrap foot-in">
+    <img src="img/logo-w.png" alt="Амурагроцентр, группа компаний" width="300" height="60" loading="lazy">
+    <p>675002, Амурская область, Благовещенск, ул.&nbsp;Амурская,&nbsp;17 · <a class="num" href="tel:+74162201000">8&nbsp;(4162)&nbsp;20‑10‑00</a> · <a href="mailto:aac@amuragro.ru">aac@amuragro.ru</a></p>
+    <p class="soc"><a href="https://t.me/amuragro" rel="noopener">Telegram</a><a href="https://vk.com/amuragro" rel="noopener">ВКонтакте</a><a href="https://rutube.ru/channel/58891330/" rel="noopener">Rutube</a></p>
+    <p class="foot-s">© 2026 Группа компаний «Амурагроцентр» · Концепция редизайна. Фото предприятия — кадры из&nbsp;видео и&nbsp;с&nbsp;сайта компании; фон первого экрана и&nbsp;поле — визуализация.</p>
+  </div>
+</footer>
+<div class="mbar"><a class="btn btn--gold" href="#order">Заявка</a><a class="btn btn--ghost" href="tel:+74162201000">Позвонить</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/SplitText.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/MotionPathPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="beans.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
