@@ -121,10 +121,10 @@ async function start() {
     mode(); if (st) { st.kill(); st = null; }
     if (!root.classList.contains("h3-on")) { cancelAnimationFrame(id); id = 0; return; }
     size(); wake();
-    if (G && ST) st = ST.create({ trigger: hero, start: "top top", end: "+=" + Math.round(innerHeight * 1.5), pin: ".h3-pin", scrub: .7, onUpdate: s => { S.roll = s.progress; hero.style.setProperty("--r", s.progress.toFixed(3)); hero.classList.toggle("is-tube", s.progress > .55); } });
+    if (G && ST) st = ST.create({ trigger: hero, start: "top top", end: "+=" + Math.round(innerHeight * 1.5), pin: ".h3-pin", scrub: .7, refreshPriority: 10, onUpdate: s => { S.roll = s.progress; hero.style.setProperty("--r", s.progress.toFixed(3)); hero.classList.toggle("is-tube", s.progress > .55); } });
   }
-  setup(); ST && ST.refresh();
-  mqR.addEventListener("change", () => { setup(); ST && ST.refresh(); }); mqW.addEventListener("change", () => { setup(); ST && ST.refresh(); });
+  setup(); ST && (ST.sort(), ST.refresh());
+  mqR.addEventListener("change", () => { setup(); ST && (ST.sort(), ST.refresh()); }); mqW.addEventListener("change", () => { setup(); ST && (ST.sort(), ST.refresh()); });
 
   // вход: лист выезжает из глубины, заголовок печатается по буквам (≤ 3,2 с)
   if (G && root.classList.contains("h3-on")) {

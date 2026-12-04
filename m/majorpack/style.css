@@ -83,7 +83,7 @@ html.still .grain{animation:none}
 /* курсор: торец трубы */
 .cur{position:fixed;left:0;top:0;z-index:400;pointer-events:none;display:none}
 .has-cur .cur{display:block}
-.cur-ring{position:absolute;width:44px;height:44px;left:-22px;top:-22px;overflow:visible;transition:width .35s var(--e-smooth),height .35s var(--e-smooth),left .35s var(--e-smooth),top .35s var(--e-smooth)}
+.cur-ring{position:absolute;max-width:none;width:44px;height:44px;left:-22px;top:-22px;overflow:visible;transition:width .35s var(--e-smooth),height .35s var(--e-smooth),left .35s var(--e-smooth),top .35s var(--e-smooth)}
 .cur .c-o{fill:none;stroke:#F1EDE8;stroke-width:2;transition:stroke .3s}
 .cur .c-i{fill:none;stroke:var(--org);stroke-width:4.5;transition:stroke-width .35s var(--e-smooth),r .35s}
 .cur.on-light .c-o{stroke:var(--ink)}
