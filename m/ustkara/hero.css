@@ -1,0 +1,96 @@
+/* ===== v2: «Золото тайги» — глубокий таёжный зелёный и золото. Шапка и первый экран ===== */
+@font-face{font-family:"Brygada UK";src:url(fonts/bryg-cyr.woff2) format("woff2");font-weight:500 700;font-style:normal;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Brygada UK";src:url(fonts/bryg-lat.woff2) format("woff2");font-weight:500 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Brygada UK";src:url(fonts/bryg-i-cyr.woff2) format("woff2");font-weight:500 700;font-style:italic;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Brygada UK";src:url(fonts/bryg-i-lat.woff2) format("woff2");font-weight:500 700;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Golos UK";src:url(fonts/golos-cyr.woff2) format("woff2");font-weight:400 600;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Golos UK";src:url(fonts/golos-lat.woff2) format("woff2");font-weight:400 600;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  --tg:#0B2318; --tg2:#10301F; --tg3:#1B4230; --gold:#D9AE4E; --gold-l:#F2D88B; --gold-d:#8A6420;
+  --sand:#F2ECDD; --cream:#E9E5D6; --sage:#A9BDAF; --ink2:#10201A;
+  --f-gold:"Brygada UK",Georgia,serif; --f-text2:"Golos UK",system-ui,sans-serif;
+}
+body{font-family:var(--f-text2)}
+
+/* ---------- шапка: строка контактов + основная строка ---------- */
+.hdr2{display:block;padding:0;color:var(--cream)}
+.hdr-util{display:flex;gap:26px;align-items:center;padding:8px var(--gutter);font-size:13px;color:var(--sage);border-bottom:1px solid rgba(217,174,78,.16);transition:margin .45s var(--e-smooth),opacity .3s}
+.hdr-util .link{color:var(--cream)}
+.hdr-util-r{margin-left:auto}
+.hdr-main{display:flex;align-items:center;gap:24px;padding:12px var(--gutter)}
+.hdr2 .brand{font:600 18px/1 var(--f-gold);letter-spacing:.01em;white-space:nowrap}
+.hdr2 .brand img{width:46px;height:46px}
+.hdr2 .nav a{font-size:15px}
+.hdr2 .nav .runner{background:rgba(217,174,78,.16)}
+.hdr2.is-solid{background:rgba(11,35,24,.94);backdrop-filter:none;-webkit-backdrop-filter:none}
+.hdr2.is-solid .hdr-util{margin-top:-34px;opacity:0}
+.hdr2.on-light{background:rgba(242,236,221,.96);color:var(--ink2)}
+.hdr2.on-light .hdr-util{display:none}
+.btn--gold,.hdr2 .hdr-cta{--accent:var(--gold);--accent-h:var(--gold-l);--on-accent:#1B1406;background:var(--gold);color:#1B1406}
+.btn--line{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1.5px rgba(217,174,78,.55)}
+.btn--line::after{background:rgba(217,174,78,.16)}
+
+/* ---------- первый экран ---------- */
+.hero2{position:relative;isolation:isolate;overflow:hidden;background:var(--tg);color:var(--cream);padding-top:clamp(118px,13vh,150px)}
+.hero2::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(60% 45% at 50% 30%,rgba(217,174,78,.16),rgba(217,174,78,0) 70%),
+  radial-gradient(80% 60% at 0% 100%,rgba(27,66,48,.9),rgba(27,66,48,0) 70%),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' fill='none' stroke='%23D9AE4E' stroke-opacity='.07' stroke-width='1'%3E%3Cpath d='M-50 420C120 360 220 470 400 400S700 300 950 360'/%3E%3Cpath d='M-50 460C140 400 240 510 420 440S720 340 950 400'/%3E%3Cpath d='M-50 500C160 440 260 550 440 480S740 380 950 440'/%3E%3Cpath d='M-50 380C100 320 200 430 380 360S680 260 950 320'/%3E%3Cpath d='M-50 340C80 280 180 390 360 320S660 220 950 280'/%3E%3Cpath d='M-50 540C180 480 280 590 460 520S760 420 950 480'/%3E%3C/svg%3E") center 30%/1400px auto}
+.hero2::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.h2k{display:flex;justify-content:space-between;gap:20px;font-size:14px;letter-spacing:.04em;color:var(--sage);padding-bottom:14px;border-bottom:1px solid rgba(217,174,78,.22)}
+.h2k span:first-child{color:var(--gold-l)}
+.h2t{margin:clamp(14px,2vh,26px) 0 0;position:relative}
+.gw{display:block;width:100%;height:auto;overflow:hidden}
+.gw-txt{font:700 286px/1 var(--f-gold);letter-spacing:-.01em}
+.gw-rim{fill:none;stroke:url(#gw-gold);stroke-width:2.2;paint-order:stroke}
+.gw-tint{mix-blend-mode:color;opacity:.82}
+.gw-lt{mix-blend-mode:screen;opacity:.9}
+.gw-sh{mix-blend-mode:screen}
+.h2sub{display:block;text-align:right;margin-top:-.15em;font:italic 500 clamp(36px,5.4vw,84px)/1 var(--f-gold);color:var(--gold-l);letter-spacing:-.01em;white-space:nowrap}
+.h2row{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end;margin-top:clamp(16px,2.6vh,30px);padding-bottom:clamp(28px,4vh,44px)}
+.h2lead p{font-size:clamp(17px,1.35vw,20px);line-height:1.55;max-width:46ch;color:var(--cream);text-wrap:pretty}
+.h2acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.h2trust{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(217,174,78,.35)}
+.h2trust li{padding:16px 18px 4px 0}
+.h2trust li+li{padding-left:18px;border-left:1px solid rgba(217,174,78,.18)}
+.h2trust b{display:block;font:600 clamp(34px,3.6vw,56px)/1 var(--f-gold);color:var(--gold);letter-spacing:-.02em;margin-bottom:8px}
+.h2trust span{font-size:14px;line-height:1.4;color:var(--sage);display:block}
+.h2ph{position:relative;margin:0;height:clamp(170px,24vw,310px);overflow:hidden}
+.h2ph img{width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.h2ph figcaption{position:absolute;left:var(--gutter);bottom:14px;font-size:12px;padding:5px 11px;border-radius:99px;background:rgba(11,35,24,.82);color:var(--cream)}
+.h2src{position:absolute;right:var(--gutter);bottom:14px;margin:0;font-size:12px;padding:5px 11px;border-radius:99px;background:rgba(11,35,24,.82);color:var(--sage)}
+
+/* курсор v2: маленький самородок (вместо лотка v1), без подписей */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .cur-pan{left:-7px;top:-6px;width:14px;height:12px;border:0;border-radius:0;background:linear-gradient(135deg,#FFF0BF,#D9AE4E 45%,#8A6420);clip-path:polygon(22% 0,70% 6%,100% 38%,86% 84%,44% 100%,6% 78%,0 30%);box-shadow:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+  .cur-grain,.cur-tag{display:none}
+  .cur.is-link .cur-pan{transform:scale(1.9) rotate(28deg)}
+  .cur.is-gold .cur-pan{transform:scale(2.4) rotate(-12deg);filter:drop-shadow(0 0 8px rgba(255,236,170,.9))}
+  .cur.is-film .cur-pan,.cur.is-drag .cur-pan{transform:scale(1.6);border:0;background:linear-gradient(135deg,#FFF0BF,#D9AE4E 45%,#8A6420)}
+}
+
+/* вход (только с JS и без reduced-motion): пред-скрытие через visibility, см. анти-паттерны */
+@media (prefers-reduced-motion:no-preference){
+  .js .hero2 .h2k,.js .hero2 .h2sub,.js .hero2 .h2lead,.js .hero2 .h2trust,.js .hero2 .h2src{visibility:hidden}
+  .js .hero2.go .h2k,.js .hero2.go .h2sub,.js .hero2.go .h2lead,.js .hero2.go .h2trust,.js .hero2.go .h2src{visibility:visible}
+}
+
+@media (max-width:1080px){
+  .hdr-util{display:none}
+  .h2row{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){
+  .hero2{padding-top:92px}
+  .h2k{flex-direction:column;gap:2px;font-size:13px}
+  .h2sub{font-size:clamp(30px,10vw,44px);margin-top:4px}
+  .h2lead p{font-size:16px}
+  .h2acts .btn{flex:1 1 100%}
+  .h2trust li{padding:14px 10px 4px 0}
+  .h2trust li+li{padding-left:10px}
+  .h2trust b{font-size:30px}
+  .h2trust span{font-size:13px}
+  .h2ph{height:210px}
+  .h2src{position:static;display:block;margin:10px var(--gutter) 14px;padding:0;background:none}
+  .hdr2 .brand span{display:none}
+}

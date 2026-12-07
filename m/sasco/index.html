@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('anim')}catch(e){}setTimeout(function(){r.classList.remove('anim')},4500)})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SASCO — Сахалинское морское пароходство: паромы Ванино — Холмск, линии, флот</title>
+<meta name="description" content="Концепция редизайна сайта ПАО «Сахалинское морское пароходство»: паромная переправа Ванино — Холмск, линии на Корсаков, Магадан и Певек, флот ледового класса, отправка и отслеживание груза.">
+<link rel="icon" href="img/logo.svg">
+<link rel="preload" href="fonts/garamond-500-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sofia-400-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/ferry07.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="hero.css">
+</head>
+<body>
+<div class="ccur" aria-hidden="true"><svg viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="20" cy="20" r="7"/><path d="M20 4v9M20 27v9M4 20h9M27 20h9"/></g><path d="M20 1l2 5h-4z" fill="currentColor"/></svg><b class="ccur-t"></b></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr sh" data-header>
+  <a class="brand" href="#top" aria-label="SASCO — Сахалинское морское пароходство, наверх">
+    <img class="brand-l" src="img/logo-light.svg" alt="" width="112" height="43">
+    <img class="brand-d" src="img/logo.svg" alt="" width="112" height="43">
+  </a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <a href="#ferry">Паром</a>
+    <a href="#lines">Линии</a>
+    <a href="#fleet">Флот</a>
+    <a href="#company">Компания</a>
+    <a href="#contacts">Контакты</a>
+    <a class="nav-tel" href="tel:+74243366208">+7 (42433) 66-208</a>
+  </nav>
+  <a class="hdr-tel" href="tel:+74243366208">+7 (42433) 66-208</a>
+  <a class="btn btn-red hdr-cta" href="#send"><span class="btn-t" data-t="Отправить груз">Отправить груз</span></a>
+  <button class="burger" type="button" data-burger aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
+</header>
+
+<main id="main">
+<!-- Первый экран v2: морская карта линий SASCO -->
+<section class="nchart" id="top" aria-labelledby="hero-h">
+  <div class="ch-map">
+    <svg class="ch-svg" role="img" aria-label="Схема линий SASCO: Ванино — Холмск, Владивосток — Корсаков, Владивосток — Магадан, Находка — Певек" preserveAspectRatio="xMidYMid slice">
+      <g class="ch-grat"></g>
+      <g class="ch-sea"></g>
+      <path class="ch-shoal"/>
+      <path class="ch-land"/>
+      <path class="ch-coast"/>
+      <g class="ch-names"></g>
+      <g class="ch-routes"></g>
+      <g class="ch-ports"></g>
+      <g class="ch-ships"></g>
+    </svg>
+    <svg class="ch-frame" aria-hidden="true"></svg>
+    <p class="ch-coord" aria-hidden="true"></p>
+  </div>
+
+  <div class="ch-card">
+    <p class="ch-kick">ПАО «Сахалинское морское пароходство»<span class="k-city"> · Холмск</span></p>
+    <h1 id="hero-h" class="ch-h"><span class="ln"><span>Морем&nbsp;— на&nbsp;Сахалин,</span></span> <span class="ln"><span>в&nbsp;Магадан</span></span> <span class="ln"><span>и&nbsp;<em>на&nbsp;Чукотку</em></span></span></h1>
+    <p class="ch-lead">Паромная переправа Ванино&nbsp;— Холмск и&nbsp;контейнерные линии из&nbsp;Владивостока, Восточного и&nbsp;Находки.</p>
+    <div class="ch-cta">
+      <a class="btn btn-red btn-chart ch-main" href="#send"><span class="btn-t" data-t="Отправить груз">Отправить груз</span></a>
+      <a class="btn btn-chart btn-line" href="#actions"><span class="btn-t" data-t="Отследить груз">Отследить груз</span></a>
+    </div>
+    <ul class="ch-trust">
+      <li><b>1945</b><span>с&nbsp;27&nbsp;октября 1945&nbsp;года</span></li>
+      <li><b>Arc4</b><span>все суда&nbsp;— ледового класса не&nbsp;ниже Л1</span></li>
+      <li><b>3 + 8</b><span>парома и&nbsp;транспортных судов</span></li>
+    </ul>
+  </div>
+
+  <div class="ch-inset">
+    <figure class="ch-ph">
+      <img src="img/ferry07.webp" alt="Паром «Сахалин-8» в порту Холмск" width="1600" height="1000" fetchpriority="high" data-k="ferry">
+      <img src="img/bridge.webp" alt="Контейнеровоз SASCO у моста во Владивостоке" width="1175" height="881" loading="lazy" data-k="korsakov">
+      <img src="img/selenga.webp" alt="Теплоход «Селенга» SASCO с контейнерами" width="1024" height="639" loading="lazy" data-k="magadan">
+      <img src="img/ice.webp" alt="Контейнеровоз SASCO во льдах, вид сверху" width="1600" height="900" loading="lazy" data-k="pevek">
+      <figcaption>Паром «Сахалин-8» в&nbsp;порту Холмск</figcaption>
+    </figure>
+    <div class="ch-legend" role="group" aria-label="Линии на карте">
+      <button type="button" class="on" aria-pressed="true" data-k="ferry"><i></i><b>Ванино&nbsp;— Холмск</b><span>паром · 18–20&nbsp;ч в&nbsp;пути</span></button>
+      <button type="button" aria-pressed="false" data-k="korsakov"><i></i><b>Восточный&nbsp;— Владивосток&nbsp;— Корсаков</b><span>5&nbsp;суток · не&nbsp;реже 6&nbsp;раз в&nbsp;месяц</span></button>
+      <button type="button" aria-pressed="false" data-k="magadan"><i></i><b>Владивосток&nbsp;— Магадан</b><span>10&nbsp;суток · не&nbsp;реже 4&nbsp;раз в&nbsp;месяц</span></button>
+      <button type="button" aria-pressed="false" data-k="pevek"><i></i><b>Находка&nbsp;— Певек</b><span>сезон навигации: июль&nbsp;— ноябрь</span></button>
+    </div>
+    <a class="ch-sched" href="https://www.sasco.ru/service/ferry/" target="_blank" rel="noopener">Расписание паромов на&nbsp;sasco.ru <span aria-hidden="true">↗</span></a>
+    <p class="ch-note">Схема линий, не&nbsp;навигационная карта: положение судов условное. Берега&nbsp;— Natural Earth.</p>
+  </div>
+
+</section>
+
+<!-- Быстрые действия: строка навигационного журнала -->
+<section class="acts" id="actions" aria-labelledby="acts-h">
+  <h2 id="acts-h" class="vh">Быстрые действия</h2>
+  <div class="acts-row">
+    <a class="act" href="#send" data-reveal>
+      <svg class="act-i" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="14" width="38" height="22"/><path d="M12 14v22M19 14v22M26 14v22M33 14v22M5 40h38"/></g></svg>
+      <b>Отправить груз</b><span>Откуда, куда и&nbsp;что&nbsp;— менеджер подберёт линию</span><i class="act-arr" aria-hidden="true">→</i>
+    </a>
+    <form class="act act-track" id="track" data-reveal>
+      <svg class="act-i" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="3"/><path d="M24 3v8M24 37v8M3 24h8M37 24h8"/></g></svg>
+      <label for="trk"><b>Отследить груз</b><span>Номер коносамента или контейнера</span></label>
+      <div class="trk-row"><input id="trk" name="trk" autocomplete="off" placeholder="SASU 123456 7" required><button class="btn btn-red btn-s" type="submit"><span class="btn-t" data-t="Найти">Найти</span></button></div>
+      <p class="trk-out" role="status" aria-live="polite"></p>
+    </form>
+    <a class="act" href="https://www.sasco.ru/service/ferry/" target="_blank" rel="noopener" data-reveal>
+      <svg class="act-i" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 30h40l-5 9H9zM12 30v-9h20v9M17 21v-6h9v6M36 30l4-7"/><path d="M3 43c4 0 4-2 8-2s4 2 8 2 4-2 8-2 4 2 8 2 4-2 8-2" stroke-linecap="round"/></g></svg>
+      <b>Расписание паромов</b><span>Приход и&nbsp;отход «Сахалина-8, -9, -10» на&nbsp;sasco.ru</span><i class="act-arr" aria-hidden="true">↗</i>
+    </a>
+    <a class="act" href="#fleet" data-reveal>
+      <svg class="act-i" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="24" cy="9" r="4"/><path d="M24 13v30M15 20h18M8 30c1 8 8 13 16 13s15-5 16-13M8 30l-3 3M8 30l3 3M40 30l-3 3M40 30l3 3"/></g></svg>
+      <b>Флот и&nbsp;контейнеры</b><span>8&nbsp;транспортных судов, 3&nbsp;парома, буксир, 4&nbsp;700&nbsp;TEU</span><i class="act-arr" aria-hidden="true">→</i>
+    </a>
+  </div>
+</section>
+
+<!-- Бегущая строка портов: скорость от прокрутки -->
+<div class="ports-run" aria-hidden="true"><div class="run-t"><span>Ванино</span><i>✦</i><span>Холмск</span><i>✦</i><span>Корсаков</span><i>✦</i><span>Владивосток</span><i>✦</i><span>Восточный</span><i>✦</i><span>Находка</span><i>✦</i><span>Магадан</span><i>✦</i><span>Певек</span><i>✦</i></div></div>
+
+<!-- Паромная линия — ночная карта пролива -->
+<section class="ferry sheet night" id="ferry" data-theme="night" aria-labelledby="ferry-h">
+  <div class="ferry-map" aria-hidden="true">
+    <svg class="strait" viewBox="0 0 1000 1259" preserveAspectRatio="xMidYMid slice"><defs><pattern id="sgrid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="currentColor" stroke-width="1"/></pattern></defs><rect class="strait-grid" width="1000" height="1259" fill="url(#sgrid)"/><path class="strait-land"/><path class="strait-route"/><path class="strait-trail"/><g class="strait-ship"><circle r="34" class="ping"/><path d="M22 0L9-10H-24V10H9Z"/></g></svg>
+    <span class="st-lbl st-v">Ванино<small>Хабаровский край · 49°05′ с. ш.</small></span>
+    <span class="st-lbl st-k">Холмск<small>Сахалин · 47°02′ с. ш.</small></span>
+    <span class="st-h">Татарский пролив · 18–20&nbsp;ч</span>
+  </div>
+  <div class="ferry-txt">
+    <p class="eyebrow">Паромная переправа</p>
+    <h2 id="ferry-h" class="h2" data-split>Ванино ⇄ Холмск</h2>
+    <p class="lead" data-reveal>Регулярная специализированная линия между материком и&nbsp;островом. Полвека SASCO была единственной компанией, обслуживающей морскую железнодорожную паромную переправу: через неё идёт бóльшая часть грузов Сахалинской области.</p>
+    <dl class="nums">
+      <div data-reveal><dt><b data-count="3">3</b></dt><dd>дизель-электрохода типа «Сахалин»: вагоны, большегрузы, подвижная техника</dd></div>
+      <div data-reveal><dt><b>18–20</b><small>ч</small></dt><dd>рейс между портами в&nbsp;зависимости от&nbsp;погоды в&nbsp;проливе</dd></div>
+      <div data-reveal><dt><small>≈</small><b data-count="20000">20 000</b></dt><dd>пассажиров в&nbsp;год, в&nbsp;среднем</dd></div>
+      <div data-reveal><dt><b>1973</b></dt><dd>28&nbsp;июня открыта переправа Ванино&nbsp;— Холмск</dd></div>
+    </dl>
+    <figure class="ph ph-wide" data-img><img src="img/ferryice.webp" alt="Паром SASCO во льду у причала" width="1024" height="768" loading="lazy"></figure>
+    <div class="pax" data-reveal>
+      <h3>Пассажирам</h3>
+      <p>Пассажиров берут «Сахалин-8» и&nbsp;«Сахалин-9»: одно-, двухместные каюты и&nbsp;«люкс», в&nbsp;стоимость включено разовое питание. Точного расписания нет&nbsp;— отход по&nbsp;фактической готовности; при перевозке опасных грузов пассажиров не&nbsp;берут.</p>
+      <a class="lnk" href="https://www.sasco.ru/service/ferry/" target="_blank" rel="noopener">Расписание и&nbsp;тарифы на&nbsp;sasco.ru <i aria-hidden="true">↗</i></a>
+    </div>
+    <div class="agents">
+      <article data-reveal><h3>Автотехника и&nbsp;контейнеры</h3><p>АО «ТЭК „Дальтранссервис“»</p><a href="tel:+74242240556">+7 (4242) 24-05-56</a><a href="mailto:dts@daltrans.ru">dts@daltrans.ru</a></article>
+      <article data-reveal><h3>Вагоны</h3><p>ООО «Сахмортэк»</p><a href="tel:+74242556155">+7 (4242) 55-61-55</a><a href="mailto:office@sakhmortek.ru">office@sakhmortek.ru</a></article>
+      <article data-reveal><h3>Билеты, касса</h3><p>Ванино и&nbsp;Холмск</p><a href="tel:+74213774088">+7 (42137) 74-088</a><a href="tel:+74243320808">+7 (42433) 20-808</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- Линии — журнал линий с навигационным календарём -->
+<section class="lines sheet paper" id="lines" aria-labelledby="lines-h">
+  <div class="sec-head">
+    <p class="eyebrow">Линейные перевозки</p>
+    <h2 id="lines-h" class="h2" data-split>Четыре линии на&nbsp;Сахалин, Колыму и&nbsp;Чукотку</h2>
+    <p class="lead" data-reveal>Контейнерные линии с&nbsp;доставкой «от двери до двери», контейнерное оборудование, трамп, мультимодальные перевозки и&nbsp;буксир. География&nbsp;— российский Дальний Восток и&nbsp;Китай.</p>
+  </div>
+  <div class="log" role="table" aria-label="Линии SASCO: срок в пути, частота и месяцы работы">
+    <div class="log-h" role="row"><span role="columnheader">Линия</span><span role="columnheader">В&nbsp;пути</span><span role="columnheader">Частота</span><span role="columnheader" class="log-mh">Я Ф М А М И И А С О Н Д</span></div>
+    <div class="log-r" role="row" data-reveal>
+      <span role="cell" class="log-n"><small>Паром</small><b>Ванино&nbsp;— Холмск</b></span>
+      <span role="cell" class="log-t"><b>18–20</b> ч</span>
+      <span role="cell">отход по&nbsp;готовности</span>
+      <span role="cell" class="mo" data-m="111111111111" aria-label="круглый год"></span>
+    </div>
+    <div class="log-r" role="row" data-reveal>
+      <span role="cell" class="log-n"><small>С&nbsp;2009</small><b>Восточный&nbsp;— Владивосток&nbsp;— Корсаков</b><em>один из&nbsp;двух основных путей снабжения Сахалинской области</em></span>
+      <span role="cell" class="log-t"><b>5</b> суток</span>
+      <span role="cell">не&nbsp;реже 6&nbsp;раз в&nbsp;месяц</span>
+      <span role="cell" class="mo" data-m="111111111111" aria-label="круглый год"></span>
+    </div>
+    <div class="log-r" role="row" data-reveal>
+      <span role="cell" class="log-n"><small>С&nbsp;2009</small><b>Владивосток&nbsp;— Магадан</b><em>95&nbsp;% товаров в&nbsp;Магаданскую область идёт морем</em></span>
+      <span role="cell" class="log-t"><b>10</b> суток</span>
+      <span role="cell">не&nbsp;реже 4&nbsp;раз в&nbsp;месяц</span>
+      <span role="cell" class="mo" data-m="111111111111" aria-label="круглый год"></span>
+    </div>
+    <div class="log-r" role="row" data-reveal>
+      <span role="cell" class="log-n"><small>С&nbsp;2025</small><b>Находка&nbsp;— Певек</b><em>сезонная линия на&nbsp;время арктической навигации</em></span>
+      <span role="cell" class="log-t"><b>сезон</b></span>
+      <span role="cell">июль&nbsp;— ноябрь</span>
+      <span role="cell" class="mo" data-m="000000111110" aria-label="июль — ноябрь"></span>
+    </div>
+  </div>
+  <p class="note log-note">Все суда SASCO&nbsp;— ледового класса не&nbsp;ниже Л1 (Arc4): навигация круглый год. Источник&nbsp;— страницы линий на&nbsp;sasco.ru.</p>
+
+  <aside class="arctic" aria-labelledby="arc-h">
+    <figure class="arctic-ph" data-img><img src="img/ice.webp" alt="Контейнеровоз SASCO во льдах, вид сверху" width="1600" height="900" loading="lazy"></figure>
+    <div class="arctic-card" data-reveal>
+      <p class="eyebrow">Арктическая навигация 2026</p>
+      <p class="arctic-big" id="arc-h"><b data-count="68">68</b><span>тыс. тонн грузов на&nbsp;Чукотку</span></p>
+      <div class="arc-bar" aria-hidden="true"><i style="--w:73.5%"></i><i style="--w:26.5%"></i></div>
+      <p class="arc-leg"><span><i></i>50&nbsp;тыс. т&nbsp;угля</span><span><i></i>≈&nbsp;18&nbsp;тыс. т&nbsp;других грузов</span></p>
+      <p>«Симушир», «Кунашир» и&nbsp;«Селенга» доставили грузы в&nbsp;порты Чукотки. Навигация завершена 26&nbsp;ноября.</p>
+      <a class="lnk" href="https://www.sasco.ru/media/sakhalinskoe-morskoe-parokhodstvo-za-arkticheskuyu-navigatsiyu-dostavilo-na-chukotku-68-tys-tonn-gru/" target="_blank" rel="noopener">Новость на&nbsp;sasco.ru <i aria-hidden="true">↗</i></a>
+    </div>
+  </aside>
+</section>
+
+<!-- Флот -->
+<section class="fleet sheet night" id="fleet" data-theme="night" aria-labelledby="fleet-h">
+  <div class="sec-head">
+    <p class="eyebrow">Флот SASCO</p>
+    <h2 id="fleet-h" class="h2" data-split>Ледовый класс у&nbsp;каждого судна</h2>
+    <p class="lead" data-reveal>Контейнеровозы, универсальные сухогрузы, паромы для вагонов и&nbsp;техники, портовый буксир. Все суда сертифицированы Российским морским регистром судоходства на&nbsp;соответствие МКУБ.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Типы судов">
+    <button role="tab" id="t-tr" aria-controls="p-tr" aria-selected="true" class="tab">Транспортные <b>8</b></button>
+    <button role="tab" id="t-fe" aria-controls="p-fe" aria-selected="false" tabindex="-1" class="tab">Паромы <b>3</b></button>
+    <button role="tab" id="t-tu" aria-controls="p-tu" aria-selected="false" tabindex="-1" class="tab">Вспомогательные <b>1</b></button>
+  </div>
+  <div class="panel" role="tabpanel" id="p-tr" aria-labelledby="t-tr">
+    <div class="panel-ph"><img src="img/selenga.webp" alt="Теплоход «Селенга» SASCO с контейнерами" width="1024" height="639" loading="lazy"><img src="img/bridge.webp" alt="Контейнеровоз SASCO у моста во Владивостоке" width="1175" height="881" loading="lazy"></div>
+    <div class="panel-t">
+      <p class="big-n"><b>71&nbsp;020</b><span>тонн общий дедвейт восьми собственных универсальных и&nbsp;контейнерных судов</span></p>
+      <ul class="names" role="list"><li>САСКО Авача</li><li>Зея</li><li>Селенга</li><li>Симушир</li><li>Кунашир</li><li>САСКО Анива</li><li>САСКО Ангара</li><li>САСКО Алдан</li></ul>
+      <p class="note">Контейнеры, техника, генеральные, насыпные и&nbsp;навалочные грузы, лес и&nbsp;продукты деревообработки.</p>
+    </div>
+  </div>
+  <div class="panel" role="tabpanel" id="p-fe" aria-labelledby="t-fe" hidden>
+    <div class="panel-ph"><img src="img/ferry07.webp" alt="Паром «Сахалин-8» в порту Холмск" width="1600" height="1000" loading="lazy"><img src="img/quay.webp" alt="Судно SASCO у причала зимой" width="1600" height="1074" loading="lazy"></div>
+    <div class="panel-t">
+      <p class="big-n"><b>3</b><span>дизель-электрохода типа «Сахалин» для железнодорожных вагонов и&nbsp;другой подвижной техники</span></p>
+      <ul class="names" role="list"><li>Сахалин-8</li><li>Сахалин-9</li><li>Сахалин-10</li></ul>
+      <p class="note">Пассажиров перевозят «Сахалин-8» и&nbsp;«Сахалин-9».</p>
+    </div>
+  </div>
+  <div class="panel" role="tabpanel" id="p-tu" aria-labelledby="t-tu" hidden>
+    <div class="panel-ph"><img src="img/tug.webp" alt="Портовый буксир у причала с лесом" width="1600" height="900" loading="lazy"><img src="img/iceroute.webp" alt="Судно SASCO идёт во льдах" width="1200" height="675" loading="lazy"></div>
+    <div class="panel-t">
+      <p class="big-n"><b>1</b><span>портовый буксир&nbsp;— услуги буксира для судов в&nbsp;порту</span></p>
+      <ul class="names" role="list"><li>Нептун</li></ul>
+      <a class="lnk" href="https://www.sasco.ru/service/tug/" target="_blank" rel="noopener">Услуги буксира <i aria-hidden="true">↗</i></a>
+    </div>
+  </div>
+  <div class="boxes">
+    <figure class="ph boxes-ph" data-img><img src="img/box.webp" alt="Двери красного контейнера SASCO" width="1000" height="1300" loading="lazy"></figure>
+    <div class="boxes-t" data-reveal>
+      <p class="eyebrow">Контейнерный парк</p>
+      <p class="big-n"><b data-count="4700">4&nbsp;700</b><span>TEU собственных и&nbsp;арендованных контейнеров</span></p>
+      <ul class="cont" role="list" aria-label="Типы контейнеров">
+        <li><i class="c20"></i>20DC</li><li><i class="c20 hc"></i>20HC</li><li><i class="c20 ot"></i>20OT</li><li><i class="c40 ot"></i>40OT</li><li><i class="c40 hc"></i>40HC</li>
+      </ul>
+      <p class="note">Терминалы: Владивосток, Восточный, Корсаков, Магадан, Шанхай, Нинбо, Циндао, Тяньцзинь, Москва и&nbsp;регионы России.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Компания: вахтенный журнал -->
+<section class="company sheet paper" id="company" aria-labelledby="co-h">
+  <div class="co-head">
+    <p class="co-81" aria-hidden="true">81</p>
+    <div>
+      <p class="eyebrow">Компания SASCO</p>
+      <h2 id="co-h" class="h2" data-split>81&nbsp;год снабжения и&nbsp;связности Дальнего Востока</h2>
+      <p class="lead" data-reveal>Публичное акционерное общество, одно из&nbsp;старейших сахалинских предприятий. Входит в&nbsp;топ-100 крупнейших морских контейнерных перевозчиков мира. С&nbsp;2022&nbsp;года&nbsp;— в&nbsp;группе «Дело».</p>
+    </div>
+  </div>
+  <ol class="watch" role="list">
+    <li data-reveal><b class="wy">1945</b><figure class="ph" data-img><img src="img/h1945.webp" alt="Пароход «Ванцетти», архивное фото" width="1011" height="684" loading="lazy"></figure><p>27&nbsp;октября Николаевское-на-Амуре пароходство преобразовано в&nbsp;Сахалинское. Порт&nbsp;— Маока (Холмск), в&nbsp;составе 13&nbsp;паровых судов.</p></li>
+    <li data-reveal><b class="wy">1951–52</b><figure class="ph" data-img><img src="img/hgek.webp" alt="«Шкипер Гек» — головное судно серии для пароходства" width="1200" height="525" loading="lazy"></figure><p>Флот вырос до&nbsp;54&nbsp;транспортных судов, 16&nbsp;морских буксиров и&nbsp;31&nbsp;несамоходной баржи.</p></li>
+    <li data-reveal><b class="wy">1973</b><figure class="ph" data-img><img src="img/hferry73.webp" alt="Открытие паромной переправы в порту Ванино, 1973" width="1200" height="638" loading="lazy"></figure><p>28&nbsp;июня открыта железнодорожная переправа Ванино&nbsp;— Холмск: доставка на&nbsp;остров быстрее в&nbsp;несколько раз.</p></li>
+    <li data-reveal><b class="wy">1995</b><figure class="ph" data-img><img src="img/hsasco.webp" alt="Судно с надписью SASCO, архивное фото" width="1200" height="710" loading="lazy"></figure><p>Открыта контейнерная линия Пусан&nbsp;— Корсаков.</p></li>
+    <li data-reveal><b class="wy">2014</b><figure class="ph" data-img><img src="img/iceroute.webp" alt="Судно SASCO идёт во льдах по Северному морскому пути" width="1200" height="675" loading="lazy"></figure><p>Сквозные перевозки по&nbsp;всей трассе Северного морского пути.</p></li>
+  </ol>
+  <ul class="marks" role="list">
+    <li data-reveal><b>BIMCO</b><span>член Балтийского и&nbsp;международного морского совета</span></li>
+    <li data-reveal><b>ISO 9001:2015</b><span>система менеджмента качества, сертификат РС</span></li>
+    <li data-reveal><b>МКУБ</b><span>все суда сертифицированы Российским морским регистром судоходства</span></li>
+    <li data-reveal><b>НПС</b><span>член Национальной палаты судоходства</span></li>
+  </ul>
+</section>
+
+<!-- Карьера -->
+<section class="career" id="career" aria-labelledby="car-h">
+  <figure class="career-ph" data-img><div class="cp"><img src="img/captain.webp" alt="Капитан на мостике смотрит на море" width="1600" height="1000" loading="lazy"></div></figure>
+  <div class="career-card" data-reveal>
+    <p class="eyebrow">Карьера в&nbsp;SASCO</p>
+    <h2 id="car-h" class="h3">В&nbsp;море и&nbsp;на&nbsp;берегу</h2>
+    <div class="career-links">
+      <a class="btn btn-ink" href="https://www.sasco.ru/about/career/fleet/" target="_blank" rel="noopener"><span class="btn-t" data-t="Вакансии: флот ↗">Вакансии: флот ↗</span></a>
+      <a class="btn btn-line" href="https://www.sasco.ru/about/career/shore/" target="_blank" rel="noopener"><span class="btn-t" data-t="Вакансии: берег ↗">Вакансии: берег ↗</span></a>
+    </div>
+    <p class="note">Отдел управления персоналом: <a href="tel:+79143401178">+7 (914) 340-11-78</a></p>
+  </div>
+</section>
+
+<!-- Заявка -->
+<section class="send sheet night" id="send" data-theme="night" aria-labelledby="send-h">
+  <div class="send-t">
+    <p class="eyebrow">Отправить груз</p>
+    <h2 id="send-h" class="h2" data-split>Заявка на&nbsp;перевозку</h2>
+    <p class="lead" data-reveal>Опишите груз и&nbsp;направление&nbsp;— специалисты подберут линию, судно или паром и&nbsp;свяжутся с&nbsp;вами.</p>
+    <ul class="send-tel" role="list">
+      <li data-reveal><span>Линейные перевозки</span><a href="tel:+79147116214">+7 (914) 711-62-14</a></li>
+      <li data-reveal><span>Трамповые перевозки</span><a href="tel:+79149700805">+7 (914) 970-08-05</a></li>
+      <li data-reveal><span>Контейнерное оборудование</span><a href="tel:+79147186382">+7 (914) 718-63-82</a></li>
+    </ul>
+  </div>
+  <form class="form" data-demo-form novalidate>
+    <div class="f-row"><label class="f"><span>Откуда</span><input name="Откуда" autocomplete="off" placeholder="Порт или город" required></label><label class="f"><span>Куда</span><input name="Куда" autocomplete="off" placeholder="Порт или город" required></label></div>
+    <label class="f"><span>Вид груза</span><input name="Вид груза" autocomplete="off" placeholder="Контейнер, техника, вагоны, генеральный груз…"></label>
+    <label class="f"><span>Количество, вид, упаковка</span><input name="Количество" autocomplete="off"></label>
+    <div class="f-row"><label class="f"><span>Ваше имя</span><input name="Имя" autocomplete="name" required></label><label class="f"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel" required></label></div>
+    <label class="f"><span>Email</span><input name="Email" type="email" autocomplete="email"></label>
+    <label class="f"><span>Дополнительно</span><textarea name="Дополнительно" rows="3"></textarea></label>
+    <label class="agree"><input type="checkbox" name="agree" required> Согласен на&nbsp;обработку персональных данных</label>
+    <button class="btn btn-red btn-send" type="submit"><span class="btn-t" data-t="Отправить заявку">Отправить заявку</span></button>
+    <div class="done" role="status"><p><b>Так заявку получил бы отдел перевозок.</b> Это концепция: данные никуда не&nbsp;отправлены.</p><dl></dl></div>
+  </form>
+</section>
+
+<!-- Контакты -->
+<section class="contacts sheet paper" id="contacts" aria-labelledby="ct-h">
+  <div class="ct-t">
+    <p class="eyebrow">Контакты</p>
+    <h2 id="ct-h" class="h2" data-split>Головной офис в&nbsp;Холмске</h2>
+    <address>694620, Сахалинская область, г.&nbsp;Холмск, ул.&nbsp;Победы, 18а<span class="ct-ll">47°03′ с. ш. · 142°03′ в. д.</span></address>
+    <p class="ct-big"><a href="tel:+74243366208">+7 (42433) 66-208</a></p>
+    <p class="ct-mail">Факс +7 (42433) 66-207 · <a href="mailto:office@sasco.ru">office@sasco.ru</a> · <a href="mailto:chief@sasco.ru">chief@sasco.ru</a></p>
+    <ul class="ct-list" role="list">
+      <li><span>Паромные перевозки</span><a href="tel:+74242240556">+7 (4242) 24-05-56</a></li>
+      <li><span>Пресс-центр</span><a href="tel:+74243366465">+7 (42433) 66-465</a></li>
+      <li><span>Береговой комплекс</span><a href="tel:+74243366277">+7 (42433) 66-277</a></li>
+    </ul>
+  </div>
+  <div class="ct-map">
+    <div class="ymap" data-ll="142.0504,47.0459">
+      <img src="img/lighthouse.webp" alt="" width="1600" height="500" loading="lazy">
+      <button class="btn btn-ink ymap-btn" type="button"><span class="btn-t" data-t="Показать на карте">Показать на карте</span></button>
+    </div>
+    <a class="lnk" href="https://yandex.ru/maps/?rtext=~47.0459,142.0504" target="_blank" rel="noopener">Построить маршрут <i aria-hidden="true">↗</i></a>
+  </div>
+</section>
+</main>
+
+<footer class="foot night" data-theme="night">
+  <img src="img/logo-light.svg" alt="DELO SASCO" width="140" height="54" loading="lazy">
+  <nav aria-label="Ещё"><a href="#ferry">Паром</a><a href="#lines">Линии</a><a href="#fleet">Флот</a><a href="#company">Компания</a><a href="#send">Заявка</a><a href="#contacts">Контакты</a></nav>
+  <p>ПАО «Сахалинское морское пароходство» · Концепция редизайна сайта, не&nbsp;официальный ресурс. Фото&nbsp;— с&nbsp;sasco.ru, контур берегов&nbsp;— Natural Earth.</p>
+</footer>
+
+<div class="mbar"><a class="btn btn-line" href="tel:+74243366208">Позвонить</a><a class="btn btn-red mbar-main" href="#send">Отправить груз</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="strait.js" defer></script>
+<script src="chart.js" defer></script>
+<script src="hero.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

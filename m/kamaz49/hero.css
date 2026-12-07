@@ -1,0 +1,141 @@
+/* v2 · первый экран «Инженерный лист»: чертёж обводит машину, фото заливает чертёж; подбор по задаче; штамп с пунктами доверия */
+
+/* шапка на светлом листе */
+.hdr{color:var(--ink)}
+.hdr.is-solid:not(.on-dark){background:rgba(236,238,234,.94);color:var(--ink);box-shadow:0 1px 0 rgba(19,23,28,.12)}
+.hdr.on-dark{color:#fff}
+.brand-t{font-weight:600;letter-spacing:.01em}
+.brand-t small{font-family:var(--f-mono);font-size:11.5px;letter-spacing:0;opacity:.8}
+.brand-tile{box-shadow:inset 0 0 0 1px rgba(19,23,28,.18)}
+.nav a::after{background:var(--cob);height:1.5px}
+.hdr-tel{font-family:var(--f-mono)}
+.hdr-tel span{font-family:var(--f-text)}
+
+/* курсор — перекрестие чертёжника с координатами листа (только мышь) */
+@media (hover:hover) and (pointer:fine){
+  .cur{width:0;height:0;margin:0;mix-blend-mode:difference}
+  .cur-x,.cur-y{position:absolute;background:#fff;transition:transform .3s var(--e-smooth)}
+  .cur-x{left:-13px;top:0;width:26px;height:1px}
+  .cur-y{left:0;top:-13px;width:1px;height:26px}
+  .cur.is-hot .cur-x{transform:rotate(45deg) scaleX(.7)}
+  .cur.is-hot .cur-y{transform:rotate(45deg) scaleY(.7)}
+  .cur-t{position:absolute;left:12px;top:10px;white-space:nowrap;font:400 11px/1 var(--f-mono);color:#fff;opacity:0;transition:opacity .2s}
+  .cur.is-sheet .cur-t{opacity:1}
+}
+
+/* лист */
+.hero{position:relative;background:var(--sheet);color:var(--ink);padding:calc(var(--hdr-h) + clamp(12px,2.4vh,28px)) var(--gutter) clamp(20px,3vh,36px);
+  background-image:linear-gradient(rgba(19,23,28,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(19,23,28,.045) 1px,transparent 1px);background-size:24px 24px;background-position:-1px -1px}
+.hero-in{max-width:1500px;margin:0 auto;display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) minmax(0,230px);grid-template-areas:"txt txt txt" "pick draw stamp";
+  column-gap:clamp(24px,3vw,48px);row-gap:clamp(18px,3vh,34px);align-items:center;min-height:calc(100svh - var(--hdr-h) - clamp(32px,5.4vh,64px))}
+
+/* текст — полосой над чертежом: слева заголовок, справа лид и кнопки */
+.hero-txt{grid-area:txt;align-self:end;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px clamp(28px,3.4vw,60px);align-items:end;padding-bottom:clamp(14px,2.2vh,24px);border-bottom:1px solid var(--ink)}
+.hero-tl,.hero-tr{display:grid;gap:clamp(12px,1.8vh,20px);justify-items:start}
+.hero-k{margin:0;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font:400 13px/1.3 var(--f-mono);color:var(--muted)}
+.hero-k-b{background:var(--sig);color:var(--ink);padding:6px 10px;font-weight:700}
+.hero-h{margin:0;font-family:var(--f-display);font-weight:600;font-size:clamp(36px,3.9vw,62px);line-height:1;letter-spacing:-.025em;text-wrap:balance}
+.hero-lead{margin:0;font-size:clamp(16px,1.2vw,18px);line-height:1.5;color:var(--muted);max-width:44ch}
+.hero-a{display:flex;flex-wrap:wrap;gap:10px}
+.hero-a .btn{padding-inline:1.3em}
+.hero .btn--sig::before{background:var(--ink)}
+.hero .btn--sig:hover{color:var(--sig)}
+.hero .btn--line{box-shadow:inset 0 0 0 1.5px var(--ink);font-family:var(--f-mono);font-weight:700}
+
+/* подбор по задаче — спецификация листа */
+.pick{grid-area:pick;display:grid;align-content:center;border-top:1px solid var(--ink);align-self:center}
+.pick-t{margin:0;padding:10px 0 6px;font:400 13px/1 var(--f-mono);color:var(--muted)}
+.pick-b{display:grid;grid-template-columns:minmax(0,1fr);align-items:baseline;gap:6px;padding:14px 0 14px 24px;border-bottom:1px solid rgba(19,23,28,.2);text-align:left;color:rgba(19,23,28,.68);position:relative;min-height:44px;transition:color .3s}
+.pick-b::before{content:"";position:absolute;left:0;top:24px;width:10px;height:10px;border:1.5px solid currentColor;transform:rotate(45deg);transition:background .3s,border-color .3s}
+.pick-b b{font:600 clamp(24px,2.1vw,34px)/1 var(--f-display);letter-spacing:-.02em}
+.pick-b span{font:400 13px/1.3 var(--f-mono)}
+.pick-b:hover{color:var(--ink)}
+.pick-b[aria-selected="true"]{color:var(--ink)}
+.pick-b[aria-selected="true"]::before{background:var(--sig);border-color:var(--ink)}
+.pick-b:focus-visible{outline:2px solid var(--cob);outline-offset:2px}
+
+/* чертёж */
+.draw{grid-area:draw;margin:0;min-width:0;align-self:center}
+.draw-sheet{position:relative;border:1px solid var(--ink);padding:22px 22px 34px 30px;background:#F4F5F2;
+  background-image:linear-gradient(rgba(36,80,200,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(36,80,200,.07) 1px,transparent 1px);background-size:20px 20px}
+.draw-sheet::before{content:"";position:absolute;left:30px;right:22px;top:0;height:8px;background:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 20px)}
+.draw-sheet::after{content:"";position:absolute;top:22px;bottom:34px;left:0;width:8px;background:repeating-linear-gradient(180deg,var(--ink) 0 1px,transparent 1px 20px)}
+.draw-view{position:relative;background:#F4F5F2;background-image:inherit;background-size:20px 20px;height:clamp(300px,calc(100svh - var(--hdr-h) - 410px),620px);width:100%;margin-inline:auto;outline:1px solid rgba(19,23,28,.55);overflow:hidden}
+.plate{position:absolute;inset:0;visibility:hidden}
+.plate.is-on,.plate.is-in{visibility:visible}
+.plate.is-in{z-index:2}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ln{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--sig);stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;opacity:0;transition:opacity .5s var(--e-smooth),stroke .5s}
+.ln *{vector-effect:non-scaling-stroke}
+.ln .ln-o{stroke-width:2.6}
+.ln .ln-c{stroke-dasharray:14 6 2 6;stroke-width:1.2}
+.draw-view:hover .plate.is-on .ln{opacity:.95}
+.scan{position:absolute;top:0;bottom:0;left:0;width:2px;background:var(--sig);box-shadow:0 0 0 1px rgba(19,23,28,.35);opacity:0;z-index:3;pointer-events:none}
+.dim{position:absolute;left:30px;right:22px;bottom:14px;height:1px;background:var(--ink);transform-origin:left}
+.dim::before,.dim::after{content:"";position:absolute;top:-4px;border:4.5px solid transparent}
+.dim::before{left:0;border-right:9px solid var(--ink);border-left:0}
+.dim::after{right:0;border-left:9px solid var(--ink);border-right:0}
+.draw-cap{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;padding:10px 2px 0;font:400 13px/1.3 var(--f-mono);color:var(--muted)}
+.draw-n{color:var(--ink)}
+.draw-name{color:var(--ink);font-weight:700}
+.draw-src{margin-left:auto}
+
+/* штамп — как основная надпись чертежа */
+.stamp{grid-area:stamp;margin:0;display:grid;grid-template-columns:minmax(0,1fr);border:1px solid var(--ink);background:var(--sheet);align-self:center}
+.stamp div{padding:12px 16px 14px;display:grid;gap:6px;align-content:start}
+.stamp div+div{border-top:1px solid var(--ink)}
+.stamp dt{font:600 clamp(24px,2.1vw,34px)/1 var(--f-display);letter-spacing:-.02em}
+.stamp dd{margin:0;font:400 12.5px/1.35 var(--f-mono);color:var(--muted)}
+
+/* вход: пока JS не взял сцену — фото скрыто маской; страховка открывает его через 4 с, если скрипт не дошёл */
+.anim:not(.hero-go) .plate.is-on img{clip-path:inset(0 100% 0 0);animation:heroSafe 0s 4s forwards}
+.anim:not(.hero-go) .plate.is-on .ln{opacity:1;stroke:var(--cob);animation:heroSafeLn 0s 4s forwards}
+@keyframes heroSafe{to{clip-path:inset(0)}}
+@keyframes heroSafeLn{to{opacity:0}}
+
+@media (max-width:1100px) and (min-width:901px){
+  .hero-in{grid-template-columns:minmax(0,190px) minmax(0,1fr) minmax(0,180px)}
+  .pick-b span{display:none}
+  .pick-b::before{top:20px}
+  .hero-txt{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+  .hero-k span:not(.hero-k-b){display:none}
+  .stamp dd{font-size:11.5px}
+  .draw-src{display:none}
+}
+@media (max-width:900px){
+  .hero{padding-top:calc(var(--hdr-h) + 10px)}
+  .hero-in{grid-template-columns:minmax(0,1fr);grid-template-areas:"txt" "pick" "draw" "stamp";min-height:0;row-gap:14px}
+  .hero-txt{grid-template-columns:minmax(0,1fr);gap:14px;padding-bottom:16px}
+  .hero-tl,.hero-tr{gap:14px}
+  .hero-h{font-size:clamp(32px,8.6vw,46px)}
+  .hero-lead{font-size:16px}
+  .hero-a{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);width:100%;gap:10px}
+  .hero-a .btn{padding-inline:10px;justify-content:center;white-space:nowrap;font-size:15px}
+  .hero-lg{display:none}
+  .draw-sheet{padding:14px 12px 24px 18px}
+  .draw-sheet::before{left:18px;right:12px;height:6px}
+  .draw-sheet::after{top:14px;bottom:24px;width:6px}
+  .dim{left:18px;right:12px;bottom:10px}
+  .draw-view{height:auto;aspect-ratio:4/3}
+  .draw-src{margin-left:0}
+  .pick{grid-template-columns:repeat(3,minmax(0,1fr));border-top:0;gap:6px}
+  .pick-t{display:none}
+  .pick-b{padding:10px 8px 10px 26px;border:1px solid rgba(19,23,28,.3);gap:2px}
+  .pick-b::before{left:9px;top:16px;width:8px;height:8px}
+  .pick-b b{font-size:19px}
+  .pick-b span{font-size:11px}
+  .stamp{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stamp div+div{border-top:0;border-left:1px solid var(--ink)}
+  .stamp div{padding:10px 10px 12px}
+  .stamp dt{font-size:22px}
+  .stamp dd{font-size:11px}
+}
+@media (max-width:420px){
+  .pick-b{padding-left:22px}
+  .pick-b::before{left:7px}
+  .pick-b b{font-size:17px}
+}
+@media (max-width:380px){
+  .pick-b span{display:none}
+  .pick-b{padding-block:12px}
+}

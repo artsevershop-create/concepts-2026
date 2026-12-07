@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Аэропорт Якутск имени Платона Ойунского — концепция сайта</title>
+<meta name="description" content="Концепция редизайна сайта АО «Аэропорт Якутск»: морозное стекло над аэровокзалом, табло, путь пассажира, схема аэровокзала, парковка и транспорт.">
+<link rel="icon" href="img/logo.svg">
+<link rel="preload" href="fonts/garamond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/arimo-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero-terminal.webp" as="image" media="(min-width:761px)" fetchpriority="high">
+<link rel="preload" href="img/hero-terminal-m.webp" as="image" media="(max-width:760px)" fetchpriority="high">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cur" aria-hidden="true"><svg class="cur-flake" viewBox="-12 -12 24 24"><g><path d="M0-10V10M-8.7-5 8.7 5M-8.7 5 8.7-5"/><path d="M-2.5-7.5 0-5 2.5-7.5M-2.5 7.5 0 5 2.5 7.5M-7.8-1.3-4.3-2.5-5.3-6M7.8 1.3 4.3 2.5 5.3 6M-7.8 1.3-4.3 2.5-5.3 6M7.8-1.3 4.3-2.5 5.3-6"/></g></svg><i class="cur-dot"></i></div>
+<a class="skip" href="#main">К содержанию</a>
+<div class="prog" aria-hidden="true"><i></i></div>
+
+<header class="hdr" data-header>
+  <div class="hdr-in">
+    <a class="hdr-logo" href="#top" aria-label="Международный аэропорт Якутск — в начало"><img class="lg-w" src="img/logo-w.svg" alt="Международный аэропорт Якутск имени Платона Ойунского" width="167" height="66"><img class="lg-d" src="img/logo.svg" alt="" width="167" height="66"></a>
+    <nav class="nav" data-menu aria-label="Разделы">
+      <a href="#board">Табло</a><a href="#path">Путь пассажира</a><a href="#scheme">Схема</a><a href="#parking">Парковка</a><a href="#services">Услуги</a><a href="#cargo">Груз</a><a href="#about">Об аэропорте</a><a href="#contacts">Контакты</a>
+      <a class="nav-tel" href="tel:+74112318844">+7 (4112) 31-88-44</a>
+    </nav>
+    <a class="hdr-tel" href="tel:+74112318844"><small>Справочная, круглосуточно</small>+7 (4112) 31-88-44</a>
+    <button class="burger" data-burger aria-label="Меню" aria-expanded="false"></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO v2: морозное стекло над аэровокзалом -->
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <picture class="hero-ph">
+    <source media="(max-width:760px)" srcset="img/hero-terminal-m.webp">
+    <img src="img/hero-terminal.webp" alt="Аэровокзал «Аэропорт Якутск» с вывеской на фасаде, за ним лётное поле" width="1480" height="925" fetchpriority="high">
+  </picture>
+  <i class="hero-veil" aria-hidden="true"></i>
+  <canvas class="hero-frost" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="hero-txt">
+      <p class="hero-k">Международный аэропорт имени Платона Ойунского</p>
+      <h1 class="hero-h" id="hero-h">Аэропорт Якутск</h1>
+      <p class="hero-lead">Единственный международный аэропорт Республики Саха (Якутия): прямые рейсы в&nbsp;11&nbsp;городов страны и&nbsp;31&nbsp;направление по&nbsp;республике.</p>
+      <div class="hero-act">
+        <a class="btn" href="https://yks.aero/online_schedule" target="_blank" rel="noopener" data-magnetic><span class="bt"><span>Онлайн-табло</span><span aria-hidden="true">Онлайн-табло</span></span><i class="arr">↗</i></a>
+        <a class="btn btn--ghost" href="#parking"><span class="bt"><span>Как добраться</span><span aria-hidden="true">Как добраться</span></span></a>
+      </div>
+      <ul class="hero-trust">
+        <li><b>I&nbsp;категория ИКАО</b>посадка при ограниченной видимости</li>
+        <li><b>80&nbsp;%+</b>авиапассажиров Якутии летят через «Якутск»</li>
+        <li><b>С&nbsp;2012&nbsp;года</b>терминал класса «С» с&nbsp;телетрапами</li>
+      </ul>
+    </div>
+    <aside class="hero-board" aria-label="Табло рейсов">
+      <p class="hb-k">Табло рейсов</p>
+      <div class="hb-dir">
+        <a href="https://yks.aero/online_schedule" target="_blank" rel="noopener"><span class="hb-ic" aria-hidden="true">↗</span><b>Вылет</b><small>онлайн на yks.aero</small></a>
+        <a href="https://yks.aero/online_schedule" target="_blank" rel="noopener"><span class="hb-ic hb-ic--in" aria-hidden="true">↘</span><b>Прилёт</b><small>онлайн на yks.aero</small></a>
+      </div>
+      <a class="hb-tel" href="tel:+74112318844"><small>Справочная, круглосуточно</small>+7 (4112) 31-88-44</a>
+      <nav class="hb-links" aria-label="Пассажиру"><a class="link" href="#path">Регистрация</a><a class="link" href="#scheme">Схема аэровокзала</a><a class="link" href="#parking">Парковка</a></nav>
+    </aside>
+  </div>
+  <p class="hero-hint" aria-hidden="true"><span class="hh-fine">Проведите курсором — иней оттает</span><span class="hh-touch">Коснитесь стекла — иней оттает</span></p>
+</section>
+
+
+<!-- КУДА ЛЕТИМ: ночь, бегущая строка направлений от скорости прокрутки -->
+<section class="fly sheet sheet--night" id="board" data-theme="night">
+  <div class="wrap fly-top">
+    <h2 class="h2" data-split>Куда летим из&nbsp;Якутска</h2>
+    <p class="lead" data-reveal>Время вылета и&nbsp;прилёта меняется в&nbsp;реальном времени — смотрите его на&nbsp;онлайн-табло аэропорта. Здесь — направления по&nbsp;центральному расписанию.</p>
+  </div>
+  <div class="marq" aria-hidden="true"><div class="marq-in"><span>Москва</span><i>✦</i><span>Санкт-Петербург</span><i>✦</i><span>Владивосток</span><i>✦</i><span>Благовещенск</span><i>✦</i><span>Сочи</span><i>✦</i><span>Екатеринбург</span><i>✦</i><span>Красноярск</span><i>✦</i><span>Иркутск</span><i>✦</i><span>Новосибирск</span><i>✦</i><span>Хабаровск</span><i>✦</i><span>Улан-Удэ</span><i>✦</i></div></div>
+  <p class="sr">Прямые рейсы по центральному расписанию: Москва, Санкт-Петербург, Владивосток, Благовещенск, Сочи, Екатеринбург, Красноярск, Иркутск, Новосибирск, Хабаровск, Улан-Удэ.</p>
+  <div class="wrap fly-grid">
+    <div class="fly-num" data-reveal><b class="num">11</b><span>городов России — прямыми рейсами по&nbsp;центральному расписанию</span></div>
+    <div class="fly-num" data-reveal><b class="num">31</b><span>направление по&nbsp;местным воздушным линиям внутри республики</span></div>
+    <div class="fly-num" data-reveal><b class="num">10</b><span>авиакомпаний выполняют рейсы из&nbsp;Якутска</span></div>
+    <div class="fly-act" data-reveal>
+      <a class="btn" href="https://yks.aero/online_schedule" target="_blank" rel="noopener" data-magnetic><span class="bt"><span>Онлайн-табло</span><span aria-hidden="true">Онлайн-табло</span></span><i class="arr">↗</i></a>
+      <a class="btn btn--ghost" href="https://yks.aero/season_schedule" target="_blank" rel="noopener"><span class="bt"><span>Сезонное расписание</span><span aria-hidden="true">Сезонное расписание</span></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ПУТЬ ПАССАЖИРА: лист, шкала времени до вылета -->
+<section class="path sheet" id="path">
+  <div class="wrap">
+    <div class="path-head">
+      <h2 class="h2" data-split>Путь пассажира</h2>
+      <div class="seg" role="tablist" aria-label="Вылет или прилёт">
+        <button role="tab" id="t-dep" aria-selected="true" aria-controls="p-dep">Вылет</button><button role="tab" id="t-arr" aria-selected="false" aria-controls="p-arr" tabindex="-1">Прилёт</button><i class="seg-thumb" aria-hidden="true"></i>
+      </div>
+    </div>
+    <div id="p-dep" role="tabpanel" aria-labelledby="t-dep">
+      <div class="ruler" aria-hidden="true">
+        <i class="ru-line"></i>
+        <span class="ru-m" style="--p:0">−24&nbsp;ч</span><span class="ru-m" style="--p:.62">−3&nbsp;ч</span><span class="ru-m" style="--p:.74">−2&nbsp;ч</span><span class="ru-m ru-m--end" style="--p:.92">−40&nbsp;мин</span><span class="ru-m ru-m--go" style="--p:1">Вылет</span>
+        <i class="ru-plane">✈</i>
+      </div>
+      <ol class="steps">
+        <li data-reveal><span class="st-t">−24&nbsp;ч</span><h3>Онлайн-регистрация</h3><p>Открывается на&nbsp;сайте вашей авиакомпании — можно пройти регистрацию ещё дома.</p></li>
+        <li data-reveal><span class="st-t">−3&nbsp;ч</span><h3>Приезжайте заранее</h3><p>На&nbsp;входе в&nbsp;аэровокзал — досмотр. Регистрация на&nbsp;международные и&nbsp;российские рейсы начинается за&nbsp;3&nbsp;часа, на&nbsp;местные — за&nbsp;2.</p></li>
+        <li data-reveal><span class="st-t">Стойки</span><h3>Регистрация</h3><p>Международные рейсы — стойки 10–12, российские и&nbsp;местные — 1–11. Бизнес-класс — в&nbsp;зале официальных лиц и&nbsp;делегаций.</p></li>
+        <li data-reveal><span class="st-t">−40&nbsp;мин</span><h3>Регистрация закрыта</h3><p>Опоздавший ко&nbsp;времени окончания регистрации пассажир к&nbsp;перевозке не&nbsp;принимается.</p></li>
+        <li data-reveal><span class="st-t">2&nbsp;этаж</span><h3>Выход на&nbsp;посадку</h3><p>Зал ожидания, кафе и&nbsp;выходы № 1–3 — на&nbsp;<a class="link" href="#scheme">схеме аэровокзала</a>.</p></li>
+      </ol>
+    </div>
+    <div id="p-arr" role="tabpanel" aria-labelledby="t-arr" hidden>
+      <ol class="steps">
+        <li><span class="st-t">Телетрап</span><h3>Из самолёта — в&nbsp;терминал</h3><p>Терминал оснащён телескопическими трапами, эскалаторами и&nbsp;лифтами.</p></li>
+        <li><span class="st-t">1&nbsp;этаж</span><h3>Выдача багажа</h3><p>Ленты выдачи багажа — на&nbsp;первом этаже аэровокзала.</p></li>
+        <li><span class="st-t">Розыск</span><h3>Если багаж не&nbsp;приехал</h3><p><a href="tel:+74112491061">+7 (4112) 49-10-61</a>, <a href="tel:+79681561089">+7 (968) 156-10-89</a>.</p></li>
+        <li><span class="st-t">15&nbsp;мин</span><h3>Вас встречают</h3><p>Первые 15&nbsp;минут на&nbsp;парковке бесплатно. Стоянка в&nbsp;30-метровой зоне у&nbsp;здания запрещена.</p></li>
+        <li><span class="st-t">58&nbsp;₽</span><h3>В&nbsp;город</h3><p>Автобусы № 3, 4, 100, 102 от&nbsp;аэропорта; оплата картой, QR-кодом или по&nbsp;СБП.</p></li>
+      </ol>
+    </div>
+    <p class="path-note" data-reveal>Пассажирам с&nbsp;медицинским сопровождением — бесплатный заезд на&nbsp;эстакаду по&nbsp;заявке в&nbsp;медпункт: <a href="tel:+74112491066">+7 (4112) 49-10-66</a>.</p>
+  </div>
+</section>
+
+<!-- СХЕМА: лист «иней» -->
+<section class="scheme sheet sheet--rime" id="scheme">
+  <div class="wrap">
+    <div class="sc-head">
+      <h2 class="h2" data-split>Схема аэровокзала</h2>
+      <p class="lead" data-reveal>Нажмите на&nbsp;точку — покажем, что там. Внизу регистрация и&nbsp;багаж, наверху — выходы на&nbsp;посадку.</p>
+      <div class="seg" role="tablist" aria-label="Этаж">
+        <button role="tab" aria-selected="true" data-floor="1">1 этаж</button><button role="tab" aria-selected="false" data-floor="2" tabindex="-1">2 этаж</button><i class="seg-thumb" aria-hidden="true"></i>
+      </div>
+    </div>
+    <div class="sc-grid">
+      <div class="plan" data-reveal>
+        <figure class="plan-f" data-floor="1">
+          <img src="img/plan-1.webp" alt="План первого этажа аэровокзала: вход, регистрация, досмотр, выдача багажа, выходы" width="1105" height="461">
+          <button class="pin" style="--x:58.8;--y:93" data-k="enter" aria-label="Главный вход">1</button>
+          <button class="pin" style="--x:33.5;--y:77" data-k="reg" aria-label="Регистрация">2</button>
+          <button class="pin" style="--x:27;--y:52" data-k="sec" aria-label="Досмотр">3</button>
+          <button class="pin" style="--x:76;--y:43" data-k="bag" aria-label="Выдача багажа">4</button>
+          <button class="pin" style="--x:4.5;--y:84" data-k="vip" aria-label="VIP-вход">5</button>
+          <button class="pin" style="--x:88;--y:71" data-k="med" aria-label="Медпункт">6</button>
+        </figure>
+        <figure class="plan-f" data-floor="2" hidden>
+          <img src="img/plan-2.webp" alt="План второго этажа аэровокзала: зал ожидания, кафе, магазины, выходы на посадку № 1–3" width="1110" height="387">
+          <button class="pin" style="--x:21;--y:30" data-k="gate" aria-label="Выход на посадку">1</button>
+          <button class="pin" style="--x:41;--y:62" data-k="wait" aria-label="Зал ожидания и кафе">2</button>
+          <button class="pin" style="--x:8;--y:42" data-k="vip2" aria-label="VIP-зал">3</button>
+        </figure>
+        <p class="plan-src">Планы — с&nbsp;сайта yks.aero, раздел «Схема аэровокзала»</p>
+      </div>
+      <aside class="sc-info" aria-live="polite">
+        <p class="sc-k">Этаж <b data-fl>1</b></p>
+        <h3 data-t>Главный вход</h3>
+        <p data-d>На&nbsp;входе в&nbsp;здание — досмотр. Из-за повышенных мер безопасности он&nbsp;может занять дополнительное время: приезжайте заранее.</p>
+      </aside>
+    </div>
+    <div class="geo">
+      <figure class="geo-ph" data-img><img src="img/terminal.webp" alt="Аэровокзал и привокзальная площадь аэропорта Якутск с высоты" loading="lazy" width="1600" height="1067"></figure>
+      <div class="geo-txt" data-reveal>
+        <p class="geo-k">7&nbsp;км к&nbsp;северу от&nbsp;центра Якутска</p>
+        <h3>677014, Якутск, площадь Валерия Кузьмина,&nbsp;10</h3>
+        <p class="geo-hrs">Режим работы аэропорта: пн–сб — круглосуточно, вс — с&nbsp;00:00 до&nbsp;10:00.</p>
+        <div class="geo-btns">
+          <button class="btn" type="button" data-ymap><span class="bt"><span>Показать на карте</span><span aria-hidden="true">Показать на карте</span></span></button>
+          <a class="btn btn--ghost" href="https://yandex.ru/maps/?rtext=~62.0914625,129.7696958" target="_blank" rel="noopener"><span class="bt"><span>Построить маршрут</span><span aria-hidden="true">Построить маршрут</span></span><i class="arr">↗</i></a>
+        </div>
+      </div>
+      <div class="geo-frame" hidden></div>
+    </div>
+  </div>
+</section>
+
+<!-- ПАРКОВКА И ДОРОГА: ночь -->
+<section class="park sheet sheet--night" id="parking" data-theme="night">
+  <div class="wrap">
+    <h2 class="h2" data-split>Парковка и&nbsp;дорога в&nbsp;город</h2>
+    <div class="park-grid">
+      <div class="calc" data-reveal>
+        <p class="calc-k">Сколько стоит постоять</p>
+        <p class="calc-sum"><b class="num" data-sum>0 ₽</b><span data-time>15 минут — бесплатно</span></p>
+        <label class="calc-r"><span class="sr">Время на парковке</span><input type="range" min="0" max="7" step="1" value="0" data-range aria-valuetext="15 минут — бесплатно"></label>
+        <ol class="calc-scale" aria-hidden="true"><li>15&nbsp;мин</li><li>30</li><li>45</li><li>1&nbsp;ч</li><li>2&nbsp;ч</li><li>сутки</li><li>2&nbsp;сут</li><li>3&nbsp;сут</li></ol>
+        <div class="calc-sub">
+          <p><b class="num">3&nbsp;000&nbsp;₽</b>абонемент на&nbsp;30&nbsp;дней, зона&nbsp;1</p>
+          <p><b class="num">6&nbsp;000&nbsp;₽</b>зона&nbsp;2, для юрлиц и&nbsp;ИП</p>
+          <p><b class="num">1&nbsp;700&nbsp;₽</b>за&nbsp;авто при&nbsp;50+ картах</p>
+        </div>
+        <p class="calc-n">Тарифы с&nbsp;1&nbsp;июля 2026&nbsp;года, с&nbsp;НДС. Оплата — в&nbsp;автоматических терминалах до&nbsp;выезда; номер машины распознаётся с&nbsp;июля 2022&nbsp;года. <a class="link" href="https://yks.aero/parking/request_card" target="_blank" rel="noopener">Оформить абонемент ↗</a></p>
+      </div>
+      <ol class="route" data-reveal>
+        <li><span class="rt-d">200</span><div><h3>мест на&nbsp;парковке</h3><p>2&nbsp;заезда и&nbsp;2&nbsp;выезда, камеры на&nbsp;каждом. Маломобильных пассажиров по&nbsp;заявке в&nbsp;медпункт подвезут к&nbsp;входу бесплатно.</p></div></li>
+        <li><span class="rt-d">58&nbsp;₽</span><div><h3>автобус</h3><p>От&nbsp;аэропорта: № 4 — до&nbsp;пл. Ленина и&nbsp;Залога, № 100 — до&nbsp;автовокзала и&nbsp;Медцентра, № 102 — Маган — Автовокзал, № 3 — до&nbsp;пл. Победы. В&nbsp;500&nbsp;м, «Рынок „Белое озеро“»: № 5, 14, 20, 41.</p></div></li>
+        <li><span class="rt-d">7&nbsp;км</span><div><h3>такси</h3><p>«Максим» <a href="tel:+74112333333">33-33-33</a>, «Семёрка» <a href="tel:+74112777777">77-77-77</a>, единая служба <a href="tel:+74112777666">8 (411) 277-76-66</a>; в&nbsp;приложениях — Drivee, Яндекс Go, «Максим».</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- УСЛУГИ: лист, фото раскрываются -->
+<section class="serv sheet" id="services">
+  <div class="wrap">
+    <h2 class="h2" data-split>Пока ждёте рейс</h2>
+    <div class="serv-grid">
+      <a class="card card--big" href="https://yks.aero/business-hall" target="_blank" rel="noopener"><figure data-img><img src="img/lounge.webp" alt="Бизнес-зал аэропорта Якутск: белые кресла у синей стены с логотипом" loading="lazy" width="1146" height="764"></figure><div><h3>Бизнес-зал</h3><p>Зал повышенной комфортности · <span class="nw">+7 (4112) 49-10-16</span></p></div></a>
+      <a class="card" href="https://yks.aero/vip-zal" target="_blank" rel="noopener"><figure data-img><img src="img/vip.webp" alt="VIP-зал аэропорта: кресла у панорамного окна" loading="lazy" width="1041" height="1080"></figure><div><h3>VIP-зал</h3><p>Свой VIP-вход в&nbsp;аэровокзал</p></div></a>
+      <a class="card" href="https://yks.aero/gostinitsa/booking" target="_blank" rel="noopener"><figure data-img><img src="img/hotel.webp" alt="Номер гостиницы «Лайнер» в аэропорту" loading="lazy" width="1146" height="859"></figure><div><h3>Гостиница «Лайнер»</h3><p>Зал длительного ожидания · <span class="nw">+7 (4112) 49-52-27</span></p></div></a>
+      <ul class="serv-list" data-reveal>
+        <li><span>Ресторан «Лайнер»</span><a href="tel:+74112495040">49-50-40</a></li>
+        <li><span>Медпункт</span><a href="tel:+74112491066">49-10-66</a></li>
+        <li><span>Камера хранения и&nbsp;упаковка багажа</span><b>1&nbsp;этаж</b></li>
+        <li><span>Комната матери и&nbsp;ребёнка</span><b>есть</b></li>
+        <li><span>Услуги пассажирам с&nbsp;ОВЗ</span><a class="link" href="https://yks.aero/passazhiram-s-ogranichennymi-vozmozhnostyami-zdorovya" target="_blank" rel="noopener">порядок ↗</a></li>
+        <li><span>Перевозка животных и&nbsp;багажа</span><a class="link" href="https://yks.aero/rules/passenger" target="_blank" rel="noopener">правила ↗</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ГРУЗ: лист «иней» -->
+<section class="cargo sheet sheet--rime" id="cargo">
+  <div class="wrap cargo-in">
+    <figure class="cargo-ph" data-img><img src="img/cargo.webp" alt="Здание грузового терминала аэропорта Якутск" loading="lazy" width="1400" height="933"></figure>
+    <div class="cargo-txt">
+      <h2 class="h2" data-split>Грузовой терминал</h2>
+      <form class="track" action="https://yks.aero/cargo" target="_blank" data-reveal>
+        <label class="field"><span>Отследить груз — номер авианакладной (ГАН)</span><input name="awb" inputmode="numeric" autocomplete="off" placeholder="Например, 555-12345678"></label>
+        <button class="btn" type="submit"><span class="bt"><span>Найти на сайте</span><span aria-hidden="true">Найти на сайте</span></span><i class="arr">↗</i></button>
+      </form>
+      <dl class="cargo-dl" data-reveal>
+        <div><dt>Получение</dt><dd><a href="tel:+74112495184">+7 (411) 249-51-84</a> · 08:00–18:00<br><a href="tel:+74112495376">+7 (411) 249-53-76</a> · круглосуточно</dd></div>
+        <div><dt>Отправка</dt><dd><a href="tel:+74112495389">+7 (411) 249-53-89</a> · 08:00–18:00</dd></div>
+        <div><dt>Мелкий груз</dt><dd>Принимают прямо в&nbsp;аэровокзале</dd></div>
+      </dl>
+      <a class="link" href="https://yks.aero/cargo/services" target="_blank" rel="noopener">Калькулятор стоимости и&nbsp;тарифы ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ОБ АЭРОПОРТЕ: ночь, история шкалой -->
+<section class="about sheet sheet--night" id="about" data-theme="night">
+  <div class="wrap">
+    <div class="ab-top">
+      <h2 class="h2" data-split>Небо начинается с&nbsp;земли</h2>
+      <p class="lead" data-reveal>Главная воздушная гавань республики: на&nbsp;аэропорт «Якутск» приходится более 80&nbsp;% пассажиропотока воздушного транспорта Якутии.</p>
+    </div>
+    <div class="ab-share" data-reveal>
+      <div class="ab-bar"><i style="--v:.8"></i></div>
+      <p><b class="num">80&nbsp;%+</b> авиапассажиров Якутии — через «Якутск»</p>
+    </div>
+    <ol class="tl">
+      <li data-reveal><b class="num">1925</b><span>8&nbsp;октября — день зарождения авиации Якутии: «Сопвич» лётчика П.&nbsp;М.&nbsp;Фадеева</span></li>
+      <li data-reveal><b class="num">1928</b><span>открыта линия Иркутск — Якутск, первая регулярная линия над Севером</span></li>
+      <li data-reveal><b class="num">2012</b><span>29&nbsp;июня начал работу новый терминал класса «С»</span></li>
+      <li data-reveal><b class="num">2019</b><span>31&nbsp;мая аэропорту присвоено имя Платона Ойунского — 30&nbsp;810 голосов</span></li>
+    </ol>
+    <div class="ab-row">
+      <figure class="ab-ph" data-img><img src="img/an124.webp" alt="Зимний перрон аэропорта Якутск: вертолёт и Ан-124 в снегу" loading="lazy" width="1330" height="903"><figcaption>Полигон для испытаний авиатехники в&nbsp;условиях низких температур</figcaption></figure>
+      <ul class="ab-list">
+        <li data-reveal><b>I&nbsp;категория ИКАО</b>огни IDMAN, полёты при&nbsp;ограниченной видимости</li>
+        <li data-reveal><b>Запасной аэродром</b>техническая посадка на&nbsp;кроссполярных, трансполярных и&nbsp;транссибирских трассах</li>
+        <li data-reveal><b>ISO 9001:2015</b>система менеджмента качества; ХАССП в&nbsp;цехе бортового питания с&nbsp;2014&nbsp;года</li>
+        <li data-reveal><b>Лучший аэропорт года стран СНГ</b>по&nbsp;итогам 2018&nbsp;года, до&nbsp;1&nbsp;млн пассажиров</li>
+      </ul>
+    </div>
+    <div class="hist">
+      <figure data-img><img src="img/h1925.webp" alt="Архивное фото: гидросамолёт первых лет Якутской авиалинии" loading="lazy" width="581" height="253"><figcaption>1920–30-е · гидролиния</figcaption></figure>
+      <figure data-img><img src="img/h1969.webp" alt="Ту-134А у трапа в аэропорту Якутск, архив" loading="lazy" width="581" height="435"><figcaption>1969 · Ту-134 в&nbsp;мороз</figcaption></figure>
+      <figure data-img><img src="img/icefog.webp" alt="Самолёт в ледяном тумане на перроне" loading="lazy" width="581" height="386"><figcaption>2003 · ледяной туман</figcaption></figure>
+      <figure data-img><img src="img/takeoff.webp" alt="Взлёт самолёта над аэропортом Якутск на фоне солнца" loading="lazy" width="1146" height="764"><figcaption>2022 · взлёт</figcaption></figure>
+    </div>
+    <a class="link hist-more" href="https://yks.aero/about/history" target="_blank" rel="noopener">История аэропорта по&nbsp;годам ↗</a>
+  </div>
+</section>
+
+<!-- РАБОТА: лист -->
+<section class="job sheet" id="job">
+  <div class="wrap job-in">
+    <figure class="job-ph" data-img><img src="img/catering.webp" alt="Машина бортового питания у самолёта зимой" loading="lazy" width="1146" height="859"></figure>
+    <div>
+      <h2 class="h2" data-split>Работа в&nbsp;аэропорту</h2>
+      <p class="lead" data-reveal>В&nbsp;АО «Аэропорт Якутск» открыты вакансии. Резюме — в&nbsp;управление по&nbsp;работе с&nbsp;персоналом.</p>
+      <p class="job-c" data-reveal><a href="mailto:rabota@yks.aero">rabota@yks.aero</a><a href="tel:+74112495077">+7 (4112) 49-50-77</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ: ночь -->
+<section class="contacts sheet sheet--night" id="contacts" data-theme="night">
+  <div class="wrap ct-in">
+    <div class="ct-l">
+      <h2 class="h2" data-split>Контакты</h2>
+      <a class="ct-big num" href="tel:+74112318844">+7 (4112) 31-88-44</a>
+      <p class="ct-s">Бесплатная автоматическая справочная, круглосуточно</p>
+      <dl class="ct-dl">
+        <div><dt>Почта</dt><dd><a href="mailto:office@yks.aero">office@yks.aero</a></dd></div>
+        <div><dt>Адрес</dt><dd>677014, Республика Саха (Якутия), г.&nbsp;Якутск, площадь Валерия Кузьмина, д.&nbsp;10</dd></div>
+        <div><dt>Розыск багажа</dt><dd><a href="tel:+74112491061">+7 (4112) 49-10-61</a></dd></div>
+        <div><dt>Гостиница «Лайнер»</dt><dd><a href="mailto:hotel@yks.aero">hotel@yks.aero</a></dd></div>
+        <div><dt>Пограничный пункт</dt><dd><a href="tel:+74112443159">8 (4112) 44-31-59</a></dd></div>
+      </dl>
+      <p class="ct-soc"><a class="link" href="https://t.me/yksaeroport" target="_blank" rel="noopener">Telegram ↗</a><a class="link" href="https://vk.com/yks.aero" target="_blank" rel="noopener">ВКонтакте ↗</a><a class="link" href="https://max.ru/id1435235578_gos" target="_blank" rel="noopener">MAX ↗</a></p>
+    </div>
+    <form class="ct-form" data-demo-form>
+      <h3>Обратная связь</h3>
+      <p class="ct-s">Мы будем рады получить от&nbsp;вас любую информацию о&nbsp;работе аэропорта.</p>
+      <label class="field"><span>Имя</span><input name="Имя" autocomplete="name" required></label>
+      <label class="field"><span>Телефон или почта</span><input name="Контакт" autocomplete="email" required></label>
+      <label class="field"><span>Тема</span><select name="Тема"><option>Обслуживание пассажиров</option><option>Багаж</option><option>Парковка</option><option>Груз</option><option>Другое</option></select></label>
+      <label class="field"><span>Сообщение</span><textarea name="Сообщение"></textarea></label>
+      <label class="agree"><input type="checkbox" name="agree" required> Согласен на&nbsp;обработку персональных данных</label>
+      <button class="btn" type="submit" data-magnetic><span class="bt"><span>Отправить</span><span aria-hidden="true">Отправить</span></span><i class="arr">→</i></button>
+      <div class="done"><p><b>Спасибо!</b> В&nbsp;концепции форма ничего не&nbsp;отправляет. Письмо получил бы отдел обслуживания:</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night">
+  <div class="wrap ftr-in">
+    <p class="ftr-n">АО «Аэропорт Якутск» · Международный аэропорт имени Платона Ойунского</p>
+    <p>Пн–сб — круглосуточно, вс — с&nbsp;00:00 до&nbsp;10:00</p>
+    <p class="ftr-l"><a class="link" href="https://mintrans.gov.ru/" target="_blank" rel="noopener">Минтранс России</a><a class="link" href="http://favt.gov.ru/" target="_blank" rel="noopener">Росавиация</a><a class="link" href="https://mintrans.sakha.gov.ru/" target="_blank" rel="noopener">Минтранс Якутии</a></p>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn" href="https://yks.aero/online_schedule" target="_blank" rel="noopener">Табло</a><a class="btn btn--ghost" href="tel:+74112318844">Справочная</a></div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="frost.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
