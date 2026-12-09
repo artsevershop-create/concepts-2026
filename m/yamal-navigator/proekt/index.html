@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ямал НАВИГАТОР — проект ЯШКР, 6 поток</title>
+<meta name="description" content="Учебный проект команды Ямальской школы кадрового резерва: житель в своей ситуации быстро узнаёт, что ему положено, куда идти и как добраться.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F5F3E6">
+<link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
+<link rel="preload" href="assets/golos-text-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<div class="progress" aria-hidden="true"><i data-progress></i></div>
+
+<header class="hdr" data-hdr>
+  <a class="logo" href="#top" aria-label="Ямал НАВИГАТОР — наверх"><span class="lock"><img src="assets/yamal-logo.svg" alt="Ямал" width="120" height="20"><span class="lock-w" aria-label="Навигатор"><i>Н</i><i>А</i><i>В</i><i>И</i><i>Г</i><i>А</i><i>Т</i><i>О</i><i>Р</i></span></span></a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="#situacii">Ситуации</a><a href="#sdelano">Что сделано</a><a href="#koncepciya">Как устроен</a><a href="#moduli">Модули</a><a href="#pilot">Пилот</a><a href="#plan">План</a>
+  </nav>
+  <a class="btn btn--sm" href="YAMAL-Navigator-YASHKR6.pdf" target="_blank" rel="noopener">Презентация</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-text">
+    <p class="kicker"><i aria-hidden="true"></i>Проект команды ЯШКР · 6 поток</p>
+    <h1><span class="ln"><span>Всё, что нужно,</span></span><span class="ln"><span>чтобы жить</span></span><span class="ln"><span>на Ямале</span></span></h1>
+    <p class="lead">Житель в своей ситуации быстро узнаёт, что ему положено, куда идти и как добраться. Каждый ответ — со ссылкой на пункт акта Ямала.</p>
+    <p class="cta"><a class="btn" href="https://artsevershop-create.github.io/concepts-2026/m/yamal-navigator/" target="_blank" rel="noopener">Открыть сайт-прототип</a><a class="btn btn--ghost" href="YAMAL-Navigator-YASHKR6.pptx" download>Скачать презентацию</a></p>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="laptop"><div class="screen"><img src="assets/nav/web/home.webp" alt="" width="1600" height="1000" fetchpriority="high"></div></div>
+    <div class="phone"><img src="assets/nav/web/home-m.webp" alt="" width="780" height="1688"></div>
+    <svg class="flow" viewBox="0 0 300 300"><path d="M240 0h60L120 300H60Z"/><path d="M160 0h55L35 300H-20Z"/><path d="M80 0h50L-50 300h-55Z"/></svg>
+  </div>
+</section>
+
+<section class="sec" id="situacii" aria-labelledby="h-sit">
+  <div class="wrap">
+    <p class="eyebrow">Жизненные ситуации</p>
+    <h2 id="h-sit" class="rv">Не портал, а путь человека</h2>
+    <p class="sub rv">Говорим о ситуациях, а не о разделах сайта. Каждая — со своим вопросом и своим ответом.</p>
+    <ol class="route">
+      <li class="rv" style="--d:0"><span class="n">1</span><h3>Приехал</h3><p>«Что оформить в первые недели: регистрация, поликлиника, сад и школа?»</p><small>Переехал на Ямал</small></li>
+      <li class="rv" style="--d:1"><span class="n">2</span><h3>Оформил</h3><p>«Что положено моей семье и сколько?»</p><small>Меры поддержки · калькуляторы</small></li>
+      <li class="rv" style="--d:2"><span class="n">3</span><h3>Добрался</h3><p>«Открыт ли зимник до посёлка, работает ли переправа?»</p><small>Зимники</small></li>
+      <li class="rv" style="--d:3"><span class="n">4</span><h3>Выбрал дело</h3><p>«Кем работать на Ямале и что положено специалисту?»</p><small>Профессии, которые нужны на Ямале</small></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--ink" aria-labelledby="h-prob">
+  <div class="wrap grid2">
+    <div>
+      <p class="eyebrow">Проблема</p>
+      <h2 id="h-prob" class="rv">Сведения есть, но их приходится собирать по частям</h2>
+      <p class="note rv">Это гипотезы. Проверяем разговорами с жителями и сотрудниками МФЦ и соцзащиты и замерами «до» и «после».</p>
+    </div>
+    <ul class="probs">
+      <li class="rv" style="--d:0"><b>У жителя</b>Меры поддержки описаны в разных актах и на разных сайтах. Чтобы понять, что положено, нужны дни и визиты.</li>
+      <li class="rv" style="--d:1"><b>У сотрудника</b>На приёме долго ищет нужную норму в тексте акта — житель уходит без точного ответа или приходит снова.</li>
+      <li class="rv" style="--d:2"><b>У приехавшего</b>Первые недели на Ямале — регистрация, сад, поликлиника, дорога — каждый раз разбирается заново.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="sdelano" aria-labelledby="h-done">
+  <div class="wrap">
+    <p class="eyebrow">Что уже сделано</p>
+    <h2 id="h-done" class="rv">Прототип работает на настоящих актах Ямала</h2>
+    <dl class="stats">
+      <div class="rv" style="--d:0"><dt data-count>85</dt><dd>актов ЯНАО с полным текстом; 65 сверены как действующие, 9 утративших силу скрыты</dd></div>
+      <div class="rv" style="--d:1"><dt data-count>434</dt><dd>меры поддержки по 13 городам и районам — из официального реестра</dd></div>
+      <div class="rv" style="--d:2"><dt data-count>7</dt><dd>калькуляторов выплат — по формулам из актов</dd></div>
+      <div class="rv" style="--d:3"><dt data-count>2</dt><dd>личных кабинета — служащего и жителя, без логина и пароля</dd></div>
+    </dl>
+    <p class="rule rv"><b>Правило сервиса:</b> нет источника — нет уверенного ответа. Каждый ответ ведёт к пункту документа, а лента «Изменения» показывает, какой акт и когда поменял документ.</p>
+  </div>
+</section>
+
+<section class="sec sec--ink" id="koncepciya" aria-labelledby="h-conc">
+  <div class="wrap">
+    <p class="eyebrow">Концепция действующего сайта</p>
+    <h2 id="h-conc" class="rv">Законы Ямала — понятным языком, со ссылкой на источник</h2>
+    <p class="note rv">Ямал НАВИГАТОР уже работает как прототип: справочный сервис по нормативным актам ЯНАО и мерам поддержки. Не официальный источник опубликования — каждый ответ ведёт к официальному тексту. <a href="https://artsevershop-create.github.io/concepts-2026/m/yamal-navigator/" target="_blank" rel="noopener">Открыть сайт-прототип</a> — демо-копия: все страницы, акты, кабинеты и калькуляторы; поиск по произвольному вопросу работает в полной версии на сервере, в копии — на вопросах-примерах.</p>
+
+    <h3 class="h3 h3--light rv">Как акт становится ответом</h3>
+    <ol class="pipe">
+      <li class="rv" style="--d:0"><b>Официальный портал</b>Акты ЯНАО берутся с publication.pravo.gov.ru, раздел региона</li>
+      <li class="rv" style="--d:1"><b>Распознавание</b>Сканы читаются с проверкой полноты и реквизитов; такой текст помечен</li>
+      <li class="rv" style="--d:2"><b>База с редакциями</b>PostgreSQL: версии, связи «изменяет» и «утратил силу», исходные файлы</li>
+      <li class="rv" style="--d:3"><b>Поиск по пунктам</b>Вопрос обычными словами — подходящие пункты документов</li>
+      <li class="rv" style="--d:4"><b>Ответ со ссылкой</b>Нет источника — нет уверенного ответа</li>
+    </ol>
+
+    <div class="conc">
+      <div class="rv">
+        <h3 class="h3 h3--light">Семь разделов</h3>
+        <ul class="map">
+          <li><b>Документы</b>реестр актов с поиском и карточкой каждого документа</li>
+          <li><b>Меры поддержки</b>434 меры по всему Ямалу — со ссылкой на официальный реестр «Социальный навигатор ЯНАО»</li>
+          <li><b>Калькуляторы</b>расчёт выплат по формулам из актов</li>
+          <li><b>Жизнь на Ямале</b>переезд, зимники, нужные профессии, вторая жизнь вещей</li>
+          <li><b>Помощник</b>ответы только по загруженным документам, со ссылками на пункты</li>
+          <li><b>Кабинет</b>для служащего — пункты актов по вопросу; для жителя — меры по анкете семьи</li>
+          <li><b>Изменения</b>какой акт и когда изменил или отменил документ</li>
+        </ul>
+      </div>
+      <div class="rv" style="--d:1">
+        <h3 class="h3 h3--light">Откуда данные</h3>
+        <ul class="map">
+          <li><b>publication.pravo.gov.ru</b>официальные публикации актов ЯНАО</li>
+          <li><b>«Социальный навигатор ЯНАО»</b>официальный реестр мер поддержки (постановление Губернатора ЯНАО № 62-ПГ)</li>
+          <li><b>Сайты органов соцзащиты</b>суммы и условия; суммы только из СМИ не показываем</li>
+        </ul>
+        <h3 class="h3 h3--light">Правила надёжности</h3>
+        <ul class="map">
+          <li><b>Статус «неизвестно», пока акт не сверен</b>источник проверки записан у каждого акта; утративший силу акт скрыт из поиска, но не удалён</li>
+          <li><b>Неполный текст не публикуется</b>его разбирают, но не показывают</li>
+          <li><b>Ссылка на официальный текст</b>появляется только после проверки</li>
+          <li><b>Без иностранных сервисов</b>шрифт хранится на сайте, база и хостинг — в России (план: reg.ru)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--snow" id="moduli" aria-labelledby="h-mod">
+  <div class="wrap">
+    <p class="eyebrow">Модули</p>
+    <h2 id="h-mod" class="rv">Семь экранов прототипа</h2>
+    <div class="tabs" role="tablist" aria-label="Модули прототипа" data-tabs>
+      <button role="tab" aria-selected="true" aria-controls="m1" id="t1" type="button">Кабинет служащего</button>
+      <button role="tab" aria-selected="false" aria-controls="m7" id="t7" type="button" tabindex="-1">Кабинет жителя</button>
+      <button role="tab" aria-selected="false" aria-controls="m2" id="t2" type="button" tabindex="-1">Меры поддержки</button>
+      <button role="tab" aria-selected="false" aria-controls="m3" id="t3" type="button" tabindex="-1">Калькуляторы</button>
+      <button role="tab" aria-selected="false" aria-controls="m4" id="t4" type="button" tabindex="-1">Переехал на Ямал</button>
+      <button role="tab" aria-selected="false" aria-controls="m5" id="t5" type="button" tabindex="-1">Зимники</button>
+      <button role="tab" aria-selected="false" aria-controls="m6" id="t6" type="button" tabindex="-1">Изменения</button>
+    </div>
+    <div class="panel on" role="tabpanel" id="m1" aria-labelledby="t1"><figure class="shot"><img src="assets/nav/web/consultant.webp" alt="Кабинет служащего: вопрос обычными словами и подходящая мера с пунктом акта" width="1600" height="1000" loading="lazy"></figure><div class="pi"><span class="tag tag--mvp">MVP</span><h3>Кабинет служащего</h3><p>Сотрудник задаёт рабочий вопрос обычным языком и получает подходящие пункты действующих актов со ссылкой на каждый. Справочник всех мер и избранное — в браузере, без входа.</p><p class="who">Для МФЦ и соцзащиты</p></div></div>
+    <div class="panel" role="tabpanel" id="m7" aria-labelledby="t7" hidden><figure class="shot"><img src="assets/nav/web/zhitel.webp" alt="Кабинет жителя: анкета семьи и подобранные меры поддержки" width="1600" height="1000" loading="lazy"></figure><div class="pi"><span class="tag tag--mvp">MVP</span><h3>Кабинет жителя</h3><p>Анкета о себе и семье — город, возраст, дети, стаж, категории. Сервис подбирает меры из официального реестра: «подходят» и «возможно, уточните условия». Анкета хранится только в браузере.</p><p class="who">Для жителя</p></div></div>
+    <div class="panel" role="tabpanel" id="m2" aria-labelledby="t2" hidden><figure class="shot"><img src="assets/nav/web/lgoty.webp" alt="Экран «Сколько полагается на Ямале»: меры по категориям граждан" width="1600" height="1000" loading="lazy"></figure><div class="pi"><span class="tag">Связка с реестром</span><h3>Сколько полагается на Ямале</h3><p>434 меры по всему Ямалу из официального «Социального навигатора ЯНАО» — со ссылкой на карточку реестра и Госуслуги. Мы добавляем к мере пункт акта, расчёт и изменения.</p><p class="who">Для жителя</p></div></div>
+    <div class="panel" role="tabpanel" id="m3" aria-labelledby="t3" hidden><figure class="shot"><img src="assets/nav/web/calc.webp" alt="Калькуляторы выплат по формулам из актов ЯНАО" width="1600" height="1000" loading="lazy"></figure><div class="pi"><span class="tag">Прототип</span><h3>Посчитать выплату</h3><p>Расчёт по формулам из актов ЯНАО. Не заменяет решение органа соцзащиты — так и написано на экране.</p><p class="who">Для жителя</p></div></div>
+    <div class="panel" role="tabpanel" id="m4" aria-labelledby="t4" hidden><figure class="shot"><img src="assets/nav/web/na-yamale.webp" alt="Раздел «Жизнь на Ямале»: переезд, зимники, нужные профессии, вторая жизнь вещей" width="1600" height="1000" loading="lazy"></figure><div class="pi"><span class="tag tag--mvp">MVP</span><h3>Переехал на Ямал</h3><p>Первые шаги после переезда: регистрация, поликлиника, сад и школа, меры поддержки. Вместе с центром «Работа на Ямале», а не вместо него.</p><p class="who">Для приехавших специалистов и семей</p></div></div>
+    <div class="panel" role="tabpanel" id="m5" aria-labelledby="t5" hidden><figure class="shot"><img src="assets/nav/web/zimniki.webp" alt="Карта дорог и зимников Ямала с карточкой ледовой переправы Салехард — Лабытнанги" width="1600" height="1000" loading="lazy"></figure><div class="pi"><span class="tag">Далее</span><h3>Дороги и зимники</h3><p>Зимники, ледовые и паромные переправы на одной карте. Для пилота нужны актуальные статусы от владельца данных.</p><p class="who">Для водителей и посёлков</p></div></div>
+    <div class="panel" role="tabpanel" id="m6" aria-labelledby="t6" hidden><figure class="shot"><img src="assets/nav/web/changes.webp" alt="Лента изменений: какой акт и когда изменил документ из каталога" width="1600" height="1000" loading="lazy"></figure><div class="pi"><span class="tag">Прототип</span><h3>Что поменялось</h3><p>Лента по годам: какой акт и когда изменил или отменил документ из каталога. Помогает не ошибиться с редакцией.</p><p class="who">Для сотрудников и жителей</p></div></div>
+    <p class="fine">В разделе «Жизнь на Ямале» работают ещё два модуля: «Профессии, которые нужны на Ямале» — 9 групп профессий и все выплаты, премии и компенсации для них из реестра; «Вторая жизнь вещей» — объявление об обмене детскими зимними вещами за минуту.</p>
+  </div>
+</section>
+
+<section class="sec" id="pilot" aria-labelledby="h-pilot">
+  <div class="wrap grid2">
+    <div>
+      <p class="eyebrow">Пилот к защите</p>
+      <h2 id="h-pilot" class="rv">Два модуля, один город, замер до и после</h2>
+      <p class="sub rv">Не строим портал целиком. Берём то, что уже работает, и проверяем на реальных вопросах.</p>
+    </div>
+    <ol class="steps" data-fill>
+      <li class="rv"><span class="mn">1</span><div><h3>Разговоры</h3><p>3–5 сотрудников МФЦ и соцзащиты: какие вопросы чаще и сколько ищут ответ.</p></div></li>
+      <li class="rv"><span class="mn">2</span><div><h3>Замер «до»</h3><p>100 реальных вопросов без сервиса: время поиска нормы и точность ответа.</p></div></li>
+      <li class="rv"><span class="mn">3</span><div><h3>Пилот</h3><p>Кабинет служащего и «Переехал на Ямал» в одном отделе одного города.</p></div></li>
+      <li class="rv"><span class="mn">4</span><div><h3>Замер «после»</h3><p>Те же вопросы с сервисом. Решение о масштабе — за партнёрами.</p></div></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <h3 class="h3 rv">Что измерим</h3>
+    <ul class="metrics">
+      <li class="rv" style="--d:0"><b>Время</b>поиска нормы сотрудником на один вопрос</li>
+      <li class="rv" style="--d:1"><b>Один визит</b>доля вопросов, решённых без повторного прихода</li>
+      <li class="rv" style="--d:2"><b>Точность</b>доля верных пунктов на 100 реальных вопросах</li>
+      <li class="rv" style="--d:3"><b>Дни</b>и визиты на оформление после переезда</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec sec--ink" aria-labelledby="h-not">
+  <div class="wrap">
+    <p class="eyebrow">Почему это не «очередной сайт»</p>
+    <h2 id="h-not" class="rv">Встраиваемся в то, что уже есть</h2>
+    <div class="cards">
+      <article class="rv" style="--d:0"><h3>Дополняем, а не дублируем</h3><p>«Социальный навигатор ЯНАО» отвечает, что положено. Мы показываем, где это написано в законе и что в нём изменилось. Госуслуги и центр «Работа на Ямале» остаются главными.</p></article>
+      <article class="rv" style="--d:1"><h3>Меняем порядок консультирования</h3><p>Для сотрудника это инструмент внутри приёма: ответ с пунктом акта за минуты, а не новая система ради системы.</p></article>
+      <article class="rv" style="--d:2"><h3>Без персональных данных</h3><p>Сервис не собирает сведения о заявителях. В планах — российский хостинг и российская языковая модель.</p></article>
+      <article class="rv" style="--d:3"><h3>Сверено с Банком идей</h3><p>08.12.2026 просмотрены 147 записей po.yanao.ru: прямых дублей нет. Связанный кейс № 122 — транспортная доступность Красноселькупского района, туда ложится модуль «Зимники».</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sravnenie" aria-labelledby="h-cmp">
+  <div class="wrap">
+    <p class="eyebrow">Мы и «Социальный навигатор ЯНАО»</p>
+    <h2 id="h-cmp" class="rv">Реестр отвечает «что положено», мы — «где это в законе»</h2>
+    <p class="sub rv">sn.yanao.ru — официальный реестр мер (постановление № 62-ПГ). Сверка 08–09.12.2026 по открытой части сайта.</p>
+    <div class="cmp-wrap rv"><table class="cmp">
+      <thead><tr><th scope="col"></th><th scope="col">«Социальный навигатор ЯНАО»</th><th scope="col">Ямал НАВИГАТОР</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Меры поддержки</th><td>409 мер по 13 городам и районам, 12 жизненных ситуаций, кнопка «Получить» на Госуслугах</td><td>Берём из реестра со ссылкой на карточку, добавляем пункт акта</td></tr>
+        <tr><th scope="row">Текст акта</th><td>PDF-копия, приложенная к мере</td><td>Полный текст с поиском по пунктам и ссылкой на пункт</td></tr>
+        <tr><th scope="row">Редакция и изменения</th><td>Дата редакции видна только внутри PDF</td><td>Лента: какой акт и когда изменил документ</td></tr>
+        <tr><th scope="row">Сотрудник МФЦ и соцзащиты</th><td>В открытой части — нет</td><td>Кабинет служащего: вопрос обычными словами — пункты актов</td></tr>
+        <tr><th scope="row">Актуальность акта</th><td>Не показана</td><td>«Действует / утратил силу» с источником проверки</td></tr>
+        <tr><th scope="row">Расчёт суммы для семьи</th><td>Подбор мер по возрасту и другим признакам</td><td>Кабинет жителя по тем же признакам + калькуляторы по формулам из актов</td></tr>
+        <tr><th scope="row">Жизнь вне соцподдержки</th><td>Нет</td><td>Переезд, зимники, нужные профессии, обмен вещами</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="sec" id="plan" aria-labelledby="h-plan">
+  <div class="wrap grid2">
+    <div>
+      <p class="eyebrow">Партнёры</p>
+      <h2 id="h-plan" class="rv">С кем делаем</h2>
+      <p class="note rv">Предположение: согласия партнёров пока нет.</p>
+      <ul class="partners rv">
+        <li><b>Департамент социальной защиты населения, МФЦ ЯНАО</b>меры поддержки и кабинет служащего, площадка пилота</li>
+        <li><b>Оператор «Социального навигатора ЯНАО»</b>связка с официальным реестром мер</li>
+        <li><b>Центр «Работа на Ямале»</b>модуль «Переехал на Ямал»</li>
+        <li><b>Владелец данных о зимниках и переправах</b>актуальные статусы для карты</li>
+      </ul>
+    </div>
+    <div>
+      <p class="eyebrow">План</p>
+      <ol class="timeline">
+        <li class="rv"><time>18.12.2026</time>темы и роли в команде</li>
+        <li class="rv"><time>20.12.2026</time>согласование с партнёрами</li>
+        <li class="rv"><time>январь — май 2027</time>разговоры, замер «до», пилот, замер «после»</li>
+        <li class="rv"><time>23.07.2027</time>защита проекта</li>
+      </ol>
+      <p class="eyebrow eyebrow--sp">Кого ищем в команду</p>
+      <ul class="team rv"><li>Сотрудник соцзащиты или МФЦ</li><li>Специалист по кадрам</li><li>Разработчик</li><li>Юрист</li></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <p class="ftr-big"><span class="lock lock--big"><img src="assets/yamal-logo-white.svg" alt="Ямал" width="494" height="81"><span class="lock-w" aria-label="Навигатор"><i>Н</i><i>А</i><i>В</i><i>И</i><i>Г</i><i>А</i><i>Т</i><i>О</i><i>Р</i></span></span></p>
+    <p>Учебный проект участника Ямальской школы кадрового резерва, 6 поток. Не является официальным ресурсом органов власти. Цифры прототипа — на 09.12.2026. Прототип справочный: перед решением сверяйтесь с официальным текстом акта.</p>
+  </div>
+</footer>
+</body>
+</html>

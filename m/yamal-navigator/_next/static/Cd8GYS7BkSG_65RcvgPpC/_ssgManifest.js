@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcalculators\u002F[slug]","\u002Fdocuments\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
