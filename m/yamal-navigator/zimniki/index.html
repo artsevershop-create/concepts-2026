@@ -1,0 +1,548 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<style>@font-face{font-family:"Golos Text";src:url(golos-text.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{color-scheme:light;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>Дороги и зимники Ямала</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Полярная ночь диспетчерской: карта — главный объект и сцена; вокруг тихие панели, статус кодируется цветом и формой линии. */
+:root{
+  color-scheme:dark;
+  --night:#06111B;      /* фон — синяя полярная ночь */
+  --deep:#0A1B29;       /* панели */
+  --land:#10293B;       /* суша округа */
+  --land-hi:#1B4561;    /* рёбра, рельеф */
+  --ice:#BFE6FA;        /* лёд, акцент интерфейса */
+  --ink:#E7F2F8;        /* текст */
+  --muted:#8AA6B7;      /* подписи */
+  --line:rgba(191,230,250,.14);
+  --open:#3FD68A; --limited:#F2B04A; --closed:#FF5A5F; --soon:#6CB4FF; --unknown:#8D9DAA;
+  --font-display:"Tektur","Golos Text",system-ui,sans-serif;
+  --font:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --r:18px;
+}
+@property --tilt{syntax:"<angle>";inherits:true;initial-value:0deg}
+@property --spin{syntax:"<angle>";inherits:true;initial-value:0deg}
+@property --zoom{syntax:"<number>";inherits:true;initial-value:1}
+@property --tx{syntax:"<length>";inherits:true;initial-value:0px}
+@property --ty{syntax:"<length>";inherits:true;initial-value:0px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--ink);font:16px/1.5 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--ice);text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100%,1240px);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tab{font-variant-numeric:tabular-nums}
+
+/* ---------- Сцена ---------- */
+.stage{position:relative;height:min(860px,calc(100vh - 20px));min-height:560px;overflow:hidden;isolation:isolate;
+  background:radial-gradient(120% 80% at 70% 10%,#0F2B44 0%,transparent 55%),radial-gradient(80% 60% at 10% 90%,#0B2233 0%,transparent 60%),var(--night)}
+.stage::before{content:"";position:absolute;inset:-20% -10% auto;height:60%;z-index:-1;pointer-events:none;opacity:.55;
+  background:conic-gradient(from 200deg at 50% 0%,transparent,rgba(110,220,200,.18),rgba(108,180,255,.14),transparent 40%);filter:blur(40px);animation:aurora 26s ease-in-out infinite alternate}
+@keyframes aurora{to{transform:translateX(8%) skewX(-8deg);opacity:.85}}
+.cam{position:absolute;inset:0;perspective:1600px;perspective-origin:50% 30%;display:grid;place-items:center;touch-action:pan-y}
+.cam.drag{cursor:grabbing}
+.world{position:relative;width:min(92vw,calc((min(860px,100vh) - 60px) * 1.1),1080px);aspect-ratio:1000/911;transform-style:preserve-3d;
+  transform:translateY(4%) scale(var(--zoom)) rotateX(var(--tilt)) rotateZ(var(--spin)) translate(var(--tx),var(--ty));
+  transition:--tilt 1.4s var(--ease),--spin 1.4s var(--ease),--zoom 1.2s var(--ease),--tx 1.2s var(--ease),--ty 1.2s var(--ease)}
+.world.live{transition:none}
+.world>*{position:absolute;inset:0;width:100%;height:100%}
+.world svg{overflow:visible}
+.slab{transform-style:preserve-3d;pointer-events:none}
+.slab svg{position:absolute;inset:0;width:100%;height:100%}
+.slab use{fill:#071A27;stroke:#1E4A66;stroke-width:1.2;vector-effect:non-scaling-stroke}
+.shadow{transform:translateZ(-60px);filter:blur(18px);opacity:.6;pointer-events:none}
+.shadow use{fill:#000}
+
+.nb{fill:#0A1A26;stroke:rgba(191,230,250,.10);stroke-width:1;vector-effect:non-scaling-stroke}
+.grat{stroke:rgba(191,230,250,.07);stroke-width:1;vector-effect:non-scaling-stroke;fill:none}
+.arc{stroke:rgba(108,180,255,.5);stroke-width:1.2;stroke-dasharray:6 6;vector-effect:non-scaling-stroke;fill:none}
+.arc-t{fill:rgba(108,180,255,.75);font:600 11px var(--font);letter-spacing:.12em;text-transform:uppercase}
+.land{fill:url(#landGrad);stroke:#5B8FB0;stroke-width:1.4;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.riv{fill:none;stroke:#2C6E95;stroke-width:1.3;vector-effect:non-scaling-stroke;stroke-linecap:round;opacity:.9}
+.riv.big{stroke-width:2.4;stroke:#3A86B4}
+.riv-t{fill:#5FA2C8;font:italic 500 11px var(--font)}
+.net{fill:none;stroke:rgba(191,230,250,.20);stroke-width:.9;vector-effect:non-scaling-stroke;stroke-dasharray:3 3}
+.trunk{fill:none;stroke:rgba(231,242,248,.34);stroke-width:1.4;vector-effect:non-scaling-stroke}
+.icenet{fill:none;stroke:rgba(191,230,250,.45);stroke-width:1.2;vector-effect:non-scaling-stroke}
+
+.rt{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:opacity .4s,stroke-width .3s}
+.rt-glow{stroke-width:9;opacity:.18;filter:blur(3px)}
+.rt-main{stroke-width:3.4}
+.rt-flow{stroke-width:3.4;stroke:#fff;opacity:.55;stroke-dasharray:.006 .03;animation:flow 6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-.36}}
+.rt-hit{stroke:transparent;stroke-width:22;fill:none;vector-effect:non-scaling-stroke;cursor:pointer;pointer-events:stroke}
+.route.sel .rt-main{stroke-width:5.4}
+.route.sel .rt-glow{opacity:.45;stroke-width:16}
+.route.dim{opacity:.16}
+.js .rt-main.solid{stroke-dashoffset:1;animation:draw 2.4s var(--ease) both;animation-delay:calc(1.1s + var(--i) * .16s)}
+.js .rt-main.dashed{animation:fadeIn 1.6s var(--ease) both;animation-delay:calc(1.1s + var(--i) * .16s)}
+@keyframes fadeIn{from{opacity:0}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
+/* стоящие метки: элемент нулевого размера в точке, повёрнут обратно к камере */
+.pins{pointer-events:none;transform-style:preserve-3d}
+.pin{position:absolute;width:0;height:0;transform-style:preserve-3d;transform:rotateZ(calc(-1 * var(--spin))) rotateX(calc(-1 * var(--tilt))) scale(calc(1 / var(--zoom)));transform-origin:0 0}
+.dot{transform:scale(calc(1 / var(--zoom)))}
+.pin .b{position:absolute;left:0;bottom:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;white-space:nowrap}
+.pin .n{font:600 12px/1.2 var(--font);color:var(--ink);padding:3px 8px;border-radius:99px;background:rgba(6,17,27,.72);border:1px solid var(--line);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.pin.big .n{font:700 13px/1.2 var(--font-display);letter-spacing:.02em}
+.pin .st{width:1px;height:14px;background:linear-gradient(var(--ice),transparent)}
+.pin.small .n{font-size:11px;padding:2px 6px;color:var(--muted)}
+.pin.small .st{height:8px}
+.pin.small{opacity:0;transition:opacity .4s}
+.world.zin .pin.small,.pin.small.on{opacity:1}
+.pin.x{pointer-events:auto;cursor:pointer}
+.pin.x .b{margin-bottom:var(--o,0px)}
+.pin.x .n{display:flex;gap:6px;align-items:center;border-color:color-mix(in srgb,var(--c) 60%,transparent)}
+.pin.x .n i{width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 0 0 var(--c);animation:ping 2.6s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 70%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
+.dot{position:absolute;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 3px rgba(6,17,27,.8)}
+.dot.small{width:4px;height:4px;margin:-2px 0 0 -2px;background:var(--muted)}
+
+#snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+
+/* оверлеи сцены */
+.hud{position:absolute;z-index:3;pointer-events:none}
+.hud>*{pointer-events:auto}
+.head{top:calc(env(safe-area-inset-top,0px) + 22px);left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-start;justify-content:space-between;pointer-events:none}
+.brand{max-width:560px;pointer-events:auto}
+.eyebrow{font:600 12px/1 var(--font);letter-spacing:.18em;text-transform:uppercase;color:var(--ice);display:flex;gap:10px;align-items:center}
+.eyebrow b{display:inline-block;width:22px;height:2px;background:var(--ice)}
+h1{font:800 clamp(30px,4.6vw,62px)/.98 var(--font-display);letter-spacing:-.01em;margin:12px 0 10px;text-wrap:balance;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--ice)}
+.lead{margin:0;color:var(--muted);max-width:46ch;font-size:15px}
+.live{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:13px;color:var(--muted);padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:rgba(6,17,27,.6)}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--unknown)}
+.live.on i{background:var(--open);animation:ping 2.4s ease-out infinite;--c:var(--open)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;pointer-events:auto}
+.chip{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(6,17,27,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:13px;color:var(--muted);transition:border-color .3s,background .3s}
+.chip b{font:700 18px/1 var(--font-display);color:var(--ink)}
+.chip i{width:18px;height:0;border-top:3px solid var(--c)}
+.chip[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 16%,rgba(6,17,27,.8));color:var(--ink)}
+.chip:hover{border-color:color-mix(in srgb,var(--c) 70%,transparent)}
+.ctrl{right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 22px);display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.ctrl button{min-width:44px;height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:rgba(6,17,27,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:600 14px var(--font);transition:border-color .2s}
+.ctrl button:hover{border-color:var(--ice)}
+.ctrl button[aria-pressed=true]{border-color:var(--ice);color:var(--ice)}
+.legend{left:max(16px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 22px);display:flex;flex-wrap:wrap;gap:6px 14px;max-width:min(620px,60vw);font-size:12px;color:var(--muted);padding:10px 12px;border-radius:12px;background:rgba(6,17,27,.6);border:1px solid var(--line)}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend svg{width:26px;height:8px;overflow:visible}
+.hint{position:absolute;z-index:3;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 82px);transform:translateX(-50%);font-size:12px;color:var(--muted);opacity:.8;pointer-events:none;transition:opacity .6s}
+
+/* ---------- Карточка маршрута ---------- */
+.card{position:absolute;z-index:4;top:calc(env(safe-area-inset-top,0px) + 190px);right:max(16px,env(safe-area-inset-right,0px));width:min(380px,calc(100% - 32px));max-height:calc(100% - 290px);overflow:auto;
+  padding:18px 18px 16px;border-radius:var(--r);background:rgba(8,22,34,.82);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 30px 60px -30px #000;
+  transition:transform .6s var(--ease),opacity .5s}
+.card.out{transform:translateX(20px);opacity:0}
+.card h2{font:700 20px/1.2 var(--font-display);margin:6px 0 10px;text-wrap:balance}
+.kind{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:5px 10px 5px 8px;border-radius:99px;font-weight:600;font-size:13px;color:var(--night);background:var(--c)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--night);opacity:.6}
+.meta{font-size:12px;color:var(--muted);margin-top:6px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0 4px;font-size:14px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;min-width:0}
+.warnline{color:var(--limited)}
+.now{margin-top:6px;padding:10px 12px;border-radius:12px;background:rgba(191,230,250,.06)}
+.wx{display:flex;gap:10px;align-items:baseline;margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(191,230,250,.06)}
+.wx b{font:700 22px var(--font-display)}
+.news{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.news li{font-size:13px;padding-left:12px;border-left:2px solid var(--land-hi)}
+.news time{display:block;color:var(--muted);font-size:12px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.seg button{font-size:12px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:transparent}
+.seg button[aria-pressed=true]{background:var(--ice);color:var(--night);border-color:var(--ice)}
+.close{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:transparent;font-size:18px;line-height:1}
+
+/* ---------- Разделы под картой ---------- */
+section.band{padding-block:clamp(56px,8vw,104px)}
+section.band+section.band{border-top:1px solid var(--line)}
+.sec-h{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between;margin-bottom:28px}
+h2.big{font:800 clamp(26px,3.4vw,44px)/1.05 var(--font-display);text-transform:uppercase;margin:10px 0 0;text-wrap:balance}
+.note{color:var(--muted);max-width:62ch;margin:0}
+
+/* шкала сезона */
+.season{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--deep)}
+.season svg{display:block;min-width:760px;width:100%;height:auto}
+.season .m{fill:var(--muted);font:600 12px var(--font);letter-spacing:.08em;text-transform:uppercase}
+.season .gl{stroke:var(--line)}
+.season .row{fill:var(--ink);font:500 13px var(--font)}
+.season .today{stroke:var(--ice);stroke-width:1.5;stroke-dasharray:4 4}
+.season .today-t{fill:var(--ice);font:700 11px var(--font);letter-spacing:.1em}
+.season rect.win{rx:6}
+.season .yr{fill:url(#yrGrad)}
+
+/* список */
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+.group h3{font:700 14px var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;display:flex;gap:10px;align-items:center}
+.group h3 span{font:700 14px var(--font-display);color:var(--ink)}
+.items{display:grid;gap:8px}
+.item{display:grid;grid-template-columns:4px 1fr auto;gap:12px;align-items:center;text-align:left;width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--deep);transition:border-color .3s,transform .4s var(--ease)}
+.item:hover{border-color:color-mix(in srgb,var(--c) 60%,transparent);transform:translateX(4px)}
+.item[aria-current=true]{border-color:var(--c)}
+.item .bar{align-self:stretch;border-radius:2px;background:var(--c)}
+.item .t{font-weight:600;line-height:1.3}
+.item .m{font-size:13px;color:var(--muted);margin-top:2px}
+.item .s{font-size:12px;color:var(--c);white-space:nowrap}
+
+/* источники */
+.src{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px}
+.src li{list-style:none;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--deep);font-size:14px}
+.src ul{padding:0;margin:0}
+.src .k{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.src .ok{color:var(--open)}.src .bad{color:var(--closed)}
+.warn{margin-top:24px;padding:14px 16px;border-radius:14px;border:1px solid color-mix(in srgb,var(--limited) 50%,transparent);background:color-mix(in srgb,var(--limited) 8%,transparent);color:var(--muted);font-size:14px;max-width:80ch}
+.warn b{color:var(--ink)}
+footer{padding-block:28px 48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+
+@media (max-width:860px){
+  .stage{height:auto;min-height:0;display:flex;flex-direction:column}
+  .head{position:relative;top:auto;left:auto;right:auto;padding:calc(env(safe-area-inset-top,0px) + 18px) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+  .cam{position:relative;height:62vh;min-height:380px}
+  .world{width:min(118vw,700px)}
+  .legend{position:relative;left:auto;bottom:auto;margin:0 16px 12px;max-width:none}
+  .ctrl{bottom:auto;top:calc(var(--headH,240px) + 10px)}
+  .card{position:relative;top:auto;right:auto;width:auto;max-height:none;margin:0 16px 16px}
+  .hint{display:none}
+  .filters{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none;padding-bottom:2px}
+  .filters::-webkit-scrollbar{display:none}
+  .chip{flex:none}
+  .lead{font-size:14px}
+  h1{margin:8px 0 6px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rt-flow,#snow{display:none}
+}
+</style>
+
+<div class="stage" id="stage">
+  <div class="hud head" id="head">
+    <div class="brand">
+      <p class="eyebrow"><b></b>ЯНАО · сезон 2026/27</p>
+      <h1>Дороги и зимники <em>Ямала</em></h1>
+      <p class="lead">Зимники, ледовые и паромные переправы, трассы на объёмной карте округа. Линии и статусы зимников — из Единой карты ЯНАО, остальное — из OpenStreetMap и открытых сводок.</p>
+      <p class="live" id="live"><i></i><span id="liveT">Статусы: нет подключения к сводке, показаны типовые сроки</span></p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Фильтр по статусу"></div>
+  </div>
+  <div class="cam" id="cam" aria-label="Объёмная карта ЯНАО. Перетащите мышью, чтобы повернуть">
+    <div class="world" id="world" style="--tilt:0deg;--spin:0deg;--zoom:.92">
+      <div class="shadow" aria-hidden="true"><svg id="shadowSvg"></svg></div>
+      <div class="slab" id="slab" aria-hidden="true"></div>
+      <svg id="map" role="img" aria-label="Схема дорог, зимников и переправ ЯНАО"></svg>
+      <div class="pins" id="pins"></div>
+    </div>
+  </div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="hud legend" id="legend"></div>
+  <div class="hud ctrl" role="group" aria-label="Вид карты">
+    <button type="button" id="b3d" aria-pressed="true">3D</button>
+    <button type="button" id="bRot" aria-label="Повернуть карту">⟳</button>
+    <button type="button" id="bIn" aria-label="Приблизить">+</button>
+    <button type="button" id="bOut" aria-label="Отдалить">−</button>
+    <button type="button" id="bAll">Весь округ</button>
+  </div>
+  <p class="hint" id="hint">Нажмите на линию, чтобы открыть маршрут · перетащите, чтобы повернуть</p>
+  <aside class="card" id="card" aria-live="polite"></aside>
+</div>
+
+<main>
+  <section class="band" aria-labelledby="hSeason">
+    <div class="wrap">
+      <div class="sec-h">
+        <div><p class="eyebrow"><b></b>Сезон</p><h2 class="big" id="hSeason">Когда открываются зимники</h2></div>
+        <p class="note">Заливка — когда зимники и переправы открывали в прошлые сезоны, красная рамка — когда закрывали. Пунктир — сегодня. Точная дата каждый год зависит от морозов и толщины льда.</p>
+      </div>
+      <div class="season" id="season"></div>
+    </div>
+  </section>
+  <section class="band" aria-labelledby="hList">
+    <div class="wrap">
+      <div class="sec-h">
+        <div><p class="eyebrow"><b></b>Маршруты</p><h2 class="big" id="hList">Все дороги и переправы</h2></div>
+      </div>
+      <div class="groups" id="groups"></div>
+    </div>
+  </section>
+  <section class="band" aria-labelledby="hSrc">
+    <div class="wrap">
+      <div class="sec-h">
+        <div><p class="eyebrow"><b></b>Откуда данные</p><h2 class="big" id="hSrc">Открытые источники</h2></div>
+        <p class="note" id="srcNote">Статусы собираются из открытых источников и записываются в общую сводку страницы. Если сводка недоступна, показаны типовые сроки.</p>
+      </div>
+      <ul class="src" id="src"></ul>
+      <p class="warn"><b>Это не официальный сервис.</b> Состояние зимников и переправ меняется ежедневно. Перед выездом проверяйте сообщения Департамента транспорта и дорожного хозяйства ЯНАО и Дирекции дорожного хозяйства.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Картография: границы и реки — Natural Earth (общественное достояние); дороги, зимники и переправы — © участники OpenStreetMap, лицензия ODbL. Погода — Open-Meteo.</div></footer>
+
+<script>
+(() => {
+  document.documentElement.classList.add("js");
+  const $ = (s, r = document) => r.querySelector(s);
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://") ? u : null);
+
+  const STATUS = {
+    open: { t: "Открыта", c: "var(--open)", dash: "" },
+    limited: { t: "С ограничениями", c: "var(--limited)", dash: "10 5" },
+    soon: { t: "Скоро откроют", c: "var(--soon)", dash: "14 5 3 5" },
+    closed: { t: "Закрыта", c: "var(--closed)", dash: "3 6" },
+    unknown: { t: "Нет данных", c: "var(--unknown)", dash: "1 6" },
+  };
+  const ORDER = ["open", "limited", "soon", "closed", "unknown"];
+  const KIND = { road: "Трассы", winter: "Зимники", ice: "Ледовые переправы", ferry: "Паромы, понтоны, воздушные переправы" };
+  const BIG = ["Салехард", "Лабытнанги", "Надым", "Новый Уренгой", "Ноябрьск", "Тарко-Сале"];
+
+  let G = null, routes = [], live = {}, news = {}, weather = {}, meta = null, sel = null, filter = null, canEdit = false, db = null;
+  const st = (r) => live[r.id]?.status && STATUS[live[r.id].status] ? live[r.id].status : r.status || "unknown";
+  const world = $("#world"), map = $("#map");
+
+  // ---------- загрузка ----------
+  fetch("geo.json").then((r) => r.json()).then((g) => { G = g; routes = g.routes; build(); select(routes[0].id, false); intro(); connect(); })
+    .catch(() => { $("#liveT").textContent = "Не удалось загрузить карту. Обновите страницу."; });
+
+  function build() {
+    const { W, H } = G, VB = `0 0 ${W} ${H}`;
+    // графикулы: меридианы и параллели в проекции страницы
+    const px = (lon, lat) => [((lon - G.box.w) * G.K * G.S).toFixed(1), ((G.box.n - lat) * G.S).toFixed(1)];
+    let grat = "";
+    for (let lon = 60; lon <= 88; lon += 4) { const a = px(lon, G.box.n), b = px(lon, G.box.s); grat += `M${a[0]} ${a[1]}L${b[0]} ${b[1]}`; }
+    for (let lat = 62; lat <= 73; lat += 1) { const a = px(G.box.w, lat), b = px(G.box.e, lat); grat += `M${a[0]} ${a[1]}L${b[0]} ${b[1]}`; }
+    const arc = [px(G.box.w, 66.5622), px(G.box.e, 66.5622)];
+    const rivLbl = [["Обь", 66.9, 66.25], ["Обская губа", 72.4, 69.4], ["Тазовская губа", 76.0, 68.6], ["Пур", 76.9, 66.7], ["Таз", 80.5, 66.9], ["Надым", 72.9, 65.0]]
+      .map(([t, lon, lat]) => { const p = px(lon, lat); return `<text class="riv-t" x="${p[0]}" y="${p[1]}">${t}</text>`; }).join("");
+    map.setAttribute("viewBox", VB);
+    map.innerHTML = `<defs><path id="yan" d="${G.yanao}"/>
+        <linearGradient id="landGrad" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#17405C"/><stop offset=".55" stop-color="#10293B"/><stop offset="1" stop-color="#0C2232"/></linearGradient></defs>
+      ${G.neighbors.map((n) => `<path class="nb" d="${n.d}"/>`).join("")}
+      <path class="grat" d="${grat}"/>
+      <use href="#yan" class="land"/>
+      ${G.rivers.map((r) => `<path class="riv${r.big ? " big" : ""}" d="${r.d}"/>`).join("")}
+      <path class="arc" d="M${arc[0][0]} ${arc[0][1]}L${arc[1][0]} ${arc[1][1]}"/><text class="arc-t" x="${+px(84, 66.5622)[0]}" y="${+arc[0][1] - 8}">Полярный круг</text>
+      ${rivLbl}
+      <path class="trunk" d="${G.roads}"/>
+      <path class="net" d="${G.winter}"/>
+      <path class="icenet" d="${G.ice.map((i) => i.d).join("")}"/>
+      <g id="routes"></g>`;
+    // толщина «плиты» округа и тень
+    const layer = (z, cls = "") => `<svg viewBox="${VB}" style="transform:translateZ(${z}px)" class="${cls}"><use href="#yan"/></svg>`;
+    $("#slab").innerHTML = Array.from({ length: 7 }, (_, i) => layer(-(i + 1) * 3)).join("");
+    $("#shadowSvg").setAttribute("viewBox", VB); $("#shadowSvg").innerHTML = `<use href="#yan"/>`;
+    // города
+    $("#pins").innerHTML = G.places.map((p) => {
+      const big = BIG.includes(p.name), l = (p.p[0] / W) * 100, t = (p.p[1] / H) * 100;
+      return `<span class="dot${big ? "" : " small"}" style="left:${l}%;top:${t}%"></span><span class="pin${big ? " big" : " small"}" data-p="${esc(p.name)}" style="left:${l}%;top:${t}%"><span class="b"><span class="n">${esc(p.name)}</span><span class="st"></span></span></span>`;
+    }).join("") + `<span id="xpins"></span>`;
+  }
+
+  // ---------- отрисовка состояния ----------
+  function render() { drawRoutes(); drawFilters(); drawLegend(); drawCard(); drawGroups(); drawSeason(); drawSources(); }
+
+  function drawRoutes() {
+    $("#routes").innerHTML = routes.filter((r) => r.d && (!r.shared || r.id === sel)).map((r, i) => {
+      const s = st(r), S = STATUS[s], dim = filter && filter !== s;
+      const dash = (r.kind === "road" && s === "open") ? "" : r.osm === false && !r.official && !r.shared && r.kind === "ferry" ? "2 7" : S.dash;
+      return `<g class="route${r.id === sel ? " sel" : ""}${dim ? " dim" : ""}" data-id="${r.id}" style="--i:${i}">
+        <path class="rt rt-glow" d="${r.d}" stroke="${S.c}"/>
+        ${dash ? `<path class="rt rt-main dashed" d="${r.d}" stroke="${S.c}" stroke-dasharray="${dash}"/>` : `<path class="rt rt-main solid" d="${r.d}" stroke="${S.c}" pathLength="1" stroke-dasharray="1 1"/>`}
+        ${s === "open" ? `<path class="rt rt-flow" d="${r.d}" pathLength="1"/>` : ""}
+        <path class="rt-hit" d="${r.d}"><title>${esc(r.name)}</title></path></g>`;
+    }).join("");
+    // переправы — светящиеся метки в середине линии
+    const lbl = { crossing: "Ледовая переправа", "ferry-sl": "Паром", hover: "СВП и вертолёты", "ferry-muzhi": "Паром Мужи", "taz-ice": "Ледовая переправа", "pont-har": "Понтон" };
+    $("#xpins").innerHTML = routes.filter((r) => lbl[r.id]).map((r) => {
+      const s = st(r), m = r.mid;
+      return `<span class="pin x" data-id="${r.id}" style="left:${(m[0] / G.W) * 100}%;top:${(m[1] / G.H) * 100}%;--c:${STATUS[s].c};--o:${(r.off || 0) * 26}px${filter && filter !== s ? ";opacity:.2" : ""}"><span class="b"><span class="n"><i></i>${lbl[r.id]}</span><span class="st"></span></span></span>`;
+    }).join("");
+  }
+  map.addEventListener("click", (e) => { const g = e.target.closest(".route"); if (g) select(g.dataset.id, true); });
+  $("#pins").addEventListener("click", (e) => { const p = e.target.closest(".pin.x"); if (p) select(p.dataset.id, true); });
+
+  function drawFilters() {
+    $("#filters").innerHTML = ORDER.map((s) => {
+      const n = routes.filter((r) => st(r) === s).length;
+      return `<button type="button" class="chip" data-s="${s}" aria-pressed="${filter === s}" style="--c:${STATUS[s].c}"><i></i><b class="tab">${n}</b>${STATUS[s].t}</button>`;
+    }).join("");
+  }
+  $("#filters").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (!b) return; filter = filter === b.dataset.s ? null : b.dataset.s; render(); });
+
+  function drawLegend() {
+    const line = (s) => `<svg viewBox="0 0 26 8"><path d="M1 4H25" stroke="${STATUS[s].c}" stroke-width="3" stroke-dasharray="${STATUS[s].dash}" fill="none"/></svg>`;
+    $("#legend").innerHTML = ORDER.map((s) => `<span>${line(s)}${STATUS[s].t}</span>`).join("") +
+      `<span><svg viewBox="0 0 26 8"><path d="M1 4H25" stroke="rgba(191,230,250,.5)" stroke-width="1.5" stroke-dasharray="3 3" fill="none"/></svg>Зимники OSM</span>` +
+      `<span><svg viewBox="0 0 26 8"><path d="M1 4H25" stroke="rgba(231,242,248,.5)" stroke-width="1.5" fill="none"/></svg>Трассы</span>`;
+  }
+
+  const fmtTime = (iso) => { try { return new Date(iso).toLocaleString("ru-RU", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }); } catch { return ""; } };
+
+  function drawCard() {
+    const card = $("#card");
+    const r = routes.find((x) => x.id === sel);
+    if (!r) { card.classList.add("out"); card.innerHTML = ""; card.hidden = true; return; }
+    card.hidden = false;
+    const s = st(r), L = live[r.id], D = L?.detail, w = weather[r.id], nw = news[r.id] || [];
+    card.innerHTML = `<button type="button" class="close" id="cardX" aria-label="Закрыть">×</button>
+      <span class="kind">${esc(r.type)}</span>
+      <h2>${esc(r.name)}</h2>
+      <span class="badge" style="--c:${STATUS[s].c}"><i></i>${STATUS[s].t}</span>
+      ${L?.at ? `<p class="meta">${L.official ? "Официально: " : "Источник: "}${safeUrl(L.url) ? `<a href="${esc(L.url)}" target="_blank" rel="noopener">${esc(L.source || "источник")}</a>` : esc(L.source || "")} · обновлено ${esc(fmtTime(L.at))}${L.edited ? ", правка в слое " + esc(fmtTime(L.edited)) : ""}</p>` : `<p class="meta">${r.statusNote ? esc(r.statusNote) : "Живого статуса пока нет — показаны типовые сроки"}</p>`}
+      ${L?.note ? `<p class="meta" style="color:var(--ink)">${esc(L.note)}</p>` : ""}
+      ${L?.auto ? `<p class="meta warnline">Статус определён автоматически по сообщению от ${esc(L.date ? new Date(L.date).toLocaleDateString("ru-RU", { day: "numeric", month: "long" }) : "")}. Если позже сообщений нет, проверьте актуальное состояние перед выездом.</p>` : ""}
+      ${D ? `<dl class="kv now"><dt>Сейчас</dt><dd>${[D.weightDay && "днём до " + String(D.weightDay).replace(/^до\s*/i, ""), D.weightNight && D.weightNight !== D.weightDay && "ночью до " + String(D.weightNight).replace(/^до\s*/i, ""), D.speed && "скорость " + D.speed.replace(/^≤\s*/, "до ") + " км/ч"].filter(Boolean).map(esc).join(" · ") || "—"}</dd>${D.holder ? `<dt>Владелец</dt><dd>${esc(D.holder)}</dd>` : ""}${D.phone ? `<dt>Телефон</dt><dd>${esc(D.phone)}</dd>` : ""}${D.planned ? `<dt>План открытия</dt><dd>${esc(D.planned)}</dd>` : ""}</dl>` : ""}
+      <dl class="kv">
+        <dt>Длина</dt><dd>${esc(r.len)}</dd>
+        <dt>Открытие</dt><dd>${esc(r.typical)}</dd>
+        <dt>Ограничения</dt><dd>${esc(r.limits)}</dd>
+        <dt>Линия</dt><dd>${r.official ? "официальная геометрия, Единая карта ЯНАО" : r.osm ? "по данным OpenStreetMap" : r.point ? "ориентировочно, по посёлку" : r.shared ? "схема, по линии ледовой переправы" : "схема между пунктами"}</dd>
+        <dt>Источники</dt><dd>${esc(r.src.join(", "))}</dd>
+      </dl>
+      ${w && typeof w.t === "number" ? `<div class="wx"><b class="tab">${w.t > 0 ? "+" : ""}${Math.round(w.t)} °C</b><span class="meta">сейчас у ${esc(w.place || "маршрута")}${typeof w.wind === "number" ? ", ветер " + Math.round(w.wind) + " м/с" : ""}</span></div>` : ""}
+      ${nw.length ? `<ul class="news">${nw.slice(0, 3).map((n) => `<li><time>${esc(n.date || "")} · ${esc(n.source || "")}</time>${safeUrl(n.url) ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>` : esc(n.title)}</li>`).join("")}</ul>` : ""}
+      ${canEdit ? `<p class="meta" style="margin-top:14px">Отметить статус (видят все):</p><div class="seg">${ORDER.map((k) => `<button type="button" data-k="${k}" aria-pressed="${s === k}">${STATUS[k].t}</button>`).join("")}</div>` : ""}`;
+    requestAnimationFrame(() => card.classList.remove("out"));
+    $("#cardX").onclick = () => select(null);
+    card.querySelectorAll(".seg button").forEach((b) => (b.onclick = () => setStatus(r.id, b.dataset.k)));
+  }
+
+  function drawGroups() {
+    $("#groups").innerHTML = Object.entries(KIND).map(([k, t]) => {
+      const list = routes.filter((r) => r.kind === k && (!filter || st(r) === filter));
+      if (!list.length) return "";
+      return `<div class="group"><h3><span class="tab">${list.length}</span>${t}</h3><div class="items">${list.map((r) => {
+        const s = st(r);
+        return `<button type="button" class="item" data-id="${r.id}" aria-current="${r.id === sel}" style="--c:${STATUS[s].c}"><span class="bar"></span><span><span class="t">${esc(r.name)}</span><span class="m" style="display:block">${esc(r.typical)}</span></span><span class="s">${STATUS[s].t}</span></button>`;
+      }).join("")}</div></div>`;
+    }).join("") || `<p class="note">Нет маршрутов с таким статусом. Снимите фильтр на карте.</p>`;
+  }
+  $("#groups").addEventListener("click", (e) => { const b = e.target.closest(".item"); if (!b) return; select(b.dataset.id, true); $("#stage").scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); });
+
+  // шкала сезона: октябрь — май, окна открытия из данных маршрутов
+  function drawSeason() {
+    const list = routes.filter((r) => r.kind !== "road" && (r.open || r.close));
+    const W = 1000, L = 380, R = 980, rowH = 40, top = 44, H = top + list.length * rowH + 16;
+    const months = ["Окт", "Ноя", "Дек", "Янв", "Фев", "Мар", "Апр", "Май"];
+    const day = (m, d) => { const idx = (m + 2) % 12; return idx * 30.4 + d; }; // от 1 октября
+    const X = (v) => L + (v / (8 * 30.4)) * (R - L);
+    const now = new Date(), nowV = day(now.getMonth() + 1, now.getDate());
+    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Окна открытия зимников и переправ по месяцам"><defs><linearGradient id="yrGrad" x1="0" x2="1"><stop offset="0" stop-color="#6CB4FF" stop-opacity=".9"/><stop offset="1" stop-color="#6CB4FF" stop-opacity=".1"/></linearGradient></defs>`;
+    months.forEach((m, i) => { const x = X(i * 30.4); s += `<line class="gl" x1="${x}" y1="28" x2="${x}" y2="${H - 8}"/><text class="m" x="${x + 6}" y="20">${m}</text>`; });
+    list.forEach((r, i) => {
+      const y = top + i * rowH, c = STATUS[st(r)].c;
+      s += `<text class="row" x="16" y="${y + 24}">${esc(r.name.length > 42 ? r.name.slice(0, 41) + "…" : r.name)}</text>`;
+      const o = r.open, cl = r.close;
+      if (o) {
+        const a = X(day(...o[0])), b = X(day(...o[1])), e = cl ? X(day(...cl[1])) : R;
+        if (e > b) s += `<rect x="${b}" y="${y + 17}" width="${e - b}" height="6" rx="3" fill="${STATUS.unknown.c}" opacity=".35"/>`;
+        s += `<rect class="win" x="${a}" y="${y + 10}" width="${Math.max(7, b - a)}" height="20" fill="${c}" opacity=".9"/>`;
+      }
+      if (cl) { const a = X(day(...cl[0])), b = X(day(...cl[1])); s += `<rect x="${a}" y="${y + 12}" width="${Math.max(7, b - a)}" height="16" rx="5" fill="none" stroke="${STATUS.closed.c}" stroke-width="2"/>`; }
+    });
+    if (nowV <= 8 * 30.4) s += `<line class="today" x1="${X(nowV)}" y1="28" x2="${X(nowV)}" y2="${H - 8}"/><text class="today-t" x="${X(nowV) + 6}" y="${H - 12}">СЕГОДНЯ</text>`;
+    $("#season").innerHTML = s + "</svg>";
+  }
+
+  // источники: из сводки (если подключена) или базовый список
+  const BASE_SRC = [
+    ["Департамент транспорта и дорожного хозяйства ЯНАО", "https://dtidh.yanao.ru/"],
+    ["Правительство ЯНАО, новости", "https://yanao.ru/press-tsentr/novosti/"],
+    ["«Красный Север»", "https://ks-yanao.ru/"],
+    ["«Ямал-Медиа»", "https://yamal-media.ru/"],
+    ["OpenStreetMap — дороги и зимники", "https://www.openstreetmap.org/"],
+    ["Open-Meteo — погода у переправ", "https://open-meteo.com/"],
+  ];
+  function drawSources() {
+    const list = meta?.sources?.length ? meta.sources : BASE_SRC.map(([name, url]) => ({ name, url }));
+    $("#src").innerHTML = list.map((x) => `<li>${safeUrl(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>` : esc(x.name)}${x.at ? `<span class="k"><span class="${x.ok ? "ok" : "bad"}">${x.ok ? "● доступен" : "● не ответил"}</span> · проверено ${esc(fmtTime(x.at))}${typeof x.items === "number" ? " · записей: " + x.items : ""}</span>` : `<span class="k">подключение сборщика ожидается</span>`}</li>`).join("");
+  }
+
+  // ---------- камера ----------
+  const cam = { tilt: 54, spin: -10, zoom: 1, tx: 0, ty: 0, flat: false };
+  const apply = () => {
+    const s = world.style;
+    s.setProperty("--tilt", (cam.flat ? 0 : cam.tilt) + "deg"); s.setProperty("--spin", (cam.flat ? 0 : cam.spin) + "deg");
+    s.setProperty("--zoom", cam.zoom); world.classList.toggle("zin", cam.zoom > 1.25); s.setProperty("--tx", cam.tx + "px"); s.setProperty("--ty", cam.ty + "px");
+  };
+  function intro() { if (reduce) { apply(); return; } requestAnimationFrame(() => requestAnimationFrame(apply)); }
+  function focus(r) {
+    if (!r) { cam.tx = 0; cam.ty = 0; cam.zoom = 1; apply(); return; }
+    const w = world.offsetWidth / G.W, [x0, y0, x1, y1] = r.bbox, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    cam.tx = (G.W / 2 - cx) * w; cam.ty = (G.H / 2 - cy) * w;
+    cam.zoom = Math.max(1, Math.min(2.2, 0.55 * G.W / Math.max(60, x1 - x0, (y1 - y0) * 1.4)));
+    apply();
+  }
+  function select(id, move) { sel = id; render();
+    const via = routes.find((r) => r.id === id)?.via || [];
+    document.querySelectorAll(".pin.small").forEach((p) => p.classList.toggle("on", via.includes(p.dataset.p))); if (move) focus(routes.find((r) => r.id === id)); else if (!id) focus(null); $("#hint").style.opacity = 0; }
+  $("#b3d").onclick = () => { cam.flat = !cam.flat; $("#b3d").setAttribute("aria-pressed", !cam.flat); $("#b3d").textContent = cam.flat ? "2D" : "3D"; apply(); };
+  $("#bRot").onclick = () => { cam.spin -= 30; apply(); };
+  $("#bIn").onclick = () => { cam.zoom = Math.min(3, cam.zoom * 1.3); apply(); };
+  $("#bOut").onclick = () => { cam.zoom = Math.max(.6, cam.zoom / 1.3); apply(); };
+  $("#bAll").onclick = () => { cam.tilt = 54; cam.spin = -10; select(null); };
+  // поворот мышью (на сенсорных экранах — кнопками, чтобы не мешать прокрутке)
+  let drag = null;
+  $("#cam").addEventListener("pointerdown", (e) => { if (e.pointerType !== "mouse" || e.target.closest(".rt-hit,.pin.x")) return; drag = { x: e.clientX, y: e.clientY, s: cam.spin, t: cam.tilt, moved: false }; });
+  addEventListener("pointermove", (e) => {
+    if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (!drag.moved && Math.hypot(dx, dy) < 4) return;
+    drag.moved = true; world.classList.add("live"); $("#cam").classList.add("drag");
+    cam.spin = drag.s + dx * 0.25; cam.tilt = Math.max(0, Math.min(68, drag.t - dy * 0.2)); if (cam.flat) { cam.flat = false; $("#b3d").setAttribute("aria-pressed", true); $("#b3d").textContent = "3D"; } apply();
+  });
+  addEventListener("pointerup", () => { if (drag) { world.classList.remove("live"); $("#cam").classList.remove("drag"); } drag = null; });
+  addEventListener("keydown", (e) => { if (e.key === "Escape" && sel) select(null); });
+
+  // ---------- снег ----------
+  if (!reduce) {
+    const cv = $("#snow"), ctx = cv.getContext("2d"); let fl = [], W = 0, H = 0, vis = true;
+    const size = () => { const r = cv.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+      fl = Array.from({ length: Math.round(W * H / 14000) }, () => ({ x: Math.random() * W, y: Math.random() * H, r: .6 + Math.random() * 1.6, v: .2 + Math.random() * .6, w: Math.random() * 6.28 })); };
+    size(); addEventListener("resize", size);
+    new IntersectionObserver(([e]) => { vis = e.isIntersecting; if (vis) requestAnimationFrame(tick); }).observe(cv);
+    function tick(t) { if (!vis) return; ctx.clearRect(0, 0, W, H); ctx.fillStyle = "rgba(220,240,255,.55)";
+      for (const f of fl) { f.y += f.v; f.x += Math.sin(t / 1800 + f.w) * .25; if (f.y > H) { f.y = -4; f.x = Math.random() * W; } ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.283); ctx.fill(); }
+      requestAnimationFrame(tick); }
+  }
+
+  // ---------- живые данные: общая сводка страницы ----------
+  // локальный просмотр без базы: берём выгрузку сборщика напрямую (на опубликованной странице эти данные приходят из db)
+  async function demo() {
+    try {
+      const c = await (await fetch("collect.json")).json();
+      Object.assign(live, c.status); Object.assign(weather, c.weather);
+      c.news.forEach((n) => n.routes.forEach((id) => (news[id] ||= []).push(n)));
+      meta = { at: c.at, sources: c.sources }; $("#live").classList.add("on"); $("#liveT").textContent = "Выгрузка сборщика · " + fmtTime(c.at); render();
+    } catch {}
+  }
+  async function connect() {
+    if (!window.claude?.use) { demo(); return; }
+    db = await window.claude.use("db");
+    if (!db) return;
+    const user = await window.claude.use("user");
+    try { canEdit = !!(user && await user.canEdit()); } catch { canEdit = false; }
+    const timer = setTimeout(() => { $("#liveT").textContent = "Сводка не ответила — показаны типовые сроки"; }, 10000);
+    const on = (fn) => (snap) => { clearTimeout(timer); fn(snap); render(); };
+    db.collection("status").onSnapshot(on((q) => { live = {}; q.docs.forEach((d) => (live[d.id] = d.data())); }), () => {});
+    db.collection("weather").onSnapshot(on((q) => { weather = {}; q.docs.forEach((d) => (weather[d.id] = d.data())); }), () => {});
+    db.collection("news").onSnapshot(on((q) => { news = {}; q.docs.forEach((d) => { const n = d.data(); (n.routes || []).forEach((id) => (news[id] ||= []).push(n)); }); Object.values(news).forEach((l) => l.sort((a, b) => String(b.date).localeCompare(String(a.date)))); }), () => {});
+    db.doc("meta/run").onSnapshot(on((d) => {
+      meta = d.exists ? d.data() : null;
+      const el = $("#live");
+      if (meta?.at) { el.classList.add("on"); $("#liveT").textContent = `Сводка из открытых источников · ${fmtTime(meta.at)}`; }
+      else $("#liveT").textContent = "Сводка подключена, первых данных пока нет — показаны типовые сроки";
+    }), () => {});
+  }
+  async function setStatus(id, k) {
+    if (!db || !canEdit) return;
+    try { await db.doc("status/" + id).set({ status: k, at: new Date().toISOString(), source: "отметка редактора" }); }
+    catch { $("#liveT").textContent = "Не удалось сохранить статус: нет прав на запись"; }
+  }
+  // высота шапки на телефоне — чтобы кнопки вида не наезжали на неё
+  new ResizeObserver(() => $("#stage").style.setProperty("--headH", $("#head").offsetHeight + "px")).observe($("#head"));
+})();
+</script>
+</body></html>
