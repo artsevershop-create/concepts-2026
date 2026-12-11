@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Наяда — бункеровка судов и танкерный флот, Находка</title>
+<meta name="description" content="ООО «Наяда» с 1998 года: бункеровка судов на рейде залива Находка, перевозка нефтепродуктов собственным танкерным флотом, судовые масла, агентирование. Концепция редизайна.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/alumni-sans-cyrillic-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/noto-sans-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/bunker-top.webp" as="image" type="image/webp">
+<link rel="stylesheet" href="hero.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2713%27 fill=%27none%27 stroke=%27%23F05A14%27 stroke-width=%274%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%274%27 fill=%27%23132148%27/%3E%3C/svg%3E">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<!-- лист чертежа: рамка с зонами -->
+<div class="sheet" aria-hidden="true">
+  <span class="z z-t">A</span><span class="z z-t">B</span><span class="z z-t">C</span><span class="z z-t">D</span><span class="z z-t">E</span><span class="z z-t">F</span>
+</div>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="#" aria-label="Наяда — на главную"><img src="img/logo.svg" alt="Наяда, основано в 1998" width="206" height="42"></a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="#bunker">Бункеровка</a><a href="#fleet">Флот</a><a href="#trucks">Автоцистерны</a><a href="#oil">Масло</a><a href="#agency">Агентирование</a><a href="#quality">Качество</a><a href="#company">Компания</a><a href="#jobs">Вакансии</a>
+  </nav>
+  <div class="hdr-r">
+    <span class="lang"><b>RU</b> / <a href="#" lang="en">EN</a></span>
+    <a class="tel" href="tel:+74236629779"><small>Бункеровка · nayada@nayada.biz</small>+7 (4236) 629-779</a>
+    <a class="btn btn-s mag" href="#order"><span>Заявка</span></a>
+    <button class="burger" aria-label="Меню" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Меню" hidden><a href="#bunker">Бункеровка</a><a href="#fleet">Флот</a><a href="#trucks">Автоцистерны</a><a href="#oil">Масло</a><a href="#agency">Агентирование</a><a href="#quality">Качество</a><a href="#company">Компания</a><a href="#jobs">Вакансии</a><a href="#order" class="btn"><span>Заявка на бункеровку</span></a></nav>
+
+<main>
+<section class="hero" id="top" aria-labelledby="h1">
+  <p class="kicker"><span class="dot"></span><span>ООО «Наяда» · танкерный флот<span class="k-x"> Дальнего Востока</span> · с&nbsp;1998&nbsp;года</span></p>
+  <h1 id="h1" class="h1"><span class="ln"><span>Топливо —</span></span> <span class="ln"><span>к&nbsp;борту вашего судна</span></span></h1>
+
+  <figure class="pano" id="pano">
+    <picture>
+      <source srcset="img/bunker-top.webp" type="image/webp">
+      <img src="img/bunker-top.jpg" alt="Вид сверху: танкер «Наяды» у борта контейнеровоза на рейде во время бункеровки" width="1400" height="770" fetchpriority="high">
+    </picture>
+    <svg class="pano-svg" viewBox="0 0 1400 770" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path id="hose-shadow" d="M578 512 C 640 600, 820 606, 893 497" />
+      <path id="hose" d="M578 512 C 640 600, 820 606, 893 497" />
+      <path id="hose-flow" d="M578 512 C 640 600, 820 606, 893 497" />
+      <g id="parcels"></g>
+      <circle class="port" cx="578" cy="512" r="7" />
+      <circle class="port" cx="893" cy="497" r="7" />
+    </svg>
+    <!-- выноски позиционируются скриптом по координатам фото -->
+    <div class="tag tag-a" data-x="470" data-y="548" data-xm="520" data-ym="548" data-side="bl" data-side-m="br"><i></i><b>Танкер «Наяды»</b><span>бункеровщик на рейде</span></div>
+    <div class="tag tag-b" data-x="985" data-y="500" data-xm="640" data-ym="380" data-side="br" data-side-m="tr"><i></i><b>Судно-получатель</b><span>контейнеровоз, балкер, лайнер, рыбак</span></div>
+    <div class="flow" id="flow" data-x="735" data-y="585"><span class="flow-k">идёт перекачка</span><span class="flow-v"><output id="flowv">0</output>&nbsp;м³</span></div>
+    <figcaption class="cap">Фото: «Наяда», бункеровка на рейде · вид сверху</figcaption>
+  </figure>
+
+  <div class="base">
+    <div class="lead">
+      <p>Бункеровка на&nbsp;рейде залива Находка, перевозка нефтепродуктов собственным танкерным флотом, судовые масла и&nbsp;агентирование в&nbsp;портах Находка, Козьмино и&nbsp;Восточный.</p>
+      <div class="ctas">
+        <a class="btn mag" href="#order"><span>Заказать бункеровку</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost mag" href="#fleet"><span>Танкеры флота</span></a>
+      </div>
+    </div>
+
+    <ul class="trust">
+      <li><b class="num">1998</b><span>в&nbsp;отрасли с&nbsp;этого года</span></li>
+      <li><b class="num">26&nbsp;ч</b><span>в&nbsp;среднем занимает бункеровка</span></li>
+      <li><b class="num">Ice&nbsp;II — Arc&nbsp;4</b><span>ледовый класс танкеров</span></li>
+    </ul>
+
+    <aside class="stamp" aria-label="Танкерный флот: объём танков">
+      <div class="st-h"><span>Флот · 7 танкеров</span><span class="num">82&nbsp;000 мт DWT</span></div>
+      <div class="st-chips" role="radiogroup" aria-label="Выберите танкер" id="chips"></div>
+      <div class="st-v">
+        <span class="st-k">Объём танков, м³</span>
+        <output class="st-n num" id="vol">0</output>
+        <span class="st-d num" id="dwt">DWT —</span>
+      </div>
+      <a class="st-src" href="https://nayada.biz/" target="_blank" rel="noopener">данные: nayada.biz, раздел «Флот»</a>
+    </aside>
+  </div>
+</section>
+
+<!-- бегущая строка: кого бункеруем (nayada.biz, «Бункеровки») -->
+<div class="strip" aria-label="Кого бункеруем">
+  <div class="strip-in" id="strip">
+    <span>контейнеровозы трансокеанских рейсов</span><i></i><span>балкеры</span><i></i><span>танкеры</span><i></i><span>круизные лайнеры</span><i></i><span>рыболовецкие суда</span><i></i><span>суда портового флота</span><i></i>
+  </div>
+</div>
+
+<!-- НОЧЬ: бункеровка и карта -->
+<section class="sec night" id="bunker" aria-labelledby="h-bunker">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">01 · Бункеровка</p>
+      <h2 id="h-bunker" class="h2 split">Бункеруем на&nbsp;рейде залива Находка</h2>
+      <p class="lede">По оценке клиентов «Наяды», бункеровочные операции в&nbsp;заливе Находка выполняются на&nbsp;высочайшем уровне. Комплексный подход даёт заказчику четыре вещи:</p>
+      <ol class="adv">
+        <li><b>Доступные цены</b><span>за счёт прямых поставок топлива и&nbsp;масла от&nbsp;производителей</span></li>
+        <li><b><span class="num">26&nbsp;часов</span> в&nbsp;среднем</b><span>на&nbsp;бункеровку — слаженная работа экипажей и&nbsp;персонала на&nbsp;берегу</span></li>
+        <li><b>Ответственность за&nbsp;качество</b><span>услуг и&nbsp;нефтепродуктов: ISO&nbsp;8217:2012 и&nbsp;ГОСТ&nbsp;РФ</span></li>
+        <li><b>Безопасность</b><span>требования к&nbsp;бункеровке и&nbsp;международные стандарты</span></li>
+      </ol>
+      <div class="ctas"><a class="btn mag" href="#order"><span>Заявка на&nbsp;бункеровку</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a><a class="btn btn-line mag" href="tel:+74236629779"><span>+7 (4236) 629-779</span></a></div>
+    </div>
+    <figure class="map" id="map" aria-label="Схема: залив Находка, рейд и порты">
+      <svg viewBox="0 0 1000 613" role="img" aria-labelledby="map-t">
+        <title id="map-t">Схема залива Находка: рейд бункеровки, порты Находка, Козьмино и Восточный</title>
+        <defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" class="hl"/></pattern></defs>
+        <g class="grid"><line x1="100" y1="0" x2="100" y2="613"/><line x1="200" y1="0" x2="200" y2="613"/><line x1="300" y1="0" x2="300" y2="613"/><line x1="400" y1="0" x2="400" y2="613"/><line x1="500" y1="0" x2="500" y2="613"/><line x1="600" y1="0" x2="600" y2="613"/><line x1="700" y1="0" x2="700" y2="613"/><line x1="800" y1="0" x2="800" y2="613"/><line x1="900" y1="0" x2="900" y2="613"/><line x1="0" y1="100" x2="1000" y2="100"/><line x1="0" y1="200" x2="1000" y2="200"/><line x1="0" y1="300" x2="1000" y2="300"/><line x1="0" y1="400" x2="1000" y2="400"/><line x1="0" y1="500" x2="1000" y2="500"/><line x1="0" y1="600" x2="1000" y2="600"/></g>
+        <path class="land" d="M1034.3 368.8 L960.5 364.9 L935.7 368.8 L859.2 402.1 L841.1 415.3 L804.6 465.5 L784.7 487.6 L759.7 496.7 L640.0 496.7 L609.6 491.7 L593.0 478.1 L579.3 459.4 L557.9 438.6 L573.3 429.6 L596.1 409.5 L610.5 403.8 L627.3 406.8 L645.2 413.3 L658.3 412.1 L661.1 392.1 L646.7 370.0 L616.5 341.4 L557.9 299.1 L570.8 280.3 L575.6 274.7 L549.7 260.7 L516.5 262.2 L452.0 274.7 L438.1 280.1 L425.5 292.2 L421.8 304.2 L435.0 309.6 L437.7 317.0 L422.1 368.8 L406.7 381.7 L393.8 395.0 L377.9 397.8 L353.8 392.1 L332.4 380.9 L319.0 364.9 L301.9 322.3 L310.5 292.3 L301.4 271.7 L281.8 258.8 L259.2 251.4 L270.5 218.4 L279.6 178.8 L280.5 143.3 L266.8 122.4 L237.2 124.1 L192.1 172.5 L164.6 181.7 L170.4 189.4 L176.5 199.8 L181.7 205.0 L166.5 211.8 L109.0 205.0 L86.1 205.8 L72.7 209.8 L62.6 218.7 L48.9 234.5 L34.9 237.8 L18.4 227.8 L-6.9 205.0 L-40.2 194.3 L-49.4 185.0 L-58.2 158.4 L-58.2 136.1 L-55.2 113.0 L-59.1 94.9 L-62.5 -85.2 L1062.5 -85.2 Z"/>
+        <path class="coast" d="M1034.3 368.8 L960.5 364.9 L935.7 368.8 L859.2 402.1 L841.1 415.3 L804.6 465.5 L784.7 487.6 L759.7 496.7 L640.0 496.7 L609.6 491.7 L593.0 478.1 L579.3 459.4 L557.9 438.6 L573.3 429.6 L596.1 409.5 L610.5 403.8 L627.3 406.8 L645.2 413.3 L658.3 412.1 L661.1 392.1 L646.7 370.0 L616.5 341.4 L557.9 299.1 L570.8 280.3 L575.6 274.7 L549.7 260.7 L516.5 262.2 L452.0 274.7 L438.1 280.1 L425.5 292.2 L421.8 304.2 L435.0 309.6 L437.7 317.0 L422.1 368.8 L406.7 381.7 L393.8 395.0 L377.9 397.8 L353.8 392.1 L332.4 380.9 L319.0 364.9 L301.9 322.3 L310.5 292.3 L301.4 271.7 L281.8 258.8 L259.2 251.4 L270.5 218.4 L279.6 178.8 L280.5 143.3 L266.8 122.4 L237.2 124.1 L192.1 172.5 L164.6 181.7 L170.4 189.4 L176.5 199.8 L181.7 205.0 L166.5 211.8 L109.0 205.0 L86.1 205.8 L72.7 209.8 L62.6 218.7 L48.9 234.5 L34.9 237.8 L18.4 227.8 L-6.9 205.0 L-40.2 194.3 L-49.4 185.0 L-58.2 158.4 L-58.2 136.1 L-55.2 113.0 L-59.1 94.9"/>
+        <path class="route" d="M475 409 C 520 380, 560 330, 428 265"/>
+        <path class="route" d="M475 409 C 540 430, 590 450, 623 445"/>
+        <path class="route" d="M475 409 C 560 400, 630 405, 670 423"/>
+        <g class="pt raid" transform="translate(475 409)"><circle r="26" class="halo"/><circle r="9"/><text x="-16" y="46" text-anchor="end">Рейд · бункеровка</text></g>
+        <g class="pt" transform="translate(428 265)"><circle r="7"/><text x="-14" y="-12" text-anchor="end">Находка · офис</text></g>
+        <g class="pt" transform="translate(623 445)"><circle r="7"/><text x="-12" y="30" text-anchor="end">Козьмино</text></g>
+        <g class="pt" transform="translate(670 423)"><circle r="7"/><text x="14" y="-12">Восточный</text></g>
+        <text class="sea" x="330" y="560">Залив Находка</text>
+        <text class="sea" x="760" y="560">Японское море</text>
+        <g class="rose" transform="translate(925 75)"><path d="M0-34 L7 0 L0 34 L-7 0Z"/><text y="-42" text-anchor="middle">С</text></g>
+      </svg>
+      <figcaption>Схема без масштаба. Береговая линия — Natural Earth, точки — OpenStreetMap. Агентирование: порты Находка, Козьмино, Восточный.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ЛИСТ: флот -->
+<section class="sec sheet-sec" id="fleet" aria-labelledby="h-fleet">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">02 · Флот</p>
+      <h2 id="h-fleet" class="h2 split">Семь танкеров, <span class="num">82&nbsp;000&nbsp;мт</span> дедвейта</h2>
+      <p class="lede">Танкеры разной ёмкости — судно под задачу. Суда проходят веттинг-проверки Shell, ExxonMobil и&nbsp;других членов OCIMF; ремонт — силами собственной бригады.</p>
+    </div>
+    <div class="fleet">
+      <div class="bars" role="tablist" aria-label="Танкеры флота" id="bars"></div>
+      <article class="pass" id="pass" aria-live="polite">
+        <div class="pass-ph"><img id="pass-img" src="img/t-nakhodka.webp" alt="" width="1400" height="748" loading="lazy"></div>
+        <div class="pass-b">
+          <p class="pass-k">Паспорт судна</p>
+          <h3 class="pass-n" id="pass-n">Залив Находка</h3>
+          <dl class="spec" id="pass-spec"></dl>
+          <div class="calc" id="calc">
+            <label for="calc-v">Сколько выгрузить, м³</label>
+            <div class="calc-row"><input id="calc-v" type="number" inputmode="numeric" min="1" step="100" value="2000"><output id="calc-o" class="num">—</output></div>
+            <p class="calc-n" id="calc-n">Оценка по&nbsp;паспортной максимальной скорости выгрузки, без швартовки и&nbsp;подготовки.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="src">Данные танкеров — nayada.biz, раздел «Флот».</p>
+  </div>
+</section>
+
+<!-- ЛИСТ-2: автоцистерны, масло, агентирование -->
+<section class="sec sheet2" id="trucks" aria-labelledby="h-serv">
+  <div class="wrap">
+    <div class="sec-head row">
+      <div><p class="eyebrow">03 · На берегу</p><h2 id="h-serv" class="h2 split">Топливо на&nbsp;объект, масла, агент в&nbsp;порту</h2></div>
+    </div>
+    <div class="serv">
+      <article class="card c-trucks">
+        <figure class="reveal-ph"><img src="img/truck-hills.webp" alt="Автотопливозаправщик «Наяды» на дороге у моря" width="1600" height="1068" loading="lazy"></figure>
+        <div class="card-b">
+          <h3 class="h3">Автоцистерны</h3>
+          <p>Светлые виды топлива до&nbsp;конечных потребителей юга Приморского края: стивидорные компании, порты, береговые предприятия. Заправка крупногабаритной техники прямо на&nbsp;объекте.</p>
+          <ul class="tanks" id="tanks" aria-label="Парк: 4 автотопливозаправщика, отсеки цистерн"></ul>
+          <p class="note">Отсеки цистерн, литры. На&nbsp;каждой — счётчик и&nbsp;пистолет на&nbsp;выдачу.</p>
+          <a class="mail" href="mailto:commerc@nayada.biz">commerc@nayada.biz</a>
+        </div>
+      </article>
+      <article class="card c-oil" id="oil">
+        <figure class="reveal-ph"><img src="img/oil-samples.webp" alt="Пробы топлива и масла на палубе танкера" width="1600" height="1034" loading="lazy"></figure>
+        <div class="card-b">
+          <h3 class="h3">Судовые масла</h3>
+          <p>Для российских и&nbsp;иностранных потребителей. Масло в&nbsp;бочках, поставка к&nbsp;борту на&nbsp;условиях FAS.</p>
+          <p class="k">В&nbsp;постоянном наличии</p>
+          <ul class="brands"><li>Cyltech 70</li><li>TLX 304</li><li>TLX 404</li><li>MHP 153</li><li>MHP 154</li><li>М14 ДЦЛ 30</li><li>М10 Г2ЦС</li></ul>
+          <a class="mail" href="mailto:nayada@nayada.biz">nayada@nayada.biz</a>
+        </div>
+      </article>
+      <article class="card c-agency" id="agency">
+        <figure class="reveal-ph"><img src="img/bridge.webp" alt="На мостике танкера «Наяды»" width="1600" height="694" loading="lazy"></figure>
+        <div class="card-b">
+          <h3 class="h3">Агентирование</h3>
+          <p>Весь комплекс задач, связанных с&nbsp;пребыванием судна в&nbsp;порту: оформление грузов и&nbsp;операций, защита интересов перед портовой администрацией и&nbsp;таможней.</p>
+          <ol class="ports"><li><b>Находка</b></li><li><b>Козьмино</b></li><li><b>Восточный</b></li></ol>
+          <a class="tel2" href="tel:+74236620500">+7 (4236) 62-05-00</a>
+          <a class="mail" href="mailto:agent@nayada.biz">agent@nayada.biz</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- НОЧЬ: качество и безопасность -->
+<section class="sec night" id="quality" aria-labelledby="h-q">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">04 · Качество и безопасность</p>
+      <h2 id="h-q" class="h2 split">Контроль качества на&nbsp;всех этапах</h2>
+    </div>
+    <div class="q-grid">
+      <figure class="q-ph reveal-ph"><img src="img/sampling.webp" alt="Отбор проб топлива на палубе танкера" width="1200" height="800" loading="lazy"><figcaption>Отбор проб</figcaption></figure>
+      <ul class="certs">
+        <li><b>ISO 8217:2012</b><span>и&nbsp;ГОСТ РФ — качество топлива, подтверждается независимыми аккредитованными лабораториями</span></li>
+        <li><b>ISO 9001:2015</b><span>система менеджмента качества внедрена и&nbsp;применяется</span></li>
+        <li><b>МКУБ · 2012</b><span>в&nbsp;мае 2012 года добровольно прошли освидетельствование Российского морского регистра</span></li>
+        <li><b>OCIMF</b><span>танкеры проходят веттинг-проверки Shell, ExxonMobil и&nbsp;других членов OCIMF</span></li>
+      </ul>
+    </div>
+    <figure class="eco">
+      <div class="eco-ph"><img src="img/liner.webp" alt="Бункеровка круизного лайнера у морвокзала Владивостока, вокруг — боновое заграждение" width="1500" height="504" loading="lazy"></div>
+      <figcaption><b>Без разливов в&nbsp;акватории.</b> Оборудование не&nbsp;допускает разлива топлива или масла; швартовки на&nbsp;рейде — с&nbsp;учётом погоды. На&nbsp;фото — бункеровка лайнера у&nbsp;морвокзала Владивостока, оранжевая линия — боновое заграждение.</figcaption>
+    </figure>
+    <div class="ptb">
+      <img src="img/ptb.webp" alt="Пункт управления обеспечением транспортной безопасности: мониторы видеонаблюдения" width="1600" height="780" loading="lazy">
+      <div><h3 class="h3">Подразделение транспортной безопасности</h3><p>Работает по&nbsp;Федеральному закону №&nbsp;16-ФЗ; по&nbsp;постановлению Правительства №&nbsp;1637 создан пункт управления обеспечением транспортной безопасности — круглосуточная работа флота и&nbsp;объектов.</p><a class="mail" href="mailto:otb_ispc@nayada.su">otb_ispc@nayada.su</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ЛИСТ: компания -->
+<section class="sec sheet-sec" id="company" aria-labelledby="h-c">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">05 · Компания</p>
+      <h2 id="h-c" class="h2 split">Безопасность. Качество. Надёжность.</h2>
+      <p class="lede">Одна из&nbsp;ведущих танкерных судоходных компаний Дальнего Востока: международные и&nbsp;внутрироссийские перевозки нефтепродуктов, в&nbsp;том числе трансатлантические.</p>
+    </div>
+    <ol class="line" id="line">
+      <li><b class="num">1998</b><span>основана компания</span></li>
+      <li><b class="num">2000</b><span>лицензия на&nbsp;бункеровку и&nbsp;первый крупный актив — танкер «Заправщик-12»</span></li>
+      <li><b class="num">2012</b><span>освидетельствование РМРС по&nbsp;МКУБ</span></li>
+      <li><b class="num">сегодня</b><span>7 танкеров, ледовый класс от&nbsp;Ice&nbsp;II до&nbsp;Arc&nbsp;4, четыре автоцистерны</span></li>
+    </ol>
+    <div class="media">
+      <h3 class="h3">Видео «Наяды»</h3>
+      <div class="vids">
+        <a class="vid" href="https://rutube.ru/video/25cac8fa6e9ee27dfdc9a51662f99032/" target="_blank" rel="noopener"><img src="img/v08.webp" alt="" width="640" height="360" loading="lazy"><span>Миссия Курилы</span></a>
+        <a class="vid" href="https://rutube.ru/video/72ca794cd3cce689de0e2bd9fb91b6fb/" target="_blank" rel="noopener"><img src="img/v09.webp" alt="" width="640" height="360" loading="lazy"><span>Бункеровка в&nbsp;Находке</span></a>
+        <a class="vid" href="https://rutube.ru/video/9fbcf4694939dd61220add3bf501ba60/" target="_blank" rel="noopener"><img src="img/v10.webp" alt="" width="640" height="360" loading="lazy"><span>Жёлтое море 2020</span></a>
+        <a class="vid" href="https://rutube.ru/video/780597b140907d48c42fd127356d37c2/" target="_blank" rel="noopener"><img src="img/v12.webp" alt="" width="640" height="360" loading="lazy"><span>20 лет ООО «Наяда»</span></a>
+      </div>
+    </div>
+    <div class="news">
+      <h3 class="h3">Новости</h3>
+      <ul>
+        <li><time datetime="2026-10-14">14.10.2026</time><span>ООО «Наяда» на&nbsp;конференции «Шиппинг ДВ»</span></li>
+        <li><time datetime="2026-07-18">18.07.2026</time><span>Команда ООО «Наяда» вновь покорила «Гонку Героев»</span></li>
+        <li><time datetime="2026-06-01">01.06.2026</time><span>В&nbsp;ООО «Наяда» стартовала новая программа поддержки семей сотрудников</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ЛИСТ-2: вакансии -->
+<section class="sec sheet2" id="jobs" aria-labelledby="h-j">
+  <div class="wrap two jobs-w">
+    <div>
+      <p class="eyebrow">06 · Вакансии</p>
+      <h2 id="h-j" class="h2 split">В&nbsp;экипаж и&nbsp;на&nbsp;берег</h2>
+      <figure class="reveal-ph"><img src="img/engine.webp" alt="Машинное отделение танкера" width="1600" height="1066" loading="lazy"></figure>
+      <p class="note">Отдел кадров: <a href="tel:+74236679113">8 (4236) 67-91-13</a>, <a href="tel:+79146940278">8-914-694-02-78</a></p>
+    </div>
+    <ul class="jobs">
+      <li><b>Механик-наставник</b><span class="num">300&nbsp;000&nbsp;₽</span><p>Опыт на&nbsp;танкерах вторым и&nbsp;старшим механиком более 2&nbsp;лет.</p></li>
+      <li><b>Третий механик</b><span class="num">231&nbsp;000&nbsp;₽</span><p>Среднее профессиональное, опыт от&nbsp;1&nbsp;года, полный пакет морских документов.</p></li>
+      <li><b>Моторист</b><span class="num">154&nbsp;000&nbsp;₽</span><p>Опыт на&nbsp;танкерах, морские документы, без медицинских противопоказаний.</p></li>
+      <li><b>Капитан-наставник</b><span class="num">150&nbsp;000&nbsp;₽</span><p>Высшее образование, опыт работы капитаном от&nbsp;10&nbsp;лет.</p></li>
+      <li><b>Инспектор транспортной безопасности</b><span class="num">90&nbsp;000&nbsp;₽</span><p>Защита объектов транспортной инфраструктуры; обучение и&nbsp;аттестация за&nbsp;счёт работодателя.</p></li>
+      <li><b>Специалист по&nbsp;транспортной безопасности</b><span class="num">70&nbsp;000&nbsp;₽</span><p>Сутки через трое; обучение, аттестация и&nbsp;повышение квалификации за&nbsp;счёт работодателя.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- НОЧЬ: заявка и контакты -->
+<section class="sec night order" id="order" aria-labelledby="h-o">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">07 · Заявка</p>
+      <h2 id="h-o" class="h2 split">Заявка на&nbsp;бункеровку</h2>
+      <p class="lede">Укажите судно, порт и&nbsp;объём — письмо с&nbsp;заявкой откроется в&nbsp;почте и&nbsp;уйдёт на&nbsp;nayada@nayada.biz.</p>
+      <dl class="cont">
+        <div><dt>Бункеровка, масло</dt><dd><a href="tel:+74236629779">+7 (4236) 629-779</a><a href="mailto:nayada@nayada.biz">nayada@nayada.biz</a></dd></div>
+        <div><dt>Автоцистерны, документы</dt><dd><a href="mailto:commerc@nayada.biz">commerc@nayada.biz</a></dd></div>
+        <div><dt>Агентирование</dt><dd><a href="tel:+74236620500">+7 (4236) 62-05-00</a><a href="mailto:agent@nayada.biz">agent@nayada.biz</a></dd></div>
+        <div><dt>Офис</dt><dd>692904, Приморский край, г.&nbsp;Находка, ул.&nbsp;Портовая, 3А, 5&nbsp;этаж</dd></div>
+      </dl>
+    </div>
+    <form class="form" id="form" novalidate>
+      <div class="f2">
+        <label>Судно (название или IMO)<input name="ship" required autocomplete="off"></label>
+        <label>Порт / рейд<select name="port"><option>Рейд залива Находка</option><option>Находка</option><option>Козьмино</option><option>Восточный</option><option>Другое</option></select></label>
+      </div>
+      <div class="f2">
+        <label>Продукт<select name="fuel"><option>Топливо</option><option>Судовое масло</option><option>Автоцистерна на&nbsp;объект</option><option>Агентирование</option></select></label>
+        <label>Объём, мт<input name="vol" type="number" inputmode="numeric" min="0"></label>
+      </div>
+      <div class="f2">
+        <label>Ориентировочная дата<input name="date" type="date"></label>
+        <label>Телефон или e-mail<input name="contact" required autocomplete="email"></label>
+      </div>
+      <label class="chk"><input type="checkbox" required> Согласен на&nbsp;обработку персональных данных по&nbsp;<a href="#">политике</a></label>
+      <button class="btn mag" type="submit"><span>Отправить заявку</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+      <p class="form-msg" id="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img src="img/logo.svg" alt="Наяда" width="206" height="42" class="foot-logo">
+    <p>ООО «Наяда» · 692904, г.&nbsp;Находка, ул.&nbsp;Портовая, 3А, 5&nbsp;этаж · тел./факс +7 (4236) 629-779 · <a href="mailto:nayada@nayada.biz">nayada@nayada.biz</a>, <a href="mailto:info@nayada.su">info@nayada.su</a></p>
+    <p><a href="https://nayada.biz/files/photos/documents/ASBATANKVOY%20WITH%20NAYADA%20CO%20LTD%20AMENDMENTS%20ADDITIONS%20DELITIONS.pdf" target="_blank" rel="noopener">Проформа чартера ASBATANKVOY</a> · <a href="#">Политика обработки персональных данных</a> · <a href="#" lang="en">English</a></p>
+    <p class="foot-c">© 1998–2026 ООО «Наяда». Концепция редизайна студии «Северный Характер», не официальный сайт.</p>
+  </div>
+</footer>
+
+
+<div class="concept">Концепция редизайна · не официальный сайт</div>
+<div class="cur" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" class="c-ring"/><circle cx="20" cy="20" r="7" class="c-in"/><g class="c-bolts"><circle cx="20" cy="8.5" r="1.7"/><circle cx="30" cy="14.25" r="1.7"/><circle cx="30" cy="25.75" r="1.7"/><circle cx="20" cy="31.5" r="1.7"/><circle cx="10" cy="25.75" r="1.7"/><circle cx="10" cy="14.25" r="1.7"/></g></svg></div>
+
+<script src="js/gsap.min.js" defer></script>
+<script src="js/MotionPathPlugin.min.js" defer></script>
+<script src="js/DrawSVGPlugin.min.js" defer></script>
+<script src="js/ScrollTrigger.min.js" defer></script>
+<script src="hero.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

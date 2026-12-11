@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>АО «Магаданэлектросеть» — электроэнергия Магадана: личный кабинет, оплата, техприсоединение</title>
+<meta name="description" content="Концепция редизайна сайта АО «Магаданэлектросеть»: личный кабинет, оплата картой, передача показаний, технологическое присоединение, плановые отключения.">
+<link rel="preload" href="fonts/FiraSansExtraCondensed-700-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/FiraSans-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" id="hdr">
+  <a class="hdr__logo" href="#" aria-label="АО «Магаданэлектросеть» — на главную">
+    <img src="img/mes-logo.png" width="150" height="40" alt="МЭС — АО «Магаданэлектросеть»">
+  </a>
+  <nav class="hdr__nav" aria-label="Основное меню">
+    <a class="ul" href="#zhitelyam">Жителям</a>
+    <a class="ul" href="#tp">Техприсоединение</a>
+    <a class="ul" href="#company">Компания</a>
+    <a class="ul" href="#contacts">Контакты</a>
+  </nav>
+  <div class="hdr__end">
+    <a class="hdr__tel" href="tel:88002504876"><span class="mono">горячая линия</span>8&nbsp;800&nbsp;250&nbsp;48&nbsp;76</a>
+    <a class="btn btn--red btn--sm mag" href="http://www.fl.oaomes.ru/login"><span>Личный кабинет</span></a>
+    <button class="hdr__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+  <div class="hdr__prog" id="prog" aria-hidden="true"></div>
+</header>
+<nav class="menu" id="menu" aria-label="Меню" hidden>
+  <a href="#zhitelyam">Жителям</a>
+  <a href="#tp">Техприсоединение</a>
+  <a href="#company">Компания</a>
+  <a href="#contacts">Контакты</a>
+  <a class="mono" href="tel:88002504876">8&nbsp;800&nbsp;250&nbsp;48&nbsp;76 · горячая линия</a>
+</nav>
+
+<main id="main">
+  <section class="hero" id="hero" aria-labelledby="h1">
+    <!-- лист чертежа: рамка с зонами -->
+    <div class="sheet" aria-hidden="true">
+      <div class="sheet__zones sheet__zones--x"></div>
+      <div class="sheet__zones sheet__zones--y"></div>
+    </div>
+    <!-- однолинейная схема строится скриптом вокруг текста -->
+    <svg class="sld" id="sld" aria-hidden="true" focusable="false"></svg>
+
+    <div class="hero__col">
+      <p class="eyebrow mono reveal" style="--d:.15s">АО «Магаданэлектросеть» · сетевая компания и&nbsp;энергосбыт · Магадан</p>
+      <h1 id="h1" class="hero__h1">
+        <span class="line"><span>Энергия Магадана&nbsp;—</span></span>
+        <span class="line"><span>от&nbsp;подстанции до&nbsp;розетки</span></span>
+      </h1>
+      <p class="hero__lead reveal" style="--d:1s"><span class="q">«Одно из&nbsp;крупнейших предприятий Дальнего Востока по&nbsp;энергоснабжению потребителей электрической энергией». </span>Счёт, оплата, показания и&nbsp;подключение&nbsp;— онлайн.</p>
+      <div class="hero__cta reveal" style="--d:1.2s">
+        <a class="btn btn--red mag" href="http://www.fl.oaomes.ru/login"><span>Кабинет жителя</span></a>
+        <a class="btn btn--line mag" href="https://ul.oaomes.ru"><span>Кабинет юрлица</span></a>
+      </div>
+
+      <ul class="terms" aria-label="Быстрые действия">
+        <li><a class="term" href="https://oaomes.ru/services/data/" data-node="t0">
+          <span class="term__led" aria-hidden="true"></span>
+          <span class="term__no mono">Q1</span>
+          <b>Передать показания</b><small>без регистрации, по&nbsp;лицевому счёту</small></a></li>
+        <li><a class="term" href="https://oaomes.ru/services/pay/" data-node="t1">
+          <span class="term__led" aria-hidden="true"></span>
+          <span class="term__no mono">Q2</span>
+          <b>Оплатить картой</b><small>картой любого банка России</small></a></li>
+        <li><a class="term" href="https://oaomes.ru/tp/zp/" data-node="t2">
+          <span class="term__led" aria-hidden="true"></span>
+          <span class="term__no mono">Q3</span>
+          <b>Подключиться к&nbsp;сети</b><small>онлайн-заявка на&nbsp;техприсоединение</small></a></li>
+        <li><a class="term" href="https://oaomes.ru/disclosure/list.php?section=p-19-g-informatsiya-ob-osnovnykh-potrebitelskikh-kharakteristikakh-reguliruemykh-tovarov-rabot-uslug" data-node="t3">
+          <span class="term__led" aria-hidden="true"></span>
+          <span class="term__no mono">Q4</span>
+          <b>Плановые отключения</b><small>график по&nbsp;адресам</small></a></li>
+      </ul>
+
+      <ul class="trust mono reveal" style="--d:2.1s">
+        <li><a href="tel:88002504876">8&nbsp;800&nbsp;250&nbsp;48&nbsp;76</a> — горячая линия</li>
+        <li><a href="https://oaomes.ru/v2/ip/">Интернет-приёмная</a> — 24&nbsp;часа в&nbsp;сутки</li>
+        <li>Электросеть Магадана с&nbsp;1981&nbsp;года</li>
+      </ul>
+    </div>
+
+    <p class="legend mono" aria-hidden="true"><i></i>ток по&nbsp;схеме · однолинейная схема условная, улицы&nbsp;— из&nbsp;районов обслуживания</p>
+  </section>
+
+  <!-- бегущая строка от скорости прокрутки -->
+  <div class="run mono" aria-hidden="true"><div class="run__t" id="run">передать показания&nbsp;· оплатить картой&nbsp;· оплатить цифровым рублём&nbsp;· подать заявку на&nbsp;техприсоединение&nbsp;· проверить статус заявки&nbsp;· интернет-приёмная 24&nbsp;часа&nbsp;· плановые отключения&nbsp;· </div></div>
+
+  <!-- ТЕХПРИСОЕДИНЕНИЕ: рубильник по шагам их регламента -->
+  <section class="tp night" id="tp" data-theme="dark" aria-labelledby="tp-h">
+    <div class="tp__pin" id="tpPin">
+      <div class="tp__text">
+        <p class="kicker mono">02 · технологическое присоединение</p>
+        <h2 id="tp-h" class="h2 split">От&nbsp;заявки до&nbsp;«включено»&nbsp;— семь шагов</h2>
+        <p class="tp__note">Шаги&nbsp;— дословно из&nbsp;порядка технологического присоединения на&nbsp;сайте компании. Листайте, нажимайте шаги или стрелки&nbsp;— рубильник замкнётся на&nbsp;шестом.</p>
+        <ol class="steps" id="steps">
+          <li><button type="button" data-s="0"><span class="mono">01</span>Подача заявки</button></li>
+          <li><button type="button" data-s="1"><span class="mono">02</span>Заключение договора</button></li>
+          <li><button type="button" data-s="2"><span class="mono">03</span>Выполнение сторонами мероприятий по&nbsp;договору</button></li>
+          <li><button type="button" data-s="3"><span class="mono">04</span>Разрешение органа технадзора на&nbsp;допуск&nbsp;— если требуется</button></li>
+          <li><button type="button" data-s="4"><span class="mono">05</span>Фактическое присоединение: аппарат «отключено»</button></li>
+          <li><button type="button" data-s="5"><span class="mono">06</span>Подача напряжения: аппарат «включено»</button></li>
+          <li><button type="button" data-s="6"><span class="mono">07</span>Акт о&nbsp;технологическом присоединении</button></li>
+        </ol>
+        <div class="tp__ctrl">
+          <button type="button" class="tp__arr" id="tpPrev" aria-label="Предыдущий шаг">←</button>
+          <span class="mono tp__count" id="tpCount" aria-live="polite">шаг 1 из&nbsp;7</span>
+          <button type="button" class="tp__arr" id="tpNext" aria-label="Следующий шаг">→</button>
+        </div>
+      </div>
+
+      <figure class="tp__scene" id="scene" data-step="0" aria-hidden="true">
+        <svg viewBox="0 0 640 560" class="sw">
+          <g class="sw__grid"><path d="M0 40H640M0 120H640M0 200H640M0 280H640M0 360H640M0 440H640M0 520H640M40 0V560M120 0V560M200 0V560M280 0V560M360 0V560M440 0V560M520 0V560M600 0V560"/></g>
+          <!-- сеть МЭС -->
+          <path class="sw__bus" d="M40 70H600"/>
+          <text x="40" y="54" class="sw__t">СЕТЬ АО «МАГАДАНЭЛЕКТРОСЕТЬ»</text>
+          <path class="sw__w sw__net" d="M140 70V190"/>
+          <!-- рубильник -->
+          <circle class="sw__pin" cx="140" cy="190" r="6"/>
+          <circle class="sw__pin" cx="140" cy="290" r="6"/>
+          <path class="sw__blade" d="M140 290L140 190"/>
+          <path class="sw__hand" d="M140 240h-34"/>
+          <text x="160" y="246" class="sw__t sw__state">ОТКЛЮЧЕНО</text>
+          <!-- линия к объекту заявителя -->
+          <path class="sw__w sw__line" d="M140 290V420H322"/>
+          <!-- счётчик -->
+          <rect class="sw__box" x="322" y="392" width="108" height="56"/>
+          <text x="376" y="413" class="sw__t sw__c">ПРИБОР УЧЁТА</text>
+          <text x="376" y="437" class="sw__meter" id="meter">00000</text>
+          <path class="sw__w sw__line2" d="M430 420H470"/>
+          <!-- дом заявителя -->
+          <path class="sw__house" d="M470 470V370L540 316L610 370V470Z"/>
+          <path class="sw__w sw__in" d="M470 420H540V448"/>
+          <circle class="sw__lamp" cx="540" cy="404" r="14"/>
+          <circle class="sw__glow" cx="540" cy="404" r="46"/>
+          <text x="540" y="498" class="sw__t sw__c">ОБЪЕКТ ЗАЯВИТЕЛЯ</text>
+          <!-- документы -->
+          <g class="sw__doc sw__doc--z"><rect x="470" y="140" width="96" height="120"/><path d="M486 172h64M486 188h64M486 204h40"/><text x="518" y="160" class="sw__t sw__c">ЗАЯВКА</text></g>
+          <g class="sw__doc sw__doc--d"><rect x="486" y="128" width="96" height="120"/><path d="M502 160h64M502 176h64M502 192h64M502 226h36"/><text x="534" y="148" class="sw__t sw__c">ДОГОВОР</text><path class="sw__sign" d="M542 226c6-10 10-10 12 0s8 10 14-4"/></g>
+          <g class="sw__doc sw__doc--a"><rect x="502" y="116" width="96" height="120"/><path d="M518 148h64M518 164h64M518 180h40"/><text x="550" y="136" class="sw__t sw__c">АКТ О ТП</text><path class="sw__ok" d="M530 206l12 12 26-26"/></g>
+          <g class="sw__badge"><circle cx="300" cy="230" r="34"/><path d="M286 230l10 10 20-20"/><text x="300" y="286" class="sw__t sw__c">ДОПУСК, ЕСЛИ НУЖЕН</text></g>
+          <g class="sw__imp"><circle r="4" class="sw__dot"/></g>
+        </svg>
+        <figcaption class="mono">Схема условная. Мощность объекта определяет инструкцию: до&nbsp;15&nbsp;кВт, 16–150, 151–670, свыше 670&nbsp;кВт.</figcaption>
+      </figure>
+    </div>
+    <div class="tp__cta">
+      <a class="btn btn--red mag" href="https://oaomes.ru/tp/zp/"><span>Подать онлайн-заявку</span></a>
+      <a class="btn btn--ghost mag" href="https://oaomes.ru/tp/st/"><span>Проверить статус заявки</span></a>
+      <a class="btn btn--ghost mag" href="https://oaomes.ru/tp/calc/"><span>Калькулятор стоимости</span></a>
+    </div>
+  </section>
+
+  <!-- ЖИТЕЛЯМ -->
+  <section class="sheet-sec" id="zhitelyam" aria-labelledby="zh-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker mono">03 · жителям Магадана</p>
+        <h2 id="zh-h" class="h2 split">Всё, что делается без визита в&nbsp;офис</h2>
+      </header>
+      <div class="bento">
+        <a class="cell cell--lk reveal" href="http://www.fl.oaomes.ru/login">
+          <span class="cell__no mono">К1</span>
+          <h3>Личный кабинет жителя</h3>
+          <p>Контролируйте лицевой счёт, производите оплату картой любого банка России.</p>
+          <svg class="plug" viewBox="0 0 360 150" aria-hidden="true"><path class="plug__c" d="M0 75H120"/><path d="M120 45h70a10 10 0 0 1 10 10v40a10 10 0 0 1-10 10h-70z"/><path d="M200 62h42M200 88h42"/><rect x="262" y="20" width="96" height="110" rx="8"/><circle cx="310" cy="75" r="30"/><circle cx="300" cy="75" r="4"/><circle cx="320" cy="75" r="4"/></svg>
+          <span class="cell__go mono">войти →</span>
+        </a>
+        <div class="cell cell--app reveal">
+          <span class="cell__no mono">К2</span>
+          <h3>Мобильное приложение</h3>
+          <p>«Магаданэлектросеть»: тот же кабинет в&nbsp;телефоне.</p>
+          <div class="cell__links">
+            <a class="chip" href="https://apps.apple.com/ru/app/%D0%BC%D0%B0%D0%B3%D0%B0%D0%B4%D0%B0%D0%BD%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D0%B5%D1%82%D1%8C/id1494889094?mt=8">App Store</a>
+            <a class="chip" href="https://play.google.com/store/apps/details?id=ru.stackit.magadanelectroset">Google Play</a>
+          </div>
+        </div>
+        <div class="cell cell--pay reveal">
+          <span class="cell__no mono">К3</span>
+          <h3>Четыре способа оплатить</h3>
+          <ol class="ways">
+            <li><a href="https://oaomes.ru/services/pay/">Картой на&nbsp;сайте</a><small>без регистрации</small></li>
+            <li><a href="http://www.fl.oaomes.ru/login">В&nbsp;личном кабинете</a><small>и&nbsp;в&nbsp;приложении</small></li>
+            <li><a href="https://oaomes.ru/v2/company/nws/?read=179475">Цифровым рублём</a><small>с&nbsp;1&nbsp;сентября 2026</small></li>
+            <li><a href="#contacts">В&nbsp;кассе центра обслуживания</a><small>ул.&nbsp;Транспортная,&nbsp;6</small></li>
+          </ol>
+        </div>
+        <a class="cell cell--meter reveal" href="https://oaomes.ru/services/data/">
+          <span class="cell__no mono">К4</span>
+          <h3>Передать показания</h3>
+          <p>Без регистрации, достаточно знать ваш лицевой счёт.</p>
+          <span class="digits mono" aria-hidden="true"><i>0</i><i>4</i><i>2</i><i>1</i><i>7</i><b>,</b><i>3</i></span>
+          <span class="cell__go mono">передать →</span>
+        </a>
+        <a class="cell cell--ip reveal" href="https://oaomes.ru/v2/ip/">
+          <span class="cell__no mono">К5</span>
+          <h3>Интернет-приёмная</h3>
+          <p>Приём обращений 24&nbsp;часа в&nbsp;сутки, когда вам удобно.</p>
+          <span class="cell__go mono">написать →</span>
+        </a>
+        <a class="cell cell--off reveal" href="https://oaomes.ru/disclosure/list.php?section=p-19-g-informatsiya-ob-osnovnykh-potrebitelskikh-kharakteristikakh-reguliruemykh-tovarov-rabot-uslug">
+          <span class="cell__no mono">К6</span>
+          <h3>Плановые отключения</h3>
+          <p>График плановых отключений электроэнергии.</p>
+          <span class="cell__go mono">смотреть график →</span>
+        </a>
+        <a class="cell cell--ul reveal" href="https://ul.oaomes.ru">
+          <span class="cell__no mono">К7</span>
+          <h3>Юридическим лицам</h3>
+          <p>Отдельный личный кабинет: лицевой счёт и&nbsp;оплата.</p>
+          <span class="cell__go mono">кабинет юрлица →</span>
+        </a>
+      </div>
+      <p class="mini mono">Ещё: <a class="ul" href="https://oaomes.ru/v2/users/op/dog/">договор на&nbsp;энергоснабжение</a> · <a class="ul" href="https://oaomes.ru/v2/users/op/file/">бланки документов</a> · <a class="ul" href="https://oaomes.ru/v2/users/op/trf/">тарифы</a> · <a class="ul" href="https://oaomes.ru/v2/users/op/kee/">как экономить электроэнергию</a> · <a class="ul" href="https://oaomes.ru/v2/users/toso/">районы обслуживания</a></p>
+    </div>
+  </section>
+
+  <!-- МОШЕННИКИ: их предупреждение -->
+  <section class="fuse" aria-labelledby="fuse-h">
+    <div class="wrap fuse__in">
+      <svg class="fuse__ico" viewBox="0 0 120 60" aria-hidden="true"><rect x="22" y="14" width="76" height="32" rx="2"/><path d="M0 30h22M98 30h22M34 30h18l6-9 6 18 6-9h16"/></svg>
+      <div>
+        <p class="kicker mono">осторожно, мошенники</p>
+        <h2 id="fuse-h" class="fuse__h">Сотрудники АО&nbsp;«Магаданэлектросеть» никогда не&nbsp;запрашивают у&nbsp;своих потребителей коды из&nbsp;СМС и&nbsp;пароли.</h2>
+        <p>Звонящие под видом энергокомпании предлагают «заявку на&nbsp;установку счётчика» и&nbsp;уточняют СНИЛС, ИНН, паспорт, код доступа к&nbsp;«Госуслугам». Не&nbsp;сообщайте эти данные и&nbsp;не&nbsp;переходите по&nbsp;ссылкам из&nbsp;СМС.</p>
+        <a class="ul fuse__more" href="https://oaomes.ru/scam">Противодействие мошенничеству →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОМПАНИЯ -->
+  <section class="company night" id="company" data-theme="dark" aria-labelledby="co-h">
+    <div class="wrap company__grid">
+      <div class="company__text">
+        <p class="kicker mono">04 · компания</p>
+        <h2 id="co-h" class="h2 split">45&nbsp;лет питаем Магадан</h2>
+        <p class="company__lead">В&nbsp;1981 году решением Магаданского областного Совета народных депутатов из&nbsp;системы «Магаданэнерго» выделено муниципальное предприятие «Магаданэлектросеть». Сегодня это сетевая компания и&nbsp;энергосбыт города.</p>
+        <ol class="tline" id="timeline">
+          <li><b class="mono">1981</b><span>Создано муниципальное предприятие «Магаданэлектросеть»</span></li>
+          <li><b class="mono">1994</b><span>14&nbsp;июня городское предприятие электрических сетей преобразовано в&nbsp;акционерное общество</span></li>
+          <li><b class="mono">2026</b><span>45&nbsp;лет предприятию; проект инвестиционной программы на&nbsp;2026–2028&nbsp;годы</span></li>
+          <li><b class="mono">01.09.2026</b><span>Оплата электроэнергии цифровыми рублями</span></li>
+        </ol>
+        <p class="mini mono"><a class="ul" href="https://oaomes.ru/disclosure/">Раскрытие информации</a> · <a class="ul" href="https://oaomes.ru/v2/company/inv/">инвестпрограммы</a> · <a class="ul" href="https://oaomes.ru/v2/b2b/">закупки</a> · <a class="ul" href="https://oaomes.ru/v2/company/wrk/">вакансии</a> · <a class="ul" href="https://oaomes.ru/v2/corp/">акционерам</a></p>
+      </div>
+      <figure class="company__photo">
+        <div class="ph" id="ph"><img src="img/magadan-aerial.jpg" width="385" height="488" alt="Магадан с высоты: широкий проспект, жилые кварталы, вдали море и сопки" loading="lazy"></div>
+        <figcaption class="mono">Магадан. Кадр из&nbsp;юбилейного баннера АО&nbsp;«Магаданэлектросеть», 2026</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="sheet-sec contacts" id="contacts" aria-labelledby="ct-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker mono">05 · где нас найти</p>
+        <h2 id="ct-h" class="h2 split">Три адреса в&nbsp;Магадане</h2>
+      </header>
+      <div class="ct">
+        <div class="map" id="map">
+          <svg viewBox="0 0 600 440" class="map__svg" id="mapSvg" role="img" aria-label="Схема расположения трёх адресов компании в Магадане"></svg>
+          <button type="button" class="btn btn--line btn--sm map__btn" id="mapBtn"><span>Показать на&nbsp;Яндекс Картах</span></button>
+        </div>
+        <ol class="addr">
+          <li data-pt="0"><span class="addr__k mono">А</span><div><h3>Центр очного обслуживания клиентов</h3><p>ул.&nbsp;Транспортная, 6 · служба сбыта электроэнергии</p><p class="mono">пн–пт 08:30–18:00 · сб 09:00–16:00 · вс выходной · без перерыва</p><p class="mono"><a href="tel:+74132200600">200-600</a>, <a href="tel:+74132201060">20-10-60</a></p></div></li>
+          <li data-pt="1"><span class="addr__k mono">Б</span><div><h3>Сервисный центр</h3><p>ул.&nbsp;Советская, 15 · технологическое присоединение</p></div></li>
+          <li data-pt="2"><span class="addr__k mono">В</span><div><h3>Приёмная АО «Магаданэлектросеть»</h3><p>ул.&nbsp;Пролетарская, 98</p><p class="mono"><a href="tel:+74132606385">606-385</a> · <a href="mailto:main@oaomes.ru">main@oaomes.ru</a></p></div></li>
+        </ol>
+      </div>
+
+      <form class="form" id="form" novalidate>
+        <div class="form__head">
+          <h3>Задать вопрос</h3>
+          <p>Ответ придёт на&nbsp;почту. Для претензий и&nbsp;жалоб&nbsp;— <a class="ul" href="https://oaomes.ru/v2/ip/">интернет-приёмная</a>.</p>
+        </div>
+        <label><span>Имя</span><input name="n" autocomplete="name" required></label>
+        <label><span>E-mail для ответа</span><input name="e" type="email" autocomplete="email" required></label>
+        <label><span>Лицевой счёт <small>(если есть)</small></span><input name="a" inputmode="numeric"></label>
+        <label class="form__wide"><span>Вопрос</span><textarea name="q" rows="3" required></textarea></label>
+        <label class="form__ok"><input type="checkbox" required> <span>Согласен на&nbsp;обработку персональных данных (152-ФЗ)</span></label>
+        <button class="btn btn--red mag" type="submit"><span>Отправить</span></button>
+        <p class="form__msg mono" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot night" data-theme="dark">
+  <div class="wrap foot__grid">
+    <div>
+      <img class="foot__logo" src="img/logo.png" width="165" height="48" alt="МЭС — АО «Магаданэлектросеть»" loading="lazy">
+      <p class="foot__tel"><a href="tel:88002504876">8&nbsp;800&nbsp;250&nbsp;48&nbsp;76</a><span class="mono">горячая линия · звонок бесплатный</span></p>
+      <p class="mono">Городская горячая линия: <a href="tel:+74132200224">200-224</a></p>
+    </div>
+    <nav class="foot__nav" aria-label="Подвал">
+      <a class="ul" href="https://oaomes.ru/v2/users/">Потребителям</a>
+      <a class="ul" href="https://oaomes.ru/tp/">Технологическое присоединение</a>
+      <a class="ul" href="https://oaomes.ru/disclosure/">Раскрытие информации</a>
+      <a class="ul" href="https://oaomes.ru/v2/b2b/">Закупочная деятельность</a>
+      <a class="ul" href="https://oaomes.ru/v2/company/wrk/">Вакансии</a>
+      <a class="ul" href="https://oaomes.ru/v2/company/bnk/">Банковские реквизиты</a>
+    </nav>
+    <div class="foot__req mono">
+      <p>Акционерное общество «Магаданэлектросеть»</p>
+      <p>685000, Магаданская обл., г.&nbsp;Магадан, ул.&nbsp;Пролетарская, д.&nbsp;98</p>
+      <p>ИНН 4909044901 · КПП 490901001</p>
+      <p>Свидетельство о&nbsp;гос. регистрации №&nbsp;4298 от&nbsp;14.06.1994, мэрия г.&nbsp;Магадана</p>
+      <p><a href="mailto:main@oaomes.ru">main@oaomes.ru</a></p>
+      <button type="button" class="vi" id="vi" aria-pressed="false">Версия для слабовидящих</button>
+    </div>
+  </div>
+  <p class="wrap foot__c mono">© 1994–2026 АО «Магаданэлектросеть». Словесный знак и&nbsp;логотип МЭС® — зарегистрированный товарный знак. Концепция редизайна, не&nbsp;официальный сайт.</p>
+</footer>
+
+<div class="cur" id="cur" aria-hidden="true"><i></i><span class="mono"></span></div>
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="hero.js" defer></script>
+<script src="site.js" defer></script>
+</body>
+</html>

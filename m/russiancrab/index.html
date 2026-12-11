@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Русский Краб» — дикий краб из холодных морей России · концепция редизайна</title>
+<meta name="description" content="Группа компаний «Русский Краб», Владивосток: собственный флот краболовов, живой и мороженый краб из Берингова, Охотского, Японского и Баренцева морей.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo.svg">
+<link rel="preload" href="fonts/spectral-cyrillic-300-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-tight-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero-vessel.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hd" id="hd">
+  <a class="hd-logo" href="#" aria-label="«Русский Краб» — на главную"><img src="img/logo.svg" alt="Russian Crab" width="138" height="40"></a>
+  <nav class="hd-nav" aria-label="Основное меню">
+    <a href="#about">О компании</a>
+    <a href="#seas">Промысел</a>
+    <a href="#products">Продукция</a>
+    <a href="#fleet">Флот</a>
+    <a href="#esg">ESG</a>
+    <a href="#career">Карьера</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <div class="hd-end">
+    <div class="lang" role="group" aria-label="Язык сайта">
+      <a href="#" aria-current="true">RU</a><a href="https://www.russiancrab.ru/en/" lang="en">EN</a><a href="https://www.russiancrab.ru/jp/" lang="ja">日本</a><a href="https://www.russiancrab.ru/kr/" lang="ko">한국</a>
+    </div>
+    <a class="btn btn-ghost hd-shop" href="https://www.russiancrab.ru/" data-mag><span>Интернет-магазин</span></a>
+    <button class="burger" aria-label="Меню" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+  <canvas class="bathy" id="bathy" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+
+  <p class="kicker"><span class="dot"></span>Группа компаний «Русский Краб» · Владивосток</p>
+
+  <h1 id="h1" class="slogan">
+    <span class="ln l1"><span class="ly"><span class="t">Из глубин морей —</span></span><span class="ly ink" aria-hidden="true"><span class="t">Из глубин морей —</span></span></span>
+    <span class="ln l2"><span class="ly"><span class="t">в любую точку мира</span></span><span class="ly ink" aria-hidden="true"><span class="t">в любую точку мира</span></span></span>
+  </h1>
+
+  <figure class="frame" id="frame">
+    <img src="img/hero-vessel.webp" srcset="img/hero-vessel-700.webp 700w, img/hero-vessel.webp 1260w" sizes="(max-width:760px) 92vw, 36vw" alt="Краболов «Русского Краба» в открытом море, вид с дрона" width="1260" height="1080" fetchpriority="high">
+    <i class="tk tl"></i><i class="tk tr"></i><i class="tk bl"></i><i class="tk br"></i>
+    <figcaption>Краболов группы · собственный флот</figcaption>
+  </figure>
+
+  <div class="lead">
+    <p>Мы добываем диких крабов в&nbsp;экологически чистых водах холодных российских морей. Живой и&nbsp;мороженый краб&nbsp;— клиентам в&nbsp;разные страны.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="#contacts" data-mag><span>Отдел продаж</span></a>
+      <a class="btn btn-line" href="#seas" data-mag><span>Где мы ловим</span></a>
+    </div>
+  </div>
+
+  <ul class="trust" aria-label="Коротко о компании">
+    <li><b class="num">40+</b><span>судов-краболовов, собственный флот</span></li>
+    <li><b class="num">25,2</b><span>тыс. т&nbsp;— квота на&nbsp;краб в&nbsp;2025&nbsp;году</span></li>
+    <li><b class="num">6</b><span>видов краба: от&nbsp;камчатского до&nbsp;волосатого</span></li>
+  </ul>
+
+  <a class="live" href="#seas">
+    <img src="img/catch.webp" alt="Улов краба поднимают на палубу" width="560" height="485" loading="lazy">
+    <span><b>Из моря — живым</b>путь краба от&nbsp;ловушки до&nbsp;клиента</span>
+  </a>
+
+  <div class="legend">
+    <ul class="seas" aria-label="Моря промысла">
+      <li><a class="sea" href="#seas" data-sea="0"><b>Берингово море</b><span></span></a></li>
+      <li><a class="sea" href="#seas" data-sea="1"><b>Охотское море</b><span>краб · трубач</span></a></li>
+      <li><a class="sea" href="#seas" data-sea="2"><b>Японское море</b><span></span></a></li>
+      <li><a class="sea" href="#seas" data-sea="3"><b>Баренцево море</b><span></span></a></li>
+    </ul>
+    <p class="chart-note">Схема · изобаты условные · районы промысла&nbsp;— по&nbsp;данным russiancrab.ru</p>
+
+  </div>
+</section>
+
+<!-- ── О группе: лист ── -->
+<section class="sheet about" id="about" data-theme="light" aria-labelledby="about-h">
+  <div class="wrap">
+    <p class="eyebrow">О компании</p>
+    <h2 id="about-h" class="h2 split">Бережно добывая дары моря, мы&nbsp;делаем их&nbsp;гастрономической ценностью для людей, экономической&nbsp;— для&nbsp;страны</h2>
+    <div class="about-grid">
+      <figure class="ph reveal-ph about-ph">
+        <img src="img/sapozhnikov.webp" alt="Новый краболов «Александр Сапожников» у причала во Владивостоке" width="1600" height="1067" loading="lazy">
+        <figcaption>Краболов «Александр Сапожников» прибыл во&nbsp;Владивосток, июль&nbsp;2026</figcaption>
+      </figure>
+      <div class="about-txt">
+        <p class="big">«Русский Краб»&nbsp;— российская крабодобывающая компания. Мы владеем правами на&nbsp;вылов порядка 27,6&nbsp;тыс. тонны ценных водных биоресурсов в&nbsp;год. Пакет квот принадлежит ГК&nbsp;«Русский Краб» по&nbsp;результатам аукционов.</p>
+        <dl class="facts">
+          <div><dt class="num" data-count="27.6" data-dec="1">27,6</dt><dd>тыс. т&nbsp;— права на&nbsp;вылов водных биоресурсов в&nbsp;год</dd></div>
+          <div><dt class="num" data-count="13.5" data-dec="1">13,5</dt><dd>тыс. т&nbsp;— квоты на&nbsp;королевские виды краба</dd></div>
+          <div><dt class="num"><span data-count="2000">2000</span>+</dt><dd>сотрудников, 80&nbsp;%&nbsp;из&nbsp;них&nbsp;— экипажи судов</dd></div>
+          <div><dt class="num" data-count="12">12</dt><dd>месяцев в&nbsp;году&nbsp;— промысел идёт круглый год</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Промысел: карта морей (сигнатура) ── -->
+<section class="night seas-sec" id="seas" aria-labelledby="seas-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Флот и зоны промысла</p>
+      <h2 id="seas-h" class="h2 split">Четыре моря&nbsp;— и&nbsp;краб круглый год</h2>
+      <p class="sub">Флот работает в&nbsp;Беринговом, Охотском и&nbsp;Японском морях и&nbsp;в&nbsp;Баренцевом море. Выберите море&nbsp;— увидите, какие крабы там наши и&nbsp;сколько их&nbsp;в&nbsp;квоте.</p>
+    </div>
+    <div class="chart">
+      <div class="map" id="map">
+        <canvas class="map-cv" id="mapcv" aria-hidden="true"></canvas>
+        <svg class="map-land" id="land-fe" aria-hidden="true"></svg>
+        <div class="inset">
+          <svg class="map-land" id="land-ba" aria-hidden="true"></svg>
+          <span class="inset-cap">Северный бассейн</span>
+        </div>
+        <span class="city" id="city-vl">Владивосток</span>
+        <div class="pins" role="tablist" aria-label="Моря промысла">
+          <button class="pin" role="tab" data-sea="0" id="tab-0" aria-controls="sea-panel"><i></i><span>Берингово</span></button>
+          <button class="pin" role="tab" data-sea="1" id="tab-1" aria-controls="sea-panel"><i></i><span>Охотское</span></button>
+          <button class="pin" role="tab" data-sea="2" id="tab-2" aria-controls="sea-panel"><i></i><span>Японское</span></button>
+          <button class="pin" role="tab" data-sea="3" id="tab-3" aria-controls="sea-panel"><i></i><span>Баренцево</span></button>
+        </div>
+      </div>
+      <div class="panel" id="sea-panel" role="tabpanel" aria-live="polite">
+        <p class="panel-basin" id="p-basin">Дальневосточный бассейн</p>
+        <h3 class="panel-h" id="p-name">Охотское море</h3>
+        <p class="panel-cap">Квоты на&nbsp;добычу, тонн</p>
+        <ul class="bars" id="p-bars"></ul>
+        <p class="src">Данные&nbsp;— карта «Флот и&nbsp;зоны промысла», <a href="https://www.russiancrab.ru/fleet/" target="_blank" rel="noopener">russiancrab.ru/fleet</a>. Береговая линия&nbsp;— Natural&nbsp;Earth, изобаты условные.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Из моря — живым: путь по шагам ── -->
+<section class="sheet live-sec" id="live" data-theme="light" aria-labelledby="live-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Как краб остаётся живым</p>
+      <h2 id="live-h" class="h2 split">Из&nbsp;моря&nbsp;— живым</h2>
+    </div>
+    <div class="path">
+      <div class="path-media" aria-hidden="true">
+        <div class="pm"><img src="img/catch-wide.webp" alt="" width="1000" height="485" loading="lazy"></div>
+        <div class="pm"><img src="img/deck.webp" alt="" width="1400" height="788" loading="lazy"></div>
+        <div class="pm"><img src="img/crates.webp" alt="" width="900" height="675" loading="lazy"></div>
+        <div class="pm"><img src="img/vladivostok.webp" alt="" width="1400" height="934" loading="lazy"></div>
+        <div class="path-meter"><span id="pm-n" class="num">01</span>/04</div>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="step-n num">01</span><h3>Вылов</h3><p>Краболовы ведут промысел в&nbsp;экологически чистых районах дальневосточных морей и&nbsp;Баренцева моря. Улов поднимают на&nbsp;палубу ловушками.</p><img class="step-ph" src="img/catch-wide.webp" alt="Ловушку с крабом поднимают на борт" width="1000" height="485" loading="lazy"></li>
+        <li class="step"><span class="step-n num">02</span><h3>На&nbsp;борту</h3><p>Суда оснащены специальным технологическим оборудованием для работы с&nbsp;живой продукцией и&nbsp;приготовления варено-мороженой.</p><img class="step-ph" src="img/deck.webp" alt="Палуба краболова сверху: ловушки и ящики с уловом" width="1400" height="788" loading="lazy"></li>
+        <li class="step"><span class="step-n num">03</span><h3>Живовоз</h3><p>Улов хранится и&nbsp;перевозится в&nbsp;ёмкостях с&nbsp;охлаждённой забортной водой, прошедшей фильтрацию и&nbsp;бактерицидную очистку. Температура постоянная, идёт аэрация.</p>
+          <ul class="tank" aria-label="Условия в ёмкостях"><li>охлаждённая забортная вода</li><li>фильтрация</li><li>бактерицидная очистка</li><li>постоянная температура</li><li>аэрация</li></ul><img class="step-ph" src="img/crates.webp" alt="Ящики с крабом в трюме" width="900" height="675" loading="lazy"></li>
+        <li class="step"><span class="step-n num">04</span><h3>Клиенту</h3><p>Сохраняя высокое качество натурального продукта, доставляем краб клиентам в&nbsp;разные страны. Живой краб для Китая и&nbsp;Южной Кореи ведут отдельные менеджеры.</p><a class="lnk" href="#contacts">Связаться с&nbsp;отделом продаж</a><img class="step-ph" src="img/vladivostok.webp" alt="Владивосток, порт и мост" width="1400" height="934" loading="lazy"></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ── Продукция ── -->
+<section class="night prod" id="products" aria-labelledby="prod-h">
+  <div class="wrap">
+    <div class="sec-head row">
+      <div>
+        <p class="eyebrow">Продукция</p>
+        <h2 id="prod-h" class="h2 split">Шесть видов краба на&nbsp;самый взыскательный вкус</h2>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Вид продукции">
+        <button role="tab" aria-selected="true" aria-controls="t-alive" id="b-alive">Живой краб</button>
+        <button role="tab" aria-selected="false" aria-controls="t-frozen" id="b-frozen" tabindex="-1">Варено-мороженый</button>
+      </div>
+    </div>
+
+    <div class="tabp" id="t-alive" role="tabpanel" aria-labelledby="b-alive">
+      <ul class="species">
+        <li class="sp" data-tilt><div class="sp-ph"><img src="img/sp-kamchatka.webp" alt="Камчатский краб" width="480" height="382" loading="lazy"></div>
+          <h3>Камчатский краб</h3><dl><div><dt>Карапакс</dt><dd class="num">150 мм</dd></div><div><dt>Промысел</dt><dd>июнь – декабрь</dd></div><div><dt>Поставка</dt><dd>октябрь – январь</dd></div><div><dt>Моря</dt><dd>Охотское, Баренцево</dd></div></dl></li>
+        <li class="sp" data-tilt><div class="sp-ph"><img src="img/sp-blue.webp" alt="Синий краб" width="480" height="382" loading="lazy"></div>
+          <h3>Синий краб</h3><dl><div><dt>Карапакс</dt><dd class="num">140–180 мм</dd></div><div><dt>Промысел</dt><dd>январь – декабрь</dd></div><div><dt>Поставка</dt><dd>январь – декабрь</dd></div><div><dt>Моря</dt><dd>Охотское, Берингово</dd></div></dl></li>
+        <li class="sp" data-tilt><div class="sp-ph"><img src="img/sp-equal.webp" alt="Равношипый краб" width="480" height="333" loading="lazy"></div>
+          <h3>Равношипый краб</h3><dl><div><dt>Карапакс</dt><dd class="num">257 мм</dd></div><div><dt>Промысел</dt><dd>январь – декабрь</dd></div><div><dt>Поставка</dt><dd>январь – декабрь</dd></div><div><dt>Моря</dt><dd>Охотское</dd></div></dl></li>
+        <li class="sp" data-tilt><div class="sp-ph"><img src="img/sp-opilio.webp" alt="Краб-стригун опилио" width="480" height="382" loading="lazy"></div>
+          <h3>Краб-стригун опилио</h3><dl><div><dt>Карапакс</dt><dd class="num">140–174 мм</dd></div><div><dt>Промысел</dt><dd>январь – декабрь</dd></div><div><dt>Моря</dt><dd>Охотское, Берингово, Японское</dd></div></dl></li>
+        <li class="sp" data-tilt><div class="sp-ph"><img src="img/sp-bairdi.webp" alt="Краб-стригун Бэрда" width="480" height="382" loading="lazy"></div>
+          <h3>Краб-стригун Бэрда</h3><dl><div><dt>Карапакс</dt><dd class="num">180 мм</dd></div><div><dt>Промысел</dt><dd>январь – декабрь</dd></div><div><dt>Моря</dt><dd>Охотское, Берингово</dd></div></dl></li>
+        <li class="sp" data-tilt><div class="sp-ph"><img src="img/sp-hairy.webp" alt="Волосатый четырёхугольный краб" width="480" height="382" loading="lazy"></div>
+          <h3>Волосатый четырёхугольный краб</h3><dl><div><dt>Карапакс</dt><dd class="num">150 мм</dd></div><div><dt>Промысел</dt><dd>сентябрь – май</dd></div><div><dt>Моря</dt><dd>Японское</dd></div></dl></li>
+      </ul>
+    </div>
+
+    <div class="tabp" id="t-frozen" role="tabpanel" aria-labelledby="b-frozen" hidden>
+      <div class="frozen">
+        <figure class="ph frozen-ph"><img src="img/cooking.webp" alt="Повар готовит краба" width="1200" height="800" loading="lazy"></figure>
+        <ol class="fsteps">
+          <li><b class="num">−40&nbsp;°C</b><span>Отборные секции конечностей варим в&nbsp;морской воде и&nbsp;быстро замораживаем в&nbsp;воздушном потоке при&nbsp;−40&nbsp;°C</span></li>
+          <li><b>Глазурь</b><span>Секции глазируют морской водой: глазурь сохраняет вкус, аромат и&nbsp;нежную текстуру крабового мяса</span></li>
+          <li><b>На&nbsp;борту</b><span>Прямо на&nbsp;борту упаковываем продукцию в&nbsp;коробки</span></li>
+          <li><b>ХАССП</b><span>Готовая продукция производится по&nbsp;стандартам системы сертификации ХАССП</span></li>
+        </ol>
+      </div>
+      <p class="frozen-line">В&nbsp;линейке: мороженые конечности камчатского, синего, равношипого, опилио и&nbsp;Бэрда, целые варено-мороженые крабы, полуфабрикаты и&nbsp;консервы.</p>
+    </div>
+
+    <div class="prod-foot">
+      <a class="btn btn-red" href="#contacts" data-mag><span>Запросить поставку</span></a>
+      <a class="btn btn-line" href="https://www.russiancrab.ru/about/" target="_blank" rel="noopener" data-mag><span>Каталог продукции (RU/EN)</span></a>
+      <a class="lnk" href="https://www.russiancrab.ru/production/roznica/" target="_blank" rel="noopener">Розничная линейка и&nbsp;интернет-магазин</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Флот ── -->
+<section class="sheet fleet" id="fleet" data-theme="light" aria-labelledby="fleet-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Флот</p>
+      <h2 id="fleet-h" class="h2 split">Один из&nbsp;самых крупных флотов среди российских крабодобывающих компаний</h2>
+    </div>
+    <div class="fleet-nums">
+      <div class="fn"><b class="num" data-count="34">34</b><span>краболова для вылова и&nbsp;перевозки живого краба</span></div>
+      <div class="fn"><b class="num" data-count="9">9</b><span>краболовов-процессоров&nbsp;— переработка улова в&nbsp;варено-мороженую продукцию</span></div>
+      <div class="fn fn-new"><b class="num" data-count="13">13</b><span>краболовов строятся на&nbsp;российских верфях, проект 5712LS</span></div>
+    </div>
+  </div>
+  <div class="names" aria-label="Названия судов действующего флота">
+    <div class="names-row" id="names-a">Алаид · Алдан · Алеут · Алтын · Амазар · Амур · Анабар · Артур · Асача · Аскольд · Аякс · Баргузин · Бикин · Гамов · Горин · Енисей · Капитан Александров · Капитан Егоров · Капитан Фирсов · Каюм · Крымский · Лазурит · Назимов · Нефритовый · Невер · Ниман · Новик · Обаятельный · Сартанг · Тугур · Тунгир · Ультимат · Ультимат 1 · Хивач ·&nbsp;</div>
+    <div class="names-row alt" id="names-b">Процессоры: Алестар · Алчан · Вилюй · Иркут · Поронай · Флагман · Капитан Дудник · Капитан Манжолин · Капитан Сковпен ·&nbsp;</div>
+  </div>
+  <div class="wrap">
+    <div class="fleet-grid">
+      <figure class="ph reveal-ph fg-a"><img src="img/vessel-sea.webp" alt="Краболов «Капитан Сковпен» на ходу в море" width="1200" height="800" loading="lazy"><figcaption>«Капитан Сковпен»</figcaption></figure>
+      <figure class="ph reveal-ph fg-b"><img src="img/ice.webp" alt="Краболов «Капитан Егоров» во льду у причала" width="1020" height="679" loading="lazy"><figcaption>«Капитан Егоров»: ходовые испытания завершены, март&nbsp;2024</figcaption></figure>
+      <figure class="ph reveal-ph fg-c"><img src="img/launch.webp" alt="Спуск нового краболова на воду" width="1200" height="800" loading="lazy"><figcaption>Спуск на&nbsp;воду, сентябрь&nbsp;2026</figcaption></figure>
+      <div class="fg-txt">
+        <h3>Одни из&nbsp;первых в&nbsp;мире</h3>
+        <p>Новые суда&nbsp;— одни из&nbsp;первых в&nbsp;мире специализированных краболовов: раньше на&nbsp;промысле краба чаще использовали переоборудованные рыболовецкие шхуны азиатской или ещё советской постройки.</p>
+        <p>В&nbsp;проект вложены опыт промысла и&nbsp;учёт сурового климата: больше сохранность улова, безопаснее и&nbsp;комфортнее экипажу.</p>
+        <figure class="project"><img src="img/project.webp" alt="Краболов проекта 5712LS — визуализация" width="880" height="420" loading="lazy"><figcaption>Визуализация проекта</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Ответственность и новости ── -->
+<section class="night esg" id="esg" aria-labelledby="esg-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">ESG</p>
+      <h2 id="esg-h" class="h2 split">Только рациональный и&nbsp;ответственный подход к&nbsp;рыболовству сохраняет изобилие морских видов</h2>
+    </div>
+    <ul class="esg-list">
+      <li data-spot><b>MSC</b><p>Промысел сертифицирован по&nbsp;стандартам Морского попечительского совета (Marine Stewardship Council) и&nbsp;соответствует принципам рационального рыболовства.</p></li>
+      <li data-spot><b>АСРФ</b><p>АО&nbsp;«Русский Краб»&nbsp;— участник Ассоциации судовладельцев рыбопромыслового флота.</p></li>
+      <li data-spot><b>РБК · Forbes</b><p>В&nbsp;числе лучших работодателей России: компания сохранила позиции в&nbsp;рейтингах Forbes и&nbsp;РБК (ноябрь&nbsp;2026).</p></li>
+    </ul>
+    <div class="news">
+      <h3 class="news-h">Новости</h3>
+      <ul>
+        <li><time datetime="2026-11-10">10 ноября 2026</time><a href="https://www.russiancrab.ru/news/" target="_blank" rel="noopener">В числе лучших работодателей России. «Русский Краб» сохранил позиции в рейтингах Forbes и РБК</a></li>
+        <li><time datetime="2026-09-27">27 сентября 2026</time><a href="https://www.russiancrab.ru/news/" target="_blank" rel="noopener">«Русский Краб» вошёл в число лучших экспортёров страны</a></li>
+        <li><time datetime="2026-09-11">11 сентября 2026</time><a href="https://www.russiancrab.ru/news/" target="_blank" rel="noopener">Новое судно «Русского Краба» спущено на воду</a></li>
+      </ul>
+      <a class="lnk" href="https://www.russiancrab.ru/news/" target="_blank" rel="noopener">Все новости</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Контакты ── -->
+<section class="contacts" id="contacts" aria-labelledby="ct-h">
+  <div class="ct-bg" aria-hidden="true"><img src="img/sea-top.webp" alt="" width="1200" height="1320" loading="lazy"></div>
+  <div class="wrap ct-wrap">
+    <div class="ct-head">
+      <p class="eyebrow">Партнёрам</p>
+      <h2 id="ct-h" class="h2 split">Мы открыты для сотрудничества</h2>
+      <p class="sub">Рады видеть в&nbsp;числе наших партнёров тех, кто держит курс на&nbsp;рост и&nbsp;развитие.</p>
+    </div>
+    <ul class="dir">
+      <li><span class="dir-k">Живой краб · Китай</span><b>Александр Касюк</b><a href="mailto:KasyukAA@russiancrab.ru">KasyukAA@russiancrab.ru</a><span class="num">доб. 4019</span></li>
+      <li><span class="dir-k">Живой краб · Южная Корея</span><b>Евгений Ли</b><a href="mailto:Evgeniy.Li@russiancrab.ru">Evgeniy.Li@russiancrab.ru</a><span class="num">доб. 4621</span></li>
+      <li><span class="dir-k">Готовая продукция</span><b>Евгения Сидоренко</b><a href="mailto:SidorenkoEV@russiancrab.ru">SidorenkoEV@russiancrab.ru</a><span class="num">доб. 4043</span></li>
+      <li><span class="dir-k">Продажи в России</span><b>Никита Данюкин</b><a href="mailto:DanyukinNV@russiancrab.ru">DanyukinNV@russiancrab.ru</a></li>
+      <li><span class="dir-k">Начальник отдела продаж</span><b>Пётр Подлесный</b><a href="mailto:Petr.Podlesnyi@russiancrab.ru">Petr.Podlesnyi@russiancrab.ru</a><span class="num">доб. 4628</span></li>
+      <li><span class="dir-k">Работа в море</span><b>Для плавсостава</b><a href="mailto:rabota@russiancrab.ru">rabota@russiancrab.ru</a><span class="num">доб. 4014, 4640, 4670, 4671</span></li>
+    </ul>
+    <form class="form" id="form" novalidate>
+      <h3>Написать нам</h3>
+      <label class="fld"><span>Имя</span><input name="name" autocomplete="name"></label>
+      <label class="fld"><span>Тема</span><select name="topic"><option>Закупка живого краба</option><option>Готовая продукция</option><option>Тендеры</option><option>Работа в море</option><option>Другое</option></select></label>
+      <label class="fld"><span>E-mail *</span><input name="email" type="email" required autocomplete="email"></label>
+      <label class="fld"><span>Телефон *</span><input name="phone" type="tel" required autocomplete="tel"></label>
+      <label class="fld fld-w"><span>Комментарий</span><textarea name="msg" rows="3"></textarea></label>
+      <label class="chk"><input type="checkbox" required><span>Согласен на&nbsp;обработку персональных данных по&nbsp;<a href="https://www.russiancrab.ru/" target="_blank" rel="noopener">политике</a> компании</span></label>
+      <button class="btn btn-red" type="submit" data-mag><span>Отправить</span></button>
+      <p class="form-msg" id="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ft" data-theme="dark">
+  <div class="wrap ft-wrap">
+    <div class="ft-brand"><b>Русский Краб</b><span>Из глубин морей&nbsp;— в&nbsp;любую точку мира</span></div>
+    <address>690090, Приморский край, г.&nbsp;Владивосток, ул.&nbsp;Западная,&nbsp;7<br><a href="tel:+74232643737">+7 (423) 264-37-37</a><br><a href="mailto:office@russiancrab.ru">office@russiancrab.ru</a></address>
+    <nav class="ft-nav" aria-label="Разделы"><a href="#about">О компании</a><a href="#seas">Промысел</a><a href="#products">Продукция</a><a href="#fleet">Флот</a><a href="#esg">ESG</a><a href="https://www.russiancrab.ru/tenders/" target="_blank" rel="noopener">Тендеры</a><a href="https://www.russiancrab.ru/career/" target="_blank" rel="noopener">Карьера</a></nav>
+    <p class="ft-note">© «Русский Краб», 2026. Концепция редизайна сайта: макет, не официальный сайт компании. Фото и данные&nbsp;— с&nbsp;russiancrab.ru.</p>
+  </div>
+</footer>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Меню"><a href="#about">О компании</a><a href="#seas">Промысел</a><a href="#live">Из моря — живым</a><a href="#products">Продукция</a><a href="#fleet">Флот</a><a href="#esg">ESG</a><a href="#contacts">Контакты</a></nav>
+  <div class="menu-lang"><a href="#" aria-current="true">RU</a><a href="https://www.russiancrab.ru/en/" lang="en">EN</a><a href="https://www.russiancrab.ru/jp/" lang="ja">日本</a><a href="https://www.russiancrab.ru/kr/" lang="ko">한국</a></div>
+  <a class="btn btn-red" href="https://www.russiancrab.ru/"><span>Интернет-магазин</span></a>
+</div>
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
+
+<div class="cur" aria-hidden="true">
+  <svg viewBox="0 0 40 40" width="40" height="40"><g class="cl-a"><path d="M20 21 C12 19 8 12 11 5 C15 9 18 11 20 15Z"/></g><g class="cl-b"><path d="M20 21 C28 19 32 12 29 5 C25 9 22 11 20 15Z"/></g><circle cx="20" cy="23" r="2.2"/></svg>
+</div>
+
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="geo.js" defer></script>
+<script src="hero.js" defer></script>
+<script src="site.js" defer></script>
+</body>
+</html>

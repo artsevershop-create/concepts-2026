@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>(function(r){r.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('anim')}catch(e){}setTimeout(function(){r.classList.remove('anim')},4500)})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ВГК — Восточная горнорудная компания: уголь Сахалина, конвейер 23 км, порт Шахтёрск</title>
+<meta name="description" content="Концепция редизайна сайта ООО «Восточная горнорудная компания»: бурый уголь 3Б и каменный Д с Солнцевского разреза, магистральный конвейер к порту Шахтёрск, отгрузка в страны АТР.">
+<meta name="theme-color" content="#0D1417">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ВГК — уголь Сахалина от забоя до борта судна">
+<meta property="og:description" content="Бурый уголь 3Б и каменный Д с Солнцевского разреза, конвейер 23 км, порт Шахтёрск, отгрузка в страны АТР.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ООО «Восточная горнорудная компания»","alternateName":["ВГК","EMCO"],"url":"https://eastmining.ru/","email":"info@eastmining.ru","telephone":"+7 (4242) 491-800","address":[{"@type":"PostalAddress","addressLocality":"Южно-Сахалинск","postalCode":"693004","streetAddress":"проспект Мира, 420","addressCountry":"RU"},{"@type":"PostalAddress","addressLocality":"Москва","postalCode":"123100","streetAddress":"1-й Красногвардейский проезд, 15","addressCountry":"RU"}]}</script>
+<link rel="icon" href="img/logo-light.svg">
+<link rel="preload" href="fonts/sg-800-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/pit-pano.webp" as="image" fetchpriority="high" media="(min-width:701px)">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sections.css">
+<script src="../../kit/vendor/gsap.min.js" defer></script>
+<script src="../../kit/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../kit/vendor/lenis.min.js" defer></script>
+<script src="../../kit/kit.js" defer></script>
+<script src="map.js" defer></script>
+<script src="hero.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<!-- курсор: ролик конвейера, крутится от движения -->
+<div class="roll" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><g class="roll-s" stroke="currentColor" stroke-width="1.6"><path d="M12 4.5v15M5.5 8.2l13 7.6M5.5 15.8l13-7.6"/></g><circle cx="12" cy="12" r="2.2" fill="currentColor"/></svg></div>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="hdr" data-header>
+  <a class="brand" href="#top" aria-label="ВГК — Восточная горнорудная компания, наверх">
+    <img class="brand-l" src="img/logo-light.svg" alt="" width="140" height="40">
+    <img class="brand-d" src="img/logo.svg" alt="" width="140" height="40">
+  </a>
+  <nav class="nav" data-menu aria-label="Разделы">
+    <a href="#chain">Путь угля</a>
+    <a href="#coal">Уголь</a>
+    <a href="#fleet">Техника</a>
+    <a href="#company">Компания</a>
+    <a href="#career">Работа</a>
+    <a href="#contacts">Контакты</a>
+    <a class="nav-tel" href="tel:+74242491800">+7 (4242) 491-800</a>
+  </nav>
+  <a class="hdr-tel num" href="tel:+74242491800">+7 (4242) 491-800</a>
+  <a class="btn hdr-cta" href="#supply" data-magnetic><span>Запросить поставку</span></a>
+  <button class="burger" type="button" data-burger aria-expanded="false" aria-label="Меню"></button>
+</header>
+
+<main id="main">
+<!-- Первый экран: горизонтальная история «разрез → конвейер → порт → судно» -->
+<section class="hero" id="top" data-theme="night" aria-labelledby="hero-h">
+  <div class="h-head">
+    <p class="h-kick"><span class="dot" aria-hidden="true"></span>ООО «Восточная горнорудная компания» · Сахалин, Углегорский район</p>
+    <h1 id="hero-h" class="h-h">
+      <span class="ln l1"><span>Уголь Сахалина&nbsp;—</span></span>
+      <span class="ln l2"><span>от&nbsp;забоя до&nbsp;<em>борта судна</em></span></span>
+    </h1>
+    <p class="h-lead">Энергетический бурый уголь 3Б и&nbsp;каменный Д. Добываем на&nbsp;Солнцевском разрезе, ведём к&nbsp;своему порту Шахтёрск и&nbsp;грузим на&nbsp;суда в&nbsp;страны АТР. Запасы на&nbsp;госбалансе&nbsp;— <span class="num">более 300&nbsp;млн&nbsp;т</span>.</p>
+    <div class="h-cta">
+      <a class="btn btn-main" href="#supply" data-magnetic><span>Запросить поставку</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+      <a class="btn btn--ghost" href="#coal"><span>Марки и&nbsp;калорийность</span></a>
+    </div>
+  </div>
+
+  <figure class="h-band">
+    <picture>
+      <source media="(max-width:700px)" srcset="img/pit-pano-m.webp">
+      <img src="img/pit-pano.webp" alt="Солнцевский угольный разрез: уступы карьера, самосвалы и экскаваторы на горизонтах" width="1920" height="440" fetchpriority="high">
+    </picture>
+    <figcaption><span class="km num">0&nbsp;км</span> Солнцевский угольный разрез</figcaption>
+  </figure>
+
+  <div class="h-line">
+    <canvas class="belt" aria-hidden="true"></canvas>
+    <svg class="ship" viewBox="0 0 300 120" aria-hidden="true">
+      <!-- схема: судопогрузочная машина и балкер (условное изображение) -->
+      <g class="loader" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 44h96l18 10"/><path d="M30 44v58M24 102h12M60 44v58M54 102h12"/><path d="M30 70l30-26M60 70L30 44"/>
+        <path d="M120 54v14"/>
+      </g>
+      <g class="hull">
+        <path class="hold" d="M104 77c18-9 30-12 46-12s34 4 52 12z"/>
+        <path d="M78 76h214l-14 34H96z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M244 76V52h26v24M250 58h14M250 64h14" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M70 112h232" stroke="currentColor" stroke-width="1" stroke-dasharray="3 5" fill="none" class="sea"/>
+      </g>
+    </svg>
+    <ul class="h-trust">
+      <li class="st st-1"><b class="num">13,5&nbsp;млн&nbsp;т</b><span>годовой объём добычи на&nbsp;разрезе</span></li>
+      <li class="st st-2"><b class="num">23&nbsp;км</b><span>магистральный конвейер к&nbsp;порту</span></li>
+      <li class="st st-3"><b class="num">10,2&nbsp;тыс.&nbsp;т/ч</b><span>береговой погрузочный комплекс, порт Шахтёрск</span></li>
+    </ul>
+    <p class="h-live" aria-live="off"><span class="lv-k">Порт Шахтёрск, расчёт по&nbsp;мощности</span> за&nbsp;<span class="num lv-t">0:00</span> на&nbsp;странице&nbsp;— <b class="num lv-n">0&nbsp;т</b> угля в&nbsp;трюм</p>
+  </div>
+  <p class="h-src">Цифры: <a class="link" href="https://eastmining.ru/" rel="noopener">eastmining.ru</a>, раздел «Бизнес-модель»</p>
+</section>
+<!-- Сигнатурный момент: закреплённая горизонтальная сцена «разрез → конвейер → порт → судно» -->
+<section class="chain" id="chain" data-theme="night" aria-labelledby="chain-h">
+  <div class="cn-pin">
+    <div class="cn-head">
+      <h2 id="chain-h" class="cn-h" data-split>Путь угля: от&nbsp;забоя до&nbsp;трюма</h2>
+      <p class="cn-read" aria-hidden="true"><span class="cn-km num">0,0</span><span class="cn-u">км по&nbsp;ленте</span><span class="cn-stage">Солнцевский разрез</span></p>
+    </div>
+    <div class="cn-track">
+      <article class="cn-p" data-km="0" data-stage="Солнцевский разрез">
+        <figure class="cn-ph"><img src="img/pit.webp" srcset="img/pit-s.webp 760w, img/pit.webp 1600w" sizes="(max-width:900px) 100vw, 46vw" alt="Экскаваторы и самосвалы на угольном пласте Солнцевского разреза" width="1380" height="920" loading="lazy"></figure>
+        <div class="cn-tx">
+          <p class="cn-k"><span class="km num">0&nbsp;км</span> Добыча</p>
+          <h3>Солнцевский угольный разрез</h3>
+          <p>Открытая добыча в&nbsp;Углегорском районе с&nbsp;1987&nbsp;года. Сейчас&nbsp;— участки «Южный-1» и&nbsp;«Южный-2».</p>
+          <dl class="cn-f">
+            <div><dt class="num">13,5&nbsp;млн&nbsp;т</dt><dd>годовой объём добычи</dd></div>
+            <div><dt class="num">22–23&nbsp;м³</dt><dd>ковши экскаваторов&nbsp;— единственные на&nbsp;Сахалине</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="cn-p" data-km="23" data-stage="Магистральный конвейер">
+        <figure class="cn-ph"><img src="img/belt.webp" srcset="img/belt-s.webp 760w, img/belt.webp 1600w" sizes="(max-width:900px) 100vw, 46vw" alt="Ленточный конвейер с углём и рабочий в каске рядом" width="1380" height="920" loading="lazy"></figure>
+        <div class="cn-tx">
+          <p class="cn-k"><span class="km num">0&nbsp;→&nbsp;23&nbsp;км</span> Транспорт</p>
+          <h3>Магистральный конвейер к&nbsp;порту</h3>
+          <p>Лента вместо колонны самосвалов: уголь идёт от&nbsp;разреза к&nbsp;морю по&nbsp;конвейеру. Основной этап строительства компания начала в&nbsp;2020&nbsp;году.</p>
+          <dl class="cn-f">
+            <div><dt class="num">23&nbsp;км</dt><dd>между месторождением и&nbsp;портом</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="cn-p" id="port" data-km="23" data-stage="Порт Шахтёрск">
+        <figure class="cn-ph"><img src="img/port.webp" srcset="img/port-s.webp 760w, img/port.webp 1600w" sizes="(max-width:900px) 100vw, 46vw" alt="Порт Шахтёрск с высоты: мол, причал, склад угля и буксир в бухте" width="1601" height="1200" loading="lazy"></figure>
+        <div class="cn-tx">
+          <p class="cn-k"><span class="km num">23&nbsp;км</span> Хранение</p>
+          <h3>Свой порт Шахтёрск</h3>
+          <p>Морской угольный порт в&nbsp;составе компании с&nbsp;2013&nbsp;года, со&nbsp;статусом свободного порта.</p>
+          <dl class="cn-f">
+            <div><dt class="num">3&nbsp;млн&nbsp;т</dt><dd>вместимость склада</dd></div>
+            <div><dt class="num">4,5&nbsp;км</dt><dd>конвейерная система порта</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="cn-p" data-km="23" data-stage="Погрузка">
+        <figure class="cn-ph"><img src="img/grab.webp" srcset="img/grab-s.webp 760w, img/grab.webp 1600w" sizes="(max-width:900px) 100vw, 46vw" alt="Грейфер высыпает уголь в трюм судна" width="1380" height="920" loading="lazy"></figure>
+        <div class="cn-tx">
+          <p class="cn-k"><span class="km num">23&nbsp;км</span> Отгрузка</p>
+          <h3>Погрузка на&nbsp;суда</h3>
+          <p>С берегового погрузочного комплекса уголь уходит к&nbsp;судам. На&nbsp;фото&nbsp;— перегрузка грейфером в&nbsp;трюм.</p>
+          <dl class="cn-f">
+            <div><dt class="num">10,2&nbsp;тыс.&nbsp;т/ч</dt><dd>мощность берегового погрузочного комплекса</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="cn-p" data-km="23" data-stage="Рынки АТР">
+        <figure class="cn-ph"><img src="img/ships.webp" srcset="img/ships-s.webp 760w, img/ships.webp 1600w" sizes="(max-width:900px) 100vw, 46vw" alt="Балкеры и буксиры на рейде у Шахтёрска" width="1380" height="920" loading="lazy"></figure>
+        <div class="cn-tx">
+          <p class="cn-k"><span class="km num">→</span> Экспорт</p>
+          <h3>На&nbsp;рынки стран АТР</h3>
+          <p>Один из&nbsp;крупнейших российских экспортёров бурого угля в&nbsp;Азиатско-Тихоокеанский регион. Короткое плечо до&nbsp;рынков с&nbsp;растущим потреблением.</p>
+          <a class="btn btn-main" href="#supply" data-magnetic><span>Запросить поставку</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        </div>
+      </article>
+    </div>
+    <canvas class="cn-belt" aria-hidden="true"></canvas>
+  </div>
+  <p class="cn-src">Источники: <a class="link" href="https://eastmining.ru/" rel="noopener">eastmining.ru</a> («Бизнес-модель»), <a class="link" href="https://www.eastmining.ru/predpriiatiia/" rel="noopener">«Активы»</a>, <a class="link" href="https://www.eastmining.ru/o-kompanii/" rel="noopener">«О компании»</a>, <a class="link" href="https://www.eastmining.ru/en/about-the-company/" rel="noopener">About the company</a>. Фото: фотобанк ВГК.</p>
+</section>
+
+<!-- Лист: уголь и качество -->
+<section class="sheet coal" id="coal" aria-labelledby="coal-h">
+  <div class="wrap">
+    <div class="co-top">
+      <p class="eyebrow">Продукция</p>
+      <h2 id="coal-h" data-split>Энергетический уголь двух марок</h2>
+      <p class="co-lead" data-reveal>Угли участка недр «Южный» Солнцевского месторождения. В&nbsp;портфеле компании также антрациты, природные термоантрациты и&nbsp;коксующиеся угли марок ГЖ, Ж, К.</p>
+    </div>
+    <div class="co-marks">
+      <article class="mark" data-reveal>
+        <p class="mark-n">3Б</p>
+        <h3>Бурый уголь</h3>
+        <p>Основной экспортный продукт: компания&nbsp;— один из&nbsp;крупнейших российских экспортёров бурого угля в&nbsp;страны АТР.</p>
+      </article>
+      <article class="mark" data-reveal>
+        <p class="mark-n">Д</p>
+        <h3>Каменный уголь, длиннопламенный</h3>
+        <p>Энергетический каменный уголь с&nbsp;того&nbsp;же месторождения.</p>
+      </article>
+      <figure class="co-ph" data-img><img src="img/coal.webp" srcset="img/coal-s.webp 760w, img/coal.webp 1600w" sizes="(max-width:1100px) 100vw, 40vw" alt="Россыпь добытого угля на дороге разреза, за ней самосвал и погрузчик" width="1380" height="920" decoding="async"></figure>
+    </div>
+
+    <div class="qual">
+      <div class="q-head">
+        <h3>Пределы колебаний показателей качества</h3>
+        <p>Отрезок&nbsp;— диапазон по&nbsp;участку «Южный». Точные показатели партии&nbsp;— в&nbsp;сертификате к&nbsp;поставке.</p>
+      </div>
+      <ul class="ranges">
+        <li style="--a:51.4;--b:85.7"><span class="r-n">Низшая теплота сгорания рабочего топлива, Q<sub>i</sub><sup>r</sup></span><b class="num">3&nbsp;600–6&nbsp;000 ккал/кг</b><i class="r-bar" aria-hidden="true"><i></i></i><em class="r-s num" aria-hidden="true">0<span>7&nbsp;000</span></em></li>
+        <li style="--a:81.3;--b:99.3"><span class="r-n">Высшая теплота сгорания сухого беззольного угля, Q<sub>s</sub><sup>daf</sup></span><b class="num">6&nbsp;100–7&nbsp;450 ккал/кг</b><i class="r-bar" aria-hidden="true"><i></i></i><em class="r-s num" aria-hidden="true">0<span>7&nbsp;500</span></em></li>
+        <li style="--a:14;--b:62.5"><span class="r-n">Зольность сухого угля, A<sup>d</sup></span><b class="num">5,6–25&nbsp;%</b><i class="r-bar" aria-hidden="true"><i></i></i><em class="r-s num" aria-hidden="true">0<span>40&nbsp;%</span></em></li>
+        <li style="--a:25.5;--b:55"><span class="r-n">Влага рабочего топлива, W<sub>t</sub><sup>r</sup></span><b class="num">10,2–22&nbsp;%</b><i class="r-bar" aria-hidden="true"><i></i></i><em class="r-s num" aria-hidden="true">0<span>40&nbsp;%</span></em></li>
+        <li style="--a:61.7;--b:85.5"><span class="r-n">Выход летучих веществ, V<sup>daf</sup></span><b class="num">37,0–51,3&nbsp;%</b><i class="r-bar" aria-hidden="true"><i></i></i><em class="r-s num" aria-hidden="true">0<span>60&nbsp;%</span></em></li>
+        <li style="--a:12;--b:64"><span class="r-n">Сера общая в&nbsp;сухом угле, S<sub>t</sub><sup>d</sup></span><b class="num">0,12–0,64&nbsp;%</b><i class="r-bar" aria-hidden="true"><i></i></i><em class="r-s num" aria-hidden="true">0<span>1&nbsp;%</span></em></li>
+      </ul>
+      <div class="petro">
+        <h3>Петрографический состав</h3>
+        <div class="pt-bar" role="img" aria-label="Витринит 84–91 %, микстинит 6–7 %, липтинит 3–4 %, фюзенит 1–3 %">
+          <i style="--w:87.5"></i><i style="--w:6.5"></i><i style="--w:3.5"></i><i style="--w:2"></i>
+        </div>
+        <ul class="pt-l">
+          <li><b class="num">84–91&nbsp;%</b> витринит</li>
+          <li><b class="num">6–7&nbsp;%</b> микстинит</li>
+          <li><b class="num">3–4&nbsp;%</b> липтинит</li>
+          <li><b class="num">1–3&nbsp;%</b> фюзенит</li>
+        </ul>
+      </div>
+      <dl class="phys">
+        <div><dt class="num">5,5–65&nbsp;%</dt><dd>показатель механической прочности</dd></div>
+        <div><dt class="num">1,36–0,58</dt><dd>коэффициент размолоспособности</dd></div>
+        <div><dt class="num">32,9–44,3&nbsp;%</dt><dd>показатель термической стойкости</dd></div>
+        <div><dt class="num">SiO₂ 33,7–63,7&nbsp;%</dt><dd>главный компонент золы; Al₂O₃&nbsp;19,2–35,1&nbsp;%</dd></div>
+      </dl>
+      <div class="q-foot">
+        <a class="btn" href="#supply" data-magnetic><span>Запросить спецификацию</span></a>
+        <p class="src">Данные: <a class="link" href="https://www.eastmining.ru/marki-i-kaloriinost-uglia/" rel="noopener">«Марки и&nbsp;калорийность угля»</a>, eastmining.ru</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ночь: техника разреза -->
+<section class="fleet" id="fleet" data-theme="night" aria-labelledby="fleet-h">
+  <figure class="fl-ph" data-img><img src="img/trucks.webp" srcset="img/trucks-s.webp 760w, img/trucks.webp 1600w" sizes="100vw" alt="Ряд карьерных самосвалов БелАЗ с логотипом EMCO на рассвете" width="1600" height="900" decoding="async"></figure>
+  <div class="wrap fl-in">
+    <div class="fl-top">
+      <p class="eyebrow">Техника разреза</p>
+      <h2 id="fleet-h" data-split>Самый технологичный парк горной техники на&nbsp;Сахалине</h2>
+      <p class="fl-lead" data-reveal>BELAZ, Komatsu, Hitachi и&nbsp;другие. Автоматическая система диспетчеризации, ремонтные зоны производителей, сервис&nbsp;— в&nbsp;Углегорском технопарке с&nbsp;2021&nbsp;года.</p>
+    </div>
+    <div class="units">
+      <div class="u-col">
+        <h3><span class="num" data-count>28</span> экскаваторов</h3>
+        <ul class="u-rows" data-kind="dig">
+          <li data-n="6"><span class="u-l num">5&nbsp;м³</span><span class="u-d" aria-hidden="true"></span><span class="u-v num">6</span></li>
+          <li data-n="9"><span class="u-l num">12&nbsp;м³</span><span class="u-d" aria-hidden="true"></span><span class="u-v num">9</span></li>
+          <li data-n="6"><span class="u-l num">22&nbsp;м³</span><span class="u-d" aria-hidden="true"></span><span class="u-v num">6</span></li>
+          <li data-n="7"><span class="u-l num">23&nbsp;м³</span><span class="u-d" aria-hidden="true"></span><span class="u-v num">7</span></li>
+        </ul>
+        <p class="u-sum">Общий объём ковшей&nbsp;— <b class="num">431&nbsp;м³</b></p>
+      </div>
+      <div class="u-col">
+        <h3><span class="num" data-count>130</span> самосвалов</h3>
+        <ul class="u-rows" data-kind="truck">
+          <li data-n="15"><span class="u-l num">60&nbsp;т</span><span class="u-d" aria-hidden="true"></span><span class="u-v num">15</span></li>
+          <li data-n="21"><span class="u-l num">90&nbsp;т</span><span class="u-d" aria-hidden="true"></span><span class="u-v num">21</span></li>
+          <li data-n="25"><span class="u-l num">130&nbsp;т</span><span class="u-d" aria-hidden="true"></span><span class="u-v num">25</span></li>
+          <li data-n="69"><span class="u-l num">220&nbsp;т</span><span class="u-d" aria-hidden="true"></span><span class="u-v num">69</span></li>
+        </ul>
+        <p class="u-sum">Общий тоннаж&nbsp;— <b class="num">21&nbsp;220&nbsp;т</b></p>
+      </div>
+    </div>
+    <p class="src">Одна точка&nbsp;— одна машина. Данные на&nbsp;2021&nbsp;год: <a class="link" href="https://www.eastmining.ru/predpriiatiia/" rel="noopener">«Активы», eastmining.ru</a></p>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="tk-in"><span>Солнцевский разрез</span><span>23&nbsp;км ленты</span><span>Порт Шахтёрск</span><span>3Б · Д</span><span>Рынки АТР</span><span>Солнцевский разрез</span><span>23&nbsp;км ленты</span><span>Порт Шахтёрск</span><span>3Б · Д</span><span>Рынки АТР</span></div></div>
+</section>
+
+<!-- Лист: компания, история, карта -->
+<section class="sheet company" id="company" aria-labelledby="co-h">
+  <div class="wrap">
+    <div class="cm-top">
+      <p class="eyebrow">Компания</p>
+      <h2 id="co-h" data-split>Полный цикл на&nbsp;одном острове</h2>
+      <blockquote class="mission" data-reveal><p>«Внося вклад в&nbsp;обеспечение ключевых потребностей человечества в&nbsp;свете, тепле и&nbsp;энергии, мы развиваем свой бизнес с&nbsp;высокой ответственностью перед природой, территориями присутствия, сотрудниками и&nbsp;обществом».</p><footer>Миссия ВГК</footer></blockquote>
+    </div>
+    <div class="cm-grid">
+      <figure class="map" aria-labelledby="map-cap">
+        <svg class="map-svg" role="img" aria-label="Схема юга Сахалина: Солнцевский разрез, порт Шахтёрск, Углегорск и офис в Южно-Сахалинске"></svg>
+        <figcaption id="map-cap">Сахалин: разрез, конвейер и&nbsp;порт в&nbsp;Углегорском районе, офис&nbsp;— в&nbsp;Южно-Сахалинске. Контур: Natural Earth, точки: OpenStreetMap.</figcaption>
+      </figure>
+      <div class="cm-side">
+        <dl class="reserves">
+          <div data-reveal><dt class="num">&gt;&nbsp;300&nbsp;млн&nbsp;т</dt><dd>запасы угля на&nbsp;Сахалине, утверждены государственным балансом</dd></div>
+          <div data-reveal><dt class="num">&gt;&nbsp;100&nbsp;млн&nbsp;т</dt><dd>разведанные объёмы в&nbsp;Магаданской области</dd></div>
+          <div data-reveal><dt class="num">&gt;&nbsp;1&nbsp;100</dt><dd>человек в&nbsp;штате разреза и&nbsp;ещё более 700&nbsp;у&nbsp;подрядчиков района</dd></div>
+        </dl>
+        <ol class="hist">
+          <li data-reveal><b class="num">1983</b><span>Начало опытно-экспериментальной добычи</span></li>
+          <li data-reveal><b class="num">1987</b><span>Первое в&nbsp;Углегорском районе предприятие открытой добычи</span></li>
+          <li data-reveal><b class="num">2011</b><span>Лицензия на&nbsp;участок «Южный-2», запасы более 130&nbsp;млн&nbsp;т</span></li>
+          <li data-reveal><b class="num">2013</b><span>Создана ВГК: Солнцевское месторождение, антрацит Магадана, порт Шахтёрск</span></li>
+          <li data-reveal><b class="num">2016</b><span>Добыча впервые 4&nbsp;млн&nbsp;т в&nbsp;год; РБК&nbsp;— 50 самых быстрорастущих компаний</span></li>
+          <li data-reveal><b class="num">2018</b><span>Добыча и&nbsp;отгрузка&nbsp;— более 7,5&nbsp;млн&nbsp;т; более 500 новых рабочих мест</span></li>
+          <li data-reveal><b class="num">2020</b><span>Начат основной этап строительства магистрального конвейера</span></li>
+          <li data-reveal><b class="num">сейчас</b><span>13,5&nbsp;млн&nbsp;т в&nbsp;год</span></li>
+        </ol>
+      </div>
+    </div>
+    <p class="src">Источники: <a class="link" href="https://www.eastmining.ru/o-kompanii/" rel="noopener">«О компании»</a>, <a class="link" href="https://www.eastmining.ru/predpriiatiia/" rel="noopener">«Активы»</a>, <a class="link" href="https://eastmining.ru/" rel="noopener">главная</a></p>
+  </div>
+</section>
+
+<!-- Ночь: люди и работа -->
+<section class="career" id="career" data-theme="night" aria-labelledby="ca-h">
+  <div class="wrap">
+    <div class="ca-top">
+      <p class="eyebrow">Работа в&nbsp;ВГК</p>
+      <h2 id="ca-h" data-split>Люди, которые ведут уголь до&nbsp;моря</h2>
+    </div>
+    <div class="ca-grid">
+      <figure class="ca-a" data-img><img src="img/disp.webp" srcset="img/disp-s.webp 760w, img/disp.webp 1600w" sizes="(max-width:900px) 100vw, 45vw" alt="Сотрудник ВГК с рацией руководит движением самосвала" width="1380" height="920" decoding="async"></figure>
+      <figure class="ca-b" data-img><img src="img/watch.webp" srcset="img/watch-s.webp 760w, img/watch.webp 1600w" sizes="(max-width:900px) 50vw, 30vw" alt="Сотрудник в каске EMCO фотографирует балкер на рейде" width="1380" height="920" decoding="async"></figure>
+      <figure class="ca-c" data-img><img src="img/survey.webp" srcset="img/survey-s.webp 760w, img/survey.webp 1600w" sizes="(max-width:900px) 50vw, 30vw" alt="Маркшейдер с теодолитом на уступе разреза" width="1380" height="920" decoding="async"></figure>
+      <div class="ca-tx">
+        <p>Производственные соревнования среди водителей самосвалов и&nbsp;экскаваторов, программа поощрения, Углегорский технопарк, работа с&nbsp;колледжами и&nbsp;вузами.</p>
+        <a class="hot num" href="tel:88002500402">8&nbsp;800&nbsp;250-04-02</a>
+        <p class="hot-n">Горячая линия для соискателей · <a class="link" href="mailto:hr@eastmining.ru">hr@eastmining.ru</a></p>
+        <div class="ca-links">
+          <a class="link" href="https://www.eastmining.ru/proizvodstvennye-sorevnovaniia/sredi-voditelei-samosvalov/" rel="noopener">Соревнование водителей самосвалов</a>
+          <a class="link" href="https://www.eastmining.ru/proizvodstvennye-sorevnovaniia/sredi-voditelei-ekskavatorov/" rel="noopener">Соревнование водителей экскаваторов</a>
+        </div>
+      </div>
+    </div>
+    <div class="news">
+      <h3>Новости</h3>
+      <ul>
+        <li data-reveal><time class="num" datetime="2026-12-08">8 декабря</time><a href="https://www.eastmining.ru/novosti/avatar-inzhenera-kak-iskusstvennyi-intellekt-meniaet-rabotu-na-proizvodstve/" rel="noopener">«Аватар инженера»: как искусственный интеллект меняет работу на&nbsp;производстве</a></li>
+        <li data-reveal><time class="num" datetime="2026-12-08">8 декабря</time><a href="https://www.eastmining.ru/novosti/v-akademii-budushchego-deti-smogut-osvoit-upravlenie-dronam/" rel="noopener">В&nbsp;«Академии Будущего» дети смогут освоить управление дронами</a></li>
+        <li data-reveal><time class="num" datetime="2026-12-08">8 декабря</time><a href="https://www.eastmining.ru/novosti/vgk-podarila-aktivnym-ekovolonteram-puteshestvie-v-moskvu/" rel="noopener">ВГК подарила активным эковолонтёрам путешествие в&nbsp;Москву</a></li>
+        <li data-reveal><time class="num" datetime="2026-12-02">2 декабря</time><a href="https://www.eastmining.ru/novosti/v-shakhterske-razygrali-pervyi-kubok-vgk-po-futzalu/" rel="noopener">В&nbsp;Шахтёрске разыграли первый Кубок ВГК по&nbsp;футзалу</a></li>
+      </ul>
+      <a class="link news-all" href="https://www.eastmining.ru/novosti/" rel="noopener">Все новости</a>
+    </div>
+  </div>
+</section>
+
+<!-- Лист: заявка покупателя -->
+<section class="sheet supply" id="supply" aria-labelledby="su-h">
+  <div class="wrap su-grid">
+    <div class="su-tx">
+      <p class="eyebrow">Покупателям</p>
+      <h2 id="su-h" data-split>Запросить поставку угля</h2>
+      <p data-reveal>Опишите задачу&nbsp;— марку, объём и&nbsp;сроки. Коммерческая служба ответит со&nbsp;спецификацией и&nbsp;условиями отгрузки из&nbsp;порта Шахтёрск.</p>
+      <ul class="su-c">
+        <li><span>Москва</span><a class="num" href="tel:+74959562526">+7 (495) 956-25-26</a></li>
+        <li><span>Южно-Сахалинск</span><a class="num" href="tel:+74242491800">+7 (4242) 491-800</a></li>
+        <li><span>Почта</span><a href="mailto:info@eastmining.ru">info@eastmining.ru</a></li>
+      </ul>
+      <p class="src"><a class="link" href="https://www.eastmining.ru/informatciia-dlia-postavshchikov/" rel="noopener">Поставщикам ВГК</a> · торговая политика и&nbsp;типовые формы&nbsp;— на&nbsp;eastmining.ru</p>
+    </div>
+    <form class="su-f" data-demo-form>
+      <label class="field"><span>Компания</span><input name="Компания" autocomplete="organization" required></label>
+      <label class="field"><span>Страна поставки</span><input name="Страна" autocomplete="country-name"></label>
+      <fieldset class="chips"><legend>Марка</legend>
+        <label><input type="radio" name="Марка" value="3Б" checked><span>3Б</span></label>
+        <label><input type="radio" name="Марка" value="Д"><span>Д</span></label>
+        <label><input type="radio" name="Марка" value="Нужна консультация"><span>Подобрать</span></label>
+      </fieldset>
+      <label class="field"><span>Объём, тыс. т в&nbsp;месяц</span><input name="Объём" inputmode="decimal"></label>
+      <label class="field"><span>Имя</span><input name="Имя" autocomplete="name" required></label>
+      <label class="field"><span>E-mail или телефон</span><input name="Контакт" autocomplete="email" required></label>
+      <label class="agree"><input type="checkbox" name="agree" required> <span>Согласен на&nbsp;обработку персональных данных</span></label>
+      <button class="btn btn-main" type="submit"><span>Отправить запрос</span></button>
+      <div class="done"><p><b>Так выглядел&nbsp;бы запрос в&nbsp;коммерческую службу.</b> В&nbsp;концепции ничего не&nbsp;отправляется.</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="contacts" data-theme="night">
+  <div class="wrap">
+    <div class="ft-top">
+      <img src="img/logo-light.svg" alt="EMCO — Восточная горнорудная компания" width="168" height="48">
+      <p>ООО «Восточная горнорудная компания»&nbsp;— добыча на&nbsp;Сахалине, конвейер, порт Шахтёрск, экспорт в&nbsp;страны АТР.</p>
+    </div>
+    <div class="ft-grid">
+      <div><h3>Москва</h3><p>123100, 1-й Красногвардейский проезд, 15, БЦ «Меркурий Тауэр», 27&nbsp;этаж</p><a class="num" href="tel:+74959562526">+7 (495) 956-25-26</a></div>
+      <div><h3>Южно-Сахалинск</h3><p>693004, проспект Мира, 420</p><a class="num" href="tel:+74242491800">+7 (4242) 491-800</a></div>
+      <div><h3>Шахтёрск</h3><p>694910, Углегорский район, ул.&nbsp;Ленина, 16А</p><a class="num" href="tel:+74243233995">+7 (42432) 339-95</a></div>
+      <div><h3>Почта</h3><p><a href="mailto:info@eastmining.ru">info@eastmining.ru</a><br><a href="mailto:hr@eastmining.ru">hr@eastmining.ru</a> · соискателям<br><a href="mailto:press@eastmining.ru">press@eastmining.ru</a> · СМИ<br><a href="mailto:hotline@eastmining.ru">hotline@eastmining.ru</a> · противодействие коррупции</p></div>
+    </div>
+    <div class="ft-bot">
+      <p>© Восточная горнорудная компания, 2013–2026</p>
+      <a class="link" href="https://www.eastmining.ru/" rel="noopener">Действующий сайт</a>
+      <a class="link" href="https://www.eastmining.ru/en/" rel="noopener">English</a>
+    </div>
+  </div>
+</footer>
+<nav class="mbar" aria-label="Быстрые действия"><a href="tel:+74242491800">Позвонить</a><a class="mb-main" href="#supply">Запросить поставку</a></nav>
+
+</body>
+</html>

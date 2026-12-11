@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Преображенская база тралового флота — концепция сайта</title>
+<meta name="description" content="Концепция редизайна сайта ПАО «Преображенская база тралового флота»: сонар находит косяк, флот из пяти крупнотоннажных траулеров, продукция, услуги и работа в море.">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" href="fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../kit/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cur" aria-hidden="true"><i class="cur-ring"></i><i class="cur-dot"></i></div>
+<a class="skip" href="#main">К содержанию</a>
+<div class="prog" aria-hidden="true"><i></i></div>
+
+<header class="hdr" data-header>
+  <div class="hdr-in">
+    <a class="hdr-logo" href="#top" aria-label="Преображенская база тралового флота — в начало">
+      <img class="lg-w" src="img/logo-w.png" alt="" width="106" height="137"><img class="lg-d" src="img/logo.png" alt="" width="106" height="137">
+      <span class="hdr-name"><b>ПБТФ</b><small>Преображенская база<br>тралового флота</small></span>
+    </a>
+    <nav class="nav" data-menu aria-label="Разделы">
+      <a href="#about">О&nbsp;компании</a><a href="#products">Продукция</a><a href="#ships">Флот</a><a href="#geo">Промысел</a><a href="#services">Услуги</a><a href="#jobs">Работа</a><a href="#contacts">Контакты</a>
+      <a class="nav-tel" href="tel:+74237724215">+7 (42377) 24-2-15</a>
+    </nav>
+    <a class="hdr-tel" href="tel:+74237724215"><small>Приёмная</small>+7 (42377) 24-2-15</a>
+    <button class="burger" data-burger aria-label="Меню" aria-expanded="false"></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO: эхолот — круговой сонар находит косяк, отметки становятся цифрами компании -->
+<section class="hero" id="top" data-theme="night" aria-labelledby="hero-h">
+  <canvas class="hero-depth" aria-hidden="true"></canvas>
+  <div class="hero-stage">
+    <div class="scope">
+      <div class="scope-disc" aria-hidden="true">
+        <canvas class="scope-cv"></canvas>
+        <svg class="scope-grid" viewBox="-118 -118 236 236"></svg>
+      </div>
+      <p class="scope-hud" aria-hidden="true"><span class="hud-idle">Сонар · дистанция 300&nbsp;м</span><span class="hud-live"></span></p>
+      <div class="scope-c">
+        <div class="scope-head"><p class="hero-k">ПАО «ПБТФ» · рыболовство и&nbsp;переработка с&nbsp;1930&nbsp;года</p>
+        <h1 class="hero-h" id="hero-h"><span class="ln"><span>Траловый флот</span></span> <span class="ln"><span>Преображения</span></span></h1></div>
+        <p class="hero-lead">Ловим минтай, сельдь, лососёвых, краба и&nbsp;креветку в&nbsp;Охотском, Беринговом и&nbsp;Японском морях — и&nbsp;сами перерабатываем: на&nbsp;траулерах в&nbsp;море и&nbsp;на&nbsp;берегу.</p>
+        <div class="hero-act">
+          <a class="btn" href="#products" data-magnetic><span>Продукция и&nbsp;закупка</span><i class="arr" aria-hidden="true">→</i></a>
+          <a class="btn btn--ghost" href="#jobs"><span>Работа в&nbsp;море</span></a>
+        </div>
+      </div>
+    </div>
+
+    <ul class="marks" aria-label="Компания в цифрах">
+      <li class="mark mark--rt"><span class="mk-b">060°</span><b class="num" data-to="1930">1930</b><span class="mk-t">год основания — рыбокомбинат №&nbsp;11 в&nbsp;бухте Преображения</span></li>
+      <li class="mark mark--rb"><span class="mk-b">130°</span><b class="num" data-to="1804">1&nbsp;804</b><span class="mk-t">человека в&nbsp;коллективе, из&nbsp;них 1&nbsp;061 — в&nbsp;море</span></li>
+      <li class="mark mark--lb"><span class="mk-b">230°</span><b class="num" data-to="5">5</b><span class="mk-t">крупнотоннажных траулеров с&nbsp;заводом на&nbsp;борту</span></li>
+      <li class="mark mark--lt"><span class="mk-b">300°</span><b class="num" data-to="3">3&nbsp;моря</b><span class="mk-t">Охотское, Берингово, Японское — районы промысла</span></li>
+    </ul>
+  </div>
+
+  <div class="fleet" id="fleet" aria-label="Флот компании">
+    <div class="fleet-top">
+      <p class="fleet-k">Добывающий флот · 5&nbsp;судов</p>
+      <a class="link fleet-all" href="#ships">Весь флот и&nbsp;характеристики</a>
+    </div>
+    <div class="fleet-run">
+      <ul class="fleet-track">
+        <li class="ship"><img src="img/ship-troshev.webp" alt="БМРТ «Генерал Трошев» на ходу в море" width="720" height="530" loading="eager"><p><b>«Генерал Трошев»</b><span>БМРТ · 2011 · проект 1288 · 104,5&nbsp;м</span></p></li>
+        <li class="ship"><img src="img/ship-kosarev.webp" alt="РТМК-С «Александр Косарев» у причала" width="720" height="405"><p><b>«Александр Косарев»</b><span>РТМК-С · 1988 · «Атлантик-488» · 120,5&nbsp;м</span></p></li>
+        <li class="ship"><img src="img/ship-shikotan.webp" alt="БМРТ «Остров Шикотан» в море" width="720" height="405"><p><b>«Остров Шикотан»</b><span>БМРТ · 1998 · проект 1288 · 104,5&nbsp;м</span></p></li>
+        <li class="ship"><img src="img/ship-kolesnikov.webp" alt="РКТ-С «Капитан Колесников» с буксиром в бухте" width="720" height="539"><p><b>«Капитан Колесников»</b><span>РКТ-С · 1987 · проект 16080 · 103,1&nbsp;м</span></p></li>
+        <li class="ship"><img src="img/ship-bukhta.webp" alt="БМТР «Бухта Преображения» у причала" width="720" height="527"><p><b>«Бухта Преображения»</b><span>БМТР · 2000 · проект 1288 · 104,5&nbsp;м</span></p></li>
+      </ul>
+    </div>
+  </div>
+  <p class="hero-src">Цифры и&nbsp;флот — с&nbsp;сайта компании pbtf.ru (разделы «О&nbsp;компании», «История», «Флот»)</p>
+</section>
+
+<!-- О КОМПАНИИ: лист, берег — море -->
+<section class="sec sheet sheet--first" id="about" aria-labelledby="about-h">
+  <div class="wrap about">
+    <p class="kick">О компании</p>
+    <h2 class="sr" id="about-h">О компании</h2>
+    <p class="about-lede" data-words>С&nbsp;1930&nbsp;года у&nbsp;одной бухты. Свой флот ловит, свои заводы в&nbsp;море и&nbsp;на&nbsp;берегу перерабатывают, свой судоремонт возвращает траулеры на&nbsp;промысел.</p>
+    <div class="about-grid">
+      <div class="crew" data-reveal>
+        <p class="crew-n"><b class="num" data-count>1 804</b> человека в&nbsp;ПБТФ</p>
+        <div class="crew-bar" aria-hidden="true"><i class="crew-sea" style="--p:58.8%"></i><i class="crew-shore"></i></div>
+        <dl class="crew-leg">
+          <div><dt><i class="dot dot--sea"></i>В&nbsp;море</dt><dd class="num">1&nbsp;061</dd></div>
+          <div><dt><i class="dot dot--shore"></i>На&nbsp;берегу</dt><dd class="num">743</dd></div>
+        </dl>
+      </div>
+      <ul class="about-facts">
+        <li data-reveal><b class="num">75&nbsp;%</b><span>трудоспособных жителей посёлка Преображение работают в&nbsp;ПБТФ</span></li>
+        <li data-reveal><b class="num">836</b><span>сотрудников младше 30&nbsp;лет — флот растит смену сам</span></li>
+        <li data-reveal><b class="num">2018</b><span>год входа в&nbsp;рыбопромышленный холдинг «Гидрострой»</span></li>
+      </ul>
+    </div>
+    <figure class="about-ph" data-img><img src="img/port-aerial.webp" alt="Траулеры у причала базы и портальный кран, вид сверху на бухту" width="1600" height="638" loading="lazy" decoding="async"></figure>
+    <nav class="units" aria-label="Подразделения">
+      <a href="#ships" data-reveal><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 15h30l-4 6H6zM10 15V7h10v8M14 7V2"/></svg><b>Добывающий флот</b><span>5 крупнотоннажных траулеров</span></a>
+      <a href="#process" data-reveal><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M8 4h24v16H8zM14 4v16M26 4v16M8 12h24"/></svg><b>Береговая переработка</b><span>консервы и&nbsp;пресервы с&nbsp;2002&nbsp;года</span></a>
+      <a href="#services" data-reveal><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 20h32M8 20V8l8-4v16M24 20V10h8v10M16 8h8"/></svg><b>Судоремонтный комплекс</b><span>до 7 траулеров одновременно</span></a>
+      <a href="#services" data-reveal><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 4l16 16L36 4M10 10h20M15 15h10"/></svg><b>Цех орудий лова</b><span>около 50 видов изделий</span></a>
+      <a href="#products" data-reveal><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M20 22C12 16 12 8 20 2c8 6 8 14 0 20zM20 2v20"/></svg><b>Участок марикультуры</b><span>капуста, гребешок, трепанг</span></a>
+      <a href="#jobs" data-reveal><svg viewBox="0 0 40 24" aria-hidden="true"><circle cx="20" cy="12" r="9"/><path d="M20 3v18M11 12h18M14 6l12 12M26 6L14 18"/></svg><b>Учебный центр «Курган»</b><span>морская подготовка по&nbsp;ПДНВ</span></a>
+    </nav>
+  </div>
+</section>
+
+<!-- ПРОДУКЦИЯ: ночь -->
+<section class="sec night" id="products" data-theme="night" aria-labelledby="prod-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kick">Продукция</p>
+      <h2 class="h2" id="prod-h" data-split>Минтай, сельдь, сайра — от&nbsp;трала до&nbsp;банки</h2>
+      <p class="lead" data-reveal>Траулеры морозят улов и&nbsp;делают рыбную муку прямо в&nbsp;море. На&nbsp;берегу рыбокомбинат закатывает консервы и&nbsp;пресервы для российского и&nbsp;европейского рынка.</p>
+    </div>
+  </div>
+  <div class="marq" aria-hidden="true"><div class="marq-in"><span>Минтай</span><i></i><span>Сельдь тихоокеанская</span><i></i><span>Сайра</span><i></i><span>Горбуша</span><i></i><span>Трубач</span><i></i><span>Морская капуста</span><i></i><span>Гребешок</span><i></i><span>Креветка</span><i></i><span>Краб</span><i></i></div></div>
+  <div class="wrap">
+    <div class="prods">
+      <article class="prod prod--main" data-reveal>
+        <figure class="prod-ph" data-img><img src="img/catch.webp" alt="Улов минтая на палубе" width="1600" height="606" loading="lazy" decoding="async"></figure>
+        <div class="prod-tx">
+          <h3>Минтай</h3>
+          <p>Самый массовый объект промысла. Ловят в&nbsp;Охотском и&nbsp;Беринговом морях — в&nbsp;зимне-весеннюю и&nbsp;летне-осеннюю путину. Белое сочное мясо без мелких костей, спрос в&nbsp;США, Европе и&nbsp;Китае.</p>
+          <p class="tags"><span>мороженая продукция</span><span>рыбная мука</span><span>технический жир</span></p>
+        </div>
+      </article>
+      <article class="prod" data-reveal>
+        <svg class="glyph" viewBox="0 0 120 50" aria-hidden="true"><path d="M8 25c18-18 52-20 78-4l22-13-6 17 6 17-22-13C60 45 26 43 8 25z"/><circle cx="24" cy="22" r="2.4"/><path d="M40 16c4 6 4 12 0 18"/></svg>
+        <h3>Сельдь тихоокеанская</h3>
+        <p>Промысел в&nbsp;Охотском море. На&nbsp;берегу — филе сельди в&nbsp;крем-соусах семи видов и&nbsp;пресервы.</p>
+      </article>
+      <article class="prod" data-reveal>
+        <svg class="glyph" viewBox="0 0 120 50" aria-hidden="true"><ellipse cx="60" cy="12" rx="34" ry="8"/><path d="M26 12v26c0 4 15 8 34 8s34-4 34-8V12M26 22c0 4 15 8 34 8s34-4 34-8"/></svg>
+        <h3>Консервы</h3>
+        <p>Сайра, сельдь, горбуша, трубач и&nbsp;морская капуста. Золотые медали «Рыбпромэкспо» 2005 и&nbsp;2007.</p>
+      </article>
+      <article class="prod" data-reveal>
+        <svg class="glyph" viewBox="0 0 120 50" aria-hidden="true"><path d="M60 46V6M60 14c-14-8-22 0-30-6M60 22c14-8 22 0 30-6M60 30c-14-8-22 0-30-6M60 38c14-8 22 0 30-6"/></svg>
+        <h3>Марикультура</h3>
+        <p>10&nbsp;га плантаций морской капусты, 6&nbsp;га мидий и&nbsp;гребешка. Цех воспроизводит до&nbsp;5&nbsp;млн молоди трепанга в&nbsp;год — вместе с&nbsp;ТИНРО.</p>
+      </article>
+      <article class="prod prod--box" data-reveal>
+        <figure class="prod-ph" data-img><img src="img/box.webp" alt="Короба продукции ПАО «ПБТФ» с надписью Product of Russia на конвейере" width="900" height="675" loading="lazy" decoding="async"></figure>
+        <div class="prod-tx"><h3>Упаковка с&nbsp;маркой ПБТФ</h3><p>Короба «Product of Russia» с&nbsp;эмблемой базы — для поставок в&nbsp;Россию и&nbsp;на&nbsp;экспорт.</p></div>
+      </article>
+    </div>
+
+    <div class="cans" id="cans">
+      <div class="cans-head">
+        <h3 class="h3">Береговой завод за&nbsp;одни сутки</h3>
+        <p class="cans-note">Одна банка на&nbsp;схеме — 2&nbsp;000 банок продукции</p>
+      </div>
+      <div class="cans-row" data-cans="53600"><p><b class="num" data-count>53 600</b><span>банок консервов: сайра, сельдь, горбуша, трубач, морская капуста</span></p><div class="cans-ic" aria-hidden="true"></div></div>
+      <div class="cans-row" data-cans="36000"><p><b class="num" data-count>36 000</b><span>банок филе сельди в&nbsp;крем-соусах</span></p><div class="cans-ic" aria-hidden="true"></div></div>
+      <div class="cans-t">
+        <p><b class="num">3&nbsp;т</b><span>салатов из&nbsp;морской капусты и&nbsp;пресервов</span></p>
+        <p><b class="num">9&nbsp;т</b><span>обработанных и&nbsp;замороженных морепродуктов</span></p>
+      </div>
+    </div>
+
+    <div class="buy" data-reveal>
+      <div class="buy-c">
+        <p class="kick">Отдел реализации</p>
+        <a class="buy-tel" href="tel:+74237725114">+7 (42377) 25-1-14</a>
+        <a class="link" href="mailto:realiz@pbtf.ru">realiz@pbtf.ru</a>
+      </div>
+      <div class="buy-c">
+        <p class="kick">Экспорт · Владивостокский филиал</p>
+        <a class="buy-tel" href="tel:+74232215144">+7 (423) 221-51-44</a>
+        <span>Владивосток, ул.&nbsp;Светланская, 83, каб.&nbsp;407 · <a class="link" href="mailto:vostokryba@mail.ru">vostokryba@mail.ru</a></span>
+      </div>
+      <a class="btn" href="#request" data-magnetic data-topic="Закупка продукции"><span>Запросить цену и&nbsp;объём</span><i class="arr" aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ЦИКЛ «МОРЕ — БЕРЕГ»: лист -->
+<section class="sec sheet" id="process" aria-labelledby="proc-h">
+  <div class="wrap proc">
+    <div class="proc-side">
+      <p class="kick">Как это устроено</p>
+      <h2 class="h2" id="proc-h" data-split>Цикл «море — берег» замкнут внутри компании</h2>
+      <p class="lead" data-reveal>От&nbsp;трала до&nbsp;покупателя рыба не&nbsp;меняет хозяина — поэтому качество отвечает одна компания.</p>
+      <div class="proc-meter" aria-hidden="true"><i></i></div>
+    </div>
+    <ol class="proc-steps">
+      <li data-reveal><span class="ps-ic" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 30h30l-5 8H10zM14 30V18h14v12M20 18v-8M36 30l8 10M44 40H30"/></svg></span><div><h3>Промысел</h3><p>Траулеры ловят донным и&nbsp;разноглубинным тралом в&nbsp;Охотском, Беринговом и&nbsp;Японском морях. Тралы шьют в&nbsp;собственном цехе орудий лова.</p></div></li>
+      <li data-reveal><span class="ps-ic" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 12h32v26H8zM8 20h32M16 28h6M26 28h6M24 4v8"/></svg></span><div><h3>Завод на&nbsp;борту</h3><p>Улов сразу перерабатывают в&nbsp;море: мороженая продукция, рыбная мука, технический жир. Экипаж большого траулера — до&nbsp;132&nbsp;человек.</p></div></li>
+      <li data-reveal><span class="ps-ic" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 40V20l10 6v-6l10 6v-6l10 6V8h6v32zM12 32h4M22 32h4M32 32h4"/></svg></span><div><h3>Береговая переработка</h3><p>Обособленное подразделение, построенное в&nbsp;2002&nbsp;году, выпускает консервы, пресервы и&nbsp;салаты в&nbsp;современной упаковке.</p></div></li>
+      <li data-reveal><span class="ps-ic" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 16h28v20H6zM34 22h6l4 6v8H34M12 40a3 3 0 106 0M34 40a3 3 0 106 0"/></svg></span><div><h3>Покупателю</h3><p>Отдел реализации в&nbsp;Преображении продаёт по&nbsp;России, Владивостокский филиал — на&nbsp;экспорт. Своё автохозяйство — свыше 50&nbsp;машин.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ФЛОТ: ночь -->
+<section class="sec night" id="ships" data-theme="night" aria-labelledby="ships-h">
+  <div class="wrap">
+    <div class="sec-head sec-head--row">
+      <div><p class="kick">Флот</p><h2 class="h2" id="ships-h" data-split>Пять траулеров-заводов</h2></div>
+      <p class="lead" data-reveal>Флот начинался с&nbsp;15&nbsp;парусных шаланд и&nbsp;трёх японских кавасаки. Сегодня это крупнотоннажные суда с&nbsp;переработкой на&nbsp;борту.</p>
+    </div>
+    <div class="ships" data-reveal>
+      <div class="ships-tabs" role="tablist" aria-label="Суда">
+        <button role="tab" id="t-tr" aria-controls="p-tr" aria-selected="true"><b>«Генерал Трошев»</b><span>БМРТ · 2011</span></button>
+        <button role="tab" id="t-bp" aria-controls="p-bp" aria-selected="false" tabindex="-1"><b>«Бухта Преображения»</b><span>БМТР · 2000</span></button>
+        <button role="tab" id="t-sh" aria-controls="p-sh" aria-selected="false" tabindex="-1"><b>«Остров Шикотан»</b><span>БМРТ · 1998</span></button>
+        <button role="tab" id="t-ko" aria-controls="p-ko" aria-selected="false" tabindex="-1"><b>«Александр Косарев»</b><span>РТМК-С · 1988</span></button>
+        <button role="tab" id="t-kl" aria-controls="p-kl" aria-selected="false" tabindex="-1"><b>«Капитан Колесников»</b><span>РКТ-С · 1987</span></button>
+      </div>
+      <div class="ships-view">
+        <div class="ship-p" role="tabpanel" id="p-tr" aria-labelledby="t-tr">
+          <figure><img src="img/ship-troshev.webp" alt="БМРТ «Генерал Трошев» в море" width="720" height="530" loading="lazy"></figure>
+          <dl class="spec"><div><dt>Тип</dt><dd>«Пулковский меридиан», проект 1288</dd></div><div><dt>Длина</dt><dd class="num">104,5 м</dd></div><div><dt>Ширина</dt><dd class="num">16 м</dd></div><div><dt>Высота борта</dt><dd class="num">10,2 м</dd></div><div><dt>Экипаж</dt><dd class="num">93</dd></div><div><dt>Продукция</dt><dd>мороженая, рыбная мука</dd></div></dl>
+          <p class="ship-note">Пришёл новостроем, построен в&nbsp;2011&nbsp;году. По&nbsp;навигационному и&nbsp;промысловому оснащению компания называет его лучшим на&nbsp;Дальневосточном бассейне.</p>
+        </div>
+        <div class="ship-p" role="tabpanel" id="p-bp" aria-labelledby="t-bp" hidden>
+          <figure><img src="img/ship-bukhta.webp" alt="БМТР «Бухта Преображения» у причала" width="720" height="527" loading="lazy"></figure>
+          <dl class="spec"><div><dt>Тип</dt><dd>«Пулковский меридиан», проект 1288</dd></div><div><dt>Длина</dt><dd class="num">104,5 м</dd></div><div><dt>Ширина</dt><dd class="num">16 м</dd></div><div><dt>Высота борта</dt><dd class="num">10,2 м</dd></div><div><dt>Экипаж</dt><dd class="num">93</dd></div><div><dt>Продукция</dt><dd>мороженая, рыбная мука</dd></div></dl>
+          <p class="ship-note">Большой морозильный траулер-рыбозавод, построен в&nbsp;2000&nbsp;году. В&nbsp;2018-м прошёл полную модернизацию.</p>
+        </div>
+        <div class="ship-p" role="tabpanel" id="p-sh" aria-labelledby="t-sh" hidden>
+          <figure><img src="img/ship-shikotan.webp" alt="БМРТ «Остров Шикотан» в море" width="720" height="405" loading="lazy"></figure>
+          <dl class="spec"><div><dt>Тип</dt><dd>«Пулковский меридиан», проект 1288</dd></div><div><dt>Длина</dt><dd class="num">104,5 м</dd></div><div><dt>Ширина</dt><dd class="num">16 м</dd></div><div><dt>Высота борта</dt><dd class="num">10,2 м</dd></div><div><dt>Экипаж</dt><dd class="num">93</dd></div><div><dt>Продукция</dt><dd>мороженая, рыбная мука</dd></div></dl>
+          <p class="ship-note">Пополнил флот в&nbsp;2018&nbsp;году. В&nbsp;феврале 2022-го работал в&nbsp;Охотском море на&nbsp;сельди тихоокеанской.</p>
+        </div>
+        <div class="ship-p" role="tabpanel" id="p-ko" aria-labelledby="t-ko" hidden>
+          <figure><img src="img/ship-kosarev.webp" alt="РТМК-С «Александр Косарев» у причала" width="720" height="405" loading="lazy"></figure>
+          <dl class="spec"><div><dt>Тип</dt><dd>«Моонзунд», проект «Атлантик-488» (ГДР)</dd></div><div><dt>Длина</dt><dd class="num">120,47 м</dd></div><div><dt>Ширина</dt><dd class="num">19 м</dd></div><div><dt>Высота борта</dt><dd class="num">12,22 м</dd></div><div><dt>Экипаж</dt><dd class="num">101</dd></div><div><dt>Продукция</dt><dd>мороженая, рыбная мука</dd></div></dl>
+          <p class="ship-note">Супертраулер морозильно-консервный — самое длинное судно флота.</p>
+        </div>
+        <div class="ship-p" role="tabpanel" id="p-kl" aria-labelledby="t-kl" hidden>
+          <figure><img src="img/ship-kolesnikov.webp" alt="РКТ-С «Капитан Колесников» с буксиром в бухте" width="720" height="539" loading="lazy"></figure>
+          <dl class="spec"><div><dt>Тип</dt><dd>«Антарктида», проект 16080</dd></div><div><dt>Длина</dt><dd class="num">103,1 м</dd></div><div><dt>Ширина</dt><dd class="num">17,03 м</dd></div><div><dt>Высота борта</dt><dd class="num">12,2 м</dd></div><div><dt>Экипаж</dt><dd class="num">132</dd></div><div><dt>Продукция</dt><dd>мороженая, рыбная мука</dd></div></dl>
+          <p class="ship-note">Рыболовно-крилевый супертраулер, назван в&nbsp;честь капитана М.&nbsp;Г.&nbsp;Колесникова. Модернизирован в&nbsp;2018&nbsp;году.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="scale" aria-label="Длина судов в одном масштабе">
+      <p class="kick">Длина в&nbsp;одном масштабе</p>
+      <ul>
+        <li style="--l:120.47"><span>«Александр Косарев»</span><i aria-hidden="true"></i><b class="num">120,47&nbsp;м</b></li>
+        <li style="--l:104.5"><span>«Генерал Трошев»</span><i aria-hidden="true"></i><b class="num">104,5&nbsp;м</b></li>
+        <li style="--l:104.5"><span>«Бухта Преображения»</span><i aria-hidden="true"></i><b class="num">104,5&nbsp;м</b></li>
+        <li style="--l:104.5"><span>«Остров Шикотан»</span><i aria-hidden="true"></i><b class="num">104,5&nbsp;м</b></li>
+        <li style="--l:103.1"><span>«Капитан Колесников»</span><i aria-hidden="true"></i><b class="num">103,1&nbsp;м</b></li>
+      </ul>
+    </div>
+
+    <div class="aux">
+      <div class="aux-c" data-reveal>
+        <p class="kick">Вспомогательный и&nbsp;прибрежный флот</p>
+        <p class="chips"><span>РШ «Рысь»</span><span>РШ «Леопард»</span><span>РШ «Гепард»</span><span>РШ «Лучегорск»</span><span>ПТР «Лучистый»</span><span>буксир «Шумный»</span></p>
+        <p class="aux-t">Шхуны «Рысь», «Леопард» и&nbsp;«Гепард» ловят краба и&nbsp;креветку, «Лучегорск» построен для сайры.</p>
+      </div>
+      <div class="aux-c aux-pos" data-reveal>
+        <p class="kick">Позиция флота · пример из&nbsp;новостей 16.02.2022</p>
+        <ul class="pos">
+          <li><i class="pos-d pos-d--fish"></i>«Бухта Преображения», «Капитан Колесников» — минтай</li>
+          <li><i class="pos-d pos-d--fish"></i>«Остров Шикотан» — сельдь, Охотское море</li>
+          <li><i class="pos-d"></i>«Рысь», «Леопард» — межрейсовое обслуживание в&nbsp;Преображении</li>
+        </ul>
+        <p class="aux-t">На&nbsp;новом сайте такая сводка живёт карточкой на&nbsp;главной и&nbsp;обновляется отделом флота.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ГЕОГРАФИЯ ПРОМЫСЛА: лист с картой -->
+<section class="sec sheet" id="geo" aria-labelledby="geo-h">
+  <div class="wrap geo">
+    <div class="geo-tx">
+      <p class="kick">География промысла</p>
+      <h2 class="h2" id="geo-h" data-split>Три моря от&nbsp;одной бухты</h2>
+      <p class="lead" data-reveal>Экспедиционный промысел идёт в&nbsp;морях Дальнего Востока. База — в&nbsp;бухте Преображения, которая почти не&nbsp;замерзает зимой.</p>
+      <ul class="seas">
+        <li data-sea="okh" data-reveal><b>Охотское море</b><span>минтай, сельдь тихоокеанская</span></li>
+        <li data-sea="ber" data-reveal><b>Берингово море</b><span>минтай</span></li>
+        <li data-sea="jap" data-reveal><b>Японское море</b><span>скумбрия, сардина иваси</span></li>
+      </ul>
+      <p class="geo-d"><b class="num">109&nbsp;миль</b> морем до&nbsp;Владивостока · <b class="num">315&nbsp;км</b> по&nbsp;дороге</p>
+    </div>
+    <figure class="map" aria-label="Схема: районы промысла и база в Преображении">
+      <svg class="map-svg" role="img" aria-labelledby="map-t"><title id="map-t">Карта: Японское, Охотское и Берингово моря, база в Преображении и филиал во Владивостоке</title></svg>
+      <figcaption>Схема. Пути на&nbsp;промысел условные. Берега — Natural Earth.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- УСЛУГИ: ночь -->
+<section class="sec night" id="services" data-theme="night" aria-labelledby="serv-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kick">Услуги</p>
+      <h2 class="h2" id="serv-h" data-split>Береговая база — для&nbsp;вашего флота</h2>
+      <p class="lead" data-reveal>Причал, судоремонт, тралы, обучение экипажей и&nbsp;гостиница для моряков — то, что база десятилетиями строила для себя, доступно другим судовладельцам.</p>
+    </div>
+    <div class="pier" data-reveal>
+      <div class="pier-top"><p><b class="num">412&nbsp;м</b> причальной линии</p><p><b class="num">9&nbsp;м</b> максимальная осадка</p></div>
+      <div class="pier-line" aria-hidden="true">
+        <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i class="part" style="--i:3"></i>
+      </div>
+      <p class="pier-cap">В&nbsp;одну линию встанут почти четыре траулера длиной 104,5&nbsp;м. К&nbsp;стоянке — электроэнергия, пресная вода, вывоз отходов и&nbsp;погрузка.</p>
+    </div>
+    <div class="servs">
+      <article class="serv serv--wide" data-reveal>
+        <h3>Судоремонтный завод</h3>
+        <p>Одновременно принимает до&nbsp;5&nbsp;средних и&nbsp;2&nbsp;крупнотоннажных траулеров. Крановое хозяйство, корпусный и&nbsp;механический цеха, своя кислородно-азотная станция — более 3,5&nbsp;тыс.&nbsp;м³ кислорода в&nbsp;месяц.</p>
+        <p class="serv-c"><a href="tel:+74237724331">+7 (42377) 24-3-31</a><a class="link" href="mailto:srz@pbtf.ru">srz@pbtf.ru</a></p>
+      </article>
+      <article class="serv" data-reveal>
+        <h3>Стоянка у&nbsp;причала</h3>
+        <p>Удобная бухта, 412&nbsp;м причала, осадка до&nbsp;9&nbsp;м.</p>
+        <p class="serv-c"><a href="tel:+74237724192">+7 (42377) 24-1-92</a><a class="link" href="mailto:sef@pbtf.ru">sef@pbtf.ru</a></p>
+      </article>
+      <article class="serv" data-reveal>
+        <h3>Переработка вашего сырья</h3>
+        <p>Произведём рыбную продукцию из&nbsp;сырья заказчика на&nbsp;береговом заводе.</p>
+        <p class="serv-c"><a href="tel:+74237724715">+7 (42377) 24-7-15</a><a class="link" href="mailto:prk@pbtf.ru">prk@pbtf.ru</a></p>
+      </article>
+      <article class="serv serv--ph" data-reveal>
+        <figure data-img><img src="img/gear.webp" alt="Цех орудий лова: сетное полотно и тралы на полу цеха" width="800" height="622" loading="lazy"></figure>
+        <h3>Цех орудий лова</h3>
+        <p>Около 50 видов изделий: разноглубинные и&nbsp;донные тралы до&nbsp;172/448&nbsp;м, мешки, сайровые и&nbsp;крабовые ловушки, ремонт.</p>
+        <p class="serv-c"><a href="tel:+74237724552">+7 (42377) 24-5-52</a></p>
+      </article>
+      <article class="serv" data-reveal>
+        <h3>Учебный центр «Курган»</h3>
+        <p>9 программ подготовки по&nbsp;Конвенции ПДНВ, навигационный тренажёр Navi Trainer Pro&nbsp;5000. Переосвидетельствование плотов и&nbsp;гидрокостюмов.</p>
+        <p class="serv-c"><a href="tel:+74237724577">+7 (42377) 24-5-77</a><a class="link" href="mailto:kurgan@pbtf.ru">kurgan@pbtf.ru</a></p>
+      </article>
+      <article class="serv" data-reveal>
+        <h3>Межрейсовый дом отдыха</h3>
+        <p>ул.&nbsp;Заводская, 4. Койко-место от&nbsp;228&nbsp;₽, люкс — 3&nbsp;000&nbsp;₽. Работникам ПБТФ скидка 50&nbsp;%.</p>
+        <p class="serv-c"><a href="tel:+74237724135">+7 (42377) 24-1-35</a></p>
+      </article>
+      <article class="serv serv--ph" data-reveal>
+        <figure data-img><img src="img/trucks.webp" alt="Грузовики автохозяйства ПБТФ на стоянке базы" width="800" height="580" loading="lazy"></figure>
+        <h3>Аренда техники</h3>
+        <p>Грузовые и&nbsp;легковые машины, автобусы, экскаватор, погрузчик, грейдер, бульдозер.</p>
+        <p class="serv-c"><a href="tel:+74237724332">+7 (42377) 24-3-32</a><a class="link" href="mailto:ath@pbtf.ru">ath@pbtf.ru</a></p>
+      </article>
+      <article class="serv" data-reveal>
+        <h3>Щебень и&nbsp;камень</h3>
+        <p>Строительный камень и&nbsp;щебень для частных покупателей.</p>
+        <p class="serv-c"><a href="tel:+74237724399">+7 (42377) 24-3-99</a><a class="link" href="mailto:oks@pbtf.ru">oks@pbtf.ru</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- РАБОТА: лист -->
+<section class="sec sheet" id="jobs" aria-labelledby="jobs-h">
+  <div class="wrap">
+    <div class="sec-head sec-head--row">
+      <div><p class="kick">Работа в&nbsp;ПБТФ</p><h2 class="h2" id="jobs-h" data-split>В&nbsp;море и&nbsp;на&nbsp;берегу</h2></div>
+      <p class="lead" data-reveal>Полный соцпакет: пенсионное обеспечение, пособия, медобслуживание и&nbsp;премии. Ждём специалистов и&nbsp;выпускников морских учебных заведений края.</p>
+    </div>
+    <div class="jobs">
+      <article class="job job--sea" data-reveal>
+        <figure data-img><img src="img/night-deck.webp" alt="Ночная работа на палубе траулера под прожекторами" width="1600" height="436" loading="lazy"></figure>
+        <div class="job-b">
+          <p class="kick">В&nbsp;море</p>
+          <h3>Плавсостав</h3>
+          <p class="job-roles">Квалифицированный матрос, боцман, рефмашинист, машинист РМУ, слесарь ТО, судовой электрик, второй помощник капитана-директора</p>
+          <p class="job-pay"><b>От&nbsp;вылова и&nbsp;пая</b> по&nbsp;должности, гарантийной зарплаты нет</p>
+        </div>
+      </article>
+      <article class="job" data-reveal>
+        <div class="job-b">
+          <p class="kick">На&nbsp;берегу · 8:00–17:00</p>
+          <h3>Судоремонтный завод</h3>
+          <p class="job-roles">Трубопроводчик судовой, электрогазосварщик, токарь, фрезеровщик, корпусник, мастер по&nbsp;дизелям, электромеханик, центровщик, слесарь палубных механизмов, технолог, судовой плотник</p>
+          <p class="job-pay"><b class="num">от&nbsp;40&nbsp;000&nbsp;₽</b> в&nbsp;месяц</p>
+        </div>
+      </article>
+    </div>
+    <div class="jobs-cta" data-reveal>
+      <p>Отдел кадров: <a href="tel:+74237724372">+7 (42377) 24-3-72</a> · <a class="link" href="mailto:cadry@pbtf.ru">cadry@pbtf.ru</a></p>
+      <a class="btn" href="#request" data-magnetic data-topic="Резюме"><span>Отправить резюме</span><i class="arr" aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ИСТОРИЯ: ночь -->
+<section class="sec night history" id="history" data-theme="night" aria-labelledby="hist-h">
+  <figure class="hist-ph" data-img><img src="img/storm.webp" alt="Траулер в шторм, нос зарывается в волну" width="1600" height="826" loading="lazy"></figure>
+  <div class="wrap">
+    <div class="sec-head sec-head--row">
+      <div><p class="kick">История</p><h2 class="h2" id="hist-h" data-split>От&nbsp;парусных шаланд до&nbsp;супертраулеров</h2></div>
+      <p class="lead" data-reveal>Старейшее предприятие рыбной отрасли Дальнего Востока. Потяните ленту или листайте стрелками.</p>
+    </div>
+  </div>
+  <div class="tl" tabindex="0" aria-label="Лента истории">
+    <ol class="tl-in">
+      <li><b>1930</b><p>1&nbsp;января основан рыбокомбинат №&nbsp;11. Флот — 15&nbsp;парусных шаланд и&nbsp;3&nbsp;кавасаки, 276&nbsp;работников.</p></li>
+      <li><b>1936</b><p>Флот из&nbsp;парусного становится моторным, промысел доходит до&nbsp;Советской Гавани и&nbsp;Сахалина. Штат — 870&nbsp;человек.</p></li>
+      <li><b>1941</b><p>На&nbsp;фронт ушли 1&nbsp;327 работников. Не&nbsp;вернулся каждый третий рыбак.</p></li>
+      <li><b>1957</b><p>Самостоятельное Управление сейнерного лова. Строится судоремонтный завод.</p></li>
+      <li><b>1962</b><p>Флот — до&nbsp;45&nbsp;судов, в&nbsp;том числе плавбазы польской постройки.</p></li>
+      <li><b>1970</b><p>25&nbsp;траулеров СРТМ и&nbsp;пять плавбаз, промысел в&nbsp;Беринговом и&nbsp;Охотском морях, 2&nbsp;051&nbsp;человек.</p></li>
+      <li><b>1977</b><p>База тралового флота ПО&nbsp;«Приморрыбпром» — крупнейшая на&nbsp;Дальнем Востоке.</p></li>
+      <li><b>1980</b><p>Свыше 70&nbsp;добывающих и&nbsp;транспортных судов по&nbsp;всему Мировому океану. Орден Трудового Красного Знамени.</p></li>
+      <li><b>2000</b><p>Построен траулер-рыбозавод «Бухта Преображения», заработал рыбокомбинат.</p></li>
+      <li><b>2004</b><p>Морские огороды мидий и&nbsp;капусты, с&nbsp;ТИНРО-Центром — первый в&nbsp;России трепанговый завод.</p></li>
+      <li><b>2011</b><p>Новострой «Генерал Трошев», флот переходит на&nbsp;крупнотоннажные суда.</p></li>
+      <li><b>2016</b><p>Шхуны «Рысь», «Леопард», «Гепард» для краба и&nbsp;креветки, сайролов «Лучегорск».</p></li>
+      <li><b>2018</b><p>Вход в&nbsp;холдинг «Гидрострой», к&nbsp;флоту присоединился «Остров Шикотан».</p></li>
+      <li><b>2020</b><p>90&nbsp;лет базе тралового флота.</p></li>
+    </ol>
+  </div>
+  <div class="wrap tl-nav"><button class="tl-b" data-dir="-1" aria-label="Назад по ленте">←</button><button class="tl-b" data-dir="1" aria-label="Вперёд по ленте">→</button></div>
+</section>
+
+<!-- ПОСЁЛОК: лист -->
+<section class="sec sheet" id="village" aria-labelledby="vil-h">
+  <div class="wrap">
+    <div class="sec-head sec-head--row">
+      <div><p class="kick">Посёлок Преображение</p><h2 class="h2" id="vil-h" data-split>Рыбацкий посёлок у&nbsp;незамерзающей бухты</h2></div>
+      <p class="lead" data-reveal>Самый крупный населённый пункт Лазовского района. ПБТФ — градообразующее предприятие и&nbsp;содержит общежитие для рыбаков, спорткомплекс и&nbsp;музей рыбацкой славы.</p>
+    </div>
+  </div>
+  <figure class="vil-ph" data-img><img src="img/village.webp" alt="Бухта Преображения и посёлок с высоты, сопки и песчаная коса" width="1600" height="613" loading="lazy"></figure>
+  <div class="wrap">
+    <ul class="vil-n">
+      <li data-reveal><b class="num" data-count>9 033</b><span>жителя</span></li>
+      <li data-reveal><b class="num">109&nbsp;миль</b><span>до&nbsp;Владивостока морем</span></li>
+      <li data-reveal><b class="num">315&nbsp;км</b><span>по&nbsp;автодороге</span></li>
+      <li data-reveal><b class="num">15&nbsp;миль</b><span>до&nbsp;острова Петрова с&nbsp;древней тисовой рощей</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ЗАЯВКА И КОНТАКТЫ: ночь -->
+<section class="sec night" id="contacts" data-theme="night" aria-labelledby="req-h">
+  <div class="wrap req" id="request">
+    <div class="req-tx">
+      <p class="kick">Заявка</p>
+      <h2 class="h2" id="req-h" data-split>Напишите, что нужно — ответит профильный отдел</h2>
+      <ul class="cts">
+        <li><span>Приёмная</span><a href="tel:+74237724215">+7 (42377) 24-2-15</a><a href="tel:+74237724267">24-2-67</a><a class="link" href="mailto:priemnaya@pbtf.ru">priemnaya@pbtf.ru</a></li>
+        <li><span>Продукция</span><a href="tel:+74237725114">+7 (42377) 25-1-14</a><a class="link" href="mailto:realiz@pbtf.ru">realiz@pbtf.ru</a></li>
+        <li><span>Экспорт, Владивосток</span><a href="tel:+74232215144">+7 (423) 221-51-44</a><a class="link" href="mailto:vostokryba@mail.ru">vostokryba@mail.ru</a></li>
+        <li><span>Отдел кадров</span><a href="tel:+74237724372">+7 (42377) 24-3-72</a><a class="link" href="mailto:cadry@pbtf.ru">cadry@pbtf.ru</a></li>
+      </ul>
+      <p class="addr">692998, Приморский край, Лазовский район, п.&nbsp;Преображение, ул.&nbsp;Портовая,&nbsp;1 · <a class="link" href="https://yandex.ru/maps/?text=%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%2C%20%D1%83%D0%BB.%20%D0%9F%D0%BE%D1%80%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%2C%201" target="_blank" rel="noopener">на&nbsp;Яндекс Картах ↗</a></p>
+    </div>
+    <form class="form" data-demo-form novalidate>
+      <label class="field"><span>Тема</span>
+        <select name="Тема" id="topic">
+          <option>Закупка продукции</option><option>Экспорт</option><option>Судоремонт</option><option>Стоянка у причала</option><option>Переработка сырья</option><option>Учебный центр «Курган»</option><option>Резюме</option><option>Другое</option>
+        </select></label>
+      <div class="form-2">
+        <label class="field"><span>Имя или компания</span><input name="Имя" autocomplete="name" required></label>
+        <label class="field"><span>Телефон</span><input name="Телефон" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      </div>
+      <label class="field"><span>Почта</span><input name="Почта" type="email" autocomplete="email"></label>
+      <label class="field"><span>Что нужно: вид продукции, объём, сроки или судно</span><textarea name="Сообщение" rows="3"></textarea></label>
+      <label class="agree"><input type="checkbox" name="agree" required> <span>Согласен на&nbsp;обработку персональных данных по&nbsp;152-ФЗ</span></label>
+      <button class="btn" type="submit" data-magnetic><span>Отправить заявку</span><i class="arr" aria-hidden="true">→</i></button>
+      <div class="done"><p><b>Спасибо!</b> В&nbsp;концепции форма ничего не&nbsp;отправляет. Письмо получил бы профильный отдел:</p><dl></dl></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr" data-theme="night">
+  <div class="wrap ftr-in">
+    <a class="ftr-logo" href="#top"><img src="img/logo-w.png" alt="" width="106" height="137"><span>ПАО «Преображенская база тралового флота»</span></a>
+    <p>692998, Приморский край, Лазовский район, п.&nbsp;Преображение, ул.&nbsp;Портовая,&nbsp;1<br>Приёмная: <a href="tel:+74237724215">+7 (42377) 24-2-15</a> · факс 25-1-10 · <a class="link" href="mailto:priemnaya@pbtf.ru">priemnaya@pbtf.ru</a></p>
+    <nav class="ftr-l" aria-label="Ещё"><a class="link" href="#about">О&nbsp;компании</a><a class="link" href="#ships">Флот</a><a class="link" href="#products">Продукция</a><a class="link" href="#services">Услуги</a><a class="link" href="#jobs">Вакансии</a><a class="link" href="#history">История</a></nav>
+    <p class="ftr-s">Входит в&nbsp;рыбопромышленный холдинг «Гидрострой». Раскрытие информации для акционеров, спецоценка условий труда — разделом «Документы».</p>
+  </div>
+</footer>
+
+
+<div class="mbar"><a class="btn" href="#request">Заявка</a><a class="btn btn--ghost" href="tel:+74237724215">Позвонить</a></div>
+
+<script src="../../kit/kit.js" defer></script>
+<script src="map.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

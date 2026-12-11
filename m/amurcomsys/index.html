@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Амурские коммунальные системы — тепло и вода Благовещенска</title>
+<meta name="description" content="Показания, оплата, отключения и подключение к сетям — в одном месте. ООО «Амурские коммунальные системы», Благовещенск.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/rubik-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sections.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+
+<header class="hdr" id="hdr">
+  <a class="hdr__brand" href="#" aria-label="Амурские коммунальные системы — на главную">
+    <img src="img/logo-rks.png" width="63" height="40" alt="РКС Благовещенск">
+    <span class="hdr__name">Амурские<br>коммунальные системы</span>
+  </a>
+  <nav class="hdr__nav" aria-label="Основное меню">
+    <a href="https://amurcomsys.ru/servicesw">Жителям</a>
+    <a href="https://amurcomsys.ru/tarif">Тарифы</a>
+    <a href="https://amurcomsys.ru/tehpris">Подключение</a>
+    <a href="https://amurcomsys.ru/about1">О компании</a>
+    <a href="https://amurcomsys.ru/news">Новости</a>
+  </nav>
+  <div class="hdr__aside">
+    <a class="hdr__disp" href="tel:+74162494455"><span class="hdr__disp-k">Диспетчерская</span><span class="hdr__disp-v num">49‑44‑55</span></a>
+    <a class="hdr__eye" href="https://amurcomsys.ru/" aria-label="Версия для слабовидящих" title="Версия для слабовидящих">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3.2"/></svg>
+    </a>
+    <a class="btn btn--ink hdr__lk" href="https://lk-web.amurcomsys.ru/lk-web/ru/"><span>Личный кабинет</span></a>
+    <button class="hdr__burger" aria-label="Меню" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="hero" aria-labelledby="h1">
+  <div class="hero__stick">
+    <!-- Сигнатурная сцена: тепловая карта сети. Схема условная, рисуется в app.js -->
+    <div class="map" aria-hidden="true">
+      <svg class="map__svg" id="map" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="glow"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+          <mask id="cursorMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="900"><circle id="cursorSpot" cx="-500" cy="-500" r="150" fill="url(#glow)"/></mask>
+        </defs>
+        <g id="rivers"></g>
+        <g id="streets"></g>
+        <g id="pipesCold"></g>
+        <g id="pipesHot"></g>
+        <g id="pipesCursor" mask="url(#cursorMask)"></g>
+        <g id="nodes"></g>
+      </svg>
+      <div class="map__clear"></div>
+    </div>
+
+    <figure class="pin pin--a" data-pin="prometey">
+      <img src="img/prometey.jpg" width="360" height="240" alt="Блочно‑модульная котельная «Прометей» в Белогорье">
+      <figcaption><b>Котельная «Прометей»</b><span>Белогорье · 10 котлов</span></figcaption>
+    </figure>
+    <figure class="pin pin--b" data-pin="brigada">
+      <img src="img/brigada.jpg" width="360" height="216" alt="Аварийная бригада АКС на сетях зимой">
+      <figcaption><b>Бригада на сетях</b><span>Благовещенск, зима</span></figcaption>
+    </figure>
+
+    <div class="hero__body">
+      <p class="hero__kicker"><span class="dot dot--warm"></span>Благовещенск · тепло, вода, свет</p>
+      <h1 class="hero__title" id="h1"><span class="ln"><span>Поставщик уюта</span></span><span class="ln"><span>для <em>Благовещенска</em></span></span></h1>
+      <p class="hero__lead">Любимому городу — чистую воду, качественное тепло и&nbsp;бесперебойное электроснабжение!</p>
+
+      <ul class="acts" role="list">
+        <li><a class="act" href="https://lk-web.amurcomsys.ru/lk-web/ru/">
+          <svg class="act__ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="9" width="26" height="22" rx="5"/><path d="M12 17h4M12 23h4M21 17h7M21 23h7"/></svg>
+          <span class="act__t">Передать показания</span><span class="act__s">Личный кабинет АКС</span><span class="act__go" aria-hidden="true">→</span></a></li>
+        <li><a class="act" href="http://blag-rkc.ru/">
+          <svg class="act__ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="11" width="28" height="19" rx="4"/><path d="M6 17h28M11 25h7"/></svg>
+          <span class="act__t">Оплатить</span><span class="act__s">Благ‑РКЦ, картой любого банка без&nbsp;комиссии</span><span class="act__go" aria-hidden="true">→</span></a></li>
+        <li><a class="act act--live" href="https://amurcomsys.ru/disp">
+          <svg class="act__ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 7v8M20 25v8M8 20h6M26 20h6"/><circle cx="20" cy="20" r="4"/></svg>
+          <span class="act__t">Отключения</span><span class="act__s"><span class="dot dot--ok"></span>Сегодня отключений нет</span><span class="act__go" aria-hidden="true">→</span></a></li>
+        <li><a class="act" href="https://amurcomsys.ru/tehpris">
+          <svg class="act__ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20h10M22 20h10M18 14v12M22 14v12"/></svg>
+          <span class="act__t">Подключиться к&nbsp;сетям</span><span class="act__s">Технологическое присоединение</span><span class="act__go" aria-hidden="true">→</span></a></li>
+      </ul>
+
+      <ul class="trust" role="list">
+        <li><b class="num" data-count="174">174</b><span>км тепловых сетей</span></li>
+        <li><b class="num" data-count="24">24</b><span>котельные</span></li>
+        <li><b class="num" data-count="19">19</b><span>насосных станций и ЦТП</span></li>
+      </ul>
+      <p class="trust__src">Цифры — <a href="https://amurcomsys.ru/filial">подразделение теплоснабжения, amurcomsys.ru</a>. Статус отключений — <a href="https://amurcomsys.ru/disp">диспетчерская</a>, 09.12.2026.</p>
+    </div>
+
+    <div class="legend" aria-hidden="true">
+      <span>холодная сеть</span><i class="legend__bar"><i id="legendFill"></i></i><span>тепло пришло</span>
+      <small>Схема условная · ТЭЦ и котельные</small>
+    </div>
+    <div class="cue" aria-hidden="true"><span class="cue__line"></span>Листайте — сеть прогревается</div>
+  </div>
+</section>
+
+<!-- ===== НОЧЬ: аварийные службы ===== -->
+<section class="sec sec--night disp" id="disp" data-theme="dark" aria-labelledby="disp-h">
+  <div class="marquee" aria-hidden="true"><div class="marquee__track"><span>Тепло · Вода · Свет · Благовещенск · </span><span>Тепло · Вода · Свет · Благовещенск · </span><span>Тепло · Вода · Свет · Благовещенск · </span><span>Тепло · Вода · Свет · Благовещенск · </span></div></div>
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="eyebrow">Если что‑то случилось</p>
+      <h2 class="h2" id="disp-h" data-split>Три диспетчерские&nbsp;— один номер</h2>
+      <p class="sec__lead">Нет тепла, течёт вода, пропал свет — звоните или напишите в&nbsp;мессенджер своей службы.</p>
+    </div>
+    <div class="disp__grid">
+      <article class="dcard" data-svc="heat">
+        <span class="dcard__ic" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 6c4 6 9 10 9 17a9 9 0 0 1-18 0c0-4 2-7 4-9 0 4 2 6 4 6-1-5 0-10 1-14Z"/></svg></span>
+        <h3>Теплоснабжение</h3>
+        <a class="dcard__tel num" href="tel:+74162494455">49‑44‑55</a>
+        <div class="dcard__links"><a href="https://wa.me/+79145859099">WhatsApp</a><a href="viber://chat/?number=%2B79145859099">Viber</a></div>
+      </article>
+      <article class="dcard" data-svc="water">
+        <span class="dcard__ic" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 6s-10 12-10 19a10 10 0 0 0 20 0C30 18 20 6 20 6Z"/></svg></span>
+        <h3>«Амурводоканал»</h3>
+        <a class="dcard__tel num" href="tel:+74162494455">49‑44‑55</a>
+        <div class="dcard__links"><a href="https://wa.me/+79145857505">WhatsApp</a><a href="https://t.me/oooaks2022">Telegram</a></div>
+      </article>
+      <article class="dcard" data-svc="power">
+        <span class="dcard__ic" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M23 5 11 23h8l-2 12 12-18h-8l2-12Z"/></svg></span>
+        <h3>Электроснабжение</h3>
+        <a class="dcard__tel num" href="tel:+74162494455">49‑44‑55</a>
+        <div class="dcard__links"><a href="https://wa.me/+79145857707">WhatsApp</a><a href="viber://chat/?number=%2B79145857707">Viber</a></div>
+      </article>
+    </div>
+    <div class="disp__more">
+      <a class="pill" href="https://amurcomsys.ru/appeals">Сообщить о проблеме</a>
+      <a class="pill" href="https://amurcomsys.ru/question_ceo">Задать вопрос директору</a>
+      <a class="pill" href="https://t.me/Amurcomsys">Новости в Telegram</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ЛИСТ: путь тепла (продолжение сигнатурной сцены) ===== -->
+<section class="sec sec--sheet path" id="path" aria-labelledby="path-h">
+  <div class="path__stick">
+    <div class="wrap path__head">
+      <p class="eyebrow eyebrow--warm">Как тепло приходит в дом</p>
+      <h2 class="h2" id="path-h" data-split>От котельной до батареи</h2>
+    </div>
+    <div class="path__view">
+      <div class="path__track" id="pathTrack">
+        <svg class="path__pipe" viewBox="0 0 2400 120" preserveAspectRatio="none" aria-hidden="true">
+          <path class="path__cold" d="M0 60 H2400"/>
+          <path class="path__hot" id="pathHot" d="M0 60 H2400" pathLength="1"/>
+        </svg>
+        <ol class="stops" role="list">
+          <li class="stop"><span class="stop__n">01</span><b class="stop__v num" data-count="24">24</b><span class="stop__u">котельные</span><p>Вырабатывают тепло для города. Самая маленькая — встроенная электрокотельная в&nbsp;Белогорье, отапливает один дом.</p><img class="stop__ph" src="img/kotelnaya-big.jpg" width="1024" height="683" loading="lazy" alt="Трубы котельной АКС"></li>
+          <li class="stop"><span class="stop__n">02</span><b class="stop__v num" data-count="310">310</b><span class="stop__u">тыс. Гкал в год</span><p>Столько тепловой энергии производится для отопления и горячего водоснабжения.</p><img class="stop__ph" src="img/prometey-big.jpg" width="1024" height="683" loading="lazy" alt="Блочно-модульная котельная «Прометей»"></li>
+          <li class="stop"><span class="stop__n">03</span><b class="stop__v num" data-count="174">174</b><span class="stop__u">км тепловых сетей</span><p>По ним тепло доставляется в&nbsp;дома, школы и больницы Благовещенска.</p><img class="stop__ph" src="img/remont-transheya.jpg" width="1032" height="581" loading="lazy" alt="Замена тепломагистрали в центре города"></li>
+          <li class="stop"><span class="stop__n">04</span><b class="stop__v num" data-count="19">19</b><span class="stop__u">насосных станций и ЦТП</span><p>Поддерживают давление и температуру на пути к квартирам.</p><img class="stop__ph" src="img/remont-kran.jpg" width="1024" height="683" loading="lazy" alt="Прокладка новой теплотрассы"></li>
+          <li class="stop stop--home"><span class="stop__n">05</span><b class="stop__v num">600+</b><span class="stop__u">специалистов</span><p>Обслуживают, ремонтируют и модернизируют всё это хозяйство.</p><img class="stop__ph" src="img/master.jpg" width="570" height="342" loading="lazy" alt="Специалист теплоснабжения за работой"></li>
+        </ol>
+      </div>
+    </div>
+    <p class="wrap src">Источник: <a href="https://amurcomsys.ru/filial">подразделение теплоснабжения, amurcomsys.ru</a></p>
+  </div>
+</section>
+
+<!-- ===== НОЧЬ: три службы ===== -->
+<section class="sec sec--night svc" id="svc" data-theme="dark" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="eyebrow">Что мы делаем</p>
+      <h2 class="h2" id="svc-h" data-split>Тепло, вода и&nbsp;свет для&nbsp;Благовещенска</h2>
+    </div>
+    <div class="svc__list">
+      <article class="scard">
+        <figure class="scard__ph reveal-ph"><img src="img/master.jpg" width="570" height="342" loading="lazy" alt="Специалист подразделения теплоснабжения у котла"></figure>
+        <div class="scard__tx">
+          <p class="scard__k">с 1964 года · <a href="https://amurcomsys.ru/filial">подробнее</a></p>
+          <h3>Теплоснабжение</h3>
+          <p>Отопление и горячее водоснабжение. На 12 котельных сетевые насосы заменены на насосы с высоким КПД; котельная 438 квартала после модернизации выросла с 2,2 до 12 Гкал/ч.</p>
+          <ul class="facts" role="list"><li><b class="num">24</b> котельные</li><li><b class="num">174</b> км сетей</li></ul>
+        </div>
+      </article>
+      <article class="scard">
+        <figure class="scard__ph reveal-ph"><img src="img/brigada.jpg" width="570" height="342" loading="lazy" alt="Бригада «Амурводоканала» у колодца зимой"></figure>
+        <div class="scard__tx">
+          <p class="scard__k">филиал «Амурводоканал» · <a href="https://amurcomsys.ru/servicesw">потребителям</a></p>
+          <h3>Водоснабжение и&nbsp;водоотведение</h3>
+          <p>Питьевая вода и канализация города. Сведения о качестве питьевой воды за 2025 год — <a href="https://amurcomsys.ru/servicevoda">на сайте</a>. Водовод по ул. Лазо меняют бестраншейно — без вскрытия грунта.</p>
+          <ul class="facts" role="list"><li><b class="num">500+</b> м водовода на Лазо</li><li><b class="num">300</b> мм диаметр</li></ul>
+        </div>
+      </article>
+      <article class="scard">
+        <figure class="scard__ph reveal-ph"><img src="img/elektro.jpg" width="570" height="342" loading="lazy" alt="Электромонтёры с кабелем на улице города"></figure>
+        <div class="scard__tx">
+          <p class="scard__k">с 1974 года · <a href="https://amurcomsys.ru/filial2">подробнее</a></p>
+          <h3>Передача электроэнергии</h3>
+          <p>Городские электросети. По инвестпрограмме заменено 63,7 км сетей 0,4 кВ в районах частной застройки, установлено 8 трансформаторных подстанций — плюс 3,89 МВА новой мощности.</p>
+          <ul class="facts" role="list"><li><b class="num">15,7</b> км головных линий</li><li><b class="num">8</b> КТПН 10/0,4 кВ</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ЛИСТ: инвестиции и проекты ===== -->
+<section class="sec sec--sheet inv" id="inv" aria-labelledby="inv-h">
+  <div class="wrap">
+    <div class="sec__head sec__head--row">
+      <div>
+        <p class="eyebrow eyebrow--warm">Куда идут вложения</p>
+        <h2 class="h2" id="inv-h" data-split>Почти 600&nbsp;млн&nbsp;₽ на&nbsp;сети в&nbsp;2021&nbsp;году</h2>
+      </div>
+      <p class="sec__lead">Столько АКС запланировали на инвестпрограммы 2021 года — по трём направлениям: вода, тепло и свет.</p>
+    </div>
+    <div class="split" role="img" aria-label="Электроснабжение 170 млн рублей, водоснабжение и водоотведение 250 млн, теплоснабжение 176 млн">
+      <div class="split__seg split__seg--w" style="--v:250"><b class="num">250</b><span>млн ₽ · вода</span></div>
+      <div class="split__seg split__seg--h" style="--v:176"><b class="num">176</b><span>млн ₽ · тепло</span></div>
+      <div class="split__seg split__seg--e" style="--v:170"><b class="num">170</b><span>млн ₽ · свет</span></div>
+    </div>
+    <p class="src">Источник: <a href="https://amurcomsys.ru/projects1/8787">«Новый водовод по улице Лазо», amurcomsys.ru</a></p>
+
+    <div class="proj" id="proj">
+      <article class="pcard pcard--wide">
+        <figure class="reveal-ph"><img src="img/prometey-big.jpg" width="1024" height="683" loading="lazy" alt="Котельная «Прометей» в Белогорье"></figure>
+        <div class="pcard__tx">
+          <h3>Котельная «Прометей», Белогорье</h3>
+          <p>Первая в Благовещенске блочно‑модульная котельная: 8 котлов «Терморобот» заменили на 10 котлов «Прометей».</p>
+          <div class="gauge" aria-label="Мощность выросла с 4,89 до 8,62 Гкал в час">
+            <div class="gauge__row"><span>было</span><i><s style="width:56.7%"></s></i><b class="num">4,89</b></div>
+            <div class="gauge__row gauge__row--hot"><span>стало</span><i><s style="width:100%"></s></i><b class="num">8,62</b></div>
+            <small>Гкал/ч · стоимость — 80 млн ₽</small>
+          </div>
+          <a class="more" href="https://amurcomsys.ru/projects1/8786">Читать</a>
+        </div>
+      </article>
+      <article class="pcard">
+        <figure class="reveal-ph"><img src="img/kotelnaya-big.jpg" width="1024" height="683" loading="lazy" alt="Трубы котельной на фоне неба"></figure>
+        <h3>1,5 км теплосетей за сезон</h3>
+        <p>Реконструкция на 9 участках по инвестпрограмме, 90 млн ₽ — подготовка к отопительному сезону 2021 года.</p>
+        <a class="more" href="https://amurcomsys.ru/projects1/8788">Читать</a>
+      </article>
+      <article class="pcard">
+        <figure class="reveal-ph"><img src="img/remont-transheya.jpg" width="1032" height="581" loading="lazy" alt="Замена теплотрассы в центре Благовещенска"></figure>
+        <h3>320 м теплотрассы на Политехнической</h3>
+        <p>Диаметр 273 мм. Третий из девяти участков тепломагистралей, которые меняли в 2021 году.</p>
+        <a class="more" href="https://amurcomsys.ru/projects1/8785">Читать</a>
+      </article>
+      <article class="pcard">
+        <figure class="reveal-ph"><img src="img/remont-kran.jpg" width="1024" height="683" loading="lazy" alt="Прокладка теплотрассы на ул. Загородной"></figure>
+        <h3>66,4 м на Загородной, 69</h3>
+        <p>Ветхость сетей на участке составляла 95%. Новую теплотрассу проложили в 113 квартале.</p>
+        <a class="more" href="https://amurcomsys.ru/projects1/8784">Читать</a>
+      </article>
+      <article class="pcard">
+        <figure class="reveal-ph"><img src="img/lazo.jpg" width="1024" height="683" loading="lazy" alt="Работы на улице Лазо, дорожные знаки"></figure>
+        <h3>Водовод по Лазо без вскрытия асфальта</h3>
+        <p>Более 500 м трубы диаметром 300 мм из полиэтилена — от ул. Горького до ул. Октябрьской, через небольшой котлован.</p>
+        <a class="more" href="https://amurcomsys.ru/projects1/8787">Читать</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== НОЧЬ: подключение ===== -->
+<section class="sec sec--night conn" id="conn" data-theme="dark" aria-labelledby="conn-h">
+  <div class="wrap conn__grid">
+    <div class="conn__side">
+      <p class="eyebrow">Свет в дом, гараж или на участок</p>
+      <h2 class="h2" id="conn-h" data-split>Подключение к&nbsp;электросетям за&nbsp;шесть шагов</h2>
+      <p class="sec__lead">Заявление можно направить лично или через личный кабинет. Физическому лицу хватит двух копий: документа на право собственности и плана расположения объекта.</p>
+      <div class="conn__cta">
+        <a class="btn btn--heat magnet" href="https://lk-web.amurcomsys.ru/lk-web/ru/"><span>Подать заявление</span></a>
+        <a class="link-u" href="https://amurcomsys.ru/tehpris">Документы и тарифы</a>
+      </div>
+    </div>
+    <ol class="steps" role="list">
+      <li><b>Заявление и документы</b><span>Для частного дома, гаража, садового участка или нежилого помещения.</span></li>
+      <li><b>Проект договора</b><span>Сетевая организация готовит его в течение 10 рабочих дней и приглашает подписать.</span></li>
+      <li><b>Технические условия</b><span>Купить и смонтировать счётчик, вводной автомат, щит ЩРН, отходящий автомат и провод СИП.</span></li>
+      <li><b>Уведомление о выполнении</b><span>Бланк с копиями договора, условий и квитанции — в приёмную. Инспектор проверит и выдаст акт.</span></li>
+      <li><b>Лицевой счёт</b><span>Оформляется в ДЭК по пакету документов, в том числе акту о технологическом присоединении.</span></li>
+      <li><b>Подключение к опоре</b><span>С лицевым счётом оставьте заявку на присоединение объекта — и снимут пломбы с вводного автомата.</span></li>
+    </ol>
+  </div>
+  <p class="wrap src src--dark">Источник: <a href="https://amurcomsys.ru/faq">вопросы и ответы, amurcomsys.ru</a></p>
+</section>
+
+<!-- ===== ЛИСТ: вопросы и новости ===== -->
+<section class="sec sec--sheet faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq__grid">
+    <div>
+      <p class="eyebrow eyebrow--warm">Частые вопросы</p>
+      <h2 class="h2" id="faq-h" data-split>Отвечаем жителям</h2>
+      <a class="btn btn--ink magnet faq__ask" href="https://amurcomsys.ru/faq"><span>Задать свой вопрос</span></a>
+    </div>
+    <div class="acc">
+      <details><summary>В квитанции одна сумма, а при оплате по штрих‑коду — другая. Почему?</summary>
+        <p>Штрих‑код квитанции не содержит информации о сумме платежа — только ИНН ООО «Благ‑РКЦ» и номер лицевого счёта. Сумма берётся из базы, которую ежемесячно передают в Сбербанк; она подгружается около дня, а оплаты текущего месяца учитываются непрерывно. Сумма в квитанции является правильной.</p></details>
+      <details><summary>Как поменять тариф в многоквартирном доме?</summary>
+        <p>Вопрос решается на общем собрании жильцов с подписями собственников. Представитель собственников обращается в обслуживающую компанию, а она от их лица — в сетевую организацию.</p></details>
+      <details><summary>У меня гараж без света. Как подключиться и оформить лицевой счёт?</summary>
+        <p>Для гаража, индивидуального жилого дома, садового участка или нежилого помещения направьте в АКС лично или через личный кабинет заявление на технологическое присоединение и приложите пакет документов.</p></details>
+      <details><summary>Инспектор опломбировал прибор учёта. Что дальше?</summary>
+        <p>Не позднее 10 рабочих дней со дня осмотра сетевая организация составит акт разграничения балансовой принадлежности и эксплуатационной ответственности и акт о выполнении технологического присоединения и направит их вам.</p></details>
+      <details><summary>Какие документы нужны юридическому лицу для заявки?</summary>
+        <p>Устав (первая и последняя страницы), правоустанавливающие документы, приказ о назначении руководителя, реквизиты со статистическими кодами и план расположения объекта. Копии — вместе с заявкой в двух экземплярах.</p></details>
+    </div>
+  </div>
+
+  <div class="wrap news">
+    <div class="news__head"><h2 class="h3">Новости</h2><a class="link-u" href="https://amurcomsys.ru/news">Все новости</a></div>
+    <ul class="news__list" role="list">
+      <li><a href="https://amurcomsys.ru/news/9837"><time class="num">9 декабря</time><span>Стартовал ежегодный Географический диктант — 2026!</span></a></li>
+      <li><a href="https://amurcomsys.ru/news/9834"><time class="num">1 декабря</time><span>Благ РКЦ прощает долги по пене тем, кто рассчитается в декабре</span></a></li>
+      <li><a href="https://amurcomsys.ru/news/9833"><time class="num">27 ноября</time><span>«АКС» на связи!</span></a></li>
+      <li><a href="https://amurcomsys.ru/news/9836"><time class="num">26 ноября</time><span>Сотрудники АКС получили грамоту за второе место в акции «БумБатл»</span></a></li>
+      <li><a href="https://amurcomsys.ru/news/9832"><time class="num">25 ноября</time><span>Для проведения плановых работ по обслуживанию сетей будет временно приостановлена подача ресурса</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== НОЧЬ: история и подвал ===== -->
+<section class="sec sec--night hist" id="hist" data-theme="dark" aria-labelledby="hist-h">
+  <div class="wrap">
+    <p class="eyebrow">История</p>
+    <h2 class="h2" id="hist-h" data-split>Три городских предприятия&nbsp;— одна компания</h2>
+    <ol class="tl" role="list">
+      <li><time class="num">1964</time><p>Создана Гортеплосеть: на баланс приняты около 120 котельных горжилуправления, школ и больниц.</p></li>
+      <li><time class="num">1974</time><p>На базе электрических сетей областного центра образовано производственное предприятие городских электросетей.</p></li>
+      <li><time class="num">2003</time><p>Учреждены «Амурские коммунальные системы»: в состав вошли «Горэлектросети», «Гортеплосети» и «Водоканал».</p></li>
+      <li><time class="num">2005</time><p>Городская дума одобрила договор сотрудничества с мэрией на 10 лет.</p></li>
+      <li><time class="num">2006</time><p>Компании доверили коммунальную инфраструктуру села Белогорье.</p></li>
+      <li><time class="num">2020</time><p>АО «АКС» преобразовано в ООО «Амурские коммунальные системы».</p></li>
+    </ol>
+    <p class="src src--dark">Источник: <a href="https://amurcomsys.ru/about1">о компании</a>, <a href="https://amurcomsys.ru/filial">теплоснабжение</a>, <a href="https://amurcomsys.ru/filial2">электроснабжение</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot" data-theme="dark">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img src="img/logo-rks.png" width="63" height="40" alt="" class="foot__logo">
+      <p class="foot__slogan">Поставщик уюта для&nbsp;Благовещенска</p>
+      <a class="foot__tel num" href="tel:+74162494455">49‑44‑55</a>
+      <p class="foot__k">диспетчерская · приёмная <a class="num" href="tel:+74162494729">49‑47‑29</a></p>
+      <a class="link-u foot__mail" href="mailto:acs@amurcomsys.ru">acs@amurcomsys.ru</a>
+    </div>
+    <nav class="foot__col" aria-label="Жителям"><b>Жителям</b>
+      <a href="https://lk-web.amurcomsys.ru/lk-web/ru/">Личный кабинет</a><a href="http://blag-rkc.ru/">Оплата · Благ‑РКЦ</a><a href="https://amurcomsys.ru/tarif">Тарифы</a><a href="https://amurcomsys.ru/disp">Отключения</a><a href="https://amurcomsys.ru/faq">Вопросы и ответы</a></nav>
+    <nav class="foot__col" aria-label="Компания"><b>Компания</b>
+      <a href="https://amurcomsys.ru/about1">О компании</a><a href="https://amurcomsys.ru/inf">Раскрытие информации</a><a href="https://amurcomsys.ru/purchases">Закупки</a><a href="https://amurcomsys.ru/vacancy">Вакансии</a><a href="https://amurcomsys.ru/contact_mm">Для СМИ</a></nav>
+    <div class="foot__req">
+      <b>ООО «Амурские коммунальные системы»</b>
+      <p>675000, г. Благовещенск, ул. Мухина, д. 73</p>
+      <p class="num">ИНН/КПП 2801254956/280101001<br>ОГРН 1202800000369</p>
+      <p><a class="link-u" href="https://amurcomsys.ru/contacts">Реквизиты полностью</a></p><p><a class="link-u" href="https://amurcomsys.ru/userfiles/agreement/Политика_ПД_АКС.pdf">Политика обработки ПД</a></p>
+    </div>
+  </div>
+  <p class="wrap foot__bottom">Входит в группу «Российские коммунальные системы» · Концепция редизайна, макет</p>
+</footer>
+
+<nav class="mbar" aria-label="Быстрые действия">
+  <a href="https://lk-web.amurcomsys.ru/lk-web/ru/">Показания</a><a href="http://blag-rkc.ru/">Оплатить</a><a class="mbar__hot" href="tel:+74162494455">49‑44‑55</a>
+</nav>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Меню"><a href="#disp">Аварийные службы</a><a href="#path">Путь тепла</a><a href="#svc">Службы</a><a href="#inv">Инвестиции</a><a href="#conn">Подключение</a><a href="#faq">Вопросы</a><a href="https://lk-web.amurcomsys.ru/lk-web/ru/">Личный кабинет</a></nav>
+</div>
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
+
+<div class="cursor" aria-hidden="true"><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+<script src="sections.js"></script>
+</body>
+</html>
