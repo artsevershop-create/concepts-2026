@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Помощник ДСиЖП ЯНАО</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <p class="sys">Помощник ДСиЖП ЯНАО <span>/ документы по объектам АИП</span></p>
+  <p class="user" data-user hidden><span data-who></span><select data-unit aria-label="Подразделение" hidden></select><button type="button" data-logout>Выйти</button></p>
+  <p class="mock" data-demo hidden>Данные вымышлены</p>
+</header>
+
+<section class="login" data-login hidden aria-labelledby="h-login">
+  <h1 id="h-login">Вход</h1>
+  <form data-login-form>
+    <label for="login">Логин</label>
+    <input id="login" name="login" autocomplete="username" maxlength="60" required>
+    <label for="password">Пароль</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" maxlength="200" required>
+    <p class="err" role="alert" data-login-error></p>
+    <button type="submit" class="btn btn--main">Войти</button>
+  </form>
+</section>
+
+<main class="app" data-app hidden>
+  <section class="chat" aria-label="Запросы">
+    <div class="ctabs" role="tablist" aria-label="Чат, шаблоны и архив">
+      <button role="tab" aria-selected="true" aria-controls="pane-chat" type="button">Чат</button>
+      <button role="tab" aria-selected="false" aria-controls="pane-tpl" type="button" tabindex="-1">Шаблоны</button>
+      <button role="tab" aria-selected="false" aria-controls="pane-arc" type="button" tabindex="-1">Архив</button>
+    </div>
+    <div class="pane" id="pane-chat" role="tabpanel" aria-label="Чат">
+      <ol class="msgs" data-msgs aria-live="polite"></ol>
+      <details class="examples" data-examples open><summary>Примеры запросов</summary><div class="sugg" data-sugg></div></details>
+      <form class="ask" data-ask>
+        <label class="sr" for="q">Ваш запрос</label>
+        <textarea id="q" rows="2" maxlength="500" placeholder="Например: справка по школам Салехарда с графиками"></textarea>
+        <button class="send" type="submit" aria-label="Отправить запрос">↑</button>
+      </form>
+    </div>
+    <div class="pane" id="pane-tpl" role="tabpanel" aria-label="Шаблоны" hidden><ul class="lib" data-templates></ul></div>
+    <div class="pane" id="pane-arc" role="tabpanel" aria-label="Архив" hidden><ul class="lib" data-archive></ul></div>
+  </section>
+
+  <section class="doc" aria-label="Документ">
+    <div class="dbar">
+      <div class="dtabs" role="tablist" aria-label="Вид документа">
+        <button role="tab" aria-selected="true" aria-controls="d-doc" type="button">Документ</button>
+        <button role="tab" aria-selected="false" aria-controls="d-how" type="button" tabindex="-1">Как посчитано</button>
+      </div>
+      <div class="acts">
+        <button type="button" class="btn btn--main" data-file="docx" disabled>Скачать Word</button>
+        <button type="button" class="btn" data-file="xlsx" disabled>Скачать Excel</button>
+        <button type="button" class="btn" data-save disabled>В шаблоны</button>
+      </div>
+    </div>
+    <div class="dpane" id="d-doc" role="tabpanel" aria-label="Документ" data-doc></div>
+    <div class="dpane" id="d-how" role="tabpanel" aria-label="Как посчитано" data-how hidden></div>
+  </section>
+</main>
+<p class="toast" role="status" aria-live="polite" data-toast></p>
+</body>
+</html>
